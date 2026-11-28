@@ -34,6 +34,10 @@ export const checkCells = (puzzle: PuzzleView, entries: readonly string[], marks
   return wrong
 }
 
+/** Whether revealing `cells` would change a letter — a paid reveal that would not is never sent. */
+export const wouldReveal = (puzzle: PuzzleView, entries: readonly string[], cells: readonly number[]): boolean =>
+  cells.some((cell) => entries[cell] !== puzzle.solution[cell])
+
 /** Fills `cells` with the solution, flagged as revealed and locked. Returns how many changed. */
 export const revealCells = (puzzle: PuzzleView, entries: string[], marks: number[], cells: readonly number[]): number => {
   let revealed = 0

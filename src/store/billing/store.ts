@@ -29,6 +29,12 @@ export const useBillingStoreBase = create<BillingState & BillingActions>()(
           return null
         }
       },
+      apply: (status) => {
+        latestRefresh++
+        set((state) => {
+          state.status = status
+        })
+      },
     }))
   )
 )

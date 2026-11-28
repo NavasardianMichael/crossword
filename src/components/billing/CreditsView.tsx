@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import { Coins } from 'lucide-react'
+import { Coins, Eye } from 'lucide-react'
 import { useFormatter, useLocale, useTranslations } from 'next-intl'
 import { getPacksAPI, startCheckoutAPI } from '@api/billing/main'
 import type { CreditPack } from '@api/billing/types'
@@ -17,12 +17,15 @@ import {
   isLocale,
   puzzleCredits,
   type PuzzleSize,
+  REVEAL_CREDITS,
+  REVEAL_SCOPES,
   SIZES,
 } from '@constants/puzzle'
 import { ROUTES } from '@constants/routes'
 import { trackEvent } from '@helpers/analytics'
 import { collectClientInfo } from '@helpers/clientInfo'
 import { cn } from '@helpers/cn'
+import { formatDayMonth } from '@helpers/intlStandIns'
 import { reportError } from '@helpers/reportError'
 import { AppLink, ButtonLink } from '@components/ui/bare/AppLink'
 import { Button } from '@components/ui/Button'
@@ -107,7 +110,7 @@ export const CreditsView = () => {
   }
 
   const signInHref = { pathname: ROUTES.signIn, query: { [RETURN_TO_QUERY]: pathname } }
-  const renewsOn = (iso: string) => format.dateTime(new Date(iso), { day: 'numeric', month: 'long', timeZone: 'UTC' })
+  const renewsOn = (iso: string) => formatDayMonth(locale, new Date(iso))
   const shopOpen = Boolean(status?.shopOpen)
 
   return (
@@ -195,6 +198,26 @@ export const CreditsView = () => {
             </tbody>
           </table>
         </div>
+
+        <h3 className='mt-3 font-display text-body font-bold sm:text-h3'>{t('revealTitle')}</h3>
+        <p className='text-ink-700'>{t('revealText')}</p>
+        <ul className='grid gap-2 sm:grid-cols-3 sm:gap-2.5'>
+          {REVEAL_SCOPES.map((scope) => (
+            <li
+              key={scope}
+              className='flex items-center justify-between gap-3 rounded-xl border-2 border-line-subtle bg-cream-100 px-3 py-2 shadow-chunky sm:py-2.5'
+            >
+              <span className='flex items-center gap-2 font-display text-body-sm font-bold'>
+                <Eye aria-hidden className='size-4 shrink-0 text-ink-500' />
+                {tAll(`Play.reveal.${scope}`)}
+              </span>
+              <span className='flex items-center gap-1'>
+                <Coins aria-hidden className='size-4 shrink-0 text-coral-600' />
+                <span className='font-display text-body leading-none font-extrabold tabular-nums'>{format.number(REVEAL_CREDITS[scope])}</span>
+              </span>
+            </li>
+          ))}
+        </ul>
       </Card>
 
       <section aria-labelledby='packs-title' className='flex flex-col gap-4'>
@@ -222,7 +245,7 @@ export const CreditsView = () => {
                   <p className='text-body-sm text-ink-500'>{t('packPuzzles', { count: Math.floor(pack.credits / TYPICAL_PUZZLE) })}</p>
                   <div className='mt-auto pt-2'>
                     {status && !status.signedIn ? (
-                      <ButtonLink href={signInHref} variant='outline' fullWidth wrap>
+                      <ButtonLink href={signInHref} variant='primary' fullWidth wrap>
                         {t('signInToBuy')}
                       </ButtonLink>
                     ) : (

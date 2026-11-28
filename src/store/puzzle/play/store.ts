@@ -1,8 +1,9 @@
 import { create } from 'zustand'
 import { combine } from 'zustand/middleware'
 import { immer } from 'zustand/middleware/immer'
-import { sendResultAPI } from '@api/puzzles/main'
+import { revealAPI, sendResultAPI } from '@api/puzzles/main'
 import { appendSelectors } from '@store/appendSelectors'
+import { useBillingStoreBase } from '@store/billing/store'
 import { usePlaysStoreBase } from '@store/puzzle/plays/store'
 import { compositionOpen, foldTyped, mergeTyped, spillTyped } from '@constants/alphabet'
 import { STORAGE_KEYS } from '@constants/app'
@@ -17,6 +18,7 @@ import {
   MARK_LOCKED,
   MARK_WRONG,
   revealCells,
+  wouldReveal,
 } from '@helpers/puzzle/check'
 import {
   activeWord,
@@ -50,6 +52,8 @@ const initialState: PlayState = {
   checks: 0,
   reveals: 0,
   revealedWordIds: [],
+  revealing: null,
+  revealError: null,
   completedWord: null,
   announcement: null,
   settings: DEFAULT_SETTINGS,
@@ -143,6 +147,8 @@ export const usePlayStoreBase = create<PlayState & PlayActions>()(
             state.checks = progress?.checks ?? 0
             state.reveals = progress?.reveals ?? 0
             state.revealedWordIds = progress?.revealedWordIds ?? []
+            state.revealing = null
+            state.revealError = null
             state.completedWord = null
             state.announcement = null
           })
@@ -291,10 +297,33 @@ export const usePlayStoreBase = create<PlayState & PlayActions>()(
           scheduleSave()
         },
 
-        reveal: (scope) => {
-          const { puzzle, model, status } = get()
-          if (!puzzle || !model || status !== 'playing') return
+        reveal: async (scope) => {
+          const { puzzle, model, status, revealing, entries } = get()
+          if (!puzzle || !model || status !== 'playing' || revealing) return
+          // The cells asked for when the player chose; the cursor may move while the server answers.
           const cells = scopeCells(scope)
+          if (!wouldReveal(puzzle, entries, cells)) return
+
+          set((state) => {
+            state.revealing = scope
+            state.revealError = null
+          })
+          try {
+            const billing = await revealAPI({ puzzleId: puzzle.id, scope })
+            if (billing) useBillingStoreBase.getState().apply(billing)
+          } catch (error) {
+            set((state) => {
+              state.revealing = null
+              state.revealError = { scope, error }
+            })
+            return
+          }
+          set((state) => {
+            state.revealing = null
+          })
+          // Paid for, but the board moved on (another puzzle, or solved meanwhile): nothing to fill in.
+          if (get().puzzle?.id !== puzzle.id || get().status !== 'playing') return
+
           set((state) => {
             const count = revealCells(puzzle, state.entries, state.marks, cells)
             if (!count) return
@@ -308,6 +337,12 @@ export const usePlayStoreBase = create<PlayState & PlayActions>()(
             state.announcement = { id: ++announcementId, key: 'revealed', values: { count } }
           })
           settle()
+        },
+
+        dismissRevealError: () => {
+          set((state) => {
+            state.revealError = null
+          })
         },
 
         clearWrong: () => {

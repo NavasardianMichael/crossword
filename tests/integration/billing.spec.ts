@@ -4,7 +4,16 @@ import { afterAll, describe, expect, it } from 'vitest'
 import { createApp } from '../../server/src/app'
 import { config } from '../../server/src/config'
 import { prisma } from '../../server/src/lib/prisma'
-import { BILLING_CODE, CREDIT_PACKS, FREE_MONTHLY_CREDITS, puzzleCredits, type PuzzleView } from '../../server/src/lib/puzzle'
+import {
+  BILLING_CODE,
+  CREDIT_PACKS,
+  FREE_MONTHLY_CREDITS,
+  fromTenths,
+  puzzleCredits,
+  type PuzzleView,
+  REVEAL_CREDITS,
+  toTenths,
+} from '../../server/src/lib/puzzle'
 import { signSession } from '../../server/src/lib/session'
 import { monthOf } from '../../server/src/services/billing'
 
@@ -20,7 +29,7 @@ afterAll(async () => {
 
 const newUser = async (credits = 0) => {
   const user = await prisma.user.create({
-    data: { email: `${randomUUID()}@test.local`, fullName: 'Payer', emailVerifiedAt: new Date(), credits },
+    data: { email: `${randomUUID()}@test.local`, fullName: 'Payer', emailVerifiedAt: new Date(), credits: toTenths(credits) },
   })
   return { user, cookie: `crossword-session=${signSession({ userId: user.id, tokenVersion: user.tokenVersion })}` }
 }
@@ -38,14 +47,15 @@ const guestCookieOf = (response: request.Response): string => {
   return cookies.find((cookie) => cookie.startsWith('crossword-guest='))!.split(';')[0]!
 }
 
-const creditsOf = async (userId: string) => (await prisma.user.findUniqueOrThrow({ where: { id: userId } })).credits
+/** The helpers speak credits; the database keeps tenths (ledger rows are asserted in tenths). */
+const creditsOf = async (userId: string) => fromTenths((await prisma.user.findUniqueOrThrow({ where: { id: userId } })).credits)
 
 const freeSpentBy = async (holder: string) =>
-  (await prisma.freeSpend.aggregate({ where: { month: monthOf(), holder }, _sum: { amount: true } }))._sum.amount ?? 0
+  fromTenths((await prisma.freeSpend.aggregate({ where: { month: monthOf(), holder }, _sum: { amount: true } }))._sum.amount ?? 0)
 
 /** Spends a holder's free credits for this month, as if earlier puzzles had. */
 const spendFree = (holder: string, amount = FREE_MONTHLY_CREDITS) =>
-  prisma.freeSpend.create({ data: { month: monthOf(), holder, ipKey: 'ip:test', puzzleId: 'earlier', amount } })
+  prisma.freeSpend.create({ data: { month: monthOf(), holder, ipKey: 'ip:test', puzzleId: 'earlier', amount: toTenths(amount) } })
 
 describe('free credits', () => {
   it('gives a guest the monthly free credits, then asks them to sign in', async () => {
@@ -91,7 +101,7 @@ describe('free credits', () => {
     expect(paid.status).toBe(201)
     expect(await creditsOf(user.id)).toBe(88)
     const entries = await prisma.creditEntry.findMany({ where: { userId: user.id } })
-    expect(entries).toMatchObject([{ delta: -12, balanceAfter: 88, reason: 'generation', puzzleId: (paid.body.value as PuzzleView).id }])
+    expect(entries).toMatchObject([{ delta: -120, balanceAfter: 880, reason: 'generation', puzzleId: (paid.body.value as PuzzleView).id }])
   })
 
   it('pays with what is left of the free credits first, and bought ones for the rest', async () => {
@@ -103,7 +113,7 @@ describe('free credits', () => {
     expect(response.status).toBe(201)
     expect(await freeSpentBy(`user:${user.id}`)).toBe(FREE_MONTHLY_CREDITS)
     expect(await creditsOf(user.id)).toBe(96)
-    expect(await prisma.creditEntry.findMany({ where: { userId: user.id } })).toMatchObject([{ delta: -4, balanceAfter: 96 }])
+    expect(await prisma.creditEntry.findMany({ where: { userId: user.id } })).toMatchObject([{ delta: -40, balanceAfter: 960 }])
 
     const status = await request(app).get('/billing').set('Cookie', cookie).set('X-Forwarded-For', '10.0.0.7')
     expect(status.body.value).toMatchObject({ signedIn: true, credits: 96, freeCredits: 0 })
@@ -152,6 +162,75 @@ describe('free credits', () => {
     } finally {
       await prisma.freeSpend.deleteMany({ where: { ipKey: 'ip:cap' } })
     }
+  })
+})
+
+describe('reveals', () => {
+  const reveal = (cookie: string, ip: string, puzzleId: string, scope: unknown) =>
+    request(app).post(`/puzzles/${puzzleId}/reveal`).set('Origin', ORIGIN).set('X-Forwarded-For', ip).set('Cookie', cookie).send({ scope })
+
+  /** A puzzle to reveal on, built by an account of its own so the payer's credits stay untouched. */
+  const storedPuzzle = async (ip: string) => {
+    const { cookie } = await newUser(100)
+    return (((await build(cookie, ip)).body.value) as PuzzleView).id
+  }
+
+  it('charges a letter, a word and the whole puzzle from free credits, in tenths', async () => {
+    const puzzleId = await storedPuzzle('10.0.1.1')
+    const { user, cookie } = await newUser(0)
+
+    const letter = await reveal(cookie, '10.0.1.1', puzzleId, 'cell')
+    expect(letter.status).toBe(200)
+    expect(letter.body.value).toMatchObject({ credits: 0, freeCredits: FREE_MONTHLY_CREDITS - REVEAL_CREDITS.cell })
+    expect((await reveal(cookie, '10.0.1.1', puzzleId, 'word')).status).toBe(200)
+    const whole = await reveal(cookie, '10.0.1.1', puzzleId, 'puzzle')
+    expect(whole.body.value.freeCredits).toBeCloseTo(FREE_MONTHLY_CREDITS - 4.1, 5)
+
+    const spends = await prisma.freeSpend.findMany({ where: { holder: `user:${user.id}` }, orderBy: { createdAt: 'asc' } })
+    expect(spends).toMatchObject([
+      { amount: 1, reason: 'reveal', puzzleId },
+      { amount: 10, reason: 'reveal', puzzleId },
+      { amount: 30, reason: 'reveal', puzzleId },
+    ])
+  })
+
+  it('takes bought credits once the free ones are spent, with a ledger row', async () => {
+    const puzzleId = await storedPuzzle('10.0.1.2')
+    const { user, cookie } = await newUser(1)
+    await spendFree(`user:${user.id}`)
+
+    expect((await reveal(cookie, '10.0.1.2', puzzleId, 'cell')).body.value).toMatchObject({ credits: 0.9, freeCredits: 0 })
+    expect(await creditsOf(user.id)).toBe(0.9)
+    expect(await prisma.creditEntry.findMany({ where: { userId: user.id } })).toMatchObject([
+      { delta: -1, balanceAfter: 9, reason: 'reveal', puzzleId },
+    ])
+
+    const refused = await reveal(cookie, '10.0.1.2', puzzleId, 'word')
+    expect(refused.status).toBe(402)
+    expect(refused.body.error.code).toBe(BILLING_CODE.insufficientCredits)
+    expect(await creditsOf(user.id)).toBe(0.9)
+  })
+
+  it('asks a guest without free credits to sign in, and charges nothing', async () => {
+    const puzzleId = await storedPuzzle('10.0.1.3')
+    const first = await reveal('', '10.0.1.3', puzzleId, 'word')
+    expect(first.status).toBe(200)
+    const guest = guestCookieOf(first)
+    const guestId = guest.split('=')[1]
+    await spendFree(`guest:${guestId}`, FREE_MONTHLY_CREDITS - 1)
+
+    const refused = await reveal(guest, '10.0.1.3', puzzleId, 'puzzle')
+    expect(refused.status).toBe(402)
+    expect(refused.body.error.code).toBe(BILLING_CODE.signInRequired)
+    expect(await freeSpentBy(`guest:${guestId}`)).toBe(FREE_MONTHLY_CREDITS)
+  })
+
+  it('refuses an unknown puzzle or scope', async () => {
+    const { user, cookie } = await newUser(10)
+    const puzzleId = await storedPuzzle('10.0.1.4')
+    expect((await reveal(cookie, '10.0.1.4', puzzleId, 'grid')).status).toBe(400)
+    expect((await reveal(cookie, '10.0.1.4', 'Missing000', 'cell')).status).toBe(404)
+    expect(await freeSpentBy(`user:${user.id}`)).toBe(0)
   })
 })
 
@@ -208,7 +287,7 @@ describe('Paddle webhook', () => {
   const pendingPayment = async (credits = 0) => {
     const { user, cookie } = await newUser(credits)
     const payment = await prisma.payment.create({
-      data: { id: transactionId(), userId: user.id, pack: 'starter', priceId: 'pri_test_starter', credits: 200 },
+      data: { id: transactionId(), userId: user.id, pack: 'starter', priceId: 'pri_test_starter', credits: toTenths(200) },
     })
     return { user, cookie, payment }
   }
@@ -240,7 +319,7 @@ describe('Paddle webhook', () => {
       paymentMethod: 'card',
     })
     expect(await prisma.creditEntry.findMany({ where: { userId: user.id } })).toMatchObject([
-      { delta: 200, balanceAfter: 200, reason: 'purchase', paymentId: payment.id },
+      { delta: 2000, balanceAfter: 2000, reason: 'purchase', paymentId: payment.id },
     ])
     const events = await prisma.paymentEvent.findMany({ where: { transactionId: payment.id } })
     expect(events).toHaveLength(2)
@@ -273,7 +352,7 @@ describe('Paddle webhook', () => {
     const { user, payment } = await pendingPayment()
     await deliver(event('transaction.completed', completed(payment.id)))
     // 150 of the 200 credits were spent before the refund.
-    await prisma.user.update({ where: { id: user.id }, data: { credits: 50 } })
+    await prisma.user.update({ where: { id: user.id }, data: { credits: toTenths(50) } })
 
     const adjustment = { id: 'adj_test_refund', action: 'refund', type: 'full', transaction_id: payment.id, totals: { total: '599', currency_code: 'EUR' } }
     await deliver(event('adjustment.created', { ...adjustment, status: 'pending_approval' }))
@@ -282,9 +361,9 @@ describe('Paddle webhook', () => {
     await deliver(event('adjustment.updated', { ...adjustment, status: 'approved' }))
     await deliver(event('adjustment.updated', { ...adjustment, status: 'approved' }))
     expect(await creditsOf(user.id)).toBe(0)
-    expect(await prisma.payment.findUniqueOrThrow({ where: { id: payment.id } })).toMatchObject({ status: 'refunded', refundedCredits: 200 })
+    expect(await prisma.payment.findUniqueOrThrow({ where: { id: payment.id } })).toMatchObject({ status: 'refunded', refundedCredits: 2000 })
     expect(await prisma.creditEntry.findMany({ where: { userId: user.id, reason: 'refund' } })).toMatchObject([
-      { delta: -50, balanceAfter: 0, adjustmentId: 'adj_test_refund' },
+      { delta: -500, balanceAfter: 0, adjustmentId: 'adj_test_refund' },
     ])
   })
 
@@ -293,7 +372,8 @@ describe('Paddle webhook', () => {
     await deliver(event('transaction.completed', completed(payment.id)))
     const partial = { id: 'adj_test_partial', action: 'refund', type: 'partial', status: 'approved', transaction_id: payment.id, totals: { total: '300' } }
     await deliver(event('adjustment.created', partial))
-    expect(await creditsOf(user.id)).toBe(100)
-    expect(await prisma.payment.findUniqueOrThrow({ where: { id: payment.id } })).toMatchObject({ status: 'completed', refundedCredits: 100 })
+    // 300 of 599 cents: 100.2 of the 200 credits, to the tenth.
+    expect(await creditsOf(user.id)).toBe(99.8)
+    expect(await prisma.payment.findUniqueOrThrow({ where: { id: payment.id } })).toMatchObject({ status: 'completed', refundedCredits: 1002 })
   })
 })

@@ -193,6 +193,9 @@
     "guestUsed": "Hai usato i crediti gratuiti di questo mese. Accedi per avere {count, plural, one {# credito gratuito in più} other {# crediti gratuiti in più}} ogni mese e per acquistare crediti.",
     "refusedSignIn": "I tuoi crediti gratuiti non bastano per questo puzzle. Accedi per avere {count, plural, one {# credito gratuito in più} other {# crediti gratuiti in più}} ogni mese e per acquistare crediti.",
     "refusedCredits": "Crediti insufficienti per questo puzzle. Ricarica per continuare a giocare.",
+    "revealCost": "Costo per rivelare: {count, plural, one {# credito} other {# crediti}}",
+    "refusedRevealSignIn": "I tuoi crediti gratuiti non bastano per rivelare. Accedi per avere {count, plural, one {# credito gratuito in più} other {# crediti gratuiti in più}} ogni mese e per acquistare crediti.",
+    "refusedRevealCredits": "Crediti insufficienti per rivelare. Ricarica per continuare a giocare.",
     "refusedFreeBusy": "I crediti gratuiti sono in pausa per un po’: nell’ultima ora sono stati usati per creare moltissimi puzzle. Riprova più tardi.",
     "signIn": "Accedi",
     "buyCredits": "Acquista crediti",
@@ -233,7 +236,7 @@
     "topicsSubtitle": "Dagli uccelli del giardino ai fiumi famosi — o mescola tutto.",
     "faqTitle": "Domande e risposte",
     "faq1Question": "Cruciverba IA è gratuito?",
-    "faq1Answer": "Ogni mese ricevi 11 crediti gratuiti — abbastanza per un puzzle medio — senza registrazione, e accedendo ne aggiungi altri 11. Dopodiché, i puzzle costano crediti, che si acquistano una tantum senza abbonamento. Giocare a un puzzle condiviso da qualcuno è sempre gratis.",
+    "faq1Answer": "Ogni mese ricevi 11 crediti gratuiti — abbastanza per un puzzle medio — senza registrazione, e accedendo ne aggiungi altri 11. Dopodiché, i puzzle costano crediti, che si acquistano una tantum senza abbonamento. Aprire un puzzle condiviso da qualcuno è sempre gratis; rivelare le lettere costa crediti.",
     "faq2Question": "Rivedrò le stesse parole?",
     "faq2Answer": "No. Il dispositivo tiene l’elenco delle parole già mostrate e le lascia fuori da ogni schema nuovo. Se cancelli i dati del sito nel browser, l’elenco ricomincia. Se hai effettuato l’accesso, anche il tuo account tiene l’elenco, su ogni dispositivo.",
     "faq3Question": "In quali lingue si può giocare?",
@@ -579,7 +582,7 @@
       {
         "title": "Un aiuto",
         "paragraphs": [
-          "Controlla segna le lettere sbagliate con una barratura rossa e blocca quelle giuste. Rivela riempie una lettera, una parola o tutto lo schema; le lettere rivelate portano una piccola bandierina viola.",
+          "Controlla segna le lettere sbagliate con una barratura rossa e blocca quelle giuste. Rivela riempie una lettera, una parola o tutto lo schema per 0,1, 1 o 3 crediti; le lettere rivelate portano una piccola bandierina viola.",
           "Attiva «Controlla mentre scrivo» nelle impostazioni se vuoi un riscontro immediato."
         ]
       },
@@ -604,7 +607,7 @@
           },
           {
             "question": "Cruciverba IA è gratuito?",
-            "answer": "In parte. Ogni mese ricevi 11 crediti gratuiti — abbastanza per un puzzle medio — senza registrazione, e accedendo ne ottieni altri 11 al mese. I crediti gratuiti non si accumulano sul mese successivo. Oltre a questo, i puzzle si pagano con i crediti acquistati: compri un pacchetto una volta sola — non c'è abbonamento, i crediti acquistati non scadono mai e non c'è pubblicità. Giocare a un puzzle condiviso da qualcun altro è sempre gratuito."
+            "answer": "In parte. Ogni mese ricevi 11 crediti gratuiti — abbastanza per un puzzle medio — senza registrazione, e accedendo ne ottieni altri 11 al mese. I crediti gratuiti non si accumulano sul mese successivo. Oltre a questo, i puzzle si pagano con i crediti acquistati: compri un pacchetto una volta sola — non c'è abbonamento, i crediti acquistati non scadono mai e non c'è pubblicità. Aprire un puzzle condiviso da qualcun altro è sempre gratuito; rivelare le lettere costa crediti."
           },
           {
             "question": "Ho bisogno di un account?",
@@ -662,7 +665,7 @@
           },
           {
             "question": "Posso controllare le risposte o chiedere un aiuto?",
-            "answer": "Sì. \"Verifica\" evidenzia le lettere sbagliate in una casella, in una parola o nell'intero puzzle, mentre \"Rivelatore\" inserisce una lettera, una parola o tutto il cruciverba. Attiva \"Verifica mentre digito\" nelle impostazioni per vedere gli errori al momento."
+            "answer": "Sì. \"Verifica\" evidenzia le lettere sbagliate in una casella, in una parola o nell'intero puzzle, mentre \"Rivelatore\" inserisce una lettera, una parola o tutto il cruciverba, per 0,1, 1 o 3 crediti. Attiva \"Verifica mentre digito\" nelle impostazioni per vedere gli errori al momento."
           },
           {
             "question": "Come vengono gestite le lettere speciali come ու e և in armeno, o Ё in russo?",
@@ -787,7 +790,7 @@
       {
         "title": "Crediti gratuiti e acquistati",
         "paragraphs": [
-          "Ogni dispositivo riceve 11 crediti gratuiti ogni mese solare, e ogni account altri 11. I crediti gratuiti si consumano prima di quelli acquistati e non passano al mese successivo. I puzzle si pagano con i crediti, al prezzo mostrato prima della creazione; un puzzle viene addebitato solo quando viene generato, mentre aprire un puzzle salvato è sempre gratuito.",
+          "Ogni dispositivo riceve 11 crediti gratuiti ogni mese solare, e ogni account altri 11. I crediti gratuiti si consumano prima di quelli acquistati e non passano al mese successivo. I puzzle si pagano con i crediti, al prezzo mostrato prima della creazione; un puzzle viene addebitato quando viene generato. Rivelare le lettere costa crediti su qualsiasi puzzle: 0,1 crediti per una lettera, 1 per una parola e 3 per l'intero puzzle, addebitati al momento della rivelazione. Aprire un puzzle salvato è sempre gratuito.",
           "I crediti si acquistano in pacchetti con un unico pagamento — non c'è abbonamento — e i crediti acquistati non scadono mai. I crediti non hanno valore monetario e non possono essere trasferiti."
         ]
       },
@@ -826,6 +829,8 @@
     "guestText": "Accedi per ricevere {count, plural, one {# credito gratuito in più} other {# crediti gratuiti in più}} ogni mese sul tuo account e per acquistare crediti.",
     "pricesTitle": "Quanto costa un puzzle",
     "pricesText": "In crediti, in base a dimensioni e difficoltà. Aprire un puzzle condiviso da qualcuno o presente nella tua cronologia è sempre gratuito.",
+    "revealTitle": "Quanto costa rivelare",
+    "revealText": "Ti sei bloccato? Rivela una lettera, una parola o tutto lo schema in qualsiasi puzzle, anche nel cruciverba del giorno e in quelli condivisi.",
     "size": "Dimensione",
     "packsTitle": "Pacchetti di crediti",
     "packs": {

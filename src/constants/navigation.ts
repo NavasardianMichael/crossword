@@ -2,11 +2,11 @@ import { ROUTES } from './routes'
 
 /** Header navigation. `labelKey` is under `Nav`. */
 export const PRIMARY_NAV = [
+  { labelKey: 'history', href: ROUTES.history },
   { labelKey: 'daily', href: ROUTES.daily },
   { labelKey: 'crossword', href: ROUTES.crossword },
   { labelKey: 'scanword', href: ROUTES.scanword },
   { labelKey: 'topics', href: ROUTES.topics },
-  { labelKey: 'history', href: ROUTES.history },
   { labelKey: 'credits', href: ROUTES.credits },
 ] as const
 

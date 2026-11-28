@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { INTL_STAND_INS, withStandIn } from '@helpers/intlStandIns'
+import { DAY_MONTH_STAND_INS, formatDayMonth, INTL_STAND_INS, withStandIn } from '@helpers/intlStandIns'
 
 /**
  * A stand-in is only safe if it formats exactly like the language it stands in for — Node has
@@ -30,6 +30,22 @@ describe.each(Object.entries(INTL_STAND_INS))('stand-ins for %s', (locale, stand
       // A category the language does not have falls back to `other` in a message.
       expect(categories.includes(picked) ? picked : 'other', `${n}`).toBe(own.select(n))
     }
+  })
+})
+
+describe.each(Object.keys(DAY_MONTH_STAND_INS))('day-month stand-in for %s', (locale) => {
+  const days = Array.from({ length: 12 }, (_, month) => [1, 9, 28].map((day) => new Date(Date.UTC(2026, month, day)))).flat()
+
+  it('writes every month as the full data does', () => {
+    for (const date of days) {
+      expect(formatDayMonth(locale, date, () => false), date.toISOString()).toBe(formatDayMonth(locale, date, () => true))
+    }
+  })
+})
+
+describe('formatDayMonth', () => {
+  it('reads the date in UTC', () => {
+    expect(formatDayMonth('en', new Date('2026-12-01T00:00:00Z'))).toBe('December 1')
   })
 })
 

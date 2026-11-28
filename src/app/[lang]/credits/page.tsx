@@ -36,7 +36,7 @@ export default async function CreditsPage() {
         ])}
       />
       <PageHeader title={t('title')} subtitle={t('subtitle')} />
-      <div className='container-page max-w-4xl pb-12'>
+      <div className='container-page max-w-5xl pb-12'>
         <CreditsView />
       </div>
     </>

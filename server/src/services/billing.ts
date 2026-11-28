@@ -11,7 +11,17 @@ import { config, isPaddleConfigured } from '../config.js'
 import { type CreatedTransaction, createTransaction, PaddleError, previewPrices } from '../lib/paddle.js'
 import type { Payer } from '../lib/payer.js'
 import { prisma } from '../lib/prisma.js'
-import { BILLING_CODE, CREDIT_PACKS, type CreditPackId, FREE_MONTHLY_CREDITS, type Locale } from '../lib/puzzle.js'
+import {
+  BILLING_CODE,
+  CREDIT_PACKS,
+  type CreditPackId,
+  FREE_MONTHLY_CREDITS,
+  fromTenths,
+  type Locale,
+  REVEAL_CREDITS,
+  type RevealScope,
+  toTenths,
+} from '../lib/puzzle.js'
 import type { RequestInfo } from '../lib/request-info.js'
 import { HttpError } from '../middleware/error.js'
 
@@ -25,7 +35,9 @@ import { HttpError } from '../middleware/error.js'
  * - Bought credits are `User.credits`. Every change is one `CreditEntry` row written in the same
  *   transaction as the update, so the ledger always adds up to the balance.
  * - A puzzle is charged inside the transaction that stores it: free credits first, bought ones for
- *   the rest. A refused charge stores nothing.
+ *   the rest. A refused charge stores nothing. A reveal is charged the same way, on its own.
+ * - Amounts are stored and charged in tenths of a credit (`CREDIT_TENTHS`), so a letter reveal can
+ *   cost 0.1; prices come in and the status goes out in credits.
  * - Purchases are Paddle transactions. The webhook stores each event raw (`PaymentEvent`), then
  *   applies it once — the status guard on `Payment` makes a redelivery a no-op.
  * - The admin hears of every checkout, purchase, refund and chargeback, and of a payment that
@@ -43,7 +55,7 @@ export const monthOf = (date = new Date()): string => date.toISOString().slice(0
 
 const nextMonthStart = (date = new Date()): Date => new Date(Date.UTC(date.getUTCFullYear(), date.getUTCMonth() + 1, 1))
 
-/** This month's free credits the payer has left. */
+/** This month's free credits the payer has left, in tenths. */
 const freeLeft = async (db: Db, payer: Payer, month: string): Promise<number> => {
   const holder = holderOf(payer)
   const { _sum } = await db.freeSpend.aggregate({ where: { month, holder }, _sum: { amount: true } })
@@ -57,7 +69,7 @@ const freeLeft = async (db: Db, payer: Payer, month: string): Promise<number> =>
     })
     if (devices.length >= config.billing.guestFreePerIp) return 0
   }
-  return Math.max(0, FREE_MONTHLY_CREDITS - spent)
+  return Math.max(0, toTenths(FREE_MONTHLY_CREDITS) - spent)
 }
 
 /**
@@ -85,8 +97,8 @@ export const billingStatus = async (payer: Payer): Promise<BillingStatus> => {
   const user = isUser(payer) ? await prisma.user.findUnique({ where: { id: payer.userId }, select: { credits: true } }) : null
   return {
     signedIn: isUser(payer),
-    credits: user?.credits ?? 0,
-    freeCredits: await freeLeft(prisma, payer, monthOf()),
+    credits: fromTenths(user?.credits ?? 0),
+    freeCredits: fromTenths(await freeLeft(prisma, payer, monthOf())),
     freeResetsAt: nextMonthStart().toISOString(),
     shopOpen: isPaddleConfigured(),
   }
@@ -105,7 +117,7 @@ const FREE_WINDOW_MS = 60 * 60 * 1000
  * it. A puzzle paid wholly with bought credits never passes through here.
  */
 const assertFreeOpen = async (db: Db): Promise<void> => {
-  const recent = await db.freeSpend.count({ where: { createdAt: { gte: new Date(Date.now() - FREE_WINDOW_MS) } } })
+  const recent = await db.freeSpend.count({ where: { reason: 'generation', createdAt: { gte: new Date(Date.now() - FREE_WINDOW_MS) } } })
   if (recent < config.billing.freePuzzlesPerHour) return
   void notifyFreeCapReached(recent, config.billing.freePuzzlesPerHour)
   throw freeBusy()
@@ -117,15 +129,15 @@ const assertFreeOpen = async (db: Db): Promise<void> => {
  */
 export type PaymentKind = 'free' | 'credits'
 
-/** Splits a price into the free credits it takes and the bought credits it still needs. */
+/** Splits a price (tenths) into the free credits it takes and the bought credits it still needs. */
 const split = (price: number, free: number) => {
   const fromFree = Math.min(price, free)
   return { fromFree, fromBought: price - fromFree }
 }
 
 /** Before the (slow) build: refuse early what the charge would refuse anyway. */
-export const assertCanPay = async (payer: Payer, price: number): Promise<PaymentKind> => {
-  const { fromFree, fromBought } = split(price, await freeLeft(prisma, payer, monthOf()))
+export const assertCanPay = async (payer: Payer, credits: number): Promise<PaymentKind> => {
+  const { fromFree, fromBought } = split(toTenths(credits), await freeLeft(prisma, payer, monthOf()))
   if (fromBought > 0) {
     if (!isUser(payer)) throw signInRequired()
     const user = await prisma.user.findUnique({ where: { id: payer.userId }, select: { credits: true } })
@@ -135,19 +147,22 @@ export const assertCanPay = async (payer: Payer, price: number): Promise<Payment
   return fromBought > 0 ? 'credits' : 'free'
 }
 
+type Reason = 'generation' | 'reveal'
+
 /**
- * Pays for a puzzle inside the transaction that stores it: this month's free credits first, bought
- * credits for the rest. Throws a 402 — rolling the puzzle back — when the two do not cover it.
+ * This month's free credits first, bought credits for the rest; throws a 402 when the two do not
+ * cover `price` (tenths), rolling the caller's transaction back. Only a puzzle's build passes the
+ * hourly brake on free credits: a reveal costs no Gemini call.
  */
-export const chargeForPuzzle = async (tx: Db, payer: Payer, price: number, puzzleId: string): Promise<void> => {
+const charge = async (tx: Db, payer: Payer, price: number, puzzleId: string, reason: Reason): Promise<void> => {
   const month = monthOf()
   await lockHolder(tx, payer)
   const { fromFree, fromBought } = split(price, await freeLeft(tx, payer, month))
   if (fromBought > 0 && !isUser(payer)) throw signInRequired()
 
   if (fromFree > 0) {
-    await assertFreeOpen(tx)
-    await tx.freeSpend.create({ data: { month, holder: holderOf(payer), ipKey: payer.ipKey, puzzleId, amount: fromFree } })
+    if (reason === 'generation') await assertFreeOpen(tx)
+    await tx.freeSpend.create({ data: { month, holder: holderOf(payer), ipKey: payer.ipKey, puzzleId, amount: fromFree, reason } })
   }
   if (fromBought === 0 || !isUser(payer)) return
 
@@ -157,8 +172,21 @@ export const chargeForPuzzle = async (tx: Db, payer: Payer, price: number, puzzl
     RETURNING "credits"`
   if (!rows[0]) throw insufficientCredits()
   await tx.creditEntry.create({
-    data: { userId: payer.userId, delta: -fromBought, balanceAfter: rows[0].credits, reason: 'generation', puzzleId },
+    data: { userId: payer.userId, delta: -fromBought, balanceAfter: rows[0].credits, reason, puzzleId },
   })
+}
+
+/** Pays for a puzzle inside the transaction that stores it: a 402 rolls the puzzle back. */
+export const chargeForPuzzle = (tx: Db, payer: Payer, credits: number, puzzleId: string): Promise<void> =>
+  charge(tx, payer, toTenths(credits), puzzleId, 'generation')
+
+/**
+ * Pays for a reveal on any stored puzzle — built here, shared, or the daily. The device fills
+ * the letters in only once this answers; the balance after it goes back to the device.
+ */
+export const chargeForReveal = async (payer: Payer, puzzleId: string, scope: RevealScope): Promise<BillingStatus> => {
+  await prisma.$transaction((tx) => charge(tx, payer, toTenths(REVEAL_CREDITS[scope]), puzzleId, 'reveal'))
+  return billingStatus(payer)
 }
 
 // --- Packs and checkout ---------------------------------------------------------------------
@@ -227,7 +255,7 @@ export const startCheckout = async (
   }
   const checkoutUrl = `${config.corsOrigin}/${locale}/payments/checkout?_ptxn=${encodeURIComponent(transaction.id)}`
 
-  await prisma.payment.create({ data: { id: transaction.id, userId, pack, priceId, credits } })
+  await prisma.payment.create({ data: { id: transaction.id, userId, pack, priceId, credits: toTenths(credits) } })
   console.info('[billing] checkout opened', { paymentId: transaction.id, userId, pack })
   void notifyCheckoutStarted(transaction.id, request)
   return { checkoutUrl, paymentId: transaction.id }
@@ -236,7 +264,7 @@ export const startCheckout = async (
 /** The return page polls this until the webhook has completed the payment. Only the payer may read it. */
 export const paymentStatus = async (userId: string, paymentId: string) => {
   const payment = await prisma.payment.findUnique({ where: { id: paymentId }, select: { userId: true, status: true, credits: true } })
-  return payment?.userId === userId ? { status: payment.status, credits: payment.credits } : null
+  return payment?.userId === userId ? { status: payment.status, credits: fromTenths(payment.credits) } : null
 }
 
 // --- Webhook ----------------------------------------------------------------------------------
@@ -355,7 +383,7 @@ const completePayment = async (data: TransactionData, eventId: string): Promise<
     return true
   })
   if (added) {
-    console.info('[billing] credits added', { paymentId: payment.id, userId: payment.userId, credits: payment.credits })
+    console.info('[billing] credits added', { paymentId: payment.id, userId: payment.userId, credits: fromTenths(payment.credits) })
     void notifyCreditsAdded(payment.id)
   }
 }
@@ -369,6 +397,7 @@ const failPayment = async (data: TransactionData): Promise<void> => {
 /**
  * An approved refund or chargeback takes the pack's credits back — the refunded share of them
  * for a partial refund — but never more than the balance holds: what was spent stays spent.
+ * Every amount here is in tenths.
  */
 const applyAdjustment = async (data: AdjustmentData): Promise<void> => {
   if ((data.action !== 'refund' && data.action !== 'chargeback') || data.status !== 'approved' || !data.id) return
@@ -402,8 +431,8 @@ const applyAdjustment = async (data: AdjustmentData): Promise<void> => {
     if (data.type === 'full' || refundedCredits >= payment.credits) {
       await tx.payment.update({ where: { id: payment.id }, data: { status: 'refunded' } })
     }
-    console.info('[billing] credits taken back', { adjustmentId, paymentId: payment.id, action, back, taken })
+    console.info('[billing] credits taken back', { adjustmentId, paymentId: payment.id, action, back: fromTenths(back), taken: fromTenths(taken) })
     return taken
   })
-  if (takenBack !== null) void notifyAdjustment(payment.id, { action, adjustmentId, back, taken: takenBack })
+  if (takenBack !== null) void notifyAdjustment(payment.id, { action, adjustmentId, back: fromTenths(back), taken: fromTenths(takenBack) })
 }

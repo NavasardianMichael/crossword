@@ -193,6 +193,9 @@
     "guestUsed": "Du har använt månadens gratiskrediter. Logga in för att få ytterligare {count, plural, one {# gratiskredit} other {# gratiskrediter}} varje månad och för att kunna köpa krediter.",
     "refusedSignIn": "Dina gratiskrediter räcker inte till det här pusslet. Logga in för att få ytterligare {count, plural, one {# gratiskredit} other {# gratiskrediter}} varje månad och för att kunna köpa krediter.",
     "refusedCredits": "Du har inte tillräckligt med krediter för det här pusslet. Fyll på för att fortsätta spela.",
+    "revealCost": "Det här avslöjandet: {count, plural, one {# kredit} other {# krediter}}",
+    "refusedRevealSignIn": "Dina gratiskrediter räcker inte till det här avslöjandet. Logga in för att få ytterligare {count, plural, one {# gratiskredit} other {# gratiskrediter}} varje månad och för att kunna köpa krediter.",
+    "refusedRevealCredits": "Du har inte tillräckligt med krediter för det här avslöjandet. Fyll på för att fortsätta spela.",
     "refusedFreeBusy": "Gratiskrediterna är pausade en stund eftersom väldigt många pussel skapades med dem den senaste timmen. Försök igen senare.",
     "signIn": "Logga in",
     "buyCredits": "Köp krediter",
@@ -233,7 +236,7 @@
     "topicsSubtitle": "Från fåglar vid matningen till kända älvar — eller blanda allt.",
     "faqTitle": "Frågor och svar",
     "faq1Question": "Är Korsord AI gratis?",
-    "faq1Answer": "Varje månad får du 11 gratiskrediter — det räcker till ett medelstort pussel — helt utan konto, och loggar du in får du 11 till. Därefter kostar pusslen krediter som köps som engångsköp utan prenumeration. Att spela ett pussel som någon delat med dig är alltid gratis.",
+    "faq1Answer": "Varje månad får du 11 gratiskrediter — det räcker till ett medelstort pussel — helt utan konto, och loggar du in får du 11 till. Därefter kostar pusslen krediter som köps som engångsköp utan prenumeration. Att öppna ett pussel som någon delat med dig är alltid gratis; att avslöja bokstäver kostar krediter.",
     "faq2Question": "Får jag samma ord igen?",
     "faq2Answer": "Nej. Enheten har en lista över ord den redan visat och lämnar dem utanför varje nytt korsord. Rensar du webbplatsens data börjar listan om. Är du inloggad sparar ditt konto listan också, på alla dina enheter.",
     "faq3Question": "Vilka språk kan jag spela på?",
@@ -579,7 +582,7 @@
       {
         "title": "Hjälp",
         "paragraphs": [
-          "Kontrollera stryker fel bokstäver och låser de rätta. Avslöja fyller i en bokstav, ett ord eller hela korsordet; avslöjade bokstäver får en liten lila markering.",
+          "Kontrollera stryker fel bokstäver och låser de rätta. Avslöja fyller i en bokstav, ett ord eller hela korsordet, för 0,1, 1 eller 3 krediter; avslöjade bokstäver får en liten lila markering.",
           "Slå på ”Kontrollera medan jag skriver” i inställningarna om du vill ha besked direkt."
         ]
       },
@@ -604,7 +607,7 @@
           },
           {
             "question": "Är Korsord AI gratis?",
-            "answer": "Delvis. Varje månad får du 11 gratiskrediter — det räcker till ett medelstort pussel — utan konto, och loggar du in får du 11 till varje månad. Gratiskrediter sparas inte till nästa månad. Utöver det betalas pussel med krediter du köper: ett paket köps en gång — det finns ingen prenumeration, köpta krediter går aldrig ut och det finns inga annonser. Att spela ett pussel som någon delat med dig är alltid gratis."
+            "answer": "Delvis. Varje månad får du 11 gratiskrediter — det räcker till ett medelstort pussel — utan konto, och loggar du in får du 11 till varje månad. Gratiskrediter sparas inte till nästa månad. Utöver det betalas pussel med krediter du köper: ett paket köps en gång — det finns ingen prenumeration, köpta krediter går aldrig ut och det finns inga annonser. Att öppna ett pussel som någon delat med dig är alltid gratis; att avslöja bokstäver kostar krediter."
           },
           {
             "question": "Behöver jag ett konto?",
@@ -662,7 +665,7 @@
           },
           {
             "question": "Kan jag kontrollera mina svar eller få en ledtråd?",
-            "answer": "Ja. Rätta markerar felaktiga bokstäver i en ruta, ett ord eller hela pusslet, och Visa fyller i en bokstav, ett ord eller alltihop. Slå på ”Rätta när jag skriver” i inställningarna för att se misstag direkt när du gör dem."
+            "answer": "Ja. Rätta markerar felaktiga bokstäver i en ruta, ett ord eller hela pusslet, och Visa fyller i en bokstav, ett ord eller alltihop, för 0,1, 1 eller 3 krediter. Slå på ”Rätta när jag skriver” i inställningarna för att se misstag direkt när du gör dem."
           },
           {
             "question": "Hur hanteras armeniska ու och և, samt ryska Ё?",
@@ -787,7 +790,7 @@
       {
         "title": "Gratiskrediter och köpta krediter",
         "paragraphs": [
-          "Varje enhet får 11 gratiskrediter varje kalendermånad, och varje konto ytterligare 11. Gratiskrediter används före köpta krediter och sparas inte till nästa månad. Pussel betalas med krediter till det pris som visas innan du skapar ett. Krediter dras först när pusslet byggs, och att öppna ett redan sparat pussel är gratis.",
+          "Varje enhet får 11 gratiskrediter varje kalendermånad, och varje konto ytterligare 11. Gratiskrediter används före köpta krediter och sparas inte till nästa månad. Pussel betalas med krediter till det pris som visas innan du skapar ett. Krediter dras när pusslet byggs. Att avslöja bokstäver kostar krediter i alla pussel: 0,1 kredit för en bokstav, 1 för ett ord och 3 för hela pusslet, som dras i samma stund som du avslöjar. Att öppna ett redan sparat pussel är gratis.",
           "Krediter köps i paket via engångsbetalning — det finns ingen prenumeration — och köpta krediter går aldrig ut. Krediter har inget kontantvärde och kan inte överföras."
         ]
       },
@@ -826,6 +829,8 @@
     "guestText": "Logga in för att få ytterligare {count, plural, one {# gratiskredit} other {# gratiskrediter}} varje månad på ditt konto och för att kunna köpa krediter.",
     "pricesTitle": "Vad ett pussel kostar",
     "pricesText": "I krediter, efter storlek och svårighetsgrad. Att öppna ett pussel som någon delat med dig, eller ett från din historik, är alltid gratis.",
+    "revealTitle": "Vad ett avslöjande kostar",
+    "revealText": "Kört fast? Avslöja en bokstav, ett ord eller hela rutnätet i vilket pussel som helst, även i dagens korsord och i delade pussel.",
     "size": "Storlek",
     "packsTitle": "Kreditpaket",
     "packs": {

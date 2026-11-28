@@ -193,6 +193,9 @@
     "guestUsed": "Vous avez utilisé vos crédits gratuits du mois. Connectez-vous pour obtenir {count, plural, one {# crédit gratuit de plus} other {# crédits gratuits de plus}} chaque mois et pour acheter des crédits.",
     "refusedSignIn": "Vos crédits gratuits ne suffisent pas pour cette grille. Connectez-vous pour obtenir {count, plural, one {# crédit gratuit de plus} other {# crédits gratuits de plus}} chaque mois et pour acheter des crédits.",
     "refusedCredits": "Crédits insuffisants pour cette grille. Rechargez votre solde pour continuer à jouer.",
+    "revealCost": "Coût de la révélation : {count, plural, one {# crédit} other {# crédits}}",
+    "refusedRevealSignIn": "Vos crédits gratuits ne suffisent pas pour cette révélation. Connectez-vous pour obtenir {count, plural, one {# crédit gratuit de plus} other {# crédits gratuits de plus}} chaque mois et pour acheter des crédits.",
+    "refusedRevealCredits": "Crédits insuffisants pour cette révélation. Rechargez votre solde pour continuer à jouer.",
     "refusedFreeBusy": "Les crédits gratuits sont en pause pour un moment : beaucoup de grilles ont été créées avec eux dans la dernière heure. Réessayez un peu plus tard.",
     "signIn": "Se connecter",
     "buyCredits": "Acheter des crédits",
@@ -233,7 +236,7 @@
     "topicsSubtitle": "Des oiseaux du jardin aux grands fleuves, ou mélangez tous les thèmes.",
     "faqTitle": "Questions et réponses",
     "faq1Question": "Est-ce que Mots croisés IA est gratuit ?",
-    "faq1Answer": "Chaque mois, vous recevez 11 crédits gratuits — de quoi créer une grille moyenne — sans inscription, et 11 de plus en vous connectant. Ensuite, les grilles coûtent des crédits, achetés en une fois sans abonnement. Jouer à une grille partagée par un ami est toujours gratuit.",
+    "faq1Answer": "Chaque mois, vous recevez 11 crédits gratuits — de quoi créer une grille moyenne — sans inscription, et 11 de plus en vous connectant. Ensuite, les grilles coûtent des crédits, achetés en une fois sans abonnement. Ouvrir une grille partagée par un ami est toujours gratuit ; révéler des lettres coûte des crédits.",
     "faq2Question": "Vais-je revoir les mêmes mots ?",
     "faq2Answer": "Non. Votre appareil garde la liste des mots déjà montrés et les laisse de côté dans chaque nouvelle grille. Si vous effacez les données du site dans le navigateur, la liste repart de zéro. Si vous vous connectez, votre compte garde aussi cette liste, sur tous vos appareils.",
     "faq3Question": "Dans quelles langues puis-je jouer ?",
@@ -580,7 +583,7 @@
       {
         "title": "Demander de l'aide",
         "paragraphs": [
-          "Vérifier barre les lettres fausses et verrouille les bonnes. Révéler remplit une lettre, un mot ou toute la grille ; les lettres révélées portent un petit drapeau violet.",
+          "Vérifier barre les lettres fausses et verrouille les bonnes. Révéler remplit une lettre, un mot ou toute la grille, pour 0,1, 1 ou 3 crédits ; les lettres révélées portent un petit drapeau violet.",
           "Activez « Vérifier en tapant » dans les réglages si vous voulez un retour immédiat."
         ]
       },
@@ -605,7 +608,7 @@
           },
           {
             "question": "Est-ce que Mots croisés IA est gratuit ?",
-            "answer": "En partie. Chaque mois, vous recevez 11 crédits gratuits — de quoi créer une grille moyenne — sans inscription, et 11 de plus chaque mois en vous connectant. Les crédits gratuits ne sont pas reportés sur le mois suivant. Au-delà, les grilles sont payées avec des crédits achetés : vous achetez une recharge en une fois — sans abonnement, les crédits achetés n'expirent jamais et il n'y a pas de publicité. Jouer à une grille qu'on a partagée avec vous est toujours gratuit."
+            "answer": "En partie. Chaque mois, vous recevez 11 crédits gratuits — de quoi créer une grille moyenne — sans inscription, et 11 de plus chaque mois en vous connectant. Les crédits gratuits ne sont pas reportés sur le mois suivant. Au-delà, les grilles sont payées avec des crédits achetés : vous achetez une recharge en une fois — sans abonnement, les crédits achetés n'expirent jamais et il n'y a pas de publicité. Ouvrir une grille qu'on a partagée avec vous est toujours gratuit ; révéler des lettres coûte des crédits."
           },
           {
             "question": "Faut-il créer un compte ?",
@@ -663,7 +666,7 @@
           },
           {
             "question": "Puis-je vérifier mes réponses ou obtenir un indice ?",
-            "answer": "Oui. « Vérifier » marque les erreurs dans une case, un mot ou toute la grille, et « Révéler » dévoile une lettre, un mot ou l'ensemble. Activez « Vérifier pendant la saisie » dans les réglages pour voir les erreurs instantanément."
+            "answer": "Oui. « Vérifier » marque les erreurs dans une case, un mot ou toute la grille, et « Révéler » dévoile une lettre, un mot ou l'ensemble, pour 0,1, 1 ou 3 crédits. Activez « Vérifier pendant la saisie » dans les réglages pour voir les erreurs instantanément."
           },
           {
             "question": "Comment sont gérées les lettres arméniennes ու et և, ainsi que le Ё russe ?",
@@ -788,7 +791,7 @@
       {
         "title": "Crédits gratuits et achetés",
         "paragraphs": [
-          "Chaque appareil reçoit 11 crédits gratuits par mois calendaire, et chaque compte 11 de plus. Les crédits gratuits sont utilisés avant les crédits achetés et ne sont pas reportés sur le mois suivant. Les grilles sont payées avec des crédits, au tarif indiqué avant la création ; une grille n'est débitée que lors de sa génération, et rouvrir une grille enregistrée est gratuit.",
+          "Chaque appareil reçoit 11 crédits gratuits par mois calendaire, et chaque compte 11 de plus. Les crédits gratuits sont utilisés avant les crédits achetés et ne sont pas reportés sur le mois suivant. Les grilles sont payées avec des crédits, au tarif indiqué avant la création ; une grille est débitée lors de sa génération. Révéler des lettres coûte des crédits sur toute grille : 0,1 crédit pour une lettre, 1 pour un mot et 3 pour la grille entière, débités au moment de la révélation. Rouvrir une grille enregistrée est gratuit.",
           "Les crédits sont achetés par packs en paiement unique — sans aucun abonnement — et les crédits achetés n'expirent jamais. Les crédits n'ont pas de valeur marchande et ne peuvent pas être transférés."
         ]
       },
@@ -827,6 +830,8 @@
     "guestText": "Connectez-vous pour recevoir {count, plural, one {# crédit gratuit de plus} other {# crédits gratuits de plus}} chaque mois sur votre compte et pouvoir acheter des crédits.",
     "pricesTitle": "Coût d'une grille",
     "pricesText": "En crédits, selon la taille et la difficulté. Ouvrir une grille partagée par un ami ou issue de votre historique est toujours gratuit.",
+    "revealTitle": "Le prix d'une révélation",
+    "revealText": "Vous séchez ? Révélez une lettre, un mot ou toute la grille, sur n'importe quelle grille, y compris celle du jour et celles qu'on vous a partagées.",
     "size": "Taille",
     "packsTitle": "Packs de crédits",
     "packs": {

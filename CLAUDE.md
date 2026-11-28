@@ -88,7 +88,9 @@ Per-layer rules: `src/CLAUDE.md` (web) and `server/CLAUDE.md` (API).
   gate forbids deleting entries. The account's list is `PuzzlePlay`: one row per puzzle shown,
   its word states one byte each in word order — a puzzle's `entryIds` must never be reordered.
 - **Money moves only with a ledger row.** `User.credits` changes in the same transaction as a
-  `CreditEntry`; a puzzle is charged in the transaction that stores it. Webhooks are idempotent by
+  `CreditEntry`; a puzzle is charged in the transaction that stores it, a reveal (0.1 / 1 / 3) by
+  `POST /puzzles/:id/reveal` before the letters come in. Stored amounts are **tenths of a credit**
+  (`toTenths`/`fromTenths`); prices and the API speak credits. Webhooks are idempotent by
   `PaymentEvent.id` and the `Payment.status` guard — test redelivery when touching them.
 - **Lengths are in cells, not string length.** Always `toCells` / `cellCount`. Armenian `ու`
   is one cell, `և` is one cell, and `'և'.toUpperCase()` is the classical `ԵՒ` — print letters

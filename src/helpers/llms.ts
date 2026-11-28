@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url'
 import { type Locale, LOCALE_LABELS, LOCALES } from '@i18n/config'
 import { localePath } from '@i18n/pathname'
 import { APP_NAME, AUTHOR } from '@constants/app'
-import { CREDIT_PACKS, DIFFICULTIES, FORMATS, FREE_MONTHLY_CREDITS, GRID_SPECS, SIZES, TOPICS } from '@constants/puzzle'
+import { CREDIT_PACKS, DIFFICULTIES, FORMATS, FREE_MONTHLY_CREDITS, GRID_SPECS, REVEAL_CREDITS, SIZES, TOPICS } from '@constants/puzzle'
 import { guidePath, ROUTES, topicPath } from '@constants/routes'
 import { guidesFor } from '@content/index'
 import { hasGuides } from '@content/locales'
@@ -39,7 +39,7 @@ const keyFacts = (): string[] => {
   const grid = (format: (typeof FORMATS)[number]) =>
     SIZES.map((size) => `${GRID_SPECS[format][size].width}×${GRID_SPECS[format][size].height}`).join(' / ')
   return [
-    `Free to try: ${FREE_MONTHLY_CREDITS} free credits a month — enough for a medium puzzle — with no account and no sign-up (an account adds ${FREE_MONTHLY_CREDITS} more; free credits don't carry over), then credit packs with no subscription (${CREDIT_PACKS.map(({ credits, usd }) => `${credits} credits for $${usd}`).join(', ')}). Opening a shared puzzle is always free.`,
+    `Free to try: ${FREE_MONTHLY_CREDITS} free credits a month — enough for a medium puzzle — with no account and no sign-up (an account adds ${FREE_MONTHLY_CREDITS} more; free credits don't carry over), then credit packs with no subscription (${CREDIT_PACKS.map(({ credits, usd }) => `${credits} credits for $${usd}`).join(', ')}). Opening a shared puzzle is always free; revealing costs ${REVEAL_CREDITS.cell} credit for a letter, ${REVEAL_CREDITS.word} for a word and ${REVEAL_CREDITS.puzzle} for the whole puzzle.`,
     `Languages: ${LOCALES.map((locale) => LOCALE_LABELS[locale]).join(', ')} — each with its own word pool, written natively, not translated.`,
     `Daily crossword: a free classic crossword in every language, new every day at 00:00 UTC and the same for everyone, with no sign-up, at ${absoluteUrl(localePath('en', ROUTES.daily))} (and /<language>/daily); yesterday's answers are on the same page.`,
     `Formats: classic crossword (numbered Across/Down clue lists; ${grid('classic')} grids) and scanword (clues inside the grid with arrows; ${grid('scanword')} grids).`,

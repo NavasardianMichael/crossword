@@ -2,7 +2,7 @@ import { buildPaymentMail, buildUnmatchedMail, type BuyerFacts, type PaymentFact
 import { config } from '../config.js'
 import { type InternalMailPayload, isMailConfigured, sendInternalMail } from '../lib/mail.js'
 import { prisma } from '../lib/prisma.js'
-import type { CreditPackId } from '../lib/puzzle.js'
+import { type CreditPackId, fromTenths } from '../lib/puzzle.js'
 import { createRateLimiter } from '../lib/rateLimit.js'
 import type { RequestInfo } from '../lib/request-info.js'
 
@@ -33,7 +33,7 @@ const loadBuyer = async (userId: string, exceptPaymentId: string | null): Promis
     emailVerified: Boolean(user.emailVerifiedAt),
     signIn: [user.passwordHash && 'password', user.googleId && 'Google'].filter(Boolean).join(' + ') || 'nothing',
     createdAt: user.createdAt,
-    credits: user.credits,
+    credits: fromTenths(user.credits),
     paidBefore,
   }
 }
@@ -43,7 +43,10 @@ const loadFacts = async (paymentId: string): Promise<PaymentFacts | null> => {
   if (!payment) return null
   const buyer = await loadBuyer(payment.userId, payment.id)
   if (!buyer) return null
-  return { payment: { ...payment, sandbox: config.paddle.sandbox }, buyer }
+  return {
+    payment: { ...payment, credits: fromTenths(payment.credits), refundedCredits: fromTenths(payment.refundedCredits), sandbox: config.paddle.sandbox },
+    buyer,
+  }
 }
 
 /**

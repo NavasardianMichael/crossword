@@ -32,6 +32,10 @@ export type PlayState = {
   checks: number
   reveals: number
   revealedWordIds: number[]
+  /** A reveal waiting for the server to charge it; the letters come in when it answers. */
+  revealing: Scope | null
+  /** The last reveal the server refused (credits) or could not be reached for, until dismissed. */
+  revealError: { scope: Scope; error: unknown } | null
   /** The word just completed, for its little celebration; cleared on the next action. */
   completedWord: number | null
   announcement: Announcement | null
@@ -51,7 +55,9 @@ export type PlayActions = {
   nextWord: (back?: boolean) => void
   jumpToEdge: (end: boolean) => void
   check: (scope: Scope) => void
-  reveal: (scope: Scope) => void
+  /** Paid (`REVEAL_CREDITS`): charged by the server first, so it needs a connection. */
+  reveal: (scope: Scope) => Promise<void>
+  dismissRevealError: () => void
   clearWrong: () => void
   pause: () => void
   resume: () => void

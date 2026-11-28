@@ -193,6 +193,9 @@
     "guestUsed": "Nagamit mo na ang mga libreng credit ngayong buwan. Mag-sign in para sa {count, plural, one {karagdagang # libreng credit} other {karagdagang # libreng credit}} bawat buwan, at para makabili ng credits.",
     "refusedSignIn": "Hindi sapat ang mga libreng credit mo para sa palaisipang ito. Mag-sign in para sa {count, plural, one {karagdagang # libreng credit} other {karagdagang # libreng credit}} bawat buwan, at para makabili ng credits.",
     "refusedCredits": "Kulang ang credits para sa palaisipang ito. Mag-top up para makapaglaro pa.",
+    "revealCost": "Ang pagbubunyag na ito: {count, plural, one {# credit} other {# credit}}",
+    "refusedRevealSignIn": "Hindi sapat ang mga libreng credit mo para sa pagbubunyag na ito. Mag-sign in para sa {count, plural, one {karagdagang # libreng credit} other {karagdagang # libreng credit}} bawat buwan, at para makabili ng credits.",
+    "refusedRevealCredits": "Kulang ang credits para sa pagbubunyag na ito. Mag-top up para makapaglaro pa.",
     "refusedFreeBusy": "Pansamantalang nakahinto ang mga libreng credit dahil napakaraming palaisipan ang nagawa gamit ang mga ito sa nakaraang oras. Subukan ulit mamaya.",
     "signIn": "Mag-sign in",
     "buyCredits": "Bumili ng credits",
@@ -233,7 +236,7 @@
     "topicsSubtitle": "Mula sa ibon sa bakuran hanggang sa kilalang ilog — o haluin lahat.",
     "faqTitle": "Mga tanong at sagot",
     "faq1Question": "Libre ba ang Krusigrama AI?",
-    "faq1Answer": "Bawat buwan, may 11 libreng credit ka — sapat para sa isang katamtamang puzzle — kahit walang sign-up, at ang pag-sign in ay nagdaragdag ng 11 pa. Pagkatapos noon, ang mga puzzle ay nagkakahalaga ng credits, na binibili nang minsan lang at walang subscription. Libre palaging laruin ang puzzle na ibinahagi sa iyo ng iba.",
+    "faq1Answer": "Bawat buwan, may 11 libreng credit ka — sapat para sa isang katamtamang puzzle — kahit walang sign-up, at ang pag-sign in ay nagdaragdag ng 11 pa. Pagkatapos noon, ang mga puzzle ay nagkakahalaga ng credits, na binibili nang minsan lang at walang subscription. Libre palaging buksan ang puzzle na ibinahagi sa iyo ng iba; may bayad na credits naman ang pagbubunyag ng mga titik.",
     "faq2Question": "Makikita ko ba ulit ang parehong salita?",
     "faq2Answer": "Hindi. May listahan ang aparato ng mga salitang naipakita na, at iniiwan ang mga iyon sa bawat bagong palaisipan. Kapag binura mo ang data ng site sa browser, magsisimula ulit ang listahan. Kung naka-sign in ka, hawak din ng account mo ang listahan, sa bawat aparato.",
     "faq3Question": "Sa anong mga wika puwedeng maglaro?",
@@ -579,7 +582,7 @@
       {
         "title": "Tulong",
         "paragraphs": [
-          "Ang pagsuri ay may guhit sa maling titik at ikinakandado ang tama. Ang pagbubunyag ay pinupunan ang isang titik, isang salita o ang buong palaisipan; may maliit na lilang watawat ang nabunyag na titik.",
+          "Ang pagsuri ay may guhit sa maling titik at ikinakandado ang tama. Ang pagbubunyag ay pinupunan ang isang titik, isang salita o ang buong palaisipan, sa halagang 0.1, 1 o 3 credits; may maliit na lilang watawat ang nabunyag na titik.",
           "I-on ang “Suriin habang nagta-type” sa mga setting kung gusto mo ng agarang sagot."
         ]
       },
@@ -604,7 +607,7 @@
           },
           {
             "question": "Libre ba ang Krusigrama AI?",
-            "answer": "Bahagya. Bawat buwan, may 11 libreng credit ka — sapat para sa isang katamtamang puzzle — kahit walang sign-up, at ang pag-sign in ay nagdaragdag ng 11 pa bawat buwan. Hindi naipapasa sa susunod na buwan ang mga libreng credit. Higit pa roon, ang mga puzzle ay binabayaran ng mga credit na binili mo: bibili ka ng pack nang minsan lang — walang subscription, hindi napapanis ang mga biniling credit, at walang ads. Libre palaging laruin ang puzzle na ibinahagi sa iyo ng iba."
+            "answer": "Bahagya. Bawat buwan, may 11 libreng credit ka — sapat para sa isang katamtamang puzzle — kahit walang sign-up, at ang pag-sign in ay nagdaragdag ng 11 pa bawat buwan. Hindi naipapasa sa susunod na buwan ang mga libreng credit. Higit pa roon, ang mga puzzle ay binabayaran ng mga credit na binili mo: bibili ka ng pack nang minsan lang — walang subscription, hindi napapanis ang mga biniling credit, at walang ads. Libre palaging buksan ang puzzle na ibinahagi sa iyo ng iba; may bayad na credits naman ang pagbubunyag ng mga titik."
           },
           {
             "question": "Kailangan ko ba ng account?",
@@ -662,7 +665,7 @@
           },
           {
             "question": "Pwede ko bang suriin ang aking sagot o humingi ng hint?",
-            "answer": "Oo. Ang Check ay nagmamarka ng maling titik sa isang cell, isang salita, o sa buong puzzle, at ang Reveal naman ay naglalagay ng titik, salita, o ng lahat. I-on ang “I-check habang nagttype” sa mga setting upang makita agad ang mga pagkakamali kapag ginawa mo ang mga ito."
+            "answer": "Oo. Ang Check ay nagmamarka ng maling titik sa isang cell, isang salita, o sa buong puzzle, at ang Reveal naman ay naglalagay ng titik, salita, o ng lahat, sa halagang 0.1, 1 o 3 credits. I-on ang “I-check habang nagttype” sa mga setting upang makita agad ang mga pagkakamali kapag ginawa mo ang mga ito."
           },
           {
             "question": "Paano pinangangasiwaan ang Armenian na ու at և, at Russian na Ё?",
@@ -787,7 +790,7 @@
       {
         "title": "Mga libre at biniling credit",
         "paragraphs": [
-          "Ang bawat device ay nakakakuha ng 11 libreng credit bawat buwan sa kalendaryo, at ang bawat account ay nakakakuha ng 11 pa. Ginagamit muna ang mga libreng credit bago ang mga binili, at hindi naipapasa ang mga ito sa susunod na buwan. Ang mga puzzle ay binabayaran ng credits, sa presyong ipinapakita bago ka gumawa; ang puzzle ay sinisingil lamang kapag ito ay nagawa na, at ang pagbubukas ng nai-save na puzzle ay libre.",
+          "Ang bawat device ay nakakakuha ng 11 libreng credit bawat buwan sa kalendaryo, at ang bawat account ay nakakakuha ng 11 pa. Ginagamit muna ang mga libreng credit bago ang mga binili, at hindi naipapasa ang mga ito sa susunod na buwan. Ang mga puzzle ay binabayaran ng credits, sa presyong ipinapakita bago ka gumawa; ang puzzle ay sinisingil kapag ito ay nagawa na. May bayad na credits ang pagbubunyag ng mga titik sa anumang puzzle: 0.1 credit para sa isang titik, 1 para sa isang salita at 3 para sa buong puzzle, na sinisingil sa oras ng pagbubunyag. Libre ang pagbubukas ng nai-save na puzzle.",
           "Ang credits ay binibili sa mga pack sa pamamagitan ng isang beses na pagbabayad — walang subscription — at hindi kailanman napapanis ang mga biniling credit. Walang cash value ang credits at hindi pwedeng i-transfer."
         ]
       },
@@ -826,6 +829,8 @@
     "guestText": "Mag-sign in para makakuha ng {count, plural, one {karagdagang # libreng credit} other {karagdagang # libreng credit}} bawat buwan sa account mo, at para makabili ng credits.",
     "pricesTitle": "Magkano ang isang palaisipan",
     "pricesText": "Sa credits, ayon sa laki at hirap. Laging libre ang pagbukas ng palaisipang ibinahagi sa iyo, o ng isa mula sa kasaysayan mo.",
+    "revealTitle": "Magkano ang isang pagbubunyag",
+    "revealText": "Naipit? Ibunyag ang isang titik, isang salita o ang buong parilya sa anumang palaisipan, pati sa krusigrama ngayong araw at sa mga ibinahagi sa iyo.",
     "size": "Laki",
     "packsTitle": "Mga credit pack",
     "packs": {

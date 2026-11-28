@@ -1,12 +1,17 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Dropdown, type MenuProps } from 'antd'
 import { CheckCheck, ChevronRight, Eraser, Eye, FileDown, Flag, ListOrdered, MoreHorizontal, Plus, Settings2, Share2 } from 'lucide-react'
 import { useTranslations } from 'next-intl'
 import { usePlayStore } from '@store/puzzle/play/store'
 import type { Scope } from '@store/puzzle/play/types'
+import { toast } from '@store/toast/store'
+import { REVEAL_CREDITS } from '@constants/puzzle'
+import { billingRefusal } from '@helpers/billing'
 import { cn } from '@helpers/cn'
+import { classifyError } from '@helpers/error'
+import { PaymentRefusalDialog } from '@components/billing/CreditsRefusalDialog'
 import { Button } from '@components/ui/Button'
 import { Dialog } from '@components/ui/Dialog'
 import { Toggle } from '@components/ui/Toggle'
@@ -16,7 +21,8 @@ import { Timer } from './Timer'
 
 /**
  * Tools around the grid, in one row: the clock, check and reveal (letter, word or whole
- * puzzle — a whole reveal asks first), and a "more" menu with clearing wrong letters,
+ * puzzle, each with its price — a whole reveal asks first; the server charges before the letters
+ * come in, and a refusal opens the credits dialog), and a "more" menu with clearing wrong letters,
  * settings, a PDF and reporting a bad clue (sharing and a new puzzle sit beside the
  * heading, in `PuzzleBoard`).
  *
@@ -34,14 +40,28 @@ const icon = 'size-4'
 
 export const Toolbar = ({ compact, className }: ToolbarProps) => {
   const t = useTranslations('Play')
+  const tAll = useTranslations()
   const puzzle = usePlayStore.use.puzzle()
   const status = usePlayStore.use.status()
   const settings = usePlayStore.use.settings()
   const check = usePlayStore.use.check()
   const reveal = usePlayStore.use.reveal()
+  const revealing = usePlayStore.use.revealing()
+  const revealError = usePlayStore.use.revealError()
+  const dismissRevealError = usePlayStore.use.dismissRevealError()
   const clearWrong = usePlayStore.use.clearWrong()
   const setSetting = usePlayStore.use.setSetting()
   const [overlay, setOverlay] = useState<Overlay>('none')
+  // The refused reveal's scope outlives the error while the dialog animates out.
+  const [refusedScope, setRefusedScope] = useState<Scope>('cell')
+  if (revealError && revealError.scope !== refusedScope) setRefusedScope(revealError.scope)
+
+  // Credits refusals have their dialog; anything else (offline, a server error) is a toast.
+  useEffect(() => {
+    if (!revealError || billingRefusal(revealError.error)) return
+    toast(tAll(`Errors.${classifyError(revealError.error).kind}`), 'error')
+    dismissRevealError()
+  }, [revealError, tAll, dismissRevealError])
 
   if (!puzzle) return null
   const playing = status === 'playing'
@@ -49,7 +69,18 @@ export const Toolbar = ({ compact, className }: ToolbarProps) => {
 
   // Keyed `check:word`, `reveal:puzzle`…: the compact menu holds both sets at once.
   const scopeItems = (action: 'check' | 'reveal') =>
-    (['cell', 'word', 'puzzle'] as Scope[]).map((scope) => ({ key: `${action}:${scope}`, label: t(`${action}.${scope}`) }))
+    (['cell', 'word', 'puzzle'] as Scope[]).map((scope) => ({
+      key: `${action}:${scope}`,
+      label:
+        action === 'reveal' ? (
+          <span className='flex items-center justify-between gap-4'>
+            <span>{t(`reveal.${scope}`)}</span>
+            <span className='text-caption font-bold text-ink-500'>{tAll('Billing.credits', { count: REVEAL_CREDITS[scope] })}</span>
+          </span>
+        ) : (
+          t(`check.${scope}`)
+        ),
+    }))
 
   const moreItems: MenuProps['items'] = [
     { key: 'clearWrong', label: t('clearWrong'), icon: <Eraser aria-hidden className={icon} />, disabled: !playing },
@@ -63,7 +94,7 @@ export const Toolbar = ({ compact, className }: ToolbarProps) => {
     ...(compact?.onShowClues ? [{ key: 'clues', label: t('allClues'), icon: <ListOrdered aria-hidden className={icon} /> }] : []),
     { type: 'divider' },
     { key: 'check', label: t('check.label'), icon: <CheckCheck aria-hidden className={icon} />, disabled: !playing, children: scopeItems('check') },
-    { key: 'reveal', label: t('reveal.label'), icon: <Eye aria-hidden className={icon} />, disabled: !playing, children: scopeItems('reveal') },
+    { key: 'reveal', label: t('reveal.label'), icon: <Eye aria-hidden className={icon} />, disabled: !playing || Boolean(revealing), children: scopeItems('reveal') },
     { type: 'divider' },
     ...moreItems,
   ]
@@ -115,9 +146,15 @@ export const Toolbar = ({ compact, className }: ToolbarProps) => {
           <span className={label}>{t('check.label')}</span>
         </Button>
       </Dropdown>
-      <Dropdown disabled={!playing} trigger={['click']} menu={{ items: scopeItems('reveal'), onClick: onMenu }}>
-        <Button variant='sun' size='sm' className={tool} aria-label={t('reveal.label')}>
-          <Eye aria-hidden className='size-5' />
+      <Dropdown disabled={!playing || Boolean(revealing)} trigger={['click']} menu={{ items: scopeItems('reveal'), onClick: onMenu }}>
+        <Button
+          variant='sun'
+          size='sm'
+          className={tool}
+          aria-label={t('reveal.label')}
+          loading={Boolean(revealing)}
+          icon={<Eye aria-hidden className='size-5' />}
+        >
           <span className={label}>{t('reveal.label')}</span>
         </Button>
       </Dropdown>
@@ -156,7 +193,12 @@ export const Toolbar = ({ compact, className }: ToolbarProps) => {
             </Button>
           </>
         }
-      />
+      >
+        <p className='rounded-control border-2 border-line-subtle bg-sun-100 p-3 text-center text-body-sm font-bold'>
+          {tAll('Billing.revealCost', { count: REVEAL_CREDITS.puzzle })}
+        </p>
+      </Dialog>
+      <PaymentRefusalDialog error={revealError?.error} onClose={dismissRevealError} price={REVEAL_CREDITS[refusedScope]} subject='reveal' />
       <Dialog open={overlay === 'settings'} onClose={close} title={t('settings.label')} variant='sheet'>
         <div className='flex flex-col gap-5'>
           <Toggle

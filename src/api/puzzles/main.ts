@@ -3,7 +3,7 @@ import { axiosInstance } from '@api/axiosInstance'
 import type { APIResponse } from '@interfaces/api'
 import { API_PUZZLE_TIMEOUT_MS } from '@constants/app'
 import { ENDPOINTS } from './endpoints'
-import { processDailyResponse, processEmptyResponse, processPuzzleResponse, processSamplesResponse } from './processors'
+import { processDailyResponse, processEmptyResponse, processPuzzleResponse, processRevealResponse, processSamplesResponse } from './processors'
 import type {
   CreatePuzzleAPI,
   CreatePuzzlePayload,
@@ -11,6 +11,7 @@ import type {
   GetPuzzleAPI,
   GetSamplesAPI,
   ReportWordAPI,
+  RevealAPI,
   SendResultAPI,
   SyncPlaysAPI,
 } from './types'
@@ -38,6 +39,12 @@ export const reportWordAPI: ReportWordAPI['api'] = async ({ puzzleId, wordId, re
 export const sendResultAPI: SendResultAPI['api'] = async ({ puzzleId, solved, revealedWordIds }) => {
   await axiosInstance.post(ENDPOINTS.result(puzzleId), { solved, revealedWordIds })
   return processEmptyResponse({ value: null, error: null })
+}
+
+/** Pays for a reveal; the board fills the letters in only once this answers. */
+export const revealAPI: RevealAPI['api'] = async ({ puzzleId, scope }) => {
+  const { data } = await axiosInstance.post<APIResponse<RevealAPI['response']>>(ENDPOINTS.reveal(puzzleId), { scope })
+  return processRevealResponse(data)
 }
 
 /** Signed in only: joins the puzzles to the account's seen-list. */

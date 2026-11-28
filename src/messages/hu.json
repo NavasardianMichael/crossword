@@ -193,6 +193,9 @@
     "guestUsed": "Az e havi ingyenes kreditjeidet már felhasználtad. Jelentkezz be: így minden hónapban kapsz még {count, plural, one {# ingyenes kreditet} other {# ingyenes kreditet}}, és krediteket is vehetsz.",
     "refusedSignIn": "Az ingyenes kreditjeid nem elegendők ehhez a rejtvényhez. Jelentkezz be: így minden hónapban kapsz még {count, plural, one {# ingyenes kreditet} other {# ingyenes kreditet}}, és krediteket is vehetsz.",
     "refusedCredits": "Nincs elég kredited ehhez a rejtvényhez. Töltsd fel az egyenleged, és játssz tovább.",
+    "revealCost": "Ez a felfedés: {count, plural, one {# kredit} other {# kredit}}",
+    "refusedRevealSignIn": "Az ingyenes kreditjeid nem elegendők ehhez a felfedéshez. Jelentkezz be: így minden hónapban kapsz még {count, plural, one {# ingyenes kreditet} other {# ingyenes kreditet}}, és krediteket is vehetsz.",
+    "refusedRevealCredits": "Nincs elég kredited ehhez a felfedéshez. Töltsd fel az egyenleged, és játssz tovább.",
     "refusedFreeBusy": "Az ingyenes kreditek egy időre szünetelnek, mert az elmúlt órában nagyon sok rejtvény készült velük. Próbáld újra kicsit később.",
     "signIn": "Bejelentkezés",
     "buyCredits": "Kreditvásárlás",
@@ -233,7 +236,7 @@
     "topicsSubtitle": "A kerti madaraktól a híres folyókig — vagy keverd mindet.",
     "faqTitle": "Kérdések és válaszok",
     "faq1Question": "Ingyenes a Keresztrejtvény AI?",
-    "faq1Answer": "Minden hónapban 11 ingyenes kreditet kapsz regisztráció nélkül — ennyi elég egy közepes rejtvényhez —, a bejelentkezés pedig még 11-et ad. Ezen felül a rejtvények kreditekbe kerülnek, amelyeket egyszeri vásárlással szerezhetsz meg, előfizetés nélkül. Ha valaki megosztott veled egy rejtvényt, annak a játéka mindig ingyenes.",
+    "faq1Answer": "Minden hónapban 11 ingyenes kreditet kapsz regisztráció nélkül — ennyi elég egy közepes rejtvényhez —, a bejelentkezés pedig még 11-et ad. Ezen felül a rejtvények kreditekbe kerülnek, amelyeket egyszeri vásárlással szerezhetsz meg, előfizetés nélkül. Ha valaki megosztott veled egy rejtvényt, annak a megnyitása mindig ingyenes; a betűk felfedése viszont kreditbe kerül.",
     "faq2Question": "Ugyanazokat a szavakat látom újra?",
     "faq2Answer": "Nem. Az eszköz listát vezet a már mutatott szavakról, és kihagyja őket az új rejtvényekből. Ha törlöd a webhely adatait, a lista elölről kezdődik. Ha be vagy jelentkezve, a fiókod is vezeti ezt a listát, minden eszközödön.",
     "faq3Question": "Milyen nyelveken lehet fejteni?",
@@ -579,7 +582,7 @@
       {
         "title": "Segítség",
         "paragraphs": [
-          "Az ellenőrzés áthúzza a hibás betűket, és rögzíti a helyeseket. A felfedés beír egy betűt, egy szót vagy az egész rejtvényt; a felfedett betűkön kis lila jel van.",
+          "Az ellenőrzés áthúzza a hibás betűket, és rögzíti a helyeseket. A felfedés beír egy betűt, egy szót vagy az egész rejtvényt, 0,1, 1 vagy 3 kreditért; a felfedett betűkön kis lila jel van.",
           "Kapcsold be az „Ellenőrzés gépelés közben” beállítást, ha azonnal látni akarod."
         ]
       },
@@ -604,7 +607,7 @@
           },
           {
             "question": "Ingyenes a Keresztrejtvény AI?",
-            "answer": "Részben. Minden hónapban 11 ingyenes kreditet kapsz regisztráció nélkül — ennyi elég egy közepes rejtvényhez —, a bejelentkezés pedig havonta még 11-et ad. Az ingyenes kreditek nem vihetők át a következő hónapra. Ezen túl a rejtvényekért vásárolt kreditekkel fizethetsz: egyszeri csomagot veszel — nincs előfizetés, a vásárolt kreditek soha nem járnak le, és nincsenek reklámok. A veled megosztott rejtvények játéka mindig ingyenes."
+            "answer": "Részben. Minden hónapban 11 ingyenes kreditet kapsz regisztráció nélkül — ennyi elég egy közepes rejtvényhez —, a bejelentkezés pedig havonta még 11-et ad. Az ingyenes kreditek nem vihetők át a következő hónapra. Ezen túl a rejtvényekért vásárolt kreditekkel fizethetsz: egyszeri csomagot veszel — nincs előfizetés, a vásárolt kreditek soha nem járnak le, és nincsenek reklámok. A veled megosztott rejtvények megnyitása mindig ingyenes; a betűk felfedése viszont kreditbe kerül."
           },
           {
             "question": "Szükségem van fiókra?",
@@ -662,7 +665,7 @@
           },
           {
             "question": "Ellenőrizhetem a válaszaimat, vagy kérhetek segítséget?",
-            "answer": "Igen. Az Ellenőrzés megjelöli a hibás betűket egy cellában, egy szóban vagy az egész rejtvényben, a Felfedés pedig beír egy betűt, egy szót vagy mindent. Kapcsold be a „Gépelés közbeni ellenőrzés” opciót a beállításokban, hogy azonnal lásd a hibákat."
+            "answer": "Igen. Az Ellenőrzés megjelöli a hibás betűket egy cellában, egy szóban vagy az egész rejtvényben, a Felfedés pedig beír egy betűt, egy szót vagy mindent, 0,1, 1 vagy 3 kreditért. Kapcsold be a „Gépelés közbeni ellenőrzés” opciót a beállításokban, hogy azonnal lásd a hibákat."
           },
           {
             "question": "Hogyan kezeli a rendszer az örmény ու és և, valamint az orosz Ё betűket?",
@@ -787,7 +790,7 @@
       {
         "title": "Ingyenes és vásárolt kreditek",
         "paragraphs": [
-          "Minden eszköz minden naptári hónapban 11 ingyenes kreditet kap, és minden fiók még 11-et. Az ingyenes kreditek a vásároltak előtt fogynak el, és nem vihetők át a következő hónapra. A rejtvényekért kreditekkel kell fizetni a létrehozás előtt látható áron; a kredit levonása csak a generáláskor történik, a tárolt rejtvények megnyitása ingyenes.",
+          "Minden eszköz minden naptári hónapban 11 ingyenes kreditet kap, és minden fiók még 11-et. Az ingyenes kreditek a vásároltak előtt fogynak el, és nem vihetők át a következő hónapra. A rejtvényekért kreditekkel kell fizetni a létrehozás előtt látható áron; a kredit levonása a generáláskor történik. A betűk felfedése minden rejtvényben kreditbe kerül: egy betű 0,1, egy szó 1, az egész rejtvény 3 kredit, amelyet a felfedés pillanatában vonunk le. A tárolt rejtvények megnyitása ingyenes.",
           "A krediteket egyszeri fizetéssel vásárolhatod meg csomagokban — nincs előfizetés —, és a vásárolt kreditek soha nem járnak le. A kreditek készpénzre nem válthatók és nem ruházhatók át."
         ]
       },
@@ -826,6 +829,8 @@
     "guestText": "Jelentkezz be: a fiókodon minden hónapban kapsz még {count, plural, one {# ingyenes kreditet} other {# ingyenes kreditet}}, és krediteket is vehetsz.",
     "pricesTitle": "Mennyibe kerül egy rejtvény",
     "pricesText": "Kreditben, méret és nehézség szerint. A veled megosztott rejtvények és az előzményeidben lévők megnyitása mindig ingyenes.",
+    "revealTitle": "Mennyibe kerül egy felfedés",
+    "revealText": "Elakadtál? Fedj fel egy betűt, egy szót vagy az egész rácsot bármelyik rejtvényben, a napi és a megosztott rejtvényekben is.",
     "size": "Méret",
     "packsTitle": "Kreditcsomagok",
     "packs": {

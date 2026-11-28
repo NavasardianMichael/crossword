@@ -193,6 +193,9 @@
     "guestUsed": "Ya has usado los créditos gratis de este mes. Inicia sesión para conseguir {count, plural, one {# crédito gratis más} other {# créditos gratis más}} cada mes y comprar créditos.",
     "refusedSignIn": "Tus créditos gratis no alcanzan para este crucigrama. Inicia sesión para conseguir {count, plural, one {# crédito gratis más} other {# créditos gratis más}} cada mes y comprar créditos.",
     "refusedCredits": "No tienes suficientes créditos para este crucigrama. Recarga para seguir jugando.",
+    "revealCost": "Coste de revelar: {count, plural, one {# crédito} other {# créditos}}",
+    "refusedRevealSignIn": "Tus créditos gratis no alcanzan para revelar esto. Inicia sesión para conseguir {count, plural, one {# crédito gratis más} other {# créditos gratis más}} cada mes y comprar créditos.",
+    "refusedRevealCredits": "No tienes suficientes créditos para revelar esto. Recarga para seguir jugando.",
     "refusedFreeBusy": "Los créditos gratis están en pausa un rato: se han creado muchísimos crucigramas con ellos en la última hora. Vuelve a intentarlo más tarde.",
     "signIn": "Iniciar sesión",
     "buyCredits": "Comprar créditos",
@@ -233,7 +236,7 @@
     "topicsSubtitle": "De los pájaros del patio a los ríos famosos, o mezcla todos los temas.",
     "faqTitle": "Preguntas y respuestas",
     "faq1Question": "¿Crucigramas IA es gratis?",
-    "faq1Answer": "Cada mes recibes 11 créditos gratis (suficientes para un crucigrama mediano) sin registrarte, y si inicias sesión sumas 11 más. Después, los crucigramas cuestan créditos que se compran una sola vez, sin suscripciones. Jugar a un crucigrama que alguien haya compartido contigo es siempre gratis.",
+    "faq1Answer": "Cada mes recibes 11 créditos gratis (suficientes para un crucigrama mediano) sin registrarte, y si inicias sesión sumas 11 más. Después, los crucigramas cuestan créditos que se compran una sola vez, sin suscripciones. Abrir un crucigrama que alguien haya compartido contigo es siempre gratis; revelar letras cuesta créditos.",
     "faq2Question": "¿Voy a ver las mismas palabras otra vez?",
     "faq2Answer": "No. Tu dispositivo guarda la lista de palabras que ya te mostró y las deja fuera de cada crucigrama nuevo. Si borras los datos del sitio en el navegador, la lista empieza de cero. Si inicias sesión, tu cuenta también guarda esa lista, en todos tus dispositivos.",
     "faq3Question": "¿En qué idiomas puedo jugar?",
@@ -580,7 +583,7 @@
       {
         "title": "Pedir ayuda",
         "paragraphs": [
-          "Comprobar tacha las letras incorrectas y deja fijas las correctas. Revelar completa una letra, una palabra o todo el crucigrama; las letras reveladas llevan una pequeña marca lila.",
+          "Comprobar tacha las letras incorrectas y deja fijas las correctas. Revelar completa una letra, una palabra o todo el crucigrama por 0,1, 1 o 3 créditos; las letras reveladas llevan una pequeña marca lila.",
           "Activa «Comprobar mientras escribo» en los ajustes si quieres saberlo al momento."
         ]
       },
@@ -605,7 +608,7 @@
           },
           {
             "question": "¿Crucigramas IA es gratis?",
-            "answer": "En parte. Cada mes recibes 11 créditos gratis (suficientes para un crucigrama mediano) sin registrarte, y si inicias sesión se suman 11 más al mes. Los créditos gratis no se acumulan para el mes siguiente. Más allá de eso, los crucigramas se pagan con créditos que compras: un paquete se compra una sola vez (no hay suscripciones, los créditos comprados no caducan y no hay anuncios). Jugar a un crucigrama que alguien compartió contigo es siempre gratis."
+            "answer": "En parte. Cada mes recibes 11 créditos gratis (suficientes para un crucigrama mediano) sin registrarte, y si inicias sesión se suman 11 más al mes. Los créditos gratis no se acumulan para el mes siguiente. Más allá de eso, los crucigramas se pagan con créditos que compras: un paquete se compra una sola vez (no hay suscripciones, los créditos comprados no caducan y no hay anuncios). Abrir un crucigrama que alguien compartió contigo es siempre gratis; revelar letras cuesta créditos."
           },
           {
             "question": "¿Necesito una cuenta?",
@@ -663,7 +666,7 @@
           },
           {
             "question": "¿Puedo comprobar mis respuestas u obtener una pista?",
-            "answer": "Sí. Comprobar marca las letras incorrectas en una casilla, una palabra o todo el juego, y Revelar rellena una letra, una palabra o todo. Activa «Comprobar al escribir» en los ajustes para ver los errores al instante."
+            "answer": "Sí. Comprobar marca las letras incorrectas en una casilla, una palabra o todo el juego, y Revelar rellena una letra, una palabra o todo, por 0,1, 1 o 3 créditos. Activa «Comprobar al escribir» en los ajustes para ver los errores al instante."
           },
           {
             "question": "¿Cómo se gestionan ու y և en armenio, o la Ё en ruso?",
@@ -788,7 +791,7 @@
       {
         "title": "Créditos gratis y comprados",
         "paragraphs": [
-          "Cada dispositivo obtiene 11 créditos gratis cada mes natural, y cada cuenta 11 más. Los créditos gratis se gastan antes que los comprados y no se acumulan para el mes siguiente. Los crucigramas se pagan con créditos, al precio mostrado antes de crearlos; solo se cobra al generarlo, y abrir un crucigrama guardado es gratis.",
+          "Cada dispositivo obtiene 11 créditos gratis cada mes natural, y cada cuenta 11 más. Los créditos gratis se gastan antes que los comprados y no se acumulan para el mes siguiente. Los crucigramas se pagan con créditos, al precio mostrado antes de crearlos; cada crucigrama se cobra al generarlo. Revelar letras cuesta créditos en cualquier crucigrama: 0,1 créditos por una letra, 1 por una palabra y 3 por el crucigrama entero, que se cobran en el momento de revelar. Abrir un crucigrama guardado es gratis.",
           "Los créditos se compran en paquetes mediante un pago único (sin suscripción) y los créditos comprados nunca caducan. Los créditos no tienen valor en efectivo y no se pueden transferir."
         ]
       },
@@ -827,6 +830,8 @@
     "guestText": "Inicia sesión para recibir {count, plural, one {# crédito gratis más} other {# créditos gratis más}} cada mes en tu cuenta y para comprar créditos.",
     "pricesTitle": "Cuánto cuesta un crucigrama",
     "pricesText": "En créditos, según el tamaño y la dificultad. Abrir un crucigrama que te hayan compartido o uno de tu historial es siempre gratis.",
+    "revealTitle": "Cuánto cuesta revelar",
+    "revealText": "¿Te has atascado? Revela una letra, una palabra o toda la cuadrícula en cualquier crucigrama, también en el crucigrama del día y en los compartidos.",
     "size": "Tamaño",
     "packsTitle": "Paquetes de créditos",
     "packs": {

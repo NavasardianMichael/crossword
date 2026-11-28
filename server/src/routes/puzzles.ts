@@ -7,6 +7,7 @@ import {
   isFormat,
   isLocale,
   isReportReason,
+  isRevealScope,
   isSize,
   isTopicChoice,
   MAX_EXCLUDE,
@@ -18,7 +19,7 @@ import { asIdArray, asInteger, asTrimmedString, isPuzzleId, reporterKeyFor } fro
 import { requireAuth, sessionOf } from '../middleware/auth.js'
 import { asyncHandler, HttpError } from '../middleware/error.js'
 import { accountRateLimit, rateLimit } from '../middleware/rateLimit.js'
-import { assertCanPay, chargeForPuzzle } from '../services/billing.js'
+import { assertCanPay, chargeForPuzzle, chargeForReveal } from '../services/billing.js'
 import { recordResult, reportEntry } from '../services/entryPool.js'
 import { isStateList, MAX_PUZZLE_WORDS, type PlayReport, savePlays } from '../services/plays.js'
 import { buildPuzzle, getPuzzle, puzzleWordRefs } from '../services/puzzleBuilder.js'
@@ -139,6 +140,26 @@ puzzlesRouter.post(
 
     await reportEntry(refs.entryIds[wordId]!, refs.clueIds[wordId]!, id, reporterKeyFor(req), reason, reason === 'other' ? note : undefined)
     return ok(res, null)
+  })
+)
+
+/**
+ * POST /puzzles/:id/reveal — `{ scope }`: pays for revealing a letter, a word or the whole puzzle
+ * (`REVEAL_CREDITS`), on any stored puzzle. The solution is already on the device; it fills the
+ * letters in once this answers with the balance after the charge (null while billing is off).
+ * Refusals are the same 402s as a new puzzle's, and charge nothing.
+ */
+puzzlesRouter.post(
+  '/:id/reveal',
+  rateLimit('reveal', { limit: 600, windowMs: 60 * 60 * 1000 }),
+  asyncHandler(async (req, res) => {
+    const { id } = req.params
+    if (!isPuzzleId(id)) return fail(res, 'Invalid puzzle id', 400, 400)
+    const scope: unknown = req.body?.scope
+    if (!isRevealScope(scope)) return fail(res, 'Unsupported scope', 400)
+    if (!(await puzzleWordRefs(id))) return fail(res, 'Puzzle not found', 404, 404)
+    if (!config.billing.enabled) return ok(res, null)
+    return ok(res, await chargeForReveal(payerOf(req, res), id, scope))
   })
 )
 

@@ -45,6 +45,8 @@
   when the page hides, and on sign-in, which also carries the games played here as a guest.
 - **Billing:** `store/billing` holds the bought credits and this month's free ones, refreshed on
   sign-in/out and after every create. A 402 from `POST /puzzles` opens `CreditsRefusalDialog`
-  (sign in / buy credits), never a retry; other create failures go through `CreateErrorAlert`. Paddle.js runs only on `/[lang]/payments/checkout`.
+  (sign in / buy credits), never a retry; other create failures go through `CreateErrorAlert`.
+  A reveal is paid too (`REVEAL_CREDITS`): `store/puzzle/play` asks the server first and fills the
+  letters in only once it answers; a 402 opens `PaymentRefusalDialog`, anything else is a toast. Paddle.js runs only on `/[lang]/payments/checkout`.
 - **Hydration:** anything read from the device (settings, saved games, the seen-list) is read
   after mount; the server render assumes defaults.

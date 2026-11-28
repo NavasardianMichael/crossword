@@ -19,17 +19,23 @@ type PaymentRefusal = 'signInRequired' | 'insufficientCredits'
 const isPaymentRefusal = (refusal: string | undefined): refusal is PaymentRefusal =>
   refusal === 'signInRequired' || refusal === 'insufficientCredits'
 
+type PaymentRefusalDialogProps = {
+  /** The refused request's error; the dialog is open while it is a 402. */
+  error: unknown
+  onClose: () => void
+  /** What the refused thing costs, in credits. */
+  price: number
+  subject: 'puzzle' | 'reveal'
+}
+
 /**
- * A "new puzzle" the credits could not pay for (HTTP 402): what it costs against what the player
- * has, and the way on — sign in (a guest) or buy credits (an account), with the credit packs one
- * tap away for both. Reads the create store's error, so it is mounted once beside the button.
+ * Something the credits could not pay for (HTTP 402) — a new puzzle or a reveal: what it costs
+ * against what the player has, and the way on — sign in (a guest) or buy credits (an account),
+ * with the credit packs one tap away for both.
  */
-export const CreditsRefusalDialog = () => {
+export const PaymentRefusalDialog = ({ error, onClose, price, subject }: PaymentRefusalDialogProps) => {
   const t = useTranslations('Billing')
   const pathname = usePathname()
-  const error = useCreateStore.use.error()
-  const options = useCreateStore.use.options()
-  const dismissError = useCreateStore.use.dismissError()
   const status = useBillingStore.use.status()
 
   const refusal = billingRefusal(error)
@@ -39,12 +45,15 @@ export const CreditsRefusalDialog = () => {
   if (open && refusal !== shown) setShown(refusal)
 
   const guest = shown === 'signInRequired'
-  const price = puzzleCredits(options.size, options.difficulty)
+  const reveal = subject === 'reveal'
+  const text = guest
+    ? t(reveal ? 'refusedRevealSignIn' : 'refusedSignIn', { count: FREE_MONTHLY_CREDITS })
+    : t(reveal ? 'refusedRevealCredits' : 'refusedCredits')
 
   return (
     <Dialog
       open={open}
-      onClose={dismissError}
+      onClose={onClose}
       title={
         <span className='flex items-center gap-2'>
           <Coins aria-hidden className='size-6 text-coral-600' />
@@ -54,14 +63,14 @@ export const CreditsRefusalDialog = () => {
       footer={
         guest ? (
           <>
-            <ButtonLink href={ROUTES.credits} variant='ghost' size='sm' onClick={dismissError}>
+            <ButtonLink href={ROUTES.credits} variant='ghost' size='sm' onClick={onClose}>
               {t('seePacks')}
             </ButtonLink>
             <ButtonLink
               href={{ pathname: ROUTES.signIn, query: { [RETURN_TO_QUERY]: pathname } }}
               variant='primary'
               size='sm'
-              onClick={dismissError}
+              onClick={onClose}
             >
               <LogIn aria-hidden className='size-5' />
               {t('signIn')}
@@ -69,10 +78,10 @@ export const CreditsRefusalDialog = () => {
           </>
         ) : (
           <>
-            <Button variant='ghost' size='sm' onClick={dismissError}>
+            <Button variant='ghost' size='sm' onClick={onClose}>
               {t('notNow')}
             </Button>
-            <ButtonLink href={ROUTES.credits} variant='primary' size='sm' onClick={dismissError}>
+            <ButtonLink href={ROUTES.credits} variant='primary' size='sm' onClick={onClose}>
               <Coins aria-hidden className='size-5' />
               {t('buyCredits')}
             </ButtonLink>
@@ -81,9 +90,9 @@ export const CreditsRefusalDialog = () => {
       }
     >
       <div className='flex flex-col gap-4'>
-        <p className='text-ink-700'>{guest ? t('refusedSignIn', { count: FREE_MONTHLY_CREDITS }) : t('refusedCredits')}</p>
+        <p className='text-ink-700'>{text}</p>
         <p className='flex flex-wrap items-center justify-center gap-x-2 gap-y-1 rounded-control border-2 border-line-subtle bg-sun-100 p-3 text-center text-body-sm font-bold'>
-          <span>{t('cost', { count: price })}</span>
+          <span>{t(reveal ? 'revealCost' : 'cost', { count: price })}</span>
           {status ? (
             <>
               <span aria-hidden>·</span>
@@ -94,4 +103,12 @@ export const CreditsRefusalDialog = () => {
       </div>
     </Dialog>
   )
+}
+
+/** A new puzzle refused: reads the create store's error, so it is mounted once beside the button. */
+export const CreditsRefusalDialog = () => {
+  const error = useCreateStore.use.error()
+  const options = useCreateStore.use.options()
+  const dismissError = useCreateStore.use.dismissError()
+  return <PaymentRefusalDialog error={error} onClose={dismissError} price={puzzleCredits(options.size, options.difficulty)} subject='puzzle' />
 }

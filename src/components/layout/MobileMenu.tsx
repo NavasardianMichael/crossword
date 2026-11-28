@@ -14,11 +14,11 @@ import { IconButton } from '@components/ui/IconButton'
 import { isActivePath } from './DesktopNav'
 
 const ITEMS: { labelKey: string; href: string; icon: LucideIcon }[] = [
+  { labelKey: 'history', href: ROUTES.history, icon: History },
   { labelKey: 'daily', href: ROUTES.daily, icon: CalendarDays },
   { labelKey: 'crossword', href: ROUTES.crossword, icon: Grid3x3 },
   { labelKey: 'scanword', href: ROUTES.scanword, icon: LayoutGrid },
   { labelKey: 'topics', href: ROUTES.topics, icon: Shapes },
-  { labelKey: 'history', href: ROUTES.history, icon: History },
   { labelKey: 'credits', href: ROUTES.credits, icon: Coins },
   { labelKey: 'guides', href: ROUTES.guides, icon: GraduationCap },
   { labelKey: 'rules', href: ROUTES.rules, icon: BookOpen },

@@ -193,6 +193,9 @@
     "guestUsed": "Wykorzystałeś już darmowe kredyty na ten miesiąc. Zaloguj się, aby co miesiąc dostawać dodatkowo {count, plural, one {# darmowy kredyt} few {# darmowe kredyty} many {# darmowych kredytów} other {# darmowego kredytu}} i kupować kredyty.",
     "refusedSignIn": "Twoje darmowe kredyty nie wystarczą na tę łamigłówkę. Zaloguj się, aby co miesiąc dostawać dodatkowo {count, plural, one {# darmowy kredyt} few {# darmowe kredyty} many {# darmowych kredytów} other {# darmowego kredytu}} i kupować kredyty.",
     "refusedCredits": "Za mało kredytów na tę łamigłówkę. Doładuj konto, aby grać dalej.",
+    "revealCost": "To odkrycie: {count, plural, one {# kredyt} few {# kredyty} many {# kredytów} other {# kredytu}}",
+    "refusedRevealSignIn": "Twoje darmowe kredyty nie wystarczą na to odkrycie. Zaloguj się, aby co miesiąc dostawać dodatkowo {count, plural, one {# darmowy kredyt} few {# darmowe kredyty} many {# darmowych kredytów} other {# darmowego kredytu}} i kupować kredyty.",
+    "refusedRevealCredits": "Za mało kredytów na to odkrycie. Doładuj konto, aby grać dalej.",
     "refusedFreeBusy": "Darmowe kredyty są na chwilę wstrzymane, bo w ostatniej godzinie powstało z nich bardzo dużo łamigłówek. Spróbuj ponownie później.",
     "signIn": "Zaloguj się",
     "buyCredits": "Kup kredyty",
@@ -233,7 +236,7 @@
     "topicsSubtitle": "Od ptaków za oknem po znane rzeki — albo wszystko naraz.",
     "faqTitle": "Pytania i odpowiedzi",
     "faq1Question": "Czy Krzyżówki AI są darmowe?",
-    "faq1Answer": "Co miesiąc dostajesz 11 darmowych kredytów — wystarczy na średnią łamigłówkę — bez rejestracji, a zalogowanie się dodaje kolejne 11. Potem łamigłówki kosztują kredyty, kupowane jednorazowo bez subskrypcji. Gra w łamigłówkę udostępnioną przez kogoś jest zawsze darmowa.",
+    "faq1Answer": "Co miesiąc dostajesz 11 darmowych kredytów — wystarczy na średnią łamigłówkę — bez rejestracji, a zalogowanie się dodaje kolejne 11. Potem łamigłówki kosztują kredyty, kupowane jednorazowo bez subskrypcji. Otwarcie łamigłówki udostępnionej przez kogoś jest zawsze darmowe; odkrywanie liter kosztuje kredyty.",
     "faq2Question": "Czy zobaczę te same słowa jeszcze raz?",
     "faq2Answer": "Nie. Urządzenie trzyma listę słów już pokazanych i pomija je w każdym nowym diagramie. Jeśli wyczyścisz dane strony w przeglądarce, lista zaczyna się od nowa. Po zalogowaniu tę listę prowadzi też twoje konto, na każdym urządzeniu.",
     "faq3Question": "W jakich językach można grać?",
@@ -579,7 +582,7 @@
       {
         "title": "Podpowiedź",
         "paragraphs": [
-          "Sprawdź przekreśla błędne litery na czerwono i blokuje dobre. Odkryj wpisuje literę, słowo albo cały diagram; odkryte litery mają małą fioletową chorągiewkę.",
+          "Sprawdź przekreśla błędne litery na czerwono i blokuje dobre. Odkryj wpisuje literę, słowo albo cały diagram, za 0,1, 1 albo 3 kredyty; odkryte litery mają małą fioletową chorągiewkę.",
           "Włącz „Sprawdzaj w trakcie pisania” w ustawieniach, jeśli chcesz natychmiastową odpowiedź."
         ]
       },
@@ -604,7 +607,7 @@
           },
           {
             "question": "Czy Krzyżówki AI są darmowe?",
-            "answer": "Częściowo. Co miesiąc dostajesz 11 darmowych kredytów — wystarczy na średnią łamigłówkę — bez rejestracji, a zalogowanie się dodaje kolejne 11 każdego miesiąca. Darmowe kredyty nie przechodzą na następny miesiąc. Poza tym łamigłówki są płatne kupionymi kredytami: kupujesz pakiet jednorazowo — nie ma subskrypcji, kupione kredyty nigdy nie wygasają i nie ma reklam. Gra w łamigłówkę udostępnioną przez kogoś jest zawsze darmowa."
+            "answer": "Częściowo. Co miesiąc dostajesz 11 darmowych kredytów — wystarczy na średnią łamigłówkę — bez rejestracji, a zalogowanie się dodaje kolejne 11 każdego miesiąca. Darmowe kredyty nie przechodzą na następny miesiąc. Poza tym łamigłówki są płatne kupionymi kredytami: kupujesz pakiet jednorazowo — nie ma subskrypcji, kupione kredyty nigdy nie wygasają i nie ma reklam. Otwarcie łamigłówki udostępnionej przez kogoś jest zawsze darmowe; odkrywanie liter kosztuje kredyty."
           },
           {
             "question": "Czy potrzebuję konta?",
@@ -662,7 +665,7 @@
           },
           {
             "question": "Czy mogę sprawdzić moje odpowiedzi lub skorzystać z podpowiedzi?",
-            "answer": "Tak. Opcja „Sprawdź” zaznacza błędne litery w jednej kratce, jednym słowie lub całej łamigłówce, a „Odkryj” wpisuje literę, słowo lub wszystko. Włącz „Sprawdzaj podczas pisania” w ustawieniach, aby widzieć błędy w momencie ich popełnienia."
+            "answer": "Tak. Opcja „Sprawdź” zaznacza błędne litery w jednej kratce, jednym słowie lub całej łamigłówce, a „Odkryj” wpisuje literę, słowo lub wszystko, za 0,1, 1 lub 3 kredyty. Włącz „Sprawdzaj podczas pisania” w ustawieniach, aby widzieć błędy w momencie ich popełnienia."
           },
           {
             "question": "Jak traktowane są ormiańskie litery ու i և oraz rosyjskie Ё?",
@@ -787,7 +790,7 @@
       {
         "title": "Darmowe i kupione kredyty",
         "paragraphs": [
-          "Każde urządzenie otrzymuje 11 darmowych kredytów w każdym miesiącu kalendarzowym, a każde konto kolejne 11. Darmowe kredyty są wykorzystywane przed kupionymi i nie przechodzą na następny miesiąc. Łamigłówki są opłacane kredytami, po cenie pokazanej przed utworzeniem; opłata za łamigłówkę jest pobierana tylko przy jej wygenerowaniu, a otwarcie zapisanej jest darmowe.",
+          "Każde urządzenie otrzymuje 11 darmowych kredytów w każdym miesiącu kalendarzowym, a każde konto kolejne 11. Darmowe kredyty są wykorzystywane przed kupionymi i nie przechodzą na następny miesiąc. Łamigłówki są opłacane kredytami, po cenie pokazanej przed utworzeniem; opłata za łamigłówkę jest pobierana przy jej wygenerowaniu. Odkrywanie liter kosztuje kredyty w każdej łamigłówce: 0,1 kredytu za literę, 1 za słowo i 3 za cały diagram, pobierane w chwili odkrycia. Otwarcie zapisanej łamigłówki jest darmowe.",
           "Kredyty kupuje się w pakietach za pomocą jednorazowej płatności — nie ma subskrypcji — a kupione kredyty nigdy nie wygasają. Kredyty nie mają wartości gotówkowej i nie można ich przenosić."
         ]
       },
@@ -826,6 +829,8 @@
     "guestText": "Zaloguj się, aby co miesiąc otrzymywać na swoim koncie dodatkowo {count, plural, one {# darmowy kredyt} few {# darmowe kredyty} many {# darmowych kredytów} other {# darmowego kredytu}} i kupować kredyty.",
     "pricesTitle": "Ile kosztuje łamigłówka",
     "pricesText": "W kredytach, według rozmiaru i trudności. Otwarcie łamigłówki udostępnionej przez kogoś lub z Twojej historii jest zawsze darmowe.",
+    "revealTitle": "Ile kosztuje odkrycie",
+    "revealText": "Nie wiesz, co dalej? Odkryj literę, słowo albo cały diagram w dowolnej łamigłówce, także w krzyżówce dnia i w udostępnionych.",
     "size": "Rozmiar",
     "packsTitle": "Pakiety kredytów",
     "packs": {

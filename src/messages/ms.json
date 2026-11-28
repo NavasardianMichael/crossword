@@ -193,6 +193,9 @@
     "guestUsed": "Anda sudah menggunakan kredit percuma bulan ini. Log masuk untuk mendapat {count, plural, other {# kredit percuma lagi}} setiap bulan, dan untuk membeli kredit.",
     "refusedSignIn": "Kredit percuma anda tidak mencukupi untuk teka ini. Log masuk untuk mendapat {count, plural, other {# kredit percuma lagi}} setiap bulan, dan untuk membeli kredit.",
     "refusedCredits": "Kredit tidak mencukupi untuk teka ini. Tambah nilai untuk terus bermain.",
+    "revealCost": "Dedahan ini: {count, plural, other {# kredit}}",
+    "refusedRevealSignIn": "Kredit percuma anda tidak mencukupi untuk dedahan ini. Log masuk untuk mendapat {count, plural, other {# kredit percuma lagi}} setiap bulan, dan untuk membeli kredit.",
+    "refusedRevealCredits": "Kredit tidak mencukupi untuk dedahan ini. Tambah nilai untuk terus bermain.",
     "refusedFreeBusy": "Kredit percuma dihentikan seketika kerana terlalu banyak teka dibuat dengannya dalam sejam yang lalu. Cuba lagi sebentar nanti.",
     "signIn": "Log masuk",
     "buyCredits": "Beli kredit",
@@ -233,7 +236,7 @@
     "topicsSubtitle": "Dari burung halaman hingga sungai terkenal — atau campur semuanya.",
     "faqTitle": "Soalan dan jawapan",
     "faq1Question": "Adakah Silang Kata AI percuma?",
-    "faq1Answer": "Setiap bulan anda mendapat 11 kredit percuma — cukup untuk satu teka-teki sederhana — tanpa perlu mendaftar, dan log masuk menambah 11 lagi. Selepas itu, teka-teki memerlukan kredit yang dibeli sekali sahaja tanpa langganan. Memainkan teka-teki yang dikongsi oleh orang lain sentiasa percuma.",
+    "faq1Answer": "Setiap bulan anda mendapat 11 kredit percuma — cukup untuk satu teka-teki sederhana — tanpa perlu mendaftar, dan log masuk menambah 11 lagi. Selepas itu, teka-teki memerlukan kredit yang dibeli sekali sahaja tanpa langganan. Membuka teka-teki yang dikongsi oleh orang lain sentiasa percuma; mendedahkan huruf memerlukan kredit.",
     "faq2Question": "Adakah saya akan nampak perkataan yang sama lagi?",
     "faq2Answer": "Tidak. Peranti anda menyimpan senarai perkataan yang sudah ditunjukkan dan meninggalkannya daripada setiap teka baharu. Jika anda padam data laman pada pelayar, senarai itu bermula semula. Jika anda log masuk, akaun anda turut menyimpan senarai itu, pada setiap peranti.",
     "faq3Question": "Bahasa apa yang boleh saya main?",
@@ -579,7 +582,7 @@
       {
         "title": "Mendapat bantuan",
         "paragraphs": [
-          "Semak menanda huruf salah dengan coretan merah dan mengunci yang betul. Dedah mengisi satu huruf, satu perkataan atau seluruh teka; huruf yang didedahkan membawa bendera ungu kecil.",
+          "Semak menanda huruf salah dengan coretan merah dan mengunci yang betul. Dedah mengisi satu huruf, satu perkataan atau seluruh teka, dengan kos 0.1, 1 atau 3 kredit; huruf yang didedahkan membawa bendera ungu kecil.",
           "Hidupkan “Semak semasa menaip” dalam tetapan jika anda mahu maklum balas serta-merta."
         ]
       },
@@ -604,7 +607,7 @@
           },
           {
             "question": "Adakah Silang Kata AI percuma?",
-            "answer": "Bahagian tertentu percuma. Setiap bulan anda mendapat 11 kredit percuma — cukup untuk satu teka-teki sederhana — tanpa mendaftar, dan log masuk menambah 11 lagi setiap bulan. Kredit percuma tidak dibawa ke bulan berikutnya. Selebihnya, teka-teki dibayar dengan kredit yang anda beli: anda membeli pek sekali sahaja — tiada langganan, kredit yang dibeli tidak pernah luput, dan tiada iklan. Memainkan teka-teki yang dikongsi oleh orang lain sentiasa percuma."
+            "answer": "Bahagian tertentu percuma. Setiap bulan anda mendapat 11 kredit percuma — cukup untuk satu teka-teki sederhana — tanpa mendaftar, dan log masuk menambah 11 lagi setiap bulan. Kredit percuma tidak dibawa ke bulan berikutnya. Selebihnya, teka-teki dibayar dengan kredit yang anda beli: anda membeli pek sekali sahaja — tiada langganan, kredit yang dibeli tidak pernah luput, dan tiada iklan. Membuka teka-teki yang dikongsi oleh orang lain sentiasa percuma; mendedahkan huruf memerlukan kredit."
           },
           {
             "question": "Adakah saya memerlukan akaun?",
@@ -662,7 +665,7 @@
           },
           {
             "question": "Bolehkah saya menyemak jawapan atau mendapatkan petunjuk?",
-            "answer": "Boleh. Semakan menandakan huruf yang salah dalam satu petak, satu perkataan atau seluruh teka-teki, manakala Dedahkan akan mengisi huruf, perkataan atau keseluruhan jawapan. Hidupkan \"Semak semasa menaip\" dalam tetapan untuk melihat kesilapan sebaik sahaja anda menaipnya."
+            "answer": "Boleh. Semakan menandakan huruf yang salah dalam satu petak, satu perkataan atau seluruh teka-teki, manakala Dedahkan akan mengisi huruf, perkataan atau keseluruhan jawapan, dengan kos 0.1, 1 atau 3 kredit. Hidupkan \"Semak semasa menaip\" dalam tetapan untuk melihat kesilapan sebaik sahaja anda menaipnya."
           },
           {
             "question": "Bagaimanakah huruf Armenia ու dan և, serta huruf Rusia Ё dikendalikan?",
@@ -787,7 +790,7 @@
       {
         "title": "Kredit percuma dan kredit yang dibeli",
         "paragraphs": [
-          "Setiap peranti mendapat 11 kredit percuma setiap bulan kalendar, dan setiap akaun mendapat 11 lagi. Kredit percuma digunakan dahulu sebelum kredit yang dibeli dan tidak dibawa ke bulan berikutnya. Teka-teki dibayar menggunakan kredit, pada harga yang ditunjukkan sebelum anda menciptanya; kredit hanya dikenakan apabila teka-teki dibina, dan membuka teka-teki yang disimpan adalah percuma.",
+          "Setiap peranti mendapat 11 kredit percuma setiap bulan kalendar, dan setiap akaun mendapat 11 lagi. Kredit percuma digunakan dahulu sebelum kredit yang dibeli dan tidak dibawa ke bulan berikutnya. Teka-teki dibayar menggunakan kredit, pada harga yang ditunjukkan sebelum anda menciptanya; kredit dikenakan apabila teka-teki dibina. Mendedahkan huruf memerlukan kredit pada mana-mana teka-teki: 0.1 kredit untuk satu huruf, 1 untuk satu perkataan dan 3 untuk seluruh teka-teki, dikenakan semasa anda mendedahkannya. Membuka teka-teki yang disimpan adalah percuma.",
           "Kredit dibeli dalam pek melalui pembayaran sekali sahaja — tiada langganan — dan kredit yang dibeli tidak pernah luput. Kredit tidak mempunyai nilai tunai dan tidak boleh dipindahkan."
         ]
       },
@@ -826,6 +829,8 @@
     "guestText": "Log masuk untuk mendapat {count, plural, other {# kredit percuma lagi}} setiap bulan dalam akaun anda, dan untuk membeli kredit.",
     "pricesTitle": "Harga sebuah teka",
     "pricesText": "Dalam kredit, mengikut saiz dan kesukaran. Membuka teka yang dikongsi dengan anda, atau teka daripada sejarah anda, sentiasa percuma.",
+    "revealTitle": "Harga sebuah dedahan",
+    "revealText": "Buntu? Dedahkan satu huruf, satu perkataan atau seluruh kekisi pada mana-mana teka, termasuk teka silang kata harian dan teka yang dikongsi.",
     "size": "Saiz",
     "packsTitle": "Pek kredit",
     "packs": {

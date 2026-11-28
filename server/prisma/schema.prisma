@@ -25,8 +25,9 @@ model User {
   tokenVersion           Int       @default(0)
   passwordResetTokenHash String?   @unique
   passwordResetExpiresAt DateTime?
-  /// Spendable credits: the running sum of `CreditEntry.delta`, kept here so a charge is one
-  /// conditional update (`credits >= price`). Never negative.
+  /// Spendable credits, in tenths of a credit (`CREDIT_TENTHS`): the running sum of
+  /// `CreditEntry.delta`, kept here so a charge is one conditional update (`credits >= price`).
+  /// Never negative.
   credits                Int       @default(0)
   createdAt              DateTime  @default(now())
   updatedAt              DateTime  @updatedAt
@@ -41,11 +42,14 @@ enum CreditReason {
   purchase
   /// A puzzle built.
   generation
+  /// Letters revealed on a puzzle (a letter, a word or the whole grid).
+  reveal
   /// A refund or chargeback taking a pack's credits back.
   refund
 }
 
-/// Append-only: every change to a balance, with the balance after it. Never updated or deleted.
+/// Append-only: every change to a balance, with the balance after it, in tenths of a credit.
+/// Never updated or deleted.
 model CreditEntry {
   id           String       @id @default(uuid())
   userId       String
@@ -53,7 +57,7 @@ model CreditEntry {
   delta        Int
   balanceAfter Int
   reason       CreditReason
-  /// `generation`: the puzzle it paid for.
+  /// `generation` and `reveal`: the puzzle it paid for.
   puzzleId     String?
   /// `purchase` and `refund`: the Paddle transaction (`txn_…`).
   paymentId    String?
@@ -84,6 +88,7 @@ model Payment {
   user            User          @relation(fields: [userId], references: [id])
   pack            String
   priceId         String
+  /// The pack's credits, in tenths.
   credits         Int
   status          PaymentStatus @default(pending)
   /// Paddle's totals from the completed transaction, in the currency's lowest unit (cents).
@@ -100,7 +105,7 @@ model Payment {
   payoutEarnings  Int?
   paymentMethod   String?
   customerId      String?
-  /// Credits taken back by refunds and chargebacks.
+  /// Credits taken back by refunds and chargebacks, in tenths.
   refundedCredits Int           @default(0)
   completedAt     DateTime?
   createdAt       DateTime      @default(now())
@@ -127,10 +132,15 @@ model PaymentEvent {
   @@index([type, receivedAt])
 }
 
-/// A free monthly puzzle claimed — one per (month, holder). `holder` is `user:<id>` or
-/// `guest:<id>` (an httpOnly cookie the API sets).
+enum SpendReason {
+  generation
+  reveal
+}
+
+/// Free monthly credits spent — one row per puzzle built or reveal that took some. `holder` is
+/// `user:<id>` or `guest:<id>` (an httpOnly cookie the API sets).
 model FreeSpend {
-  id        String   @id @default(uuid())
+  id        String      @id @default(uuid())
   /// UTC calendar month, `2026-11`.
   month     String
   /// `user:<id>` or `guest:<id>`: whose monthly free credits these were.
@@ -138,9 +148,11 @@ model FreeSpend {
   /// A hash of the IP: caps how many guest devices one address may spend free credits from in a month.
   ipKey     String
   puzzleId  String
-  /// The free credits this puzzle took. A holder's month adds up to at most FREE_MONTHLY_CREDITS.
+  /// The free credits it took, in tenths. A holder's month adds up to at most FREE_MONTHLY_CREDITS.
   amount    Int
-  createdAt DateTime @default(now())
+  /// Only `generation` spends count toward the hourly brake on free puzzles.
+  reason    SpendReason @default(generation)
+  createdAt DateTime    @default(now())
 
   @@index([month, holder])
   @@index([month, ipKey])

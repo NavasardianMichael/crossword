@@ -2,10 +2,11 @@
 
 import { Tooltip } from 'antd'
 import { Coins } from 'lucide-react'
-import { useFormatter, useTranslations } from 'next-intl'
+import { useFormatter, useLocale, useTranslations } from 'next-intl'
 import { useBillingStore } from '@store/billing/store'
 import { FREE_MONTHLY_CREDITS } from '@constants/puzzle'
 import { ROUTES } from '@constants/routes'
+import { formatDayMonth } from '@helpers/intlStandIns'
 import { AppLink } from '@components/ui/bare/AppLink'
 
 /**
@@ -17,11 +18,12 @@ export const CreditBalance = () => {
   const t = useTranslations('Billing')
   const tCredits = useTranslations('Credits')
   const format = useFormatter()
+  const locale = useLocale()
   const status = useBillingStore.use.status()
   if (!status) return null
 
   const total = status.credits + status.freeCredits
-  const date = format.dateTime(new Date(status.freeResetsAt), { day: 'numeric', month: 'long', timeZone: 'UTC' })
+  const date = formatDayMonth(locale, new Date(status.freeResetsAt))
   const freeLine =
     status.freeCredits > 0
       ? tCredits('freeAvailable', { count: status.freeCredits, date })

@@ -7,8 +7,9 @@ import type { Locale } from '@i18n/config'
  *
  * Where the browser lacks a language, its numbers and plural rules are taken from a stand-in
  * that follows exactly the same rules — `tests/unit/i18n/intlStandIns.spec.ts` proves each pair
- * against Node's full data. Dates have no stand-in (month names are the language's own), and
- * only data loaded after mount is formatted as a date in the browser.
+ * against Node's full data. Dates have no stand-in language (month names are the language's own):
+ * the one date the browser formats, a day and a month, goes through `formatDayMonth`, and only
+ * for data loaded after mount.
  */
 export const INTL_STAND_INS: Partial<Record<Locale, { number: string; plural: string }>> = {
   // Latvian: decimal comma, a space between thousands from 10 000 on, a hyphen minus, "4,99 $".
@@ -43,6 +44,21 @@ const patch = (name: 'NumberFormat' | 'PluralRules', kind: Kind) => {
       apply: (target, self, args) => Reflect.apply(target, self, swap(args)) as unknown,
     }),
   })
+}
+
+/** "December 1" written by hand where the runtime lacks the language; the spec proves it against Node. */
+export const DAY_MONTH_STAND_INS: Partial<Record<Locale, (day: number, month: number) => string>> = {
+  hy: (day, month) =>
+    `${['հունվարի', 'փետրվարի', 'մարտի', 'ապրիլի', 'մայիսի', 'հունիսի', 'հուլիսի', 'օգոստոսի', 'սեպտեմբերի', 'հոկտեմբերի', 'նոյեմբերի', 'դեկտեմբերի'][month]} ${day}`,
+}
+
+const supportsDates = (locale: string) => Intl.DateTimeFormat.supportedLocalesOf([locale]).length > 0
+
+/** A UTC day and month, long month name ("December 1", "1 декабря", "դեկտեմբերի 1"). */
+export const formatDayMonth = (locale: string, date: Date, isSupported: (locale: string) => boolean = supportsDates): string => {
+  const standIn = DAY_MONTH_STAND_INS[locale.split('-')[0].toLowerCase() as Locale]
+  if (standIn && !isSupported(locale)) return standIn(date.getUTCDate(), date.getUTCMonth())
+  return new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(date)
 }
 
 /** Run once in the browser, before hydration (`instrumentation-client.ts`). */
