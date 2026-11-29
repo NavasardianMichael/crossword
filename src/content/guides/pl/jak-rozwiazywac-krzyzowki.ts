@@ -19,7 +19,7 @@ export const jakRozwiazywacKrzyzowki: Guide = {
     'sposoby na krzyżówki',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-11-29',
   intro: [
     'Jak rozwiązywać krzyżówki, żeby było więcej satysfakcji, a mniej gryzienia długopisu? Dobra wiadomość: to umiejętność, a nie talent. Kto rozwiązuje regularnie, szybko uczy się rozpoznawać rodzaje haseł, korzystać z liter na krzyżach i nie tkwić w miejscu nad jednym pytaniem.',
     'Zebraliśmy porady, które działają zarówno w gazetowej krzyżówce, jak i na ekranie telefonu: od pierwszego spojrzenia na diagram, przez typowe hasła, po sposoby na wyjście z impasu. Na końcu znajdziesz prosty plan, jak krok po kroku przejść od łatwych diagramów do naprawdę trudnych.',
@@ -113,7 +113,7 @@ export const jakRozwiazywacKrzyzowki: Guide = {
       blocks: [
         {
           kind: 'p',
-          text: 'Krzyżówka online ma kilka udogodnień, których papier nie da. Możesz **sprawdzić literę**, słowo albo cały diagram i od razu zobaczyć błędy. Możesz też **odkryć literę**, słowo albo cały diagram, kiedy naprawdę utkniesz. Opcja „Wymaż błędne litery” czyści pomyłki jednym ruchem, a sprawdzanie w trakcie pisania od razu zaznacza złe litery.',
+          text: 'Krzyżówka online ma kilka udogodnień, których papier nie da. Możesz **sprawdzić literę**, słowo albo cały diagram i od razu zobaczyć błędy. Możesz też **odkryć literę**, słowo albo cały diagram, kiedy naprawdę utkniesz. Opcja „Wymaż błędne litery” czyści pomyłki jednym ruchem. Na koniec nie musisz niczego sprawdzać: krzyżówka kończy się sama, gdy tylko wszystkie litery są dobre.',
         },
         {
           kind: 'p',

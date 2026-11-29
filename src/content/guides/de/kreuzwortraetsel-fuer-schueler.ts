@@ -21,7 +21,7 @@ export const kreuzwortraetselFuerSchueler: Guide = {
     'kreuzworträtsel lehrer',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-11-29',
   intro: [
     'Ein Kreuzworträtsel für Schüler ist eines der dankbarsten Werkzeuge im Unterricht. Es wiederholt Wortschatz, ohne nach Abfrage auszusehen, es beschäftigt eine Klasse für eine klar begrenzte Zeit, und es macht den meisten Kindern schlicht Spaß. Wer schon einmal erlebt hat, wie still eine fünfte Klasse über einem Rätsel werden kann, weiß, wovon die Rede ist.',
     'Dieser Ratgeber richtet sich an Lehrkräfte, Eltern und alle, die mit Kindern oder Sprachlernenden arbeiten. Er zeigt, welche Größe und Schwierigkeit für welches Alter passen, wie aus einem Online-Rätsel ein Arbeitsblatt mit Lösungsblatt wird und wie du Kreuzworträtsel im Fremdsprachenunterricht einsetzt.',
@@ -134,7 +134,7 @@ export const kreuzwortraetselFuerSchueler: Guide = {
           items: [
             'Am Smartboard löst die ganze Klasse gemeinsam, jedes Kind darf ein Wort eintragen.',
             'Als Hausaufgabe öffnen die Schüler den Link zu Hause. Der Fortschritt bleibt auf ihrem Gerät gespeichert.',
-            'Mit „Beim Tippen prüfen“ sehen Schüler sofort, wenn ein Buchstabe falsch ist. Für Übungsphasen ideal, für einen Wettbewerb eher ausschalten.',
+            'Mit „Wort prüfen“ sehen Schüler, ob in einem unsicheren Wort ein Buchstabe falsch ist. Für Übungsphasen ideal, für einen Wettbewerb eher tabu.',
           ],
         },
       ],

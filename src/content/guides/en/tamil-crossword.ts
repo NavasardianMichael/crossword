@@ -20,7 +20,7 @@ export const tamilCrossword: Guide = {
     'தமிழ் குறுக்கெழுத்து',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-11-29',
   intro: [
     'A Tamil crossword is a குறுக்கெழுத்துப் புதிர் (kuṟukkeḻuttup putir), literally a “cross-letter puzzle”, and Tamil weeklies and newspapers have printed them for generations. If you grew up in Chennai, Jaffna or Madurai, you have probably watched someone in the family fill one in with a pen.',
     'This guide explains how a Tamil crossword works on this site, why a square holds a whole Tamil letter, how to type uyirmei letters and the pulli on the on-screen keyboard, and who gets the most from it. The button at the end of the page opens the Tamil version of the site, with every word, clue and menu in Tamil.',
@@ -70,7 +70,7 @@ export const tamilCrossword: Guide = {
         },
         {
           kind: 'tip',
-          text: 'The commonest slip is tapping ெ or ை first because that is where it sits on the page. Always start with the consonant; “check as I type” will flag anything out of order.',
+          text: 'The commonest slip is tapping ெ or ை first because that is where it sits on the page. Always start with the consonant, and use “Check word” if a word looks wrong: it flags anything out of order.',
         },
         {
           kind: 'p',

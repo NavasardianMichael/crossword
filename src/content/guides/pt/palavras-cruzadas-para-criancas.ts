@@ -21,7 +21,7 @@ export const palavrasCruzadasParaCriancas: Guide = {
     'cruzadinhas para português como língua estrangeira',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-11-29',
   intro: [
     'Palavras cruzadas para crianças são uma das atividades mais certeiras da sala de aula: envolvem a turma inteira, se corrigem num instante e revisam vocabulário sem cara de exercício. Funcionam igualmente bem em casa, numa tarde de chuva, e com adultos que estão aprendendo português como língua estrangeira.',
     'Neste guia você encontra como escolher o tamanho e a dificuldade de acordo com a idade, ideias para usar cruzadinhas na escola, como imprimir palavras cruzadas com respostas em PDF e o que esse passatempo oferece a quem estuda português. Tudo com grades escritas diretamente em português, nunca traduzidas.',
@@ -107,7 +107,7 @@ export const palavrasCruzadasParaCriancas: Guide = {
           items: [
             'Comece no nível **fácil**: as dicas são diretas e usam palavras frequentes.',
             'Escolha um tema concreto (comida, casa, profissões) para trabalhar um campo de vocabulário de cada vez.',
-            'Ative «Conferir enquanto digito» para o aluno ver na hora se uma letra está errada.',
+            'Ensine o aluno a usar «Conferir palavra» quando tiver dúvida: ele vê na hora se alguma letra está errada.',
             'O tema [cultura brasileira](/topics/local-culture) é um bom complemento: pratos, lugares e tradições do Brasil.',
           ],
         },

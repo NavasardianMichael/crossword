@@ -20,7 +20,7 @@ export const magyarKeresztrejtveny: Guide = {
     'hungarian crossword online',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-11-29',
   intro: [
     'Egy jó magyar keresztrejtvény online is olyan legyen, mint amit a rejtvényújságokból ismersz: igazi magyar szavak, magyaros észjárású meghatározások, és minden ékezet a helyén. Itt minden szót és minden meghatározást egyenesen magyarul írnak, nem angolból fordítva, a rács pedig betűről betűre a magyar ábécét követi.',
     'Ebben az útmutatóban végigvesszük, mi a különleges a magyar nyelvben a rejtvényfejtő szemével – az ékezetes magánhangzók, a kettős betűk, a gépelés a képernyő-billentyűzeten –, mit érdemes tudni a magyar rejtvényhagyományról, miért nem működik a lefordított meghatározás, és hogyan kezdj hozzá.',
@@ -83,7 +83,7 @@ export const magyarKeresztrejtveny: Guide = {
         },
         {
           kind: 'tip',
-          text: 'Kapcsold be a beállításokban az „Ellenőrzés gépelés közben” opciót, ha azonnal látni szeretnéd, ha egy betű hibás. Remek módja annak, hogy rögzüljön, hol rövid és hol hosszú egy magánhangzó.',
+          text: 'Ha nem vagy biztos benne, hogy rövid vagy hosszú magánhangzó kell, ellenőrizd csak azt az egy betűt a „Betű ellenőrzése” gombbal, vagy nézd meg, mit mondanak a keresztező szavak. Remek módja annak, hogy rögzüljön, hol rövid és hol hosszú egy magánhangzó.',
         },
       ],
     },

@@ -44,6 +44,10 @@ enum CreditReason {
   generation
   /// Letters revealed on a puzzle (a letter, a word or the whole grid).
   reveal
+  /// Letters checked on a puzzle (a letter, a word or the whole grid).
+  check
+  /// Letters a check marked wrong, cleared.
+  clearWrong
   /// A refund or chargeback taking a pack's credits back.
   refund
 }
@@ -135,6 +139,8 @@ model PaymentEvent {
 enum SpendReason {
   generation
   reveal
+  check
+  clearWrong
 }
 
 /// Free monthly credits spent — one row per puzzle built or reveal that took some. `holder` is

@@ -20,7 +20,7 @@ export const arabicCrossword: Guide = {
     'arabic word puzzle',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-11-29',
   intro: [
     'An Arabic crossword is called كلمات متقاطعة (kalimāt mutaqāṭiʿa), literally “crossing words”, and it is one of the most familiar puzzles in the Arab world: a grid of squares, a list of definitions, and the quiet satisfaction of fitting the last word in. Playing one online is a little different from playing in English, because Arabic runs from right to left and its letters change shape as they join.',
     'This guide explains how Arabic crosswords work on this site, what happens to hamza, short vowels and the other details of Arabic spelling, and how learners, heritage speakers and teachers can get the most out of them. The button at the end of the page opens the Arabic version of the site, where every word, every clue and every menu is in Arabic.',
@@ -118,7 +118,7 @@ export const arabicCrossword: Guide = {
         },
         {
           kind: 'tip',
-          text: 'Turn on “check as I type” for your first few Arabic puzzles. It catches ي typed for ى, or ه for ة, the moment it happens, which teaches the difference faster than any rule.',
+          text: 'In your first few Arabic puzzles, use “Check word” on any ending you are unsure of. It marks ي typed for ى, or ه for ة, with a strike-through, which teaches the difference faster than any rule.',
         },
         {
           kind: 'p',

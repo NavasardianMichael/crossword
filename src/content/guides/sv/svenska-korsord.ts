@@ -21,7 +21,7 @@ export const svenskaKorsord: Guide = {
     'swedish crossword online',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-11-29',
   intro: [
     'Svenska korsord online ska kännas som de svenska korsord du redan känner: riktiga svenska ord, ledtrådar med svensk humor och å, ä och ö precis där de hör hemma. Här skrivs varje ord och varje ledtråd direkt på svenska, inte översatta från engelska, och rutnätet följer det svenska alfabetet bokstav för bokstav.',
     'I den här guiden går vi igenom vad som är speciellt med svenska för den som löser korsord – de tre extra bokstäverna, hur du skriver dem på tangentbordet, den svenska korsordstraditionen och varför en översatt ledtråd sällan håller – och hur du kommer i gång.',
@@ -61,7 +61,7 @@ export const svenskaKorsord: Guide = {
         },
         {
           kind: 'tip',
-          text: 'Slå på ”Kontrollera medan jag skriver” i inställningarna om du vill se direkt när en bokstav är fel. Det är ett bra sätt att lära sig var å, ä och ö hör hemma.',
+          text: 'Osäker på om det ska vara a, å eller ä? Kontrollera bara den bokstaven med ”Kontrollera bokstav”, eller låt korsningarna avgöra. Det är ett bra sätt att lära sig var å, ä och ö hör hemma.',
         },
       ],
     },

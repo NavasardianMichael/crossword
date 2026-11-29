@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { ALPHABETS, COMBINERS, foldTyped, OPEN_LOCALES } from '@constants/alphabet'
 import { KEY_CODE_LETTERS, KEYBOARD_ROWS } from '@constants/keyboards'
 import { LOCALES, type PuzzleView, WORD_STATES } from '@constants/puzzle'
-import { checkCells, isSolved, MARK_LOCKED, MARK_REVEALED, MARK_WRONG, revealCells, wordStates } from '@helpers/puzzle/check'
+import { checkCells, isSolved, MARK_LOCKED, MARK_REVEALED, MARK_WRONG, revealCells, wordStates, wouldCheck, wouldReveal } from '@helpers/puzzle/check'
 import { activeWord, afterType, moveCursor, nextWord, previousInWord, selectCell } from '@helpers/puzzle/cursor'
 import { buildModel } from '@helpers/puzzle/model'
 import { mergeSeen } from '@helpers/puzzle/seen'
@@ -96,6 +96,22 @@ describe('check and reveal', () => {
     expect(revealCells(puzzle, entries, marks, [0, 1, 2])).toBe(2)
     expect(entries.slice(0, 3)).toEqual(['c', 'a', 't'])
     expect(marks[1]).toBe(MARK_REVEALED | MARK_LOCKED)
+  })
+
+  it('pays for a check only when it would tell something new, and for a reveal only when it changes a letter', () => {
+    const entries = empty()
+    const marks = new Array<number>(9).fill(0)
+    expect(wouldCheck(entries, marks, [0, 1, 2])).toBe(false)
+    entries[0] = 'c'
+    entries[1] = 'x'
+    expect(wouldCheck(entries, marks, [0, 1, 2])).toBe(true)
+    checkCells(puzzle, entries, marks, [0, 1, 2])
+    expect(wouldCheck(entries, marks, [0, 1, 2])).toBe(false)
+    entries[2] = 't'
+    expect(wouldCheck(entries, marks, [0, 1, 2])).toBe(true)
+
+    expect(wouldReveal(puzzle, ['c', 'a', 't', 'o', '', '', 'w', '', ''], [0, 1, 2])).toBe(false)
+    expect(wouldReveal(puzzle, entries, [0, 1, 2])).toBe(true)
   })
 
   it('is solved only when every letter matches', () => {

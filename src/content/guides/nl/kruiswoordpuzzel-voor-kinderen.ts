@@ -21,7 +21,7 @@ export const kruiswoordpuzzelVoorKinderen: Guide = {
     'kruiswoordpuzzel maken voor de klas',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-11-29',
   intro: [
     'Een kruiswoordpuzzel voor kinderen is een van de dankbaarste werkvormen die er zijn. Hij herhaalt woordenschat zonder dat het als overhoring voelt, houdt een klas een duidelijk afgebakende tijd bezig en is voor de meeste kinderen gewoon leuk. Wie ooit heeft meegemaakt hoe stil groep 6 kan worden boven een puzzel, weet waar we het over hebben.',
     'Deze gids is voor leerkrachten, ouders en iedereen die met kinderen of taalleerders werkt. Je leest welke maat en welk niveau bij welke leeftijd passen, hoe je van een online puzzel een werkblad met antwoordblad maakt en hoe je kruiswoordpuzzels inzet bij het leren van een andere taal.',
@@ -134,7 +134,7 @@ export const kruiswoordpuzzelVoorKinderen: Guide = {
           items: [
             'Op het digibord lost de hele klas samen op, en elk kind mag een woord invullen.',
             'Als huiswerk openen de leerlingen de link thuis. Hun voortgang blijft op hun eigen apparaat bewaard.',
-            'Met “Controleren terwijl ik typ” zien leerlingen meteen als een letter fout is. Prima om te oefenen, bij een wedstrijdje zet je het liever uit.',
+            'Twijfelt een leerling aan een woord, laat hem dan eerst de kruisende woorden nalopen en pas daarna “Controleer woord” gebruiken. Bij een wedstrijdje spreek je af dat niemand controleert.',
           ],
         },
       ],

@@ -21,7 +21,7 @@ export const losaKorsordTips: Guide = {
     'lösa korsord online',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-11-29',
   intro: [
     'Att lösa korsord är en färdighet som går att träna upp, precis som att springa eller spela schack. Den som löser krysset varje söndag är inte snabb för att hen kan fler ord än alla andra, utan för att hen känner igen hur ledtrådar är byggda och vet var det lönar sig att börja.',
     'Här är tipsen som gör mest skillnad, vare sig du löser ett svenskt rutkorsord med pilar eller ett korsord med numrerade ledtrådar vågrätt och lodrätt: hur du kommer i gång, hur du läser ledtrådarna, vad du gör när det tar stopp och hur du blir bättre med tiden.',
@@ -104,7 +104,7 @@ export const losaKorsordTips: Guide = {
             'Läs ledtråden högt. Det låter fånigt, men ordlekar hörs ibland bättre än de syns.',
             'Pröva bokstäverna du har mot alfabetet: vilka ord på fem bokstäver börjar på ”bj”?',
             'Ta en paus. Hjärnan fortsätter att leta efter ordet, och svaret kommer ofta när du tänker på annat.',
-            'Använd verktygen. Du kan kontrollera en bokstav, ett ord eller hela korsordet, avslöja en enda bokstav, eller slå på ”Kontrollera medan jag skriver” så att fel bokstäver markeras direkt.',
+            'Använd verktygen. Du kan kontrollera en bokstav, ett ord eller hela korsordet, avslöja en enda bokstav, eller rensa bort fel bokstäver efter en kontroll.',
           ],
         },
         {

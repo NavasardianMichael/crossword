@@ -193,9 +193,9 @@
     "guestUsed": "Ai folosit creditele gratuite din această lună. Autentifică-te pentru încă {count, plural, one {# credit gratuit} few {# credite gratuite} other {# de credite gratuite}} în fiecare lună și pentru a cumpăra credite.",
     "refusedSignIn": "Creditele tale gratuite nu acoperă acest puzzle. Autentifică-te pentru încă {count, plural, one {# credit gratuit} few {# credite gratuite} other {# de credite gratuite}} în fiecare lună și pentru a cumpăra credite.",
     "refusedCredits": "Nu ai destule credite pentru acest puzzle. Reîncarcă pentru a continua jocul.",
-    "revealCost": "Această dezvăluire: {count, plural, one {# credit} few {# credite} other {# de credite}}",
-    "refusedRevealSignIn": "Creditele tale gratuite nu acoperă această dezvăluire. Autentifică-te pentru încă {count, plural, one {# credit gratuit} few {# credite gratuite} other {# de credite gratuite}} în fiecare lună și pentru a cumpăra credite.",
-    "refusedRevealCredits": "Nu ai destule credite pentru această dezvăluire. Reîncarcă pentru a continua jocul.",
+    "helpCost": "Preț: {count, plural, one {# credit} few {# credite} other {# de credite}}",
+    "refusedHelpSignIn": "Creditele tale gratuite nu acoperă asta. Autentifică-te pentru încă {count, plural, one {# credit gratuit} few {# credite gratuite} other {# de credite gratuite}} în fiecare lună și pentru a cumpăra credite.",
+    "refusedHelpCredits": "Nu ai destule credite pentru asta. Reîncarcă pentru a continua jocul.",
     "refusedFreeBusy": "Creditele gratuite sunt oprite pentru puțin timp, pentru că în ultima oră s-au creat cu ele foarte multe puzzle-uri. Încearcă din nou mai târziu.",
     "signIn": "Autentifică-te",
     "buyCredits": "Cumpără credite",
@@ -236,7 +236,7 @@
     "topicsSubtitle": "De la păsările din curte la râuri cunoscute — sau amestecă-le.",
     "faqTitle": "Întrebări și răspunsuri",
     "faq1Question": "Este Rebus AI gratuit?",
-    "faq1Answer": "În fiecare lună primești 11 credite gratuite — suficient pentru un puzzle mediu — fără înregistrare, iar dacă te autentifici mai primești încă 11. După aceea, puzzle-urile costă credite, cumpărate o singură dată, fără abonament. Să deschizi un puzzle trimis de cineva este întotdeauna gratuit; dezvăluirea literelor costă credite.",
+    "faq1Answer": "În fiecare lună primești 11 credite gratuite — suficient pentru un puzzle mediu — fără înregistrare, iar dacă te autentifici mai primești încă 11. După aceea, puzzle-urile costă credite, cumpărate o singură dată, fără abonament. Să deschizi un puzzle trimis de cineva este întotdeauna gratuit; verificarea și dezvăluirea literelor costă credite.",
     "faq2Question": "O să văd aceleași cuvinte?",
     "faq2Answer": "Nu. Aparatul ține o listă a cuvintelor arătate și le lasă afară din fiecare careu nou. Dacă ștergi datele site-ului, lista o ia de la capăt. Dacă ești în cont, lista o ține și contul tău, pe orice aparat.",
     "faq3Question": "În ce limbi pot juca?",
@@ -472,6 +472,10 @@
     },
     "clearWrong": "Șterge literele greșite",
     "more": "Mai mult",
+    "fullscreen": {
+      "enter": "Ecran complet",
+      "exit": "Ieși din ecranul complet"
+    },
     "zoom": {
       "label": "Zoom",
       "in": "Mărește",
@@ -480,8 +484,6 @@
     },
     "settings": {
       "label": "Setări",
-      "autoCheck": "Verifică pe măsură ce scriu",
-      "autoCheckHint": "Marchează litera greșită de îndată ce intră.",
       "skipFilled": "Sari peste căsuțele pline",
       "skipFilledHint": "Scrierea sare peste căsuțele care au deja o literă."
     },
@@ -583,8 +585,8 @@
       {
         "title": "Ajutor",
         "paragraphs": [
-          "Verificarea taie cu roșu literele greșite și le fixează pe cele bune. Dezvăluirea umple o literă, un cuvânt sau tot careul, pentru 0,1, 1 sau 3 credite; literele dezvăluite au un steguleț violet.",
-          "Pornește „Verifică pe măsură ce scriu” dacă vrei să vezi greșeala pe loc."
+          "Verificarea taie cu roșu literele greșite și le fixează pe cele bune, pentru 0,1, 0,5 sau 1 credit (o literă, un cuvânt sau tot careul). Dezvăluirea umple o literă, un cuvânt sau tot careul, pentru 0,1, 1 sau 3 credite; literele dezvăluite au un steguleț violet.",
+          "Șterge literele greșite (0,5 credite) golește toate literele pe care o verificare le-a marcat ca greșite. Nu trebuie să verifici la final: careul se încheie singur în clipa în care toate literele sunt corecte."
         ]
       },
       {
@@ -608,7 +610,7 @@
           },
           {
             "question": "Este Rebus AI gratuit?",
-            "answer": "Parțial. În fiecare lună primești 11 credite gratuite — suficient pentru un puzzle mediu — fără înregistrare, iar autentificarea adaugă încă 11 în fiecare lună. Creditele gratuite nu se reportează în luna următoare. În rest, puzzle-urile se plătesc cu credite cumpărate: un pachet se cumpără o singură dată — nu există abonament, creditele cumpărate nu expiră niciodată și nu există reclame. Deschiderea unui puzzle distribuit de altcineva este întotdeauna gratuită; dezvăluirea literelor costă credite."
+            "answer": "Parțial. În fiecare lună primești 11 credite gratuite — suficient pentru un puzzle mediu — fără înregistrare, iar autentificarea adaugă încă 11 în fiecare lună. Creditele gratuite nu se reportează în luna următoare. În rest, puzzle-urile se plătesc cu credite cumpărate: un pachet se cumpără o singură dată — nu există abonament, creditele cumpărate nu expiră niciodată și nu există reclame. Deschiderea unui puzzle distribuit de altcineva este întotdeauna gratuită; verificarea și dezvăluirea literelor costă credite."
           },
           {
             "question": "Am nevoie de un cont?",
@@ -666,7 +668,7 @@
           },
           {
             "question": "Pot să-mi verific răspunsurile sau să primesc un indiciu?",
-            "answer": "Da. Opțiunea Verifică marchează literele greșite dintr-o celulă, un cuvânt sau din întregul puzzle, iar Dezvăluie completează o literă, un cuvânt sau totul, pentru 0,1, 1 sau 3 credite. Activează „Verifică pe măsură ce tastez” în setări pentru a vedea greșelile imediat ce le faci."
+            "answer": "Da. Opțiunea Verifică marchează literele greșite dintr-o căsuță, un cuvânt sau din întregul puzzle, pentru 0,1, 0,5 sau 1 credit, iar Dezvăluie completează o literă, un cuvânt sau totul, pentru 0,1, 1 sau 3 credite. Nu ai nevoie de o verificare ca să termini: puzzle-ul se încheie singur în clipa în care toate literele sunt corecte."
           },
           {
             "question": "Cum sunt gestionate literele armenești ու și և, respectiv Ё din rusă?",
@@ -791,7 +793,7 @@
       {
         "title": "Credite gratuite și cumpărate",
         "paragraphs": [
-          "Fiecare dispozitiv primește 11 credite gratuite în fiecare lună calendaristică, iar fiecare cont încă 11. Creditele gratuite se consumă înaintea celor cumpărate și nu se reportează în luna următoare. Puzzle-urile se plătesc cu credite, la prețul afișat înainte de a genera unul; un puzzle este taxat când este generat. Dezvăluirea literelor costă credite la orice puzzle: 0,1 credite pentru o literă, 1 pentru un cuvânt și 3 pentru întregul careu, taxate în momentul dezvăluirii. Deschiderea unui puzzle salvat este gratuită.",
+          "Fiecare dispozitiv primește 11 credite gratuite în fiecare lună calendaristică, iar fiecare cont încă 11. Creditele gratuite se consumă înaintea celor cumpărate și nu se reportează în luna următoare. Puzzle-urile se plătesc cu credite, la prețul afișat înainte de a genera unul; un puzzle este taxat când este generat. Ajutorul costă credite la orice puzzle, taxate în momentul în care îl folosești: verificarea costă 0,1 credite pentru o literă, 0,5 pentru un cuvânt și 1 pentru întregul careu; dezvăluirea 0,1 pentru o literă, 1 pentru un cuvânt și 3 pentru întregul careu; ștergerea literelor greșite 0,5. Deschiderea unui puzzle salvat este gratuită.",
           "Creditele se cumpără în pachete printr-o plată unică — nu există abonament — iar creditele cumpărate nu expiră niciodată. Creditele nu au valoare în bani și nu pot fi transferate."
         ]
       },
@@ -830,8 +832,8 @@
     "guestText": "Autentifică-te pentru a primi în contul tău încă {count, plural, one {# credit gratuit} few {# credite gratuite} other {# de credite gratuite}} în fiecare lună și pentru a cumpăra credite.",
     "pricesTitle": "Cât costă un puzzle",
     "pricesText": "În credite, după mărime și dificultate. Deschiderea unui puzzle distribuit de altcineva sau din istoricul tău este întotdeauna gratuită.",
-    "revealTitle": "Cât costă o dezvăluire",
-    "revealText": "Te-ai blocat? Dezvăluie o literă, un cuvânt sau tot careul la orice puzzle, inclusiv la cel zilnic și la cele distribuite.",
+    "helpTitle": "Cât costă ajutorul",
+    "helpText": "Te-ai blocat? Verifică sau dezvăluie o literă, un cuvânt sau tot careul la orice puzzle, inclusiv la cel zilnic și la cele distribuite.",
     "size": "Mărime",
     "packsTitle": "Pachete de credite",
     "packs": {

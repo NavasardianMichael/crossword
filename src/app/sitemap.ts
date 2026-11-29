@@ -1,9 +1,9 @@
 import type { MetadataRoute } from 'next'
 import { DEFAULT_LOCALE, type Locale, LOCALES } from '@i18n/config'
 import { localePath } from '@i18n/pathname'
-import { CONTENT_UPDATED_AT, LEGAL_UPDATED_AT } from '@constants/legal'
+import { CONTENT_UPDATED_AT } from '@constants/legal'
 import { TOPICS } from '@constants/puzzle'
-import { guidePath, INDEXABLE_ROUTES, type RouteKey, ROUTES, topicPath } from '@constants/routes'
+import { guidePath, type RouteKey, ROUTES, SITEMAP_ROUTES, topicPath } from '@constants/routes'
 import { GUIDES } from '@content/index'
 import { GUIDE_LOCALES } from '@content/locales'
 import type { Guide } from '@content/types'
@@ -17,19 +17,13 @@ const CHANGE_FREQUENCY: Partial<Record<RouteKey, MetadataRoute.Sitemap[number]['
   topics: 'weekly',
   rules: 'monthly',
   faq: 'monthly',
-  credits: 'monthly',
   about: 'yearly',
-  contact: 'monthly',
-  privacy: 'yearly',
-  terms: 'yearly',
 }
 
 const PRIORITY: Partial<Record<RouteKey, number>> = { home: 1, daily: 0.9, crossword: 0.9, scanword: 0.9, topics: 0.7, faq: 0.6 }
 
-const LEGAL: readonly RouteKey[] = ['privacy', 'terms']
-
 /**
- * Every public page × every locale, each entry carrying the full `hreflang` set (and
+ * Every public page (`SITEMAP_ROUTES`) × every locale, each entry carrying the full `hreflang` set (and
  * `x-default`) so crawlers see one page in three languages rather than competing
  * near-duplicates. Topic landing pages are included: each has real sample clues on it. Guides
  * exist in some languages only, so each lists just the languages it is written in.
@@ -95,14 +89,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   })
 
   return [
-    ...INDEXABLE_ROUTES.flatMap((key) =>
-      entry(
-        ROUTES[key],
-        CHANGE_FREQUENCY[key],
-        PRIORITY[key] ?? 0.5,
-        LEGAL.includes(key) ? LEGAL_UPDATED_AT : CONTENT_UPDATED_AT
-      )
-    ),
+    ...SITEMAP_ROUTES.flatMap((key) => entry(ROUTES[key], CHANGE_FREQUENCY[key], PRIORITY[key] ?? 0.5, CONTENT_UPDATED_AT)),
     ...TOPICS.flatMap((topic) => entry(topicPath(topic), 'weekly', 0.6, CONTENT_UPDATED_AT)),
     ...partial(Object.fromEntries(GUIDE_LOCALES.map((locale) => [locale, ROUTES.guides])), 'weekly', 0.6, latestGuide),
     ...guidePages,

@@ -2,12 +2,27 @@
 
 import { useEffect, useState } from 'react'
 import { Dropdown, type MenuProps } from 'antd'
-import { CheckCheck, ChevronRight, Eraser, Eye, FileDown, Flag, ListOrdered, MoreHorizontal, Plus, Settings2, Share2 } from 'lucide-react'
-import { useTranslations } from 'next-intl'
+import {
+  CheckCheck,
+  ChevronRight,
+  Coins,
+  Eraser,
+  Eye,
+  FileDown,
+  Flag,
+  ListOrdered,
+  Maximize,
+  Minimize,
+  MoreHorizontal,
+  Plus,
+  Settings2,
+  Share2,
+} from 'lucide-react'
+import { useFormatter, useTranslations } from 'next-intl'
 import { usePlayStore } from '@store/puzzle/play/store'
 import type { Scope } from '@store/puzzle/play/types'
 import { toast } from '@store/toast/store'
-import { REVEAL_CREDITS } from '@constants/puzzle'
+import { CLEAR_WRONG_CREDITS, type HelpAction, helpCredits, REVEAL_CREDITS } from '@constants/puzzle'
 import { billingRefusal } from '@helpers/billing'
 import { cn } from '@helpers/cn'
 import { classifyError } from '@helpers/error'
@@ -21,16 +36,20 @@ import { Timer } from './Timer'
 
 /**
  * Tools around the grid, in one row: the clock, check and reveal (letter, word or whole
- * puzzle, each with its price — a whole reveal asks first; the server charges before the letters
- * come in, and a refusal opens the credits dialog), and a "more" menu with clearing wrong letters,
- * settings, a PDF and reporting a bad clue (sharing and a new puzzle sit beside the
- * heading, in `PuzzleBoard`).
+ * puzzle, each with its price; a whole reveal asks first), and a "more" menu with clearing wrong
+ * letters (paid too), settings, a PDF and reporting a bad clue (sharing and a new puzzle sit beside
+ * the heading, in `PuzzleBoard`). The server charges for help before the board changes, and a
+ * refusal opens the credits dialog.
  *
  * `compact` (the game layout's top bar): the clock and one menu holding every action — a new
  * puzzle, sharing and the clue list first, then check and reveal as submenus, then the rest.
+ *
+ * `fullscreen`: the toggle into and out of `FocusBoard` (a button, or an item of the compact
+ * menu); while it is active only the actions show, without the clock.
  */
 type ToolbarProps = {
   compact?: { onNewPuzzle: () => void; onShare: () => void; onShowClues?: () => void; creating: boolean }
+  fullscreen?: { active: boolean; onToggle: () => void }
   className?: string
 }
 
@@ -38,52 +57,64 @@ type Overlay = 'none' | 'confirmReveal' | 'settings' | 'pdf' | 'report'
 
 const icon = 'size-4'
 
-export const Toolbar = ({ compact, className }: ToolbarProps) => {
+export const Toolbar = ({ compact, fullscreen, className }: ToolbarProps) => {
   const t = useTranslations('Play')
   const tAll = useTranslations()
+  const format = useFormatter()
   const puzzle = usePlayStore.use.puzzle()
   const status = usePlayStore.use.status()
   const settings = usePlayStore.use.settings()
   const check = usePlayStore.use.check()
   const reveal = usePlayStore.use.reveal()
-  const revealing = usePlayStore.use.revealing()
-  const revealError = usePlayStore.use.revealError()
-  const dismissRevealError = usePlayStore.use.dismissRevealError()
+  const helping = usePlayStore.use.helping()
+  const helpError = usePlayStore.use.helpError()
+  const dismissHelpError = usePlayStore.use.dismissHelpError()
   const clearWrong = usePlayStore.use.clearWrong()
   const setSetting = usePlayStore.use.setSetting()
   const [overlay, setOverlay] = useState<Overlay>('none')
-  // The refused reveal's scope outlives the error while the dialog animates out.
-  const [refusedScope, setRefusedScope] = useState<Scope>('cell')
-  if (revealError && revealError.scope !== refusedScope) setRefusedScope(revealError.scope)
+  // The refused help's price outlives the error while the dialog animates out.
+  const [refusedPrice, setRefusedPrice] = useState(0)
+  const helpErrorPrice = helpError ? helpCredits(helpError.action, helpError.scope) : null
+  if (helpErrorPrice !== null && helpErrorPrice !== refusedPrice) setRefusedPrice(helpErrorPrice)
 
   // Credits refusals have their dialog; anything else (offline, a server error) is a toast.
   useEffect(() => {
-    if (!revealError || billingRefusal(revealError.error)) return
-    toast(tAll(`Errors.${classifyError(revealError.error).kind}`), 'error')
-    dismissRevealError()
-  }, [revealError, tAll, dismissRevealError])
+    if (!helpError || billingRefusal(helpError.error)) return
+    toast(tAll(`Errors.${classifyError(helpError.error).kind}`), 'error')
+    dismissHelpError()
+  }, [helpError, tAll, dismissHelpError])
 
   if (!puzzle) return null
   const playing = status === 'playing'
+  const busy = Boolean(helping)
   const close = () => setOverlay('none')
 
+  /** A menu label with its price after it: the number, then the coin. */
+  const priced = (text: string, credits: number) => (
+    <span className='flex items-center justify-between gap-4'>
+      <span>{text}</span>
+      <span className='flex items-center gap-1 text-caption font-bold text-ink-500'>
+        <span aria-hidden className='tabular-nums'>{format.number(credits)}</span>
+        <Coins aria-hidden className='size-3.5 shrink-0 text-coral-600' />
+        <span className='sr-only'>{tAll('Billing.credits', { count: credits })}</span>
+      </span>
+    </span>
+  )
+
   // Keyed `check:word`, `reveal:puzzle`…: the compact menu holds both sets at once.
-  const scopeItems = (action: 'check' | 'reveal') =>
+  const scopeItems = (action: Exclude<HelpAction, 'clearWrong'>) =>
     (['cell', 'word', 'puzzle'] as Scope[]).map((scope) => ({
       key: `${action}:${scope}`,
-      label:
-        action === 'reveal' ? (
-          <span className='flex items-center justify-between gap-4'>
-            <span>{t(`reveal.${scope}`)}</span>
-            <span className='text-caption font-bold text-ink-500'>{tAll('Billing.credits', { count: REVEAL_CREDITS[scope] })}</span>
-          </span>
-        ) : (
-          t(`check.${scope}`)
-        ),
+      label: priced(t(`${action}.${scope}`), helpCredits(action, scope)),
     }))
 
   const moreItems: MenuProps['items'] = [
-    { key: 'clearWrong', label: t('clearWrong'), icon: <Eraser aria-hidden className={icon} />, disabled: !playing },
+    {
+      key: 'clearWrong',
+      label: priced(t('clearWrong'), CLEAR_WRONG_CREDITS),
+      icon: <Eraser aria-hidden className={icon} />,
+      disabled: !playing || busy,
+    },
     { key: 'settings', label: t('settings.label'), icon: <Settings2 aria-hidden className={icon} /> },
     { key: 'pdf', label: t('pdf.open'), icon: <FileDown aria-hidden className={icon} /> },
     { key: 'report', label: t('report.open'), icon: <Flag aria-hidden className={icon} /> },
@@ -92,23 +123,25 @@ export const Toolbar = ({ compact, className }: ToolbarProps) => {
     { key: 'newPuzzle', label: t('newPuzzle'), icon: <Plus aria-hidden className={icon} /> },
     { key: 'share', label: t('share'), icon: <Share2 aria-hidden className={icon} /> },
     ...(compact?.onShowClues ? [{ key: 'clues', label: t('allClues'), icon: <ListOrdered aria-hidden className={icon} /> }] : []),
+    ...(fullscreen ? [{ key: 'fullscreen', label: t('fullscreen.enter'), icon: <Maximize aria-hidden className={icon} /> }] : []),
     { type: 'divider' },
-    { key: 'check', label: t('check.label'), icon: <CheckCheck aria-hidden className={icon} />, disabled: !playing, children: scopeItems('check') },
-    { key: 'reveal', label: t('reveal.label'), icon: <Eye aria-hidden className={icon} />, disabled: !playing || Boolean(revealing), children: scopeItems('reveal') },
+    { key: 'check', label: t('check.label'), icon: <CheckCheck aria-hidden className={icon} />, disabled: !playing || busy, children: scopeItems('check') },
+    { key: 'reveal', label: t('reveal.label'), icon: <Eye aria-hidden className={icon} />, disabled: !playing || busy, children: scopeItems('reveal') },
     { type: 'divider' },
     ...moreItems,
   ]
 
   const onMenu: MenuProps['onClick'] = ({ key }) => {
     const [action, scope] = key.split(':') as [string, Scope | undefined]
-    if (action === 'check') check(scope!)
+    if (action === 'check') void check(scope!)
     else if (action === 'reveal') {
       if (scope === 'puzzle') setOverlay('confirmReveal')
-      else reveal(scope!)
-    } else if (action === 'clearWrong') clearWrong()
+      else void reveal(scope!)
+    } else if (action === 'clearWrong') void clearWrong()
     else if (action === 'clues') compact?.onShowClues?.()
     else if (action === 'share') compact?.onShare()
     else if (action === 'newPuzzle') compact?.onNewPuzzle()
+    else if (action === 'fullscreen') fullscreen?.onToggle()
     else setOverlay(action as Overlay)
   }
 
@@ -140,35 +173,57 @@ export const Toolbar = ({ compact, className }: ToolbarProps) => {
     </Dropdown>
   ) : (
     <>
-      <Dropdown disabled={!playing} trigger={['click']} menu={{ items: scopeItems('check'), onClick: onMenu }}>
-        <Button variant='secondary' size='sm' className={tool} aria-label={t('check.label')}>
-          <CheckCheck aria-hidden className='size-5' />
+      <Dropdown disabled={!playing || busy} trigger={['click']} menu={{ items: scopeItems('check'), onClick: onMenu }}>
+        <Button
+          variant='secondary'
+          size='sm'
+          className={tool}
+          aria-label={t('check.label')}
+          loading={helping?.action === 'check'}
+          icon={<CheckCheck aria-hidden className='size-5' />}
+        >
           <span className={label}>{t('check.label')}</span>
         </Button>
       </Dropdown>
-      <Dropdown disabled={!playing || Boolean(revealing)} trigger={['click']} menu={{ items: scopeItems('reveal'), onClick: onMenu }}>
+      <Dropdown disabled={!playing || busy} trigger={['click']} menu={{ items: scopeItems('reveal'), onClick: onMenu }}>
         <Button
           variant='sun'
           size='sm'
           className={tool}
           aria-label={t('reveal.label')}
-          loading={Boolean(revealing)}
+          loading={helping?.action === 'reveal'}
           icon={<Eye aria-hidden className='size-5' />}
         >
           <span className={label}>{t('reveal.label')}</span>
         </Button>
       </Dropdown>
       <Dropdown trigger={['click']} placement='bottomRight' menu={{ items: moreItems, onClick: onMenu }}>
-        <Button variant='outline' size='sm' className='h-11 px-3' aria-label={t('more')}>
-          <MoreHorizontal aria-hidden className='size-5' />
-        </Button>
+        <Button
+          variant='outline'
+          size='sm'
+          className='h-11 px-3'
+          aria-label={t('more')}
+          loading={helping?.action === 'clearWrong'}
+          icon={<MoreHorizontal aria-hidden className='size-5' />}
+        />
       </Dropdown>
+      {fullscreen ? (
+        <Button
+          variant='outline'
+          size='sm'
+          className='h-11 px-3'
+          aria-label={t(fullscreen.active ? 'fullscreen.exit' : 'fullscreen.enter')}
+          aria-pressed={fullscreen.active}
+          onClick={fullscreen.onToggle}
+          icon={fullscreen.active ? <Minimize aria-hidden className='size-5' /> : <Maximize aria-hidden className='size-5' />}
+        />
+      ) : null}
     </>
   )
 
   return (
     <div className={cn('flex items-center gap-2', className)}>
-      <Timer />
+      {fullscreen?.active ? null : <Timer />}
       <div className='ms-auto flex items-center gap-2'>{tools}</div>
 
       <Dialog
@@ -186,7 +241,7 @@ export const Toolbar = ({ compact, className }: ToolbarProps) => {
               size='sm'
               onClick={() => {
                 close()
-                reveal('puzzle')
+                void reveal('puzzle')
               }}
             >
               {t('reveal.confirm')}
@@ -195,18 +250,12 @@ export const Toolbar = ({ compact, className }: ToolbarProps) => {
         }
       >
         <p className='rounded-control border-2 border-line-subtle bg-sun-100 p-3 text-center text-body-sm font-bold'>
-          {tAll('Billing.revealCost', { count: REVEAL_CREDITS.puzzle })}
+          {tAll('Billing.helpCost', { count: REVEAL_CREDITS.puzzle })}
         </p>
       </Dialog>
-      <PaymentRefusalDialog error={revealError?.error} onClose={dismissRevealError} price={REVEAL_CREDITS[refusedScope]} subject='reveal' />
+      <PaymentRefusalDialog error={helpError?.error} onClose={dismissHelpError} price={refusedPrice} subject='help' />
       <Dialog open={overlay === 'settings'} onClose={close} title={t('settings.label')} variant='sheet'>
         <div className='flex flex-col gap-5'>
-          <Toggle
-            label={t('settings.autoCheck')}
-            description={t('settings.autoCheckHint')}
-            checked={settings.autoCheck}
-            onChange={(value) => setSetting('autoCheck', value)}
-          />
           <Toggle
             label={t('settings.skipFilled')}
             description={t('settings.skipFilledHint')}

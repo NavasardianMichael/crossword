@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import { Coins, Eye } from 'lucide-react'
+import { CheckCheck, Coins, Eraser, Eye, type LucideIcon } from 'lucide-react'
 import { useFormatter, useLocale, useTranslations } from 'next-intl'
 import { getPacksAPI, startCheckoutAPI } from '@api/billing/main'
 import type { CreditPack } from '@api/billing/types'
@@ -14,11 +14,13 @@ import {
   DIFFICULTIES,
   type Difficulty,
   FREE_MONTHLY_CREDITS,
+  HELP_SCOPES,
+  type HelpAction,
+  helpCredits,
+  type HelpScope,
   isLocale,
   puzzleCredits,
   type PuzzleSize,
-  REVEAL_CREDITS,
-  REVEAL_SCOPES,
   SIZES,
 } from '@constants/puzzle'
 import { ROUTES } from '@constants/routes'
@@ -38,6 +40,13 @@ const BADGES: Partial<Record<CreditPackId, 'popularBadge' | 'bestValueBadge'>> =
 const LIST_PACKS: CreditPack[] = CREDIT_PACKS.map(({ id, credits, usd }) => ({ id, credits, usd, price: null, available: false }))
 
 /** The medium puzzle at medium difficulty — the yardstick a pack is measured in, and the free monthly allowance. */
+/** Help on the board, priced: the checks, the reveals, then clearing wrong letters (always the whole puzzle). */
+const HELP_PRICES: { action: HelpAction; scope: HelpScope; Icon: LucideIcon }[] = [
+  ...HELP_SCOPES.map((scope) => ({ action: 'check' as const, scope, Icon: CheckCheck })),
+  ...HELP_SCOPES.map((scope) => ({ action: 'reveal' as const, scope, Icon: Eye })),
+  { action: 'clearWrong', scope: 'puzzle', Icon: Eraser },
+]
+
 const TYPICAL_PUZZLE = FREE_MONTHLY_CREDITS
 
 /** The price table's colour per difficulty: mint, sunshine, coral — calm to fiery. */
@@ -199,21 +208,21 @@ export const CreditsView = () => {
           </table>
         </div>
 
-        <h3 className='mt-3 font-display text-body font-bold sm:text-h3'>{t('revealTitle')}</h3>
-        <p className='text-ink-700'>{t('revealText')}</p>
+        <h3 className='mt-3 font-display text-body font-bold sm:text-h3'>{t('helpTitle')}</h3>
+        <p className='text-ink-700'>{t('helpText')}</p>
         <ul className='grid gap-2 sm:grid-cols-3 sm:gap-2.5'>
-          {REVEAL_SCOPES.map((scope) => (
+          {HELP_PRICES.map(({ action, scope, Icon }) => (
             <li
-              key={scope}
+              key={`${action}:${scope}`}
               className='flex items-center justify-between gap-3 rounded-xl border-2 border-line-subtle bg-cream-100 px-3 py-2 shadow-chunky sm:py-2.5'
             >
               <span className='flex items-center gap-2 font-display text-body-sm font-bold'>
-                <Eye aria-hidden className='size-4 shrink-0 text-ink-500' />
-                {tAll(`Play.reveal.${scope}`)}
+                <Icon aria-hidden className='size-4 shrink-0 text-ink-500' />
+                {tAll(action === 'clearWrong' ? 'Play.clearWrong' : `Play.${action}.${scope}`)}
               </span>
               <span className='flex items-center gap-1'>
+                <span className='font-display text-body leading-none font-extrabold tabular-nums'>{format.number(helpCredits(action, scope))}</span>
                 <Coins aria-hidden className='size-4 shrink-0 text-coral-600' />
-                <span className='font-display text-body leading-none font-extrabold tabular-nums'>{format.number(REVEAL_CREDITS[scope])}</span>
               </span>
             </li>
           ))}

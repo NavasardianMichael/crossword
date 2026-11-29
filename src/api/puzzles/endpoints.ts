@@ -3,7 +3,7 @@ export const ENDPOINTS = {
   puzzle: (id: string) => `/puzzles/${encodeURIComponent(id)}`,
   report: (id: string) => `/puzzles/${encodeURIComponent(id)}/report`,
   result: (id: string) => `/puzzles/${encodeURIComponent(id)}/result`,
-  reveal: (id: string) => `/puzzles/${encodeURIComponent(id)}/reveal`,
+  help: (id: string) => `/puzzles/${encodeURIComponent(id)}/help`,
   plays: '/puzzles/plays',
   samples: '/samples',
   daily: (locale: string) => `/daily/${encodeURIComponent(locale)}`,

@@ -20,7 +20,7 @@ export const crucigramasParaNinos: Guide = {
     'crucigramas para ninos',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-11-29',
   intro: [
     'Los crucigramas para niños son una de las actividades más agradecidas en clase: ocupan a todo el grupo, se corrigen en un momento y repasan vocabulario sin que parezca un ejercicio. Funcionan igual de bien en casa, en una tarde de lluvia, y con adultos que están aprendiendo español como lengua extranjera.',
     'En esta guía encontrarás cómo elegir el tamaño y la dificultad según la edad, ideas para usar crucigramas en el aula, cómo imprimir un crucigrama con respuestas en PDF y qué aporta este pasatiempo a quien aprende ELE. Todo con crucigramas escritos directamente en español, nunca traducidos.',
@@ -106,7 +106,7 @@ export const crucigramasParaNinos: Guide = {
           items: [
             'Empieza con dificultad **fácil**: las definiciones son directas y usan palabras frecuentes.',
             'Elige un tema concreto (comida, casa, profesiones) para trabajar un campo de vocabulario cada vez.',
-            'Activa «Comprobar mientras escribo» para que el alumno vea al instante si una letra está mal.',
+            'Enseña al alumno a usar «Comprobar palabra» cuando dude de una palabra: verá enseguida si alguna letra está mal.',
             'El tema de [cultura hispana](/topics/local-culture) es un buen complemento: platos, lugares y tradiciones del mundo hispanohablante.',
           ],
         },

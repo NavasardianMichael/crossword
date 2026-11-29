@@ -20,7 +20,7 @@ export const keresztrejtvenyFejtesTippek: Guide = {
     'keresztrejtvény segítség',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-11-29',
   intro: [
     'A keresztrejtvény fejtés ugyanúgy tanulható, mint a sakk vagy a futás. Aki minden héten végigfejti a kedvenc rejtvényújságját, nem attól gyors, hogy több szót ismer másoknál, hanem attól, hogy felismeri, hogyan épülnek fel a meghatározások, és tudja, hol érdemes nekikezdeni.',
     'Összegyűjtöttük azokat a tippeket, amelyek a legtöbbet segítenek, akár nyilas skandináv rejtvényt, akár vízszintes és függőleges meghatározásokkal dolgozó klasszikus keresztrejtvényt fejtesz: hogyan indulj, hogyan olvasd a meghatározásokat, mit tegyél, ha megakadtál, és hogyan fejlődj idővel.',
@@ -117,7 +117,7 @@ export const keresztrejtvenyFejtesTippek: Guide = {
             'Mondd ki hangosan a meghatározást. Furcsán hangzik, de a szójátékot néha könnyebb meghallani, mint meglátni.',
             'Próbáld végig a megvan betűket az ábécén: milyen öt betűs szó kezdődik „cs”-vel?',
             'Tarts szünetet. Az agyad tovább keresi a szót, és a megfejtés gyakran akkor ugrik be, amikor már másra gondolsz.',
-            'Használd az eszközöket. Ellenőrizhetsz egy betűt, egy szót vagy az egész rejtvényt, felfedhetsz egyetlen betűt, vagy bekapcsolhatod az „Ellenőrzés gépelés közben” beállítást, hogy a hibás betű azonnal jelölődjön.',
+            'Használd az eszközöket. Ellenőrizhetsz egy betűt, egy szót vagy az egész rejtvényt, felfedhetsz egyetlen betűt, az ellenőrzés után pedig egy mozdulattal törölheted a hibás betűket.',
           ],
         },
         {

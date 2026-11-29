@@ -21,7 +21,7 @@ export const hindiCrossword: Guide = {
     'hindi crossword puzzle with answers',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-11-29',
   intro: [
     'A Hindi crossword is usually called a वर्ग पहेली (varg pahelī), a “square puzzle”, and it has been a fixture of Hindi newspapers and children’s magazines for generations. The idea is the one you know from English, with one big difference: Devanagari is not written letter by letter, so a Hindi grid has to decide what goes into a single square.',
     'This guide explains how a Hindi crossword works on this site, how vowel signs and conjuncts fit into the squares, how to type them on the on-screen keyboard, and how learners, families abroad and teachers can use a varg paheli. The button at the end of the page opens the Hindi version of the site, with every word, clue and menu in Hindi.',
@@ -74,7 +74,7 @@ export const hindiCrossword: Guide = {
         },
         {
           kind: 'p',
-          text: 'On a computer, switch your system keyboard to a Hindi layout, such as InScript or a phonetic one, and type as usual; vowel signs join the letter before them. Signs typed in the wrong order are a common slip, and “check as I type” catches it at once.',
+          text: 'On a computer, switch your system keyboard to a Hindi layout, such as InScript or a phonetic one, and type as usual; vowel signs join the letter before them. Signs typed in the wrong order are a common slip, and “Check word” shows you which letter went wrong.',
         },
       ],
     },

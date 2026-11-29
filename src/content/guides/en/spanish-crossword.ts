@@ -20,7 +20,7 @@ export const spanishCrossword: Guide = {
     'crusigrama',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-11-29',
   intro: [
     'A Spanish crossword is one of the most enjoyable ways to grow your vocabulary, whether you are learning Spanish at school, keeping up the language you grew up speaking, or just want a puzzle in your own language. In Spanish it is called a «crucigrama», and the version with clues printed inside the grid is the «autodefinido», a fixture of puzzle magazines in Spain.',
     'Every puzzle here is made in Spanish from scratch: the words and clues are written natively for Spanish speakers, in the vocabulary shared by Spain and Latin America, never translated from English. The buttons at the end of this page open the Spanish version of the site, where the words, clues and menus are all in Spanish.',
@@ -150,7 +150,7 @@ export const spanishCrossword: Guide = {
     {
       question: 'Are Spanish crosswords good for learning Spanish?',
       answer:
-        'Yes, especially for vocabulary and spelling. Start with a small grid on easy, turn on check as you type, and move up when it feels comfortable.',
+        'Yes, especially for vocabulary and spelling. Start with a small grid on easy, check a word when you are unsure of it, and move up when it feels comfortable.',
     },
     {
       question: 'Is it free?',

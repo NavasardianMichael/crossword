@@ -193,9 +193,9 @@
     "guestUsed": "Umeshatumia mikopo ya bure ya mwezi huu. Ingia ili upate {count, plural, one {mkopo mwingine # wa bure} other {mikopo mingine # ya bure}} kila mwezi, na ili uweze kununua mikopo.",
     "refusedSignIn": "Mikopo yako ya bure haitoshi kwa fumbo hili. Ingia ili upate {count, plural, one {mkopo mwingine # wa bure} other {mikopo mingine # ya bure}} kila mwezi, na ili uweze kununua mikopo.",
     "refusedCredits": "Mikopo haitoshi kwa fumbo hili. Ongeza salio ili uendelee kucheza.",
-    "revealCost": "Ufichuzi huu: {count, plural, one {mkopo #} other {mikopo #}}",
-    "refusedRevealSignIn": "Mikopo yako ya bure haitoshi kwa ufichuzi huu. Ingia ili upate {count, plural, one {mkopo mwingine # wa bure} other {mikopo mingine # ya bure}} kila mwezi, na ili uweze kununua mikopo.",
-    "refusedRevealCredits": "Mikopo haitoshi kwa ufichuzi huu. Ongeza salio ili uendelee kucheza.",
+    "helpCost": "Bei: {count, plural, one {mkopo #} other {mikopo #}}",
+    "refusedHelpSignIn": "Mikopo yako ya bure haitoshi kwa hili. Ingia ili upate {count, plural, one {mkopo mwingine # wa bure} other {mikopo mingine # ya bure}} kila mwezi, na ili uweze kununua mikopo.",
+    "refusedHelpCredits": "Mikopo haitoshi kwa hili. Ongeza salio ili uendelee kucheza.",
     "refusedFreeBusy": "Mikopo ya bure imesitishwa kwa muda kwa sababu mafumbo mengi sana yametengenezwa kwayo katika saa iliyopita. Jaribu tena baadaye.",
     "signIn": "Ingia",
     "buyCredits": "Nunua mikopo",
@@ -236,7 +236,7 @@
     "topicsSubtitle": "Kutoka ndege wa uani hadi mito maarufu — au zichanganye zote.",
     "faqTitle": "Maswali na majibu",
     "faq1Question": "Je, Chemshabongo AI ni bure?",
-    "faq1Answer": "Kila mwezi unapata mikopo 11 ya bure — inatosha kwa fumbo la wastani — bila hitaji la kujisajili, na ukiingia kwenye akaunti unapata mikopo mingine 11. Baada ya hapo, mafumbo yanagharimu mikopo (credits), inayonunuliwa mara moja bila usajili wa kila mwezi. Kufungua fumbo uliloshirikishwa na mtu mwingine ni bure kila wakati; kufichua herufi kunagharimu mikopo.",
+    "faq1Answer": "Kila mwezi unapata mikopo 11 ya bure — inatosha kwa fumbo la wastani — bila hitaji la kujisajili, na ukiingia kwenye akaunti unapata mikopo mingine 11. Baada ya hapo, mafumbo yanagharimu mikopo (credits), inayonunuliwa mara moja bila usajili wa kila mwezi. Kufungua fumbo uliloshirikishwa na mtu mwingine ni bure kila wakati; kukagua na kufichua herufi kunagharimu mikopo.",
     "faq2Question": "Je, nitaona maneno yale yale tena?",
     "faq2Answer": "Hapana. Kifaa chako huhifadhi orodha ya maneno ambayo tayari yameonyeshwa na kuyaacha nje ya kila mchezo mpya. Ukifuta data ya tovuti kwenye kivinjari, orodha huanza upya. Ukiwa umeingia, akaunti yako pia huhifadhi orodha hiyo, kwenye kila kifaa.",
     "faq3Question": "Naweza kucheza kwa lugha zipi?",
@@ -472,6 +472,10 @@
     },
     "clearWrong": "Futa herufi zisizo sahihi",
     "more": "Zaidi",
+    "fullscreen": {
+      "enter": "Skrini nzima",
+      "exit": "Ondoka kwenye skrini nzima"
+    },
     "zoom": {
       "label": "Kuza",
       "in": "Kuza ndani",
@@ -480,8 +484,6 @@
     },
     "settings": {
       "label": "Mipangilio",
-      "autoCheck": "Kagua ninapoandika",
-      "autoCheckHint": "Weka alama kwenye herufi isiyo sahihi mara inapoingia.",
       "skipFilled": "Ruka visanduku vilivyojazwa",
       "skipFilledHint": "Kuandika huruka visanduku ambavyo tayari vina herufi."
     },
@@ -582,8 +584,8 @@
       {
         "title": "Kupata msaada",
         "paragraphs": [
-          "Kagua huweka mstari mwekundu kwenye herufi zisizo sahihi na kufunga zile sahihi. Fichua hujaza herufi, neno au mchezo wote, kwa mikopo 0.1, 1 au 3; herufi zilizofichuliwa huwa na bendera ndogo ya zambarau.",
-          "Washa “Kagua ninapoandika” kwenye mipangilio ikiwa unataka majibu ya papo hapo."
+          "Kagua huweka mstari mwekundu kwenye herufi zisizo sahihi na kufunga zile sahihi, kwa mikopo 0.1, 0.5 au 1 (herufi, neno au mchezo wote). Fichua hujaza herufi, neno au mchezo wote, kwa mikopo 0.1, 1 au 3; herufi zilizofichuliwa huwa na bendera ndogo ya zambarau.",
+          "“Futa herufi zisizo sahihi” (mikopo 0.5) huondoa kila herufi ambayo ukaguzi umeiwekea alama ya kosa. Huhitaji kukagua mwishoni: mchezo huisha wenyewe mara tu kila herufi inapokuwa sahihi."
         ]
       },
       {
@@ -607,7 +609,7 @@
           },
           {
             "question": "Je, Chemshabongo AI ni bure?",
-            "answer": "Kwa kiasi fulani. Kila mwezi unapata mikopo 11 ya bure — inatosha kwa fumbo la wastani — bila kujisajili, na kuingia kwenye akaunti kunaongeza mikopo mingine 11 kila mwezi. Mikopo ya bure haihamii mwezi unaofuata. Zaidi ya hapo, mafumbo yanalipiwa kwa mikopo unayonunua: kifurushi kinanunuliwa mara moja — hakuna usajili wa kila mwezi, mikopo uliyonunua haiishi muda wake, na hakuna matangazo. Kufungua fumbo uliloshirikishwa na mtu mwingine ni bure kila wakati; kufichua herufi kunagharimu mikopo."
+            "answer": "Kwa kiasi fulani. Kila mwezi unapata mikopo 11 ya bure — inatosha kwa fumbo la wastani — bila kujisajili, na kuingia kwenye akaunti kunaongeza mikopo mingine 11 kila mwezi. Mikopo ya bure haihamii mwezi unaofuata. Zaidi ya hapo, mafumbo yanalipiwa kwa mikopo unayonunua: kifurushi kinanunuliwa mara moja — hakuna usajili wa kila mwezi, mikopo uliyonunua haiishi muda wake, na hakuna matangazo. Kufungua fumbo uliloshirikishwa na mtu mwingine ni bure kila wakati; kukagua na kufichua herufi kunagharimu mikopo."
           },
           {
             "question": "Je, ninahitaji akaunti?",
@@ -665,7 +667,7 @@
           },
           {
             "question": "Je, ninaweza kukagua majibu yangu au kupata dokezo?",
-            "answer": "Ndiyo. Ukaguzi unamulika herufi zisizosahihi katika kisanduku kimoja, neno moja au fumbo zima, na Fichua inajaza herufi, neno au kila kitu, kwa mikopo 0.1, 1 au 3. Washa \"Kagua ninapoandika\" kwenye mipangilio ili uone makosa wakati huo huo unapoyafanya."
+            "answer": "Ndiyo. Kagua inamulika herufi zisizo sahihi katika kisanduku kimoja, neno moja au fumbo zima, kwa mikopo 0.1, 0.5 au 1, na Fichua inajaza herufi, neno au kila kitu, kwa mikopo 0.1, 1 au 3. Huhitaji kukagua ili kumaliza: fumbo huisha lenyewe mara tu kila herufi inapokuwa sahihi."
           },
           {
             "question": "Herufi za Kiamenia ու na և, na ya Kirusi Ё, zinashughulikiwaje?",
@@ -790,7 +792,7 @@
       {
         "title": "Mikopo ya bure na iliyonunuliwa",
         "paragraphs": [
-          "Kila kifaa kinapata mikopo 11 ya bure kila mwezi wa kalenda, na kila akaunti inapata mikopo mingine 11. Mikopo ya bure inatumika kabla ya ile iliyonunuliwa na haihamii mwezi unaofuata. Mafumbo yanalipiwa kwa mikopo, kwa bei inayoonyeshwa kabla hujatengeneza moja; fumbo linatozwa linapotengenezwa. Kufichua herufi kunagharimu mikopo kwenye fumbo lolote: mikopo 0.1 kwa herufi moja, 1 kwa neno moja na 3 kwa fumbo zima, inayotozwa unapofichua. Kufungua fumbo lililohifadhiwa ni bure.",
+          "Kila kifaa kinapata mikopo 11 ya bure kila mwezi wa kalenda, na kila akaunti inapata mikopo mingine 11. Mikopo ya bure inatumika kabla ya ile iliyonunuliwa na haihamii mwezi unaofuata. Mafumbo yanalipiwa kwa mikopo, kwa bei inayoonyeshwa kabla hujatengeneza moja; fumbo linatozwa linapotengenezwa. Msaada kwenye fumbo lolote unagharimu mikopo, inayotozwa unapoutumia: kukagua ni mikopo 0.1 kwa herufi moja, 0.5 kwa neno moja na 1 kwa fumbo zima; kufichua ni 0.1 kwa herufi moja, 1 kwa neno moja na 3 kwa fumbo zima; kufuta herufi zisizo sahihi ni 0.5. Kufungua fumbo lililohifadhiwa ni bure.",
           "Mikopo inanunuliwa kwa vifurushi kwa malipo ya mara moja — hakuna usajili wa kila mwezi — na mikopo iliyonunuliwa haiishi muda wake. Mikopo haina thamani ya fedha taslimu na haiwezi kuhamishwa."
         ]
       },
@@ -829,8 +831,8 @@
     "guestText": "Ingia ili upate {count, plural, one {mkopo mwingine # wa bure} other {mikopo mingine # ya bure}} kila mwezi kwenye akaunti yako, na ili uweze kununua mikopo.",
     "pricesTitle": "Bei ya fumbo",
     "pricesText": "Kwa mikopo, kulingana na ukubwa na ugumu. Kufungua fumbo uliloshirikishwa na mtu, au lililo kwenye historia yako, ni bure kila wakati.",
-    "revealTitle": "Bei ya kufichua",
-    "revealText": "Umekwama? Fichua herufi, neno au gridi nzima kwenye fumbo lolote, hata chemshabongo cha leo na fumbo uliloshirikishwa.",
+    "helpTitle": "Bei ya msaada",
+    "helpText": "Umekwama? Kagua au fichua herufi, neno au gridi nzima kwenye fumbo lolote, hata chemshabongo cha leo na fumbo uliloshirikishwa.",
     "size": "Ukubwa",
     "packsTitle": "Vifurushi vya mikopo",
     "packs": {

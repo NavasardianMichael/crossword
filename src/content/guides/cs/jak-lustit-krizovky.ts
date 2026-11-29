@@ -19,7 +19,7 @@ export const jakLustitKrizovky: Guide = {
     'jak lustit krizovky',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-11-29',
   intro: [
     'Jak luštit křížovky, aby z toho bylo víc radosti a méně okusování tužky? Dobrá zpráva: luštění je dovednost, ne talent. Kdo luští pravidelně, rychle se naučí poznávat typy legend, využívat písmena z křížících se slov a nezůstávat trčet u jedné otázky.',
     'Sepsali jsme tipy, které fungují v novinové křížovce i na displeji telefonu: od prvního pohledu na mřížku přes typické legendy až po způsoby, jak se pohnout z místa. Na konci najdete jednoduchý plán, jak se krok za krokem dostat od lehkých křížovek k opravdu těžkým.',
@@ -113,7 +113,7 @@ export const jakLustitKrizovky: Guide = {
       blocks: [
         {
           kind: 'p',
-          text: 'Křížovka online nabízí pár vymožeností, které papír neumí. Můžete **zkontrolovat písmeno**, slovo nebo celou křížovku a hned uvidíte chyby. Když už opravdu nevíte kudy kam, můžete **odhalit písmeno**, slovo nebo celou křížovku. Volba „Smazat špatná písmena“ uklidí omyly jedním ťuknutím a kontrola během psaní chybná písmena rovnou označí.',
+          text: 'Křížovka online nabízí pár vymožeností, které papír neumí. Můžete **zkontrolovat písmeno**, slovo nebo celou křížovku a hned uvidíte chyby. Když už opravdu nevíte kudy kam, můžete **odhalit písmeno**, slovo nebo celou křížovku. Volba „Smazat špatná písmena“ uklidí omyly jedním ťuknutím. Na konci nic kontrolovat nemusíte: křížovka skončí sama, jakmile jsou všechna písmena správně.',
         },
         {
           kind: 'p',

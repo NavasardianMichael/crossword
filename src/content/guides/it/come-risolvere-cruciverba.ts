@@ -19,7 +19,7 @@ export const comeRisolvereCruciverba: Guide = {
     'aiuto cruciverba',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-11-29',
   intro: [
     'Come si risolve un cruciverba quando ci si blocca già alla prima definizione? La buona notizia è che i cruciverbisti esperti non conoscono molte più parole di te. Hanno un metodo: sanno da dove attaccare lo schema, come leggere una definizione che nasconde un doppio senso e come lasciare lavorare gli incroci.',
     'Ecco quel metodo, un passo alla volta: in che ordine riempire la griglia, quali tipi di definizione riconoscere, che cosa fare quando non viene niente e come passare in poche settimane dagli schemi facili a quelli difficili senza scoraggiarsi.',
@@ -112,7 +112,7 @@ export const comeRisolvereCruciverba: Guide = {
         },
         {
           kind: 'p',
-          text: 'E se proprio non viene, usa gli strumenti senza sensi di colpa. **Controlla** la lettera, la parola o lo schema: le lettere sbagliate vengono barrate e quelle giuste bloccate. **Rivela** una sola lettera: spesso basta a sbloccare un intero angolo senza rovinare il resto. Con «Controlla mentre scrivo», nelle impostazioni, ogni errore viene segnalato appena lo inserisci: ottimo per imparare, da spegnere quando vuoi metterti alla prova.',
+          text: 'E se proprio non viene, usa gli strumenti senza sensi di colpa. **Controlla** la lettera, la parola o lo schema: le lettere sbagliate vengono barrate e quelle giuste bloccate. **Rivela** una sola lettera: spesso basta a sbloccare un intero angolo senza rovinare il resto. Se hai un dubbio su una sola lettera o parola, «Controlla la lettera» o «Controlla la parola» lo sciolgono senza svelare altro. E alla fine non serve controllare: lo schema si chiude da solo appena tutte le lettere sono giuste.',
         },
         {
           kind: 'tip',

@@ -1,11 +1,9 @@
-import type { PuzzleView } from '@constants/puzzle'
+import type { HelpAction, PuzzleView } from '@constants/puzzle'
 import type { Progress } from '@helpers/offline/db'
 import type { ArrowKey, Cursor } from '@helpers/puzzle/cursor'
 import type { PuzzleModel } from '@helpers/puzzle/model'
 
 export type PlaySettings = {
-  /** Mark a wrong letter as soon as it is typed. */
-  autoCheck: boolean
   /** Typing jumps over cells that already hold a letter. */
   skipFilled: boolean
 }
@@ -32,10 +30,10 @@ export type PlayState = {
   checks: number
   reveals: number
   revealedWordIds: number[]
-  /** A reveal waiting for the server to charge it; the letters come in when it answers. */
-  revealing: Scope | null
-  /** The last reveal the server refused (credits) or could not be reached for, until dismissed. */
-  revealError: { scope: Scope; error: unknown } | null
+  /** Paid help waiting for the server to charge it; the board changes when it answers. */
+  helping: { action: HelpAction; scope: Scope } | null
+  /** The last help the server refused (credits) or could not be reached for, until dismissed. */
+  helpError: { action: HelpAction; scope: Scope; error: unknown } | null
   /** The word just completed, for its little celebration; cleared on the next action. */
   completedWord: number | null
   announcement: Announcement | null
@@ -54,11 +52,14 @@ export type PlayActions = {
   toggleDirection: () => void
   nextWord: (back?: boolean) => void
   jumpToEdge: (end: boolean) => void
-  check: (scope: Scope) => void
-  /** Paid (`REVEAL_CREDITS`): charged by the server first, so it needs a connection. */
+  /**
+   * Check, reveal and clearing wrong letters are paid (`helpCredits`): charged by the server
+   * first, so they need a connection. One that would change nothing is never sent.
+   */
+  check: (scope: Scope) => Promise<void>
   reveal: (scope: Scope) => Promise<void>
-  dismissRevealError: () => void
-  clearWrong: () => void
+  clearWrong: () => Promise<void>
+  dismissHelpError: () => void
   pause: () => void
   resume: () => void
   setSetting: <K extends keyof PlaySettings>(key: K, value: PlaySettings[K]) => void

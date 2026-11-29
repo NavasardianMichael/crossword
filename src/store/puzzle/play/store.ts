@@ -1,12 +1,13 @@
 import { create } from 'zustand'
 import { combine } from 'zustand/middleware'
 import { immer } from 'zustand/middleware/immer'
-import { revealAPI, sendResultAPI } from '@api/puzzles/main'
+import { helpAPI, sendResultAPI } from '@api/puzzles/main'
 import { appendSelectors } from '@store/appendSelectors'
 import { useBillingStoreBase } from '@store/billing/store'
 import { usePlaysStoreBase } from '@store/puzzle/plays/store'
 import { compositionOpen, foldTyped, mergeTyped, spillTyped } from '@constants/alphabet'
 import { STORAGE_KEYS } from '@constants/app'
+import type { HelpAction } from '@constants/puzzle'
 import { trackEvent } from '@helpers/analytics'
 import { saveProgress } from '@helpers/offline/db'
 import {
@@ -18,6 +19,7 @@ import {
   MARK_LOCKED,
   MARK_WRONG,
   revealCells,
+  wouldCheck,
   wouldReveal,
 } from '@helpers/puzzle/check'
 import {
@@ -37,7 +39,7 @@ import { reportError } from '@helpers/reportError'
 import { readJson, writeJson } from '@helpers/storage'
 import type { PlayActions, PlaySettings, PlayState, Scope } from './types'
 
-const DEFAULT_SETTINGS: PlaySettings = { autoCheck: false, skipFilled: true }
+const DEFAULT_SETTINGS: PlaySettings = { skipFilled: true }
 
 const initialState: PlayState = {
   puzzle: null,
@@ -52,8 +54,8 @@ const initialState: PlayState = {
   checks: 0,
   reveals: 0,
   revealedWordIds: [],
-  revealing: null,
-  revealError: null,
+  helping: null,
+  helpError: null,
   completedWord: null,
   announcement: null,
   settings: DEFAULT_SETTINGS,
@@ -128,6 +130,34 @@ export const usePlayStoreBase = create<PlayState & PlayActions>()(
         return letterCells(puzzle)
       }
 
+      /**
+       * Paid help: the server charges first and `apply` runs only once it answers, and only on
+       * the same puzzle, still being played (the board may have moved on meanwhile).
+       */
+      const payFor = async (action: HelpAction, scope: Scope, apply: () => void): Promise<void> => {
+        const { puzzle } = get()
+        if (!puzzle) return
+        set((state) => {
+          state.helping = { action, scope }
+          state.helpError = null
+        })
+        try {
+          const billing = await helpAPI({ puzzleId: puzzle.id, action, scope })
+          if (billing) useBillingStoreBase.getState().apply(billing)
+        } catch (error) {
+          set((state) => {
+            state.helping = null
+            state.helpError = { action, scope, error }
+          })
+          return
+        }
+        set((state) => {
+          state.helping = null
+        })
+        if (get().puzzle?.id !== puzzle.id || get().status !== 'playing') return
+        apply()
+      }
+
       return {
         start: (puzzle, progress) => {
           clearTimeout(saveTimer)
@@ -147,8 +177,8 @@ export const usePlayStoreBase = create<PlayState & PlayActions>()(
             state.checks = progress?.checks ?? 0
             state.reveals = progress?.reveals ?? 0
             state.revealedWordIds = progress?.revealedWordIds ?? []
-            state.revealing = null
-            state.revealError = null
+            state.helping = null
+            state.helpError = null
             state.completedWord = null
             state.announcement = null
           })
@@ -156,7 +186,7 @@ export const usePlayStoreBase = create<PlayState & PlayActions>()(
         },
 
         type: (key) => {
-          const { puzzle, model, status, lastTyped, entries, cursor, marks, settings } = get()
+          const { puzzle, model, status, lastTyped, entries, cursor, marks } = get()
           if (!puzzle || !model || status !== 'playing') return false
 
           // A follow-up keystroke can finish the previous cell: Armenian ո+ւ, Dutch i+j,
@@ -167,8 +197,7 @@ export const usePlayStoreBase = create<PlayState & PlayActions>()(
               set((state) => {
                 state.entries[lastTyped] = merged
                 state.lastTyped = compositionOpen(merged, puzzle.locale) ? lastTyped : null
-                const wrong = settings.autoCheck && merged !== puzzle.solution[lastTyped]
-                state.marks[lastTyped] = wrong ? state.marks[lastTyped]! | MARK_WRONG : state.marks[lastTyped]! & ~MARK_WRONG
+                state.marks[lastTyped] = state.marks[lastTyped]! & ~MARK_WRONG
               })
               settle()
               return true
@@ -177,8 +206,7 @@ export const usePlayStoreBase = create<PlayState & PlayActions>()(
             if (spilled) {
               set((state) => {
                 state.entries[lastTyped] = spilled.stay
-                const wrong = settings.autoCheck && spilled.stay !== puzzle.solution[lastTyped]
-                state.marks[lastTyped] = wrong ? state.marks[lastTyped]! | MARK_WRONG : state.marks[lastTyped]! & ~MARK_WRONG
+                state.marks[lastTyped] = state.marks[lastTyped]! & ~MARK_WRONG
               })
               key = spilled.next
             }
@@ -193,8 +221,7 @@ export const usePlayStoreBase = create<PlayState & PlayActions>()(
             const cell = cursor.cell
             if (!hasMark(state.marks, cell, MARK_LOCKED)) {
               state.entries[cell] = token
-              const wrong = state.settings.autoCheck && token !== puzzle.solution[cell]
-              state.marks[cell] = wrong ? state.marks[cell]! | MARK_WRONG : state.marks[cell]! & ~MARK_WRONG
+              state.marks[cell] = state.marks[cell]! & ~MARK_WRONG
             }
             state.lastTyped = cell
             state.completedWord = !wasFull && isWordFull(state.entries, model.wordCells[word]!) ? word : null
@@ -283,78 +310,69 @@ export const usePlayStoreBase = create<PlayState & PlayActions>()(
           })
         },
 
-        check: (scope) => {
-          const { puzzle, status } = get()
-          if (!puzzle || status !== 'playing') return
+        check: async (scope) => {
+          const { puzzle, status, helping, entries, marks } = get()
+          if (!puzzle || status !== 'playing' || helping) return
+          // The cells asked for when the player chose; the cursor may move while the server answers.
           const cells = scopeCells(scope)
-          set((state) => {
-            const wrong = checkCells(puzzle, state.entries, state.marks, cells)
-            state.checks++
-            state.announcement = wrong
-              ? { id: ++announcementId, key: 'checked', values: { count: wrong } }
-              : { id: ++announcementId, key: 'allCorrect' }
-          })
-          scheduleSave()
+          const apply = () => {
+            set((state) => {
+              const wrong = checkCells(puzzle, state.entries, state.marks, cells)
+              state.checks++
+              state.announcement = wrong
+                ? { id: ++announcementId, key: 'checked', values: { count: wrong } }
+                : { id: ++announcementId, key: 'allCorrect' }
+            })
+            scheduleSave()
+          }
+          // Nothing it would tell that the marks do not already show: answered again, free.
+          if (!wouldCheck(entries, marks, cells)) return apply()
+          await payFor('check', scope, apply)
         },
 
         reveal: async (scope) => {
-          const { puzzle, model, status, revealing, entries } = get()
-          if (!puzzle || !model || status !== 'playing' || revealing) return
-          // The cells asked for when the player chose; the cursor may move while the server answers.
+          const { puzzle, model, status, helping, entries } = get()
+          if (!puzzle || !model || status !== 'playing' || helping) return
           const cells = scopeCells(scope)
           if (!wouldReveal(puzzle, entries, cells)) return
 
-          set((state) => {
-            state.revealing = scope
-            state.revealError = null
-          })
-          try {
-            const billing = await revealAPI({ puzzleId: puzzle.id, scope })
-            if (billing) useBillingStoreBase.getState().apply(billing)
-          } catch (error) {
+          await payFor('reveal', scope, () => {
             set((state) => {
-              state.revealing = null
-              state.revealError = { scope, error }
-            })
-            return
-          }
-          set((state) => {
-            state.revealing = null
-          })
-          // Paid for, but the board moved on (another puzzle, or solved meanwhile): nothing to fill in.
-          if (get().puzzle?.id !== puzzle.id || get().status !== 'playing') return
-
-          set((state) => {
-            const count = revealCells(puzzle, state.entries, state.marks, cells)
-            if (!count) return
-            state.reveals += count
-            const touched = new Set(state.revealedWordIds)
-            for (const cell of cells) {
-              if (model.across[cell]! >= 0) touched.add(model.across[cell]!)
-              if (model.down[cell]! >= 0) touched.add(model.down[cell]!)
-            }
-            state.revealedWordIds = [...touched]
-            state.announcement = { id: ++announcementId, key: 'revealed', values: { count } }
-          })
-          settle()
-        },
-
-        dismissRevealError: () => {
-          set((state) => {
-            state.revealError = null
-          })
-        },
-
-        clearWrong: () => {
-          set((state) => {
-            state.marks.forEach((mark, cell) => {
-              if (mark & MARK_WRONG) {
-                state.entries[cell] = ''
-                state.marks[cell] = 0
+              const count = revealCells(puzzle, state.entries, state.marks, cells)
+              if (!count) return
+              state.reveals += count
+              const touched = new Set(state.revealedWordIds)
+              for (const cell of cells) {
+                if (model.across[cell]! >= 0) touched.add(model.across[cell]!)
+                if (model.down[cell]! >= 0) touched.add(model.down[cell]!)
               }
+              state.revealedWordIds = [...touched]
+              state.announcement = { id: ++announcementId, key: 'revealed', values: { count } }
             })
+            settle()
           })
-          scheduleSave()
+        },
+
+        dismissHelpError: () => {
+          set((state) => {
+            state.helpError = null
+          })
+        },
+
+        clearWrong: async () => {
+          const { status, helping, marks } = get()
+          if (status !== 'playing' || helping || !marks.some((mark) => mark & MARK_WRONG)) return
+          await payFor('clearWrong', 'puzzle', () => {
+            set((state) => {
+              state.marks.forEach((mark, cell) => {
+                if (mark & MARK_WRONG) {
+                  state.entries[cell] = ''
+                  state.marks[cell] = 0
+                }
+              })
+            })
+            scheduleSave()
+          })
         },
 
         pause: () => {
@@ -384,9 +402,10 @@ export const usePlayStoreBase = create<PlayState & PlayActions>()(
         },
 
         hydrateSettings: () => {
+          // Only settings that still exist: a removed one (check as I type) stays in old storage.
           const stored = readJson<Partial<PlaySettings>>(STORAGE_KEYS.settings, {})
           set((state) => {
-            state.settings = { ...DEFAULT_SETTINGS, ...stored }
+            state.settings = { skipFilled: typeof stored.skipFilled === 'boolean' ? stored.skipFilled : DEFAULT_SETTINGS.skipFilled }
           })
         },
 

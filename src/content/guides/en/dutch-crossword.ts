@@ -20,7 +20,7 @@ export const dutchCrossword: Guide = {
     'kruiswoordraadsel',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-11-29',
   intro: [
     'A Dutch crossword, the **kruiswoordpuzzel**, is a household staple in the Netherlands and Flanders, from the Saturday newspaper to the thick puzzle books sold at every supermarket checkout. Dutch puzzlers have their own habits, most famously that the letters IJ share a single square, and their own favorite format, the **Zweedse puzzel**, with the clues printed inside the grid.',
     'Every puzzle on this site is made in Dutch from scratch: the words and clues are written natively in Dutch, never translated from English, and code checks every answer before it reaches the grid. The buttons at the end of this page open the Dutch version of the site, where the words, clues and menus are all in Dutch.',
@@ -147,7 +147,7 @@ export const dutchCrossword: Guide = {
     {
       question: 'Is a Dutch crossword good for learning Dutch?',
       answer:
-        'Yes, for vocabulary and spelling. Start with a small easy grid, turn on check as you type, and move up once it feels comfortable.',
+        'Yes, for vocabulary and spelling. Start with a small easy grid, let the crossing words confirm your spelling, and move up once it feels comfortable.',
     },
     {
       question: 'Is it free?',

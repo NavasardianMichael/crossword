@@ -20,7 +20,7 @@ export const bengaliCrossword: Guide = {
     'বাংলা শব্দজব্দ',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-11-29',
   intro: [
     'A Bengali crossword has a name every Bangla reader knows: শব্দজব্দ (shobdojobdo), a playful rhyme on শব্দ, “word”. Newspapers in Kolkata and Dhaka have printed it for decades, and filling in the shobdojobdo over a cup of cha is a habit on both sides of the border.',
     'This guide explains how a Bengali crossword works on this site, how vowel signs and joined letters fit into the squares, how to type them on the on-screen keyboard, and who gets the most out of it, from children to adult learners to Bengali families abroad. The button at the end of the page opens the Bengali version of the site, with every word, clue and menu in Bangla.',
@@ -70,7 +70,7 @@ export const bengaliCrossword: Guide = {
         },
         {
           kind: 'tip',
-          text: 'Turn on “check as I type” for your first Bengali puzzles. A kār tapped before its consonant is the most common slip, and you will see it the moment it happens.',
+          text: 'In your first Bengali puzzles, use “Check word” when a word looks off. A kār tapped before its consonant is the most common slip, and a check marks it with a strike-through.',
         },
         {
           kind: 'p',

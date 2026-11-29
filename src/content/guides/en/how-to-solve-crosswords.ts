@@ -20,7 +20,7 @@ export const howToSolveCrosswords: Guide = {
     'how to solve crossword clues',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-11-29',
   intro: [
     'Solving crossword puzzles is a skill, not a gift. Nobody looks at an empty grid and sees every answer at once: good solvers simply know where to start, how to read a clue for what it really asks, and what to do when a corner refuses to open. All of that can be learned, and most of it in a few weeks of casual play.',
     'This guide covers the strategies that help most, from the very first square to the last stubborn word. It is written for beginners, but the habits in it are the same ones experienced solvers lean on every day, so there is something here for you whether you have finished one crossword or a thousand.',
@@ -118,7 +118,7 @@ export const howToSolveCrosswords: Guide = {
         },
         {
           kind: 'tip',
-          text: 'Learning? Turn on “Check as I type” in the settings: a wrong letter is marked the moment it goes in, so you never build a corner on a mistake. When you feel confident, switch it off and check only at the end.',
+          text: 'Learning? Check a doubtful word before you lean on its letters, so you never build a corner on a mistake. As you grow confident, trust the crossings instead: the puzzle ends by itself the moment every letter is right.',
         },
         {
           kind: 'p',

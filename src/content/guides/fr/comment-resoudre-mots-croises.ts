@@ -3,11 +3,11 @@ import type { Guide } from '../../types'
 export const commentResoudreMotsCroises: Guide = {
   key: 'solve',
   slug: 'comment-resoudre-mots-croises',
-  title: 'Comment résoudre des mots croisés  méthode et astuces pour ne plus sécher',
+  title: 'Comment résoudre des mots croisés : méthode et astuces pour ne plus sécher',
   shortTitle: 'Résoudre des mots croisés',
-  metaTitle: 'Comment résoudre des mots croisés  astuces et méthode',
+  metaTitle: 'Comment résoudre des mots croisés : astuces et méthode',
   description:
-    'Comment résoudre des mots croisés sans rester bloqué  par où commencer, lire les définitions, exploiter les croisements, et progresser de Facile à Difficile.',
+    'Comment résoudre des mots croisés sans rester bloqué : par où commencer, lire les définitions, exploiter les croisements, et progresser de Facile à Difficile.',
   searchTerms: [
     'comment résoudre des mots croisés',
     'astuces mots croisés',
@@ -20,15 +20,15 @@ export const commentResoudreMotsCroises: Guide = {
     'mots croisés difficiles astuces',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-11-29',
   intro: [
-    'Comment résoudre des mots croisés quand on bute dès la première définition  Bonne nouvelle  les cruciverbistes chevronnés ne connaissent pas plus de mots que vous. Ils ont une méthode. Ils savent par où attaquer une grille, comment lire une définition à double fond et comment laisser les croisements travailler pour eux.',
-    'Voici cette méthode, étape par étape  l’ordre dans lequel remplir la grille, les familles de définitions à reconnaître, quoi faire quand on sèche, et comment passer en quelques semaines des grilles faciles aux grilles difficiles sans se décourager.',
+    'Comment résoudre des mots croisés quand on bute dès la première définition ? Bonne nouvelle : les cruciverbistes chevronnés ne connaissent pas plus de mots que vous. Ils ont une méthode. Ils savent par où attaquer une grille, comment lire une définition à double fond et comment laisser les croisements travailler pour eux.',
+    'Voici cette méthode, étape par étape : l’ordre dans lequel remplir la grille, les familles de définitions à reconnaître, quoi faire quand on sèche, et comment passer en quelques semaines des grilles faciles aux grilles difficiles sans se décourager.',
   ],
   sections: [
     {
       id: 'par-ou-commencer',
-      heading: 'Par où commencer une grille ',
+      heading: 'Par où commencer une grille ?',
       blocks: [
         {
           kind: 'p',
@@ -38,9 +38,9 @@ export const commentResoudreMotsCroises: Guide = {
           kind: 'list',
           ordered: true,
           items: [
-            'Commencez par les définitions les plus directes, du genre « Capitale de l’Italie  ou « Fruit du pommier . Elles ne pardonnent pas l’hésitation  si vous savez, écrivez.',
+            'Commencez par les définitions les plus directes, du genre « Capitale de l’Italie » ou « Fruit du pommier ». Elles ne pardonnent pas l’hésitation : si vous savez, écrivez.',
             'Attaquez ensuite les mots courts. Un mot de trois ou quatre lettres a peu de candidats, et chacune de ses lettres en ouvre un autre.',
-            'Repartez de chaque lettre posée. Une réponse horizontale vous donne la première lettre de plusieurs mots verticaux  relisez leurs définitions avec cet indice.',
+            'Repartez de chaque lettre posée. Une réponse horizontale vous donne la première lettre de plusieurs mots verticaux : relisez leurs définitions avec cet indice.',
             'Gardez les longs mots pour la fin. Avec trois ou quatre lettres déjà en place, ils se devinent souvent d’un coup.',
           ],
         },
@@ -56,21 +56,21 @@ export const commentResoudreMotsCroises: Guide = {
       blocks: [
         {
           kind: 'p',
-          text: 'Une définition de mots croisés obéit à une règle d’or  elle a la même nature que sa réponse. Si la définition est au féminin pluriel, la réponse l’est aussi. Si elle commence par un verbe à l’infinitif, cherchez un infinitif. Cette simple vérification élimine la moitié des fausses pistes.',
+          text: 'Une définition de mots croisés obéit à une règle d’or : elle a la même nature que sa réponse. Si la définition est au féminin pluriel, la réponse l’est aussi. Si elle commence par un verbe à l’infinitif, cherchez un infinitif. Cette simple vérification élimine la moitié des fausses pistes.',
         },
         {
           kind: 'list',
           items: [
-            '**La définition directe**  un synonyme ou une explication de dictionnaire. « Bloc de fer que frappe le forgeron  mène à ENCLUME.',
-            '**La périphrase**  on décrit la chose sans la nommer. « Tour qui guide les navires la nuit  pour PHARE.',
-            '**La culture générale**  un lieu, une œuvre, un personnage. Ces définitions apparaissent surtout dans les thèmes Géographie et Culture francophone.',
-            '**Le sens figuré**  en Difficile, une définition peut jouer sur un second sens. Si le sens propre ne donne rien, demandez-vous ce que les mots veulent dire au figuré.',
+            '**La définition directe** : un synonyme ou une explication de dictionnaire. « Bloc de fer que frappe le forgeron » mène à ENCLUME.',
+            '**La périphrase** : on décrit la chose sans la nommer. « Tour qui guide les navires la nuit » pour PHARE.',
+            '**La culture générale** : un lieu, une œuvre, un personnage. Ces définitions apparaissent surtout dans les thèmes Géographie et Culture francophone.',
+            '**Le sens figuré** : en Difficile, une définition peut jouer sur un second sens. Si le sens propre ne donne rien, demandez-vous ce que les mots veulent dire au figuré.',
           ],
         },
         {
           kind: 'compare',
-          weak: 'Lire « Il bat  et chercher un boxeur',
-          strong: 'Lire « Il bat dans la poitrine  jusqu’au bout et trouver CŒUR',
+          weak: 'Lire « Il bat » et chercher un boxeur',
+          strong: 'Lire « Il bat dans la poitrine » jusqu’au bout et trouver CŒUR',
         },
         {
           kind: 'clues',
@@ -86,21 +86,21 @@ export const commentResoudreMotsCroises: Guide = {
     },
     {
       id: 'compter-les-cases',
-      heading: 'Compter les cases  accents, cédille et œ',
+      heading: 'Compter les cases : accents, cédille et œ',
       blocks: [
         {
           kind: 'p',
-          text: 'Les grilles françaises s’écrivent en majuscules sans accents, et les nôtres aussi. FORÊT s’écrit FORET, GARÇON s’écrit GARCON, ÉTÉ s’écrit ETE. Quand vous comptez les lettres d’une réponse, comptez donc les lettres de base  l’accent ne prend pas de place et ne change rien au croisement. Un E de ÉTÉ peut très bien croiser le E de MER.',
+          text: 'Les grilles françaises s’écrivent en majuscules sans accents, et les nôtres aussi. FORÊT s’écrit FORET, GARÇON s’écrit GARCON, ÉTÉ s’écrit ETE. Quand vous comptez les lettres d’une réponse, comptez donc les lettres de base : l’accent ne prend pas de place et ne change rien au croisement. Un E de ÉTÉ peut très bien croiser le E de MER.',
         },
         {
           kind: 'p',
-          text: 'Une exception à connaître  le **œ** occupe une seule case, et il a sa propre touche sur le clavier de la grille. CŒUR tient en quatre cases, SŒUR aussi, ŒUF en trois. Si un mot semble trop court d’une lettre, pensez-y.',
+          text: 'Une exception à connaître : le **œ** occupe une seule case, et il a sa propre touche sur le clavier de la grille. CŒUR tient en quatre cases, SŒUR aussi, ŒUF en trois. Si un mot semble trop court d’une lettre, pensez-y.',
         },
       ],
     },
     {
       id: 'quand-on-seche',
-      heading: 'Quand on sèche  les bons réflexes',
+      heading: 'Quand on sèche : les bons réflexes',
       blocks: [
         {
           kind: 'list',
@@ -113,11 +113,11 @@ export const commentResoudreMotsCroises: Guide = {
         },
         {
           kind: 'p',
-          text: 'Et si rien ne vient, utilisez les outils sans culpabilité. **Vérifier** la lettre, le mot ou la grille barre ce qui est faux et verrouille ce qui est juste. **Révéler** une seule lettre suffit souvent à débloquer tout un coin, sans gâcher le reste. L’option « Vérifier en tapant , dans les réglages, signale une erreur dès que vous la posez  idéal pour apprendre, à désactiver quand vous voulez vous tester.',
+          text: 'Et si rien ne vient, utilisez les outils sans culpabilité. **Vérifier** la lettre, le mot ou la grille barre ce qui est faux et verrouille ce qui est juste. **Révéler** une seule lettre suffit souvent à débloquer tout un coin, sans gâcher le reste. Un doute sur une seule lettre ? « Vérifier la lettre » ou « Vérifier le mot » tranche sans rien dévoiler d’autre, et inutile de vérifier à la fin : la grille se termine d’elle-même dès que toutes les lettres sont justes.',
         },
         {
           kind: 'tip',
-          text: 'Révéler une lettre plutôt qu’un mot entier  c’est le petit coup de pouce qui laisse le plaisir de trouver le reste.',
+          text: 'Révéler une lettre plutôt qu’un mot entier : c’est le petit coup de pouce qui laisse le plaisir de trouver le reste.',
         },
       ],
     },
@@ -127,47 +127,47 @@ export const commentResoudreMotsCroises: Guide = {
       blocks: [
         {
           kind: 'p',
-          text: 'On progresse aux mots croisés comme au tennis  en jouant souvent, à un niveau un peu au-dessus du sien. Commencez par de petites grilles faciles jusqu’à les finir sans aide, puis passez au niveau Moyen, puis aux grandes grilles. Le niveau Difficile vient en dernier  mots plus rares, définitions plus détournées.',
+          text: 'On progresse aux mots croisés comme au tennis : en jouant souvent, à un niveau un peu au-dessus du sien. Commencez par de petites grilles faciles jusqu’à les finir sans aide, puis passez au niveau Moyen, puis aux grandes grilles. Le niveau Difficile vient en dernier : mots plus rares, définitions plus détournées.',
         },
         {
           kind: 'list',
           items: [
             'Une petite grille par jour vaut mieux qu’une grande par mois. Le vocabulaire des grilles revient vite quand on pratique régulièrement.',
-            'Chronométrez-vous si vous aimez les défis  le minuteur tourne pendant la partie, et battre son propre temps motive.',
+            'Chronométrez-vous si vous aimez les défis : le minuteur tourne pendant la partie, et battre son propre temps motive.',
             'Variez les [thèmes](/topics). Une grille sur les [sciences](/topics/science) ou l’[histoire](/topics/history) fait travailler d’autres zones de votre mémoire.',
-            'Essayez aussi les [mots fléchés](/guides/mots-fleches)  les définitions plus courtes entraînent à deviner vite.',
+            'Essayez aussi les [mots fléchés](/guides/mots-fleches) : les définitions plus courtes entraînent à deviner vite.',
           ],
         },
         {
           kind: 'p',
-          text: 'Comme chaque appareil retient les mots déjà vus, vous ne tomberez jamais deux fois sur la même réponse. Pas moyen de progresser en récitant des grilles par cœur  chaque partie est un vrai exercice.',
+          text: 'Comme chaque appareil retient les mots déjà vus, vous ne tomberez jamais deux fois sur la même réponse. Pas moyen de progresser en récitant des grilles par cœur : chaque partie est un vrai exercice.',
         },
       ],
     },
   ],
   faq: [
     {
-      question: 'Quelle est la meilleure astuce pour débuter aux mots croisés ',
+      question: 'Quelle est la meilleure astuce pour débuter aux mots croisés ?',
       answer:
-        'Commencer petit et facile. Une grille de 9×9 en niveau Facile se finit en un quart d’heure et apprend les bons réflexes  définitions évidentes d’abord, mots courts ensuite, longs mots en dernier. Vous pouvez en [lancer une ici](/crossword).',
+        'Commencer petit et facile. Une grille de 9×9 en niveau Facile se finit en un quart d’heure et apprend les bons réflexes : définitions évidentes d’abord, mots courts ensuite, longs mots en dernier. Vous pouvez en [lancer une ici](/crossword).',
     },
     {
-      question: 'Est-ce tricher d’utiliser Vérifier ou Révéler ',
+      question: 'Est-ce tricher d’utiliser Vérifier ou Révéler ?',
       answer:
         'Non, c’est apprendre. Vérifier montre où l’on s’est trompé, Révéler débloque un coin. Les lettres révélées portent un petit drapeau, pour que vous sachiez ce que vous avez trouvé seul.',
     },
     {
-      question: 'Faut-il écrire les accents dans la grille ',
+      question: 'Faut-il écrire les accents dans la grille ?',
       answer:
-        'Non. Comme dans les journaux, la grille s’écrit sans accents ni cédille  si vous tapez é, la case affiche E. Seul le œ a sa propre case. Les règles détaillées sont sur la page [Comment jouer](/rules).',
+        'Non. Comme dans les journaux, la grille s’écrit sans accents ni cédille : si vous tapez é, la case affiche E. Seul le œ a sa propre case. Les règles détaillées sont sur la page [Comment jouer](/rules).',
     },
     {
-      question: 'Comment savoir si une réponse est au pluriel ',
+      question: 'Comment savoir si une réponse est au pluriel ?',
       answer:
-        'Regardez la définition  elle s’accorde avec la réponse. « Ils gardent les troupeaux  appelle un pluriel, « Elle garde le troupeau  un féminin singulier.',
+        'Regardez la définition : elle s’accorde avec la réponse. « Ils gardent les troupeaux » appelle un pluriel, « Elle garde le troupeau » un féminin singulier.',
     },
     {
-      question: 'Combien de temps faut-il pour devenir bon aux mots croisés ',
+      question: 'Combien de temps faut-il pour devenir bon aux mots croisés ?',
       answer:
         'Il n’y a pas de règle, mais une grille par jour pendant quelques semaines change déjà beaucoup de choses. On mémorise les mots qui reviennent dans les définitions, et l’on apprend à reconnaître les tournures.',
     },

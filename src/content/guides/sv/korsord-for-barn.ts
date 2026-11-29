@@ -21,7 +21,7 @@ export const korsordForBarn: Guide = {
     'korsord for barn',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-11-29',
   intro: [
     'Korsord för barn är ett av de enklaste sätten att få in ordförråd, stavning och läsförståelse i en lektion utan att det känns som en övning. Ett korsord har ett tydligt mål, ger snabb återkoppling och är lika roligt att lösa ensam som i par. Det fungerar på lågstadiet, på SFI och vid köksbordet hemma.',
     'Den här guiden är skriven för lärare, föräldrar och alla som lär ut svenska eller lär sig själva. Du får veta hur du väljer rätt nivå för åldern, hur du skriver ut korsord med facit, hur du kan använda dem i undervisningen och hur korsord hjälper den som lär sig svenska som andraspråk.',
@@ -147,7 +147,7 @@ export const korsordForBarn: Guide = {
       blocks: [
         {
           kind: 'p',
-          text: 'Hemma blir korsord ett lugnt alternativ till skärmspel, även när det löses på en skärm. Lös tillsammans med barnet, läs ledtrådarna högt och låt barnet skriva. Verktygen hjälper till när det tar stopp: kontrollera ett ord, avslöja en bokstav eller slå på kontroll medan man skriver, så att fel bokstäver markeras direkt. Vill du veta mer om formerna och storlekarna finns guiden om att [göra korsord online](/guides/gora-korsord).',
+          text: 'Hemma blir korsord ett lugnt alternativ till skärmspel, även när det löses på en skärm. Lös tillsammans med barnet, läs ledtrådarna högt och låt barnet skriva. Verktygen hjälper till när det tar stopp: kontrollera ett ord för att se vilken bokstav som är fel, eller avslöja en bokstav. Vill du veta mer om formerna och storlekarna finns guiden om att [göra korsord online](/guides/gora-korsord).',
         },
       ],
     },

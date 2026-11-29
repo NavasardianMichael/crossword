@@ -193,9 +193,9 @@
     "guestUsed": "You've used this month's free credits. Sign in for {count, plural, one {# more free credit} other {# more free credits}} every month, and to buy credits.",
     "refusedSignIn": "Your free credits don't cover this puzzle. Sign in for {count, plural, one {# more free credit} other {# more free credits}} every month, and to buy credits.",
     "refusedCredits": "Not enough credits for this puzzle. Top up to keep playing.",
-    "revealCost": "This reveal: {count, plural, one {# credit} other {# credits}}",
-    "refusedRevealSignIn": "Your free credits don't cover this reveal. Sign in for {count, plural, one {# more free credit} other {# more free credits}} every month, and to buy credits.",
-    "refusedRevealCredits": "Not enough credits for this reveal. Top up to keep playing.",
+    "helpCost": "Price: {count, plural, one {# credit} other {# credits}}",
+    "refusedHelpSignIn": "Your free credits don't cover this. Sign in for {count, plural, one {# more free credit} other {# more free credits}} every month, and to buy credits.",
+    "refusedHelpCredits": "Not enough credits for this. Top up to keep playing.",
     "refusedFreeBusy": "Free credits are paused for a little while: a lot of puzzles were made with them in the last hour. Please try again later.",
     "signIn": "Sign in",
     "buyCredits": "Buy credits",
@@ -236,7 +236,7 @@
     "topicsSubtitle": "From backyard birds to famous rivers — or mix them all.",
     "faqTitle": "Questions and answers",
     "faq1Question": "Is Crossword AI free?",
-    "faq1Answer": "Every month you get 11 free credits — enough for a medium puzzle — with no sign-up, and signing in adds 11 more. After that, puzzles cost credits, bought once with no subscription. Opening a puzzle someone shared with you is always free; revealing letters costs credits.",
+    "faq1Answer": "Every month you get 11 free credits — enough for a medium puzzle — with no sign-up, and signing in adds 11 more. After that, puzzles cost credits, bought once with no subscription. Opening a puzzle someone shared with you is always free; checking and revealing letters costs credits.",
     "faq2Question": "Will I see the same words again?",
     "faq2Answer": "No. Your device keeps a list of the words it has already shown you and leaves them out of every new puzzle. If you clear your browser's site data, that list starts over. If you're signed in, your account keeps the list too, on every device.",
     "faq3Question": "Which languages can I play in?",
@@ -472,6 +472,10 @@
     },
     "clearWrong": "Clear wrong letters",
     "more": "More",
+    "fullscreen": {
+      "enter": "Full screen",
+      "exit": "Exit full screen"
+    },
     "zoom": {
       "label": "Zoom",
       "in": "Zoom in",
@@ -480,8 +484,6 @@
     },
     "settings": {
       "label": "Settings",
-      "autoCheck": "Check as I type",
-      "autoCheckHint": "Mark a wrong letter as soon as it goes in.",
       "skipFilled": "Skip filled cells",
       "skipFilledHint": "Typing jumps over cells that already have a letter."
     },
@@ -582,8 +584,8 @@
       {
         "title": "Getting help",
         "paragraphs": [
-          "Check marks wrong letters with a red strike-through and locks the right ones. Reveal fills in a letter, a word or the whole puzzle, for 0.1, 1 or 3 credits; revealed letters carry a small purple flag.",
-          "Turn on “Check as I type” in the settings if you'd like instant feedback."
+          "Check marks wrong letters with a red strike-through and locks the right ones, for 0.1, 0.5 or 1 credit (a letter, a word or the whole puzzle). Reveal fills in a letter, a word or the whole puzzle, for 0.1, 1 or 3 credits; revealed letters carry a small purple flag.",
+          "Clear wrong letters (0.5 credits) empties every letter a check has marked wrong. You never need to check at the end: the puzzle ends by itself the moment every letter is right."
         ]
       },
       {
@@ -607,7 +609,7 @@
           },
           {
             "question": "Is Crossword AI free?",
-            "answer": "Partly. Every month you get 11 free credits — enough for a medium puzzle — with no sign-up, and signing in adds 11 more each month. Free credits don't carry over to the next month. Beyond that, puzzles are paid with credits you buy: a pack is bought once — there's no subscription, bought credits never expire, and there are no ads. Opening a puzzle someone shared with you is always free; revealing letters costs credits."
+            "answer": "Partly. Every month you get 11 free credits — enough for a medium puzzle — with no sign-up, and signing in adds 11 more each month. Free credits don't carry over to the next month. Beyond that, puzzles are paid with credits you buy: a pack is bought once — there's no subscription, bought credits never expire, and there are no ads. Opening a puzzle someone shared with you is always free; checking and revealing letters costs credits."
           },
           {
             "question": "Do I need an account?",
@@ -665,7 +667,7 @@
           },
           {
             "question": "Can I check my answers or get a hint?",
-            "answer": "Yes. Check marks wrong letters in one cell, one word or the whole puzzle, and Reveal fills in a letter, a word or everything, for 0.1, 1 or 3 credits. Turn on “Check as I type” in the settings to see mistakes the moment you make them."
+            "answer": "Yes. Check marks wrong letters in one cell, one word or the whole puzzle, for 0.1, 0.5 or 1 credit, and Reveal fills in a letter, a word or everything, for 0.1, 1 or 3 credits. You don't need a check to finish: the puzzle ends by itself the moment every letter is right."
           },
           {
             "question": "How are Armenian ու and և, and Russian Ё, handled?",
@@ -790,7 +792,7 @@
       {
         "title": "Free and bought credits",
         "paragraphs": [
-          "Each device gets 11 free credits every calendar month, and each account 11 more. Free credits are spent before bought ones and do not carry over to the next month. Puzzles are paid with credits, at the price shown before you create one; a puzzle is charged when it is built. Revealing letters costs credits on any puzzle: 0.1 credit for a letter, 1 for a word and 3 for the whole puzzle, charged when you reveal. Opening a stored puzzle is free.",
+          "Each device gets 11 free credits every calendar month, and each account 11 more. Free credits are spent before bought ones and do not carry over to the next month. Puzzles are paid with credits, at the price shown before you create one; a puzzle is charged when it is built. Help on any puzzle costs credits, charged when you use it: checking costs 0.1 credit for a letter, 0.5 for a word and 1 for the whole puzzle; revealing 0.1 for a letter, 1 for a word and 3 for the whole puzzle; clearing wrong letters 0.5. Opening a stored puzzle is free.",
           "Credits are bought in packs with a one-time payment — there is no subscription — and bought credits never expire. Credits have no cash value and cannot be transferred."
         ]
       },
@@ -829,8 +831,8 @@
     "guestText": "Sign in for {count, plural, one {# more free credit} other {# more free credits}} every month on your account, and to buy credits.",
     "pricesTitle": "What a puzzle costs",
     "pricesText": "In credits, by size and difficulty. Opening a puzzle someone shared with you, or one from your history, is always free.",
-    "revealTitle": "What a reveal costs",
-    "revealText": "Stuck? Reveal a letter, a word or the whole grid on any puzzle, the daily and shared ones too.",
+    "helpTitle": "What help costs",
+    "helpText": "Stuck? Check or reveal a letter, a word or the whole grid on any puzzle, the daily and shared ones too.",
     "size": "Size",
     "packsTitle": "Credit packs",
     "packs": {

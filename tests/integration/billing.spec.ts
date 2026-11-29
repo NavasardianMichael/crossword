@@ -6,6 +6,8 @@ import { config } from '../../server/src/config'
 import { prisma } from '../../server/src/lib/prisma'
 import {
   BILLING_CODE,
+  CHECK_CREDITS,
+  CLEAR_WRONG_CREDITS,
   CREDIT_PACKS,
   FREE_MONTHLY_CREDITS,
   fromTenths,
@@ -165,9 +167,10 @@ describe('free credits', () => {
   })
 })
 
-describe('reveals', () => {
-  const reveal = (cookie: string, ip: string, puzzleId: string, scope: unknown) =>
-    request(app).post(`/puzzles/${puzzleId}/reveal`).set('Origin', ORIGIN).set('X-Forwarded-For', ip).set('Cookie', cookie).send({ scope })
+describe('help on the board', () => {
+  const help = (cookie: string, ip: string, puzzleId: string, action: unknown, scope?: unknown) =>
+    request(app).post(`/puzzles/${puzzleId}/help`).set('Origin', ORIGIN).set('X-Forwarded-For', ip).set('Cookie', cookie).send({ action, scope })
+  const reveal = (cookie: string, ip: string, puzzleId: string, scope: unknown) => help(cookie, ip, puzzleId, 'reveal', scope)
 
   /** A puzzle to reveal on, built by an account of its own so the payer's credits stay untouched. */
   const storedPuzzle = async (ip: string) => {
@@ -225,10 +228,33 @@ describe('reveals', () => {
     expect(await freeSpentBy(`guest:${guestId}`)).toBe(FREE_MONTHLY_CREDITS)
   })
 
-  it('refuses an unknown puzzle or scope', async () => {
+  it('charges checks and clearing wrong letters at their own prices, with their own reasons', async () => {
+    const puzzleId = await storedPuzzle('10.0.1.5')
+    const { user, cookie } = await newUser(0)
+
+    for (const scope of ['cell', 'word', 'puzzle']) expect((await help(cookie, '10.0.1.5', puzzleId, 'check', scope)).status).toBe(200)
+    const cleared = await help(cookie, '10.0.1.5', puzzleId, 'clearWrong')
+    expect(cleared.status).toBe(200)
+    expect(cleared.body.value.freeCredits).toBeCloseTo(
+      FREE_MONTHLY_CREDITS - CHECK_CREDITS.cell - CHECK_CREDITS.word - CHECK_CREDITS.puzzle - CLEAR_WRONG_CREDITS,
+      5
+    )
+
+    const spends = await prisma.freeSpend.findMany({ where: { holder: `user:${user.id}` }, orderBy: { createdAt: 'asc' } })
+    expect(spends).toMatchObject([
+      { amount: 1, reason: 'check' },
+      { amount: 5, reason: 'check' },
+      { amount: 10, reason: 'check' },
+      { amount: 5, reason: 'clearWrong' },
+    ])
+  })
+
+  it('refuses an unknown puzzle, action or scope', async () => {
     const { user, cookie } = await newUser(10)
     const puzzleId = await storedPuzzle('10.0.1.4')
     expect((await reveal(cookie, '10.0.1.4', puzzleId, 'grid')).status).toBe(400)
+    expect((await help(cookie, '10.0.1.4', puzzleId, 'solve', 'cell')).status).toBe(400)
+    expect((await help(cookie, '10.0.1.4', puzzleId, 'check')).status).toBe(400)
     expect((await reveal(cookie, '10.0.1.4', 'Missing000', 'cell')).status).toBe(404)
     expect(await freeSpentBy(`user:${user.id}`)).toBe(0)
   })

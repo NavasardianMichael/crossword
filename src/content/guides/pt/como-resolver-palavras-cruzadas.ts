@@ -20,7 +20,7 @@ export const comoResolverPalavrasCruzadas: Guide = {
     'palavras cruzadas online',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-11-29',
   intro: [
     'Saber como resolver palavras cruzadas não depende de ter um dicionário na cabeça. Quem termina a grade do jornal de domingo sem suar não conhece mais palavras do que você: sabe por onde começar, como ler uma dica e o que fazer quando um canto não sai. São truques que se aprendem, e este guia reúne os principais.',
     'Eles valem tanto para as palavras cruzadas clássicas quanto para o autodefinido, no papel ou no celular. No fim, você encontra algumas dicas de exemplo para treinar e um jeito simples de subir de nível, do fácil ao difícil, sem perder a vontade no caminho.',
@@ -105,7 +105,7 @@ export const comoResolverPalavrasCruzadas: Guide = {
         {
           kind: 'list',
           items: [
-            '**Conferir enquanto digito** marca uma letra errada assim que ela entra: ótimo para aprender, menos para se exibir.',
+            '**Conferir letra** e **Conferir palavra** tiram uma dúvida pontual sem entregar o resto. E não precisa conferir no final: o jogo termina sozinho assim que todas as letras estão certas.',
             '**Pular casas preenchidas** faz o cursor passar por cima das letras que você já tem.',
             'O **cronômetro** ajuda a medir o seu progresso, e o **zoom** aproxima a grade em telas pequenas.',
             'O seu progresso fica salvo no aparelho: dá para fechar a aba e continuar outro dia.',

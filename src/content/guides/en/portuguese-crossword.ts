@@ -20,7 +20,7 @@ export const portugueseCrossword: Guide = {
     'palavras cruzadas diretas',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-11-29',
   intro: [
     'A Portuguese crossword, the **palavras cruzadas**, is a favorite pastime across Brazil, where puzzle magazines fill the newsstands and the format with clues printed inside the grid, palavras cruzadas diretas, is many people’s first puzzle. If you are learning Portuguese, grew up speaking it in a Brazilian or Portuguese family abroad, or just want a puzzle in your own language, this guide is for you.',
     'Every puzzle on this site is made in Portuguese from scratch: the words and clues are written natively in Brazilian Portuguese, never translated from English, and code checks every answer before it reaches the grid. The buttons at the end of this page open the Portuguese version of the site, where the words, clues and menus are all in Portuguese.',
@@ -149,7 +149,7 @@ export const portugueseCrossword: Guide = {
     {
       question: 'Are Portuguese crosswords good for learners?',
       answer:
-        'Yes, for vocabulary and reading. Start with a small grid on easy, use check as you type, and move up to medium when it feels comfortable.',
+        'Yes, for vocabulary and reading. Start with a small grid on easy, check a word when you are unsure of it, and move up to medium when it feels comfortable.',
     },
     {
       question: 'Is it free?',

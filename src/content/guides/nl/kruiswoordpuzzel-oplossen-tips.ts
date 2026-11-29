@@ -20,7 +20,7 @@ export const kruiswoordpuzzelOplossenTips: Guide = {
     'kruiswoord oplossen',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-11-29',
   intro: [
     'Een kruiswoordpuzzel oplossen draait minder om wat je weet dan om hoe je het aanpakt. Wie weet waar je begint, hoe je kruisingen gebruikt en wat een omschrijving eigenlijk vraagt, komt ook door een puzzel waarvan de helft van de antwoorden eerst een raadsel is. Het goede nieuws: die aanpak kun je oefenen, en dat gaat sneller dan je denkt.',
     'Hieronder vind je de tips die ervaren puzzelaars vaak niet eens meer bewust toepassen: van de eerste ronde door de hints tot de soorten omschrijvingen en de momenten waarop echt niets meer lukt. Aan het eind staat een eenvoudig plan om van makkelijk naar moeilijk te groeien.',
@@ -136,7 +136,7 @@ export const kruiswoordpuzzelOplossenTips: Guide = {
         {
           kind: 'list',
           items: [
-            '“Controleren terwijl ik typ” markeert een foute letter zodra hij in het vakje staat. Ideaal om te leren, voor fanatiekelingen liever uit.',
+            'Twijfel je aan één letter, controleer dan alleen die letter of dat woord in plaats van de hele puzzel. Een controle aan het eind is niet nodig: de puzzel eindigt vanzelf zodra elke letter klopt.',
             '“Ingevulde vakjes overslaan” laat de cursor over vakjes springen waar al een letter staat.',
             '“Verkeerde letters wissen” ruimt na een controle op, zonder de goede letters aan te raken.',
             'De timer laat zien hoe lang je bezig bent, en met inzoomen houd je ook een groot raster op je telefoon overzichtelijk.',

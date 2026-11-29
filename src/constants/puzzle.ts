@@ -195,7 +195,7 @@ export type PuzzleView = {
 
 /**
  * Credits: what a new puzzle costs, by size plus a step per difficulty — 5 to 17. Opening a
- * stored puzzle (a shared link, history) is free; building one and revealing letters are charged.
+ * stored puzzle (a shared link, history) is free; building one and help on the board (check, reveal, clear) are charged.
  * `docs/BILLING.md` is the business model in one page — change both together.
  */
 export const SIZE_CREDITS: Record<PuzzleSize, number> = { small: 5, medium: 10, large: 15 }
@@ -221,21 +221,33 @@ export type CreditPackId = (typeof CREDIT_PACKS)[number]['id']
 export const isCreditPackId = (value: unknown): value is CreditPackId => CREDIT_PACKS.some(({ id }) => id === value)
 
 /**
- * Balances are kept in tenths of a credit (as money is kept in cents), so a letter reveal can
+ * Balances are kept in tenths of a credit (as money is kept in cents), so a letter check or reveal can
  * cost 0.1. Prices and the wire speak credits; only the database and the charge speak tenths.
  */
 export const CREDIT_TENTHS = 10
 export const toTenths = (credits: number): number => Math.round(credits * CREDIT_TENTHS)
 export const fromTenths = (tenths: number): number => tenths / CREDIT_TENTHS
 
-/** What a reveal costs, in credits — on every puzzle, the daily and shared ones too (`docs/BILLING.md`). */
-export const REVEAL_SCOPES = ['cell', 'word', 'puzzle'] as const
-export type RevealScope = (typeof REVEAL_SCOPES)[number]
-export const REVEAL_CREDITS: Record<RevealScope, number> = { cell: 0.1, word: 1, puzzle: 3 }
+/**
+ * What help on the board costs, in credits — on every puzzle, the daily and shared ones too
+ * (`docs/BILLING.md`). Checking and revealing work on a letter, a word or the whole puzzle;
+ * clearing wrong letters always works on the whole puzzle (scope `puzzle`).
+ */
+export const HELP_ACTIONS = ['check', 'reveal', 'clearWrong'] as const
+export type HelpAction = (typeof HELP_ACTIONS)[number]
+export const HELP_SCOPES = ['cell', 'word', 'puzzle'] as const
+export type HelpScope = (typeof HELP_SCOPES)[number]
+export const CHECK_CREDITS: Record<HelpScope, number> = { cell: 0.1, word: 0.5, puzzle: 1 }
+export const REVEAL_CREDITS: Record<HelpScope, number> = { cell: 0.1, word: 1, puzzle: 3 }
+export const CLEAR_WRONG_CREDITS = 0.5
 
-export const isRevealScope = (value: unknown): value is RevealScope => REVEAL_SCOPES.includes(value as RevealScope)
+export const helpCredits = (action: HelpAction, scope: HelpScope): number =>
+  action === 'clearWrong' ? CLEAR_WRONG_CREDITS : (action === 'check' ? CHECK_CREDITS : REVEAL_CREDITS)[scope]
 
-/** Envelope codes of a refused `POST /puzzles` or `POST /puzzles/:id/reveal`: HTTP 402, or 429 for `freeBusy`. */
+export const isHelpAction = (value: unknown): value is HelpAction => HELP_ACTIONS.includes(value as HelpAction)
+export const isHelpScope = (value: unknown): value is HelpScope => HELP_SCOPES.includes(value as HelpScope)
+
+/** Envelope codes of a refused `POST /puzzles` or `POST /puzzles/:id/help`: HTTP 402, or 429 for `freeBusy`. */
 export const BILLING_CODE = {
   /** A guest's free credits do not cover the puzzle: signing in gives more each month and lets them buy credits. */
   signInRequired: 4021,

@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest'
 import { LOCALES } from '@i18n/config'
-import { CONTENT_UPDATED_AT, LEGAL_UPDATED_AT } from '@constants/legal'
+import { CONTENT_UPDATED_AT } from '@constants/legal'
 import { TOPICS } from '@constants/puzzle'
-import { INDEXABLE_ROUTES } from '@constants/routes'
+import { SITEMAP_ROUTES } from '@constants/routes'
 import { GUIDES } from '@content/index'
 import { GUIDE_LOCALES } from '@content/locales'
 import robots from '../../../src/app/robots'
@@ -16,7 +16,11 @@ describe('sitemap', () => {
   const guideEntries = all.filter(({ url }) => isGuide(url))
 
   it('lists every public page and topic page in every locale', () => {
-    expect(entries).toHaveLength((INDEXABLE_ROUTES.length + TOPICS.length) * LOCALES.length)
+    expect(entries).toHaveLength((SITEMAP_ROUTES.length + TOPICS.length) * LOCALES.length)
+  })
+
+  it('leaves out credits, contact and the legal pages, which nobody searches for', () => {
+    expect(entries.filter(({ url }) => /\/(credits|contact|privacy|terms)$/.test(url))).toEqual([])
   })
 
   it('lists every guide, and the guides hub of every language that has guides', () => {
@@ -51,10 +55,7 @@ describe('sitemap', () => {
   })
 
   it('dates entries by when the copy changed, not by the build', () => {
-    for (const { url, lastModified } of entries) {
-      const expected = /\/(privacy|terms)$/.test(url) ? LEGAL_UPDATED_AT : CONTENT_UPDATED_AT
-      expect(new Date(lastModified!).getTime()).toBe(expected.getTime())
-    }
+    for (const { lastModified } of entries) expect(new Date(lastModified!).getTime()).toBe(CONTENT_UPDATED_AT.getTime())
   })
 
   it('lists the FAQ page', () => {
@@ -74,10 +75,6 @@ describe('sitemap', () => {
 
   it('lets crawlers fetch the linked, noindexed history page, so they see its noindex', () => {
     expect(JSON.stringify(robots().rules)).not.toContain('history')
-  })
-
-  it('lists the pricing page', () => {
-    expect(entries.some(({ url }) => url.endsWith('/en/credits'))).toBe(true)
   })
 
   it('lets link-preview bots fetch shared puzzles (they stay out of search through noindex)', () => {

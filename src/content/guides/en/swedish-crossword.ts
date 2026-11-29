@@ -20,7 +20,7 @@ export const swedishCrossword: Guide = {
     'svenska korsord',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-11-29',
   intro: [
     'A Swedish crossword, the **korsord**, has a special place in puzzle history: the style with clues printed inside the grid and arrows pointing to the answers is so closely linked to Sweden that much of Europe simply names it after the country. Germans call it the Schwedenrätsel, Italians the schema svedese, the Dutch the Zweedse puzzel and Poles the krzyżówka szwedzka.',
     'Every puzzle on this site is made in Swedish from scratch: the words and clues are written natively in Swedish, never translated from English, and code checks every answer against the Swedish alphabet before it reaches the grid. The buttons at the end of this page open the Swedish version of the site, where words, clues and menus are all in Swedish.',
@@ -146,7 +146,7 @@ export const swedishCrossword: Guide = {
     {
       question: 'Is a korsord good for learning Swedish?',
       answer:
-        'Yes, for vocabulary and spelling. Start with a small easy grid, turn on check as you type, and move up to medium when it feels comfortable.',
+        'Yes, for vocabulary and spelling. Start with a small easy grid, let the crossing words confirm your spelling, and move up to medium when it feels comfortable.',
     },
     {
       question: 'Is it free?',

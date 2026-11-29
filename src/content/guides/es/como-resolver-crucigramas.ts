@@ -20,7 +20,7 @@ export const comoResolverCrucigramas: Guide = {
     'crusigramas',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-11-29',
   intro: [
     'Saber cómo resolver crucigramas no es cuestión de tener un diccionario en la cabeza. Quien termina el crucigrama del domingo sin sudar no conoce más palabras que tú: sabe por dónde empezar, cómo leer una definición y qué hacer cuando una esquina no sale. Son trucos que se aprenden, y esta guía los reúne.',
     'Sirven igual para el crucigrama clásico que para el autodefinido, en papel o en el móvil. Al final encontrarás unas cuantas definiciones de muestra para practicar y una forma sencilla de subir de nivel, de fácil a difícil, sin desanimarte por el camino.',
@@ -105,7 +105,7 @@ export const comoResolverCrucigramas: Guide = {
         {
           kind: 'list',
           items: [
-            '**Comprobar mientras escribo** marca una letra incorrecta en cuanto la escribes: ideal para aprender, menos para presumir.',
+            '**Comprobar letra** y **Comprobar palabra** resuelven una duda concreta sin destapar el resto. Y no hace falta comprobar al final: el crucigrama termina solo en cuanto todas las letras son correctas.',
             '**Saltar casillas llenas** hace que el cursor pase por encima de las letras que ya tienes.',
             'El **cronómetro** te deja medir tu progreso, y el **zoom** acerca la cuadrícula en pantallas pequeñas.',
             'Tu avance se guarda en el dispositivo: puedes cerrar la pestaña y seguir otro día.',

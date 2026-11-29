@@ -2,7 +2,7 @@ import { type PuzzleView, WORD_STATES, type WordState } from '@constants/puzzle'
 
 /**
  * Per-cell marks, as bit flags so a cell can be both revealed and checked. The solution is on
- * the device (a casual game), so checking is instant and works offline.
+ * the device (a casual game); a check is paid, so the store asks the server before marking.
  */
 export const MARK_WRONG = 1
 export const MARK_REVEALED = 2
@@ -33,6 +33,13 @@ export const checkCells = (puzzle: PuzzleView, entries: readonly string[], marks
   }
   return wrong
 }
+
+/**
+ * Whether checking `cells` would tell something new: a letter neither locked (checked right) nor
+ * already marked wrong. A paid check that would not is answered from the marks, free.
+ */
+export const wouldCheck = (entries: readonly string[], marks: readonly number[], cells: readonly number[]): boolean =>
+  cells.some((cell) => Boolean(entries[cell]) && !hasMark(marks, cell, MARK_LOCKED) && !hasMark(marks, cell, MARK_WRONG))
 
 /** Whether revealing `cells` would change a letter — a paid reveal that would not is never sent. */
 export const wouldReveal = (puzzle: PuzzleView, entries: readonly string[], cells: readonly number[]): boolean =>

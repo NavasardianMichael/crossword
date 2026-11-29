@@ -20,7 +20,7 @@ export const hebrewCrossword: Guide = {
     'תשבץ אונליין',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-11-29',
   intro: [
     'A Hebrew crossword is a תשבץ (tashbetz), and in Israel it is part of the weekend: newspapers print several, from quick definition grids to the famous תשבץ היגיון (tashbetz higayon), the “logic crossword” whose clues are built on wordplay. If you are looking for a Hebrew crossword puzzle online, a tashbetz is what you are after.',
     'This guide explains how a Hebrew crossword works on this site: why the grid runs from right to left, what happens to niqqud, and why the final letters ך ם ן ף ץ matter. The button at the end of the page opens the Hebrew version of the site, where every word, clue and menu is in Hebrew.',
@@ -136,7 +136,7 @@ export const hebrewCrossword: Guide = {
     {
       question: 'Is it good for learning Hebrew?',
       answer:
-        'Yes, from about the point where you can read simple words without niqqud. Start small and easy, turn on “check as I type”, and reveal a letter rather than a whole word when you are stuck.',
+        'Yes, from about the point where you can read simple words without niqqud. Start small and easy, check a doubtful word rather than guessing, and reveal a letter rather than a whole word when you are stuck.',
     },
   ],
   related: ['make', 'teachers', 'language-ar'],

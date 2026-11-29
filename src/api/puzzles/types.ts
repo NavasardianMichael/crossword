@@ -4,12 +4,13 @@ import type {
   CellView,
   Difficulty,
   Direction,
+  HelpAction,
+  HelpScope,
   Locale,
   PuzzleFormat,
   PuzzleSize,
   PuzzleView,
   ReportReason,
-  RevealScope,
   Topic,
   TopicChoice,
 } from '@constants/puzzle'
@@ -36,8 +37,8 @@ export type ResultPayload = { puzzleId: string; solved: boolean; revealedWordIds
 
 export type SendResultAPI = Endpoint<{ payload: ResultPayload; response: null; processed: null }>
 
-/** The balance after the charge; null while billing is off. */
-export type RevealAPI = Endpoint<{ payload: { puzzleId: string; scope: RevealScope }; response: BillingStatus | null; processed: BillingStatus | null }>
+/** Paid help on the board: the balance after the charge; null while billing is off. */
+export type HelpAPI = Endpoint<{ payload: { puzzleId: string; action: HelpAction; scope: HelpScope }; response: BillingStatus | null; processed: BillingStatus | null }>
 
 /** A puzzle this device was shown and its `WORD_STATES` codes, one per word. */
 export type PlayReport = { id: string; states: number[] }

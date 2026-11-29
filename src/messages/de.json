@@ -193,9 +193,9 @@
     "guestUsed": "Du hast die Gratis-Punkte dieses Monats aufgebraucht. Melde dich an, um jeden Monat {count, plural, one {# weiteren Gratis-Punkt} other {# weitere Gratis-Punkte}} zu erhalten und Guthaben zu kaufen.",
     "refusedSignIn": "Deine Gratis-Punkte reichen für dieses Rätsel nicht aus. Melde dich an, um jeden Monat {count, plural, one {# weiteren Gratis-Punkt} other {# weitere Gratis-Punkte}} zu erhalten und Guthaben zu kaufen.",
     "refusedCredits": "Nicht genug Guthaben für dieses Rätsel. Lade dein Konto auf, um weiterzuspielen.",
-    "revealCost": "Kosten fürs Aufdecken: {count, plural, one {# Guthabenpunkt} other {# Guthabenpunkte}}",
-    "refusedRevealSignIn": "Deine Gratis-Punkte reichen zum Aufdecken nicht aus. Melde dich an, um jeden Monat {count, plural, one {# weiteren Gratis-Punkt} other {# weitere Gratis-Punkte}} zu erhalten und Guthaben zu kaufen.",
-    "refusedRevealCredits": "Nicht genug Guthaben zum Aufdecken. Lade dein Konto auf, um weiterzuspielen.",
+    "helpCost": "Preis: {count, plural, one {# Guthabenpunkt} other {# Guthabenpunkte}}",
+    "refusedHelpSignIn": "Deine Gratis-Punkte reichen dafür nicht aus. Melde dich an, um jeden Monat {count, plural, one {# weiteren Gratis-Punkt} other {# weitere Gratis-Punkte}} zu erhalten und Guthaben zu kaufen.",
+    "refusedHelpCredits": "Nicht genug Guthaben dafür. Lade dein Konto auf, um weiterzuspielen.",
     "refusedFreeBusy": "Gratis-Punkte sind gerade kurz pausiert, weil in der letzten Stunde sehr viele Rätsel damit erstellt wurden. Versuch es bitte später noch einmal.",
     "signIn": "Anmelden",
     "buyCredits": "Guthaben kaufen",
@@ -236,7 +236,7 @@
     "topicsSubtitle": "Von den Vögeln im Garten bis zu berühmten Flüssen, oder misch alle Themen.",
     "faqTitle": "Fragen und Antworten",
     "faq1Question": "Ist Kreuzworträtsel KI kostenlos?",
-    "faq1Answer": "Jeden Monat bekommst du 11 kostenlose Guthabenpunkte – genug für ein mittleres Rätsel –, ganz ohne Registrierung, und mit der Anmeldung kommen 11 weitere dazu. Danach kosten Rätsel Guthaben, das du einmalig und ohne Abo kaufst. Ein Rätsel zu öffnen, das jemand mit dir geteilt hat, ist immer kostenlos; Buchstaben aufzudecken kostet Guthaben.",
+    "faq1Answer": "Jeden Monat bekommst du 11 kostenlose Guthabenpunkte – genug für ein mittleres Rätsel –, ganz ohne Registrierung, und mit der Anmeldung kommen 11 weitere dazu. Danach kosten Rätsel Guthaben, das du einmalig und ohne Abo kaufst. Ein Rätsel zu öffnen, das jemand mit dir geteilt hat, ist immer kostenlos; Buchstaben zu prüfen und aufzudecken kostet Guthaben.",
     "faq2Question": "Sehe ich dieselben Wörter wieder?",
     "faq2Answer": "Nein. Dein Gerät führt eine Liste der Wörter, die es schon gezeigt hat, und lässt sie aus jedem neuen Rätsel weg. Wenn du die Website-Daten im Browser löschst, fängt die Liste von vorn an. Bist du angemeldet, führt auch dein Konto diese Liste, und zwar auf jedem Gerät.",
     "faq3Question": "In welchen Sprachen kann ich spielen?",
@@ -472,6 +472,10 @@
     },
     "clearWrong": "Falsche Buchstaben löschen",
     "more": "Mehr",
+    "fullscreen": {
+      "enter": "Vollbild",
+      "exit": "Vollbild beenden"
+    },
     "zoom": {
       "label": "Zoom",
       "in": "Vergrößern",
@@ -480,8 +484,6 @@
     },
     "settings": {
       "label": "Einstellungen",
-      "autoCheck": "Beim Tippen prüfen",
-      "autoCheckHint": "Markiert einen falschen Buchstaben, sobald er steht.",
       "skipFilled": "Gefüllte Felder überspringen",
       "skipFilledHint": "Beim Tippen werden Felder übersprungen, die schon einen Buchstaben haben."
     },
@@ -583,8 +585,8 @@
       {
         "title": "Hilfe holen",
         "paragraphs": [
-          "Prüfen streicht falsche Buchstaben durch und sperrt die richtigen. Aufdecken füllt für 0,1, 1 oder 3 Guthabenpunkte einen Buchstaben, ein Wort oder das ganze Rätsel. Aufgedeckte Buchstaben tragen ein kleines lila Fähnchen.",
-          "Schalt «Beim Tippen prüfen» in den Einstellungen ein, wenn du es sofort sehen willst."
+          "Prüfen streicht falsche Buchstaben durch und sperrt die richtigen – für einen Buchstaben 0,1 Guthabenpunkte, für ein Wort 0,5 und für das ganze Rätsel 1. Aufdecken füllt für 0,1, 1 oder 3 Guthabenpunkte einen Buchstaben, ein Wort oder das ganze Rätsel. Aufgedeckte Buchstaben tragen ein kleines lila Fähnchen.",
+          "„Falsche Buchstaben löschen“ (0,5 Guthabenpunkte) leert jeden Buchstaben, den eine Prüfung als falsch markiert hat. Am Ende musst du nichts prüfen: Das Rätsel endet von selbst, sobald jeder Buchstabe stimmt."
         ]
       },
       {
@@ -608,7 +610,7 @@
           },
           {
             "question": "Ist Kreuzworträtsel KI kostenlos?",
-            "answer": "Teilweise. Jeden Monat bekommst du 11 kostenlose Guthabenpunkte – genug für ein mittleres Rätsel –, ganz ohne Anmelden, und mit einer Anmeldung kommen jeden Monat 11 weitere dazu. Gratis-Punkte werden nicht in den nächsten Monat übertragen. Darüber hinaus werden Rätsel mit gekauftem Guthaben bezahlt: Du kaufst einmalig ein Paket – es gibt kein Abo, gekauftes Guthaben verfällt nie und es gibt keine Werbung. Ein Rätsel zu öffnen, das jemand mit dir geteilt hat, ist immer gratis; Buchstaben aufzudecken kostet Guthaben."
+            "answer": "Teilweise. Jeden Monat bekommst du 11 kostenlose Guthabenpunkte – genug für ein mittleres Rätsel –, ganz ohne Anmelden, und mit einer Anmeldung kommen jeden Monat 11 weitere dazu. Gratis-Punkte werden nicht in den nächsten Monat übertragen. Darüber hinaus werden Rätsel mit gekauftem Guthaben bezahlt: Du kaufst einmalig ein Paket – es gibt kein Abo, gekauftes Guthaben verfällt nie und es gibt keine Werbung. Ein Rätsel zu öffnen, das jemand mit dir geteilt hat, ist immer gratis; Buchstaben zu prüfen und aufzudecken kostet Guthaben."
           },
           {
             "question": "Brauche ich ein Konto?",
@@ -666,7 +668,7 @@
           },
           {
             "question": "Kann ich meine Antworten überprüfen oder einen Tipp bekommen?",
-            "answer": "Ja. „Prüfen“ markiert falsche Buchstaben in einem Kästchen, einem Wort oder im gesamten Rätsel, und „Enthüllen“ füllt für 0,1, 1 oder 3 Guthabenpunkte einen Buchstaben, ein Wort oder alles aus. Aktiviere „Beim Tippen prüfen“ in den Einstellungen, um Fehler sofort zu sehen."
+            "answer": "Ja. „Prüfen“ markiert falsche Buchstaben in einem Kästchen, einem Wort oder im gesamten Rätsel, für 0,1, 0,5 oder 1 Guthabenpunkt, und „Aufdecken“ füllt für 0,1, 1 oder 3 Guthabenpunkte einen Buchstaben, ein Wort oder alles aus. Zum Abschließen brauchst du keine Prüfung: Das Rätsel endet von selbst, sobald jeder Buchstabe stimmt."
           },
           {
             "question": "Wie werden armenisch ու und և sowie russisch Ё gehandhabt?",
@@ -791,7 +793,7 @@
       {
         "title": "Kostenloses und gekauftes Guthaben",
         "paragraphs": [
-          "Jedes Gerät erhält in jedem Kalendermonat 11 kostenlose Guthabenpunkte, und jedes Konto 11 weitere. Kostenlose Punkte werden vor gekauften verbraucht und nicht in den nächsten Monat übertragen. Rätsel werden mit Guthaben bezahlt, zum Preis, der vor der Erstellung angezeigt wird; ein Rätsel wird berechnet, wenn es erstellt wird. Das Aufdecken von Buchstaben kostet bei jedem Rätsel Guthaben: 0,1 Guthabenpunkte für einen Buchstaben, 1 für ein Wort und 3 für das ganze Rätsel, abgebucht beim Aufdecken. Das Öffnen eines gespeicherten Rätsels ist kostenlos.",
+          "Jedes Gerät erhält in jedem Kalendermonat 11 kostenlose Guthabenpunkte, und jedes Konto 11 weitere. Kostenlose Punkte werden vor gekauften verbraucht und nicht in den nächsten Monat übertragen. Rätsel werden mit Guthaben bezahlt, zum Preis, der vor der Erstellung angezeigt wird; ein Rätsel wird berechnet, wenn es erstellt wird. Hilfe kostet bei jedem Rätsel Guthaben und wird bei der Nutzung abgebucht: Prüfen kostet 0,1 Guthabenpunkte für einen Buchstaben, 0,5 für ein Wort und 1 für das ganze Rätsel; Aufdecken 0,1 für einen Buchstaben, 1 für ein Wort und 3 für das ganze Rätsel; das Löschen falscher Buchstaben 0,5. Das Öffnen eines gespeicherten Rätsels ist kostenlos.",
           "Guthaben wird in Paketen mit einer einmaligen Zahlung gekauft – es gibt kein Abo – und gekauftes Guthaben verfällt nie. Guthaben hat keinen Geldwert und kann nicht übertragen werden."
         ]
       },
@@ -830,8 +832,8 @@
     "guestText": "Melde dich an, um jeden Monat {count, plural, one {# weiteren Gratis-Punkt} other {# weitere Gratis-Punkte}} auf dein Konto zu erhalten und Guthaben zu kaufen.",
     "pricesTitle": "Was ein Rätsel kostet",
     "pricesText": "In Guthabenpunkten, nach Größe und Schwierigkeitsgrad. Das Öffnen eines geteilten Rätsels oder eines Rätsels aus deinem Verlauf ist immer kostenlos.",
-    "revealTitle": "Was Aufdecken kostet",
-    "revealText": "Du kommst nicht weiter? Deck bei jedem Rätsel einen Buchstaben, ein Wort oder das ganze Gitter auf – auch beim täglichen Rätsel und bei geteilten Rätseln.",
+    "helpTitle": "Was Hilfe kostet",
+    "helpText": "Du kommst nicht weiter? Prüf oder deck bei jedem Rätsel einen Buchstaben, ein Wort oder das ganze Gitter auf – auch beim täglichen Rätsel und bei geteilten Rätseln.",
     "size": "Größe",
     "packsTitle": "Guthaben-Pakete",
     "packs": {

@@ -22,7 +22,7 @@ export const armenianCrossword: Guide = {
     'հայերեն սկանվորդ',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-11-29',
   intro: [
     'An Armenian crossword is one of the gentlest ways to keep the language alive in your head. Maybe you grew up speaking Armenian at home but rarely read it, maybe you are learning it as an adult, or maybe you simply miss the «խաչբառ» (khachbar) your grandparents solved over coffee. Whatever brought you here, a grid of Armenian letters asks you to read, recall and spell, and it does so in ten relaxed minutes.',
     'This site makes crossword puzzles in Armenian from scratch. Every word and every clue is written natively in Armenian, never translated from English, and the grid follows the rules of the Armenian alphabet, including the letters that look like two characters but fill a single square. The buttons at the end of this page open the Armenian version of the site, where the menus, the words and the clues are all in Armenian.',
@@ -74,7 +74,7 @@ export const armenianCrossword: Guide = {
         },
         {
           kind: 'tip',
-          text: 'Not sure about a letter? Turn on “check as I type” from the puzzle menu and wrong letters are marked the moment you enter them. It is a quick way to learn which of ռ or ր a word really takes.',
+          text: 'Not sure about a letter? Use “Check letter” on it, and a wrong one is marked with a strike-through. It is a quick way to learn which of ռ or ր a word really takes.',
         },
       ],
     },

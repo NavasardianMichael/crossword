@@ -193,9 +193,9 @@
     "guestUsed": "Bạn đã dùng hết tín dụng miễn phí của tháng này. Đăng nhập để nhận thêm {count, plural, other {# tín dụng miễn phí}} mỗi tháng và mua tín dụng.",
     "refusedSignIn": "Tín dụng miễn phí của bạn không đủ cho câu đố này. Đăng nhập để nhận thêm {count, plural, other {# tín dụng miễn phí}} mỗi tháng và mua tín dụng.",
     "refusedCredits": "Không đủ tín dụng cho câu đố này. Nạp thêm để tiếp tục chơi.",
-    "revealCost": "Lần mở chữ này: {count, plural, other {# tín dụng}}",
-    "refusedRevealSignIn": "Tín dụng miễn phí của bạn không đủ cho lần mở chữ này. Đăng nhập để nhận thêm {count, plural, other {# tín dụng miễn phí}} mỗi tháng và mua tín dụng.",
-    "refusedRevealCredits": "Không đủ tín dụng cho lần mở chữ này. Nạp thêm để tiếp tục chơi.",
+    "helpCost": "Giá: {count, plural, other {# tín dụng}}",
+    "refusedHelpSignIn": "Tín dụng miễn phí của bạn không đủ cho việc này. Đăng nhập để nhận thêm {count, plural, other {# tín dụng miễn phí}} mỗi tháng và mua tín dụng.",
+    "refusedHelpCredits": "Không đủ tín dụng cho việc này. Nạp thêm để tiếp tục chơi.",
     "refusedFreeBusy": "Tín dụng miễn phí đang tạm dừng một lúc vì có rất nhiều câu đố được tạo bằng chúng trong giờ qua. Hãy thử lại sau.",
     "signIn": "Đăng nhập",
     "buyCredits": "Mua tín dụng",
@@ -236,7 +236,7 @@
     "topicsSubtitle": "Từ chim ngoài vườn đến những dòng sông nổi tiếng — hoặc trộn hết.",
     "faqTitle": "Hỏi và đáp",
     "faq1Question": "Ô chữ AI có miễn phí không?",
-    "faq1Answer": "Mỗi tháng bạn nhận được 11 tín dụng miễn phí — đủ cho một câu đố cỡ trung bình — không cần đăng ký, và đăng nhập sẽ cộng thêm 11 tín dụng nữa. Sau đó, các câu đố tốn tín dụng, mua một lần và không cần gia hạn hàng tháng. Mở câu đố do ai đó chia sẻ với bạn thì luôn miễn phí; còn mở chữ sẽ tốn tín dụng.",
+    "faq1Answer": "Mỗi tháng bạn nhận được 11 tín dụng miễn phí — đủ cho một câu đố cỡ trung bình — không cần đăng ký, và đăng nhập sẽ cộng thêm 11 tín dụng nữa. Sau đó, các câu đố tốn tín dụng, mua một lần và không cần gia hạn hàng tháng. Mở câu đố do ai đó chia sẻ với bạn thì luôn miễn phí; còn kiểm tra và mở chữ sẽ tốn tín dụng.",
     "faq2Question": "Tôi có gặp lại cùng một từ không?",
     "faq2Answer": "Không. Thiết bị giữ danh sách những từ đã hiện và bỏ chúng khỏi mọi ô chữ mới. Nếu bạn xóa dữ liệu trang trong trình duyệt, danh sách bắt đầu lại. Nếu bạn đăng nhập, tài khoản cũng giữ danh sách này trên mọi thiết bị.",
     "faq3Question": "Chơi được những ngôn ngữ nào?",
@@ -472,6 +472,10 @@
     },
     "clearWrong": "Xóa chữ sai",
     "more": "Thêm",
+    "fullscreen": {
+      "enter": "Toàn màn hình",
+      "exit": "Thoát toàn màn hình"
+    },
     "zoom": {
       "label": "Phóng",
       "in": "Phóng to",
@@ -480,8 +484,6 @@
     },
     "settings": {
       "label": "Cài đặt",
-      "autoCheck": "Kiểm tra khi đang gõ",
-      "autoCheckHint": "Đánh dấu chữ sai ngay khi nó được điền.",
       "skipFilled": "Nhảy ô đã có chữ",
       "skipFilledHint": "Khi gõ, con trỏ nhảy qua ô đã có chữ."
     },
@@ -582,8 +584,8 @@
       {
         "title": "Khi bí",
         "paragraphs": [
-          "Kiểm tra gạch ngang chữ sai bằng nét đỏ và khóa chữ đúng. Mở chữ điền một chữ (0,1 tín dụng), một từ (1 tín dụng) hoặc cả ô (3 tín dụng); chữ được mở có một lá cờ tím nhỏ.",
-          "Bật “Kiểm tra khi đang gõ” trong cài đặt nếu bạn muốn biết ngay."
+          "Kiểm tra gạch ngang chữ sai bằng nét đỏ và khóa chữ đúng, với giá 0,1 tín dụng cho một chữ, 0,5 cho một từ hoặc 1 cho cả ô. Mở chữ điền một chữ (0,1 tín dụng), một từ (1 tín dụng) hoặc cả ô (3 tín dụng); chữ được mở có một lá cờ tím nhỏ.",
+          "“Xóa chữ sai” (0,5 tín dụng) xóa mọi chữ mà lần kiểm tra đã đánh dấu là sai. Bạn không cần kiểm tra ở cuối: ô chữ tự kết thúc ngay khi mọi chữ đều đúng."
         ]
       },
       {
@@ -607,7 +609,7 @@
           },
           {
             "question": "Ô chữ AI có miễn phí không?",
-            "answer": "Một phần. Mỗi tháng bạn nhận được 11 tín dụng miễn phí — đủ cho một câu đố cỡ trung bình — không cần đăng ký, và đăng nhập sẽ có thêm 11 tín dụng mỗi tháng. Tín dụng miễn phí không được chuyển sang tháng sau. Ngoài ra, các câu đố được trả bằng tín dụng bạn mua: mỗi gói chỉ mua một lần — không có phí đăng ký định kỳ, tín dụng đã mua không bao giờ hết hạn và không có quảng cáo. Mở câu đố do ai đó chia sẻ luôn miễn phí; còn mở chữ sẽ tốn tín dụng."
+            "answer": "Một phần. Mỗi tháng bạn nhận được 11 tín dụng miễn phí — đủ cho một câu đố cỡ trung bình — không cần đăng ký, và đăng nhập sẽ có thêm 11 tín dụng mỗi tháng. Tín dụng miễn phí không được chuyển sang tháng sau. Ngoài ra, các câu đố được trả bằng tín dụng bạn mua: mỗi gói chỉ mua một lần — không có phí đăng ký định kỳ, tín dụng đã mua không bao giờ hết hạn và không có quảng cáo. Mở câu đố do ai đó chia sẻ luôn miễn phí; còn kiểm tra và mở chữ sẽ tốn tín dụng."
           },
           {
             "question": "Tôi có cần tài khoản không?",
@@ -665,7 +667,7 @@
           },
           {
             "question": "Tôi có thể kiểm tra câu trả lời hoặc nhận gợi ý không?",
-            "answer": "Có. Chức năng Kiểm tra sẽ đánh dấu ký tự sai trong một ô, một từ hoặc toàn bộ câu đố, còn Tiết lộ sẽ điền giúp một ký tự (0,1 tín dụng), một từ (1 tín dụng) hoặc tất cả (3 tín dụng). Bật “Kiểm tra khi nhập” trong cài đặt để thấy lỗi ngay khi bạn gõ."
+            "answer": "Có. Chức năng Kiểm tra sẽ đánh dấu chữ sai trong một ô (0,1 tín dụng), một từ (0,5 tín dụng) hoặc toàn bộ câu đố (1 tín dụng), còn Mở sẽ điền giúp một chữ (0,1 tín dụng), một từ (1 tín dụng) hoặc tất cả (3 tín dụng). Không cần kiểm tra mới hoàn thành được: câu đố tự kết thúc ngay khi mọi chữ đều đúng."
           },
           {
             "question": "Các chữ cái ու và և trong tiếng Armenia, và Ё trong tiếng Nga được xử lý thế nào?",
@@ -790,7 +792,7 @@
       {
         "title": "Tín dụng miễn phí và tín dụng đã mua",
         "paragraphs": [
-          "Mỗi thiết bị nhận được 11 tín dụng miễn phí mỗi tháng lịch, và mỗi tài khoản nhận thêm 11 tín dụng nữa. Tín dụng miễn phí được dùng trước tín dụng đã mua và không được chuyển sang tháng sau. Các câu đố được trả bằng tín dụng, theo giá hiển thị trước khi bạn tạo; câu đố bị tính phí khi nó được tạo ra. Việc mở chữ (hiện đáp án) tốn tín dụng trên mọi câu đố: 0,1 tín dụng cho một chữ, 1 cho một từ và 3 cho cả câu đố, được tính khi bạn mở chữ. Việc mở một câu đố đã lưu là miễn phí.",
+          "Mỗi thiết bị nhận được 11 tín dụng miễn phí mỗi tháng lịch, và mỗi tài khoản nhận thêm 11 tín dụng nữa. Tín dụng miễn phí được dùng trước tín dụng đã mua và không được chuyển sang tháng sau. Các câu đố được trả bằng tín dụng, theo giá hiển thị trước khi bạn tạo; câu đố bị tính phí khi nó được tạo ra. Trợ giúp trên mọi câu đố đều tốn tín dụng, được tính khi bạn dùng: kiểm tra tốn 0,1 tín dụng cho một chữ, 0,5 cho một từ và 1 cho cả câu đố; mở chữ (hiện đáp án) tốn 0,1 cho một chữ, 1 cho một từ và 3 cho cả câu đố; xóa chữ sai tốn 0,5. Việc mở một câu đố đã lưu là miễn phí.",
           "Tín dụng được mua theo gói bằng thanh toán một lần — không có phí đăng ký định kỳ — và tín dụng đã mua không bao giờ hết hạn. Tín dụng không có giá trị quy đổi thành tiền mặt và không thể chuyển nhượng."
         ]
       },
@@ -829,8 +831,8 @@
     "guestText": "Đăng nhập để nhận thêm {count, plural, other {# tín dụng miễn phí}} mỗi tháng vào tài khoản của bạn, và để mua tín dụng.",
     "pricesTitle": "Chi phí một câu đố",
     "pricesText": "Tính bằng tín dụng, theo kích thước và độ khó. Mở một câu đố do ai đó chia sẻ, hoặc từ lịch sử của bạn, luôn miễn phí.",
-    "revealTitle": "Chi phí một lần mở chữ",
-    "revealText": "Bí rồi? Mở một chữ, một từ hoặc cả lưới trên mọi câu đố, kể cả ô chữ hôm nay và câu đố được chia sẻ.",
+    "helpTitle": "Chi phí trợ giúp",
+    "helpText": "Bí rồi? Kiểm tra hoặc mở một chữ, một từ hoặc cả lưới trên mọi câu đố, kể cả ô chữ hôm nay và câu đố được chia sẻ.",
     "size": "Kích thước",
     "packsTitle": "Các gói tín dụng",
     "packs": {

@@ -17,9 +17,10 @@ import {
   type CreditPackId,
   FREE_MONTHLY_CREDITS,
   fromTenths,
+  type HelpAction,
+  helpCredits,
+  type HelpScope,
   type Locale,
-  REVEAL_CREDITS,
-  type RevealScope,
   toTenths,
 } from '../lib/puzzle.js'
 import type { RequestInfo } from '../lib/request-info.js'
@@ -147,12 +148,12 @@ export const assertCanPay = async (payer: Payer, credits: number): Promise<Payme
   return fromBought > 0 ? 'credits' : 'free'
 }
 
-type Reason = 'generation' | 'reveal'
+type Reason = 'generation' | HelpAction
 
 /**
  * This month's free credits first, bought credits for the rest; throws a 402 when the two do not
  * cover `price` (tenths), rolling the caller's transaction back. Only a puzzle's build passes the
- * hourly brake on free credits: a reveal costs no Gemini call.
+ * hourly brake on free credits: help on the board costs no Gemini call.
  */
 const charge = async (tx: Db, payer: Payer, price: number, puzzleId: string, reason: Reason): Promise<void> => {
   const month = monthOf()
@@ -181,11 +182,12 @@ export const chargeForPuzzle = (tx: Db, payer: Payer, credits: number, puzzleId:
   charge(tx, payer, toTenths(credits), puzzleId, 'generation')
 
 /**
- * Pays for a reveal on any stored puzzle — built here, shared, or the daily. The device fills
- * the letters in only once this answers; the balance after it goes back to the device.
+ * Pays for help on any stored puzzle — built here, shared, or the daily: a check, a reveal or
+ * clearing wrong letters. The device applies it only once this answers; the balance after it goes
+ * back to the device.
  */
-export const chargeForReveal = async (payer: Payer, puzzleId: string, scope: RevealScope): Promise<BillingStatus> => {
-  await prisma.$transaction((tx) => charge(tx, payer, toTenths(REVEAL_CREDITS[scope]), puzzleId, 'reveal'))
+export const chargeForHelp = async (payer: Payer, puzzleId: string, action: HelpAction, scope: HelpScope): Promise<BillingStatus> => {
+  await prisma.$transaction((tx) => charge(tx, payer, toTenths(helpCredits(action, scope)), puzzleId, action))
   return billingStatus(payer)
 }
 

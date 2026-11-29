@@ -15,7 +15,7 @@
   Free puzzles have a global hourly cap (`billing.ts`) and 70% of the Gemini budget (`freeShare`).
 - **Billing (`services/billing.ts`, `docs/BILLING.md`):** `POST /puzzles` is paid — this month's
   free credits (`FreeSpend`), then bought ones — inside the transaction that stores the puzzle, so a
-  refusal (402) stores nothing; `POST /puzzles/:id/reveal` is paid the same way, on its own. Every
+  refusal (402) stores nothing; `POST /puzzles/:id/help` (check, reveal, clear wrong letters) is paid the same way, on its own. Every
   stored amount is in tenths of a credit; convert with `toTenths`/`fromTenths` at the edges. Every balance change writes a `CreditEntry` in the same
   transaction; never update `User.credits` without one. The webhook stores each event raw
   (`PaymentEvent`) and trusts our `Payment` row, never the payload's `custom_data`; the

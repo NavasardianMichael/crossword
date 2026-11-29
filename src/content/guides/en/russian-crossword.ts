@@ -21,7 +21,7 @@ export const russianCrossword: Guide = {
     'сканворд онлайн',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-11-29',
   intro: [
     'A Russian crossword is a small, satisfying test of how well you really know the language. Russian has a long love affair with word puzzles: generations grew up with the «кроссворд» (krossvord) on the back page of a newspaper and the «сканворд» (skanvord) magazines sold at every kiosk and railway station. If you are learning Russian, grew up speaking it at home, or simply want a puzzle in your first language while living abroad, this is a good place to start.',
     'Every puzzle on this site is made in Russian from scratch: the words and clues are written natively in Russian, never translated from English, and code checks each answer against the Russian alphabet before it reaches the grid. The buttons at the end of this page open the Russian version of the site, where everything, menus included, is in Russian.',
@@ -64,7 +64,7 @@ export const russianCrossword: Guide = {
         },
         {
           kind: 'tip',
-          text: 'Learning the ЙЦУКЕН layout? Turn on “check as I type” in the puzzle menu: a wrong letter is marked as soon as you type it, so you learn the keys and the spelling at the same time.',
+          text: 'Learning the ЙЦУКЕН layout? Check each word you are unsure of: a wrong letter is marked with a strike-through, so you learn the keys and the spelling at the same time.',
         },
       ],
     },
@@ -151,7 +151,7 @@ export const russianCrossword: Guide = {
     {
       question: 'Is a Russian crossword good for learning Russian?',
       answer:
-        'It is good practice for reading and spelling. Start with a small, easy grid, use check as you type, and move up to medium once easy feels comfortable.',
+        'It is good practice for reading and spelling. Start with a small, easy grid, let the crossing words confirm your spelling, and move up to medium once easy feels comfortable.',
     },
     {
       question: 'Is it free?',

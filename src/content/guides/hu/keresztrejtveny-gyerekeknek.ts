@@ -21,7 +21,7 @@ export const keresztrejtvenyGyerekeknek: Guide = {
     'rejtvény gyerekeknek',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-11-29',
   intro: [
     'A keresztrejtvény gyerekeknek az egyik legegyszerűbb módja annak, hogy a szókincs, a helyesírás és a szövegértés úgy kerüljön be az órába, hogy közben senki ne érezze feladatnak. A rejtvénynek világos célja van, azonnal visszajelez, és ugyanolyan jó egyedül fejteni, mint párban. Működik alsó tagozaton, a magyart idegen nyelvként tanulóknál és otthon, a konyhaasztalnál is.',
     'Ezt az útmutatót tanítóknak, tanároknak, szülőknek és mindenkinek írtuk, aki nyelvet tanít vagy tanul. Megmutatjuk, hogyan válaszd ki a korosztálynak megfelelő szintet, hogyan nyomtass keresztrejtvényt megoldással, hogyan építsd be az órába, és miben segít a rejtvény a nyelvtanulóknak.',
@@ -147,7 +147,7 @@ export const keresztrejtvenyGyerekeknek: Guide = {
       blocks: [
         {
           kind: 'p',
-          text: 'Otthon a keresztrejtvény nyugodt alternatíva a képernyős játékok mellett, még akkor is, ha épp képernyőn fejtitek. Fejtsétek együtt: te olvasd fel a meghatározásokat, a gyerek írja be a betűket. Ha elakadtok, segítenek az eszközök: ellenőrizhettek egy szót, felfedhettek egy betűt, vagy bekapcsolhatjátok az ellenőrzést gépelés közben, hogy a hibás betű azonnal látszódjon. A formákról és méretekről többet a [keresztrejtvény készítésről](/guides/keresztrejtveny-keszites) szóló útmutatóban találsz.',
+          text: 'Otthon a keresztrejtvény nyugodt alternatíva a képernyős játékok mellett, még akkor is, ha épp képernyőn fejtitek. Fejtsétek együtt: te olvasd fel a meghatározásokat, a gyerek írja be a betűket. Ha elakadtok, segítenek az eszközök: ellenőrizhettek egy szót, hogy kiderüljön, melyik betű hibás, vagy felfedhettek egy betűt. A formákról és méretekről többet a [keresztrejtvény készítésről](/guides/keresztrejtveny-keszites) szóló útmutatóban találsz.',
         },
       ],
     },

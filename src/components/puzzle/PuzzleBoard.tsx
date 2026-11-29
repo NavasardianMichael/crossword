@@ -1,6 +1,6 @@
 'use client'
 
-import { type CSSProperties, useEffect, useState } from 'react'
+import { type CSSProperties, useCallback, useEffect, useState } from 'react'
 import { House, Plus, Share2 } from 'lucide-react'
 import { useTranslations } from 'next-intl'
 import { useBillingStore } from '@store/billing/store'
@@ -26,6 +26,7 @@ import { Spinner } from '@components/ui/Spinner'
 import { BoardViewport } from './BoardViewport'
 import { ClueBar } from './ClueBar'
 import { ClueLists } from './ClueLists'
+import { enterBrowserFullscreen, FocusBoard } from './FocusBoard'
 import { Grid } from './Grid'
 import { MissingPuzzle } from './MissingPuzzle'
 import { OnScreenKeyboard } from './OnScreenKeyboard'
@@ -42,7 +43,9 @@ import { Toolbar } from './Toolbar'
  *   keyboard. The clue list opens as a sheet from the menu, or sits beside the grid from `lg`.
  *   The site's header and footer step aside (globals.css `game-layout`, `game-page`);
  * - **desktop** (`lg`, a mouse): a page — heading, toolbar, clue bar and grid, with a clue
- *   panel beside it; from `xl` Across | grid | Down.
+ *   panel beside it; from `xl` Across | grid | Down;
+ * - **full screen** (the toolbar's toggle, either layout): only the actions, the grid and the
+ *   active clue (`FocusBoard`), until Escape or the toggle.
  *
  * The puzzle comes from the server render when online, otherwise from the device (it was saved
  * when it arrived), so a started game reopens offline. Progress is restored and saved as you go.
@@ -62,6 +65,13 @@ export const PuzzleBoard = ({ id, initial }: PuzzleBoardProps) => {
   const [shareOpen, setShareOpen] = useState(false)
   const [costOpen, setCostOpen] = useState(false)
   const [dismissedSolve, setDismissedSolve] = useState<number | null>(null)
+  const [focus, setFocus] = useState(false)
+  const exitFocus = useCallback(() => setFocus(false), [])
+  // The browser's full screen needs the tap itself, so it is asked for here, not in an effect.
+  const enterFocus = () => {
+    enterBrowserFullscreen()
+    setFocus(true)
+  }
   const puzzle = usePlayStore.use.puzzle()
   const status = usePlayStore.use.status()
   const announcement = usePlayStore.use.announcement()
@@ -204,6 +214,15 @@ export const PuzzleBoard = ({ id, initial }: PuzzleBoardProps) => {
     </>
   )
 
+  if (focus) {
+    return (
+      <>
+        <FocusBoard onExit={exitFocus} />
+        {dialogs}
+      </>
+    )
+  }
+
   if (game) {
     const showKeyboard = coarse && status === 'playing'
     return (
@@ -214,6 +233,7 @@ export const PuzzleBoard = ({ id, initial }: PuzzleBoardProps) => {
             <PuzzleHeading puzzle={puzzle} compact />
             <Toolbar
               compact={{ onNewPuzzle: requestNewPuzzle, onShare: () => setShareOpen(true), onShowClues: () => setCluesOpen(true), creating }}
+              fullscreen={{ active: false, onToggle: enterFocus }}
               className='ms-auto shrink-0'
             />
           </div>
@@ -283,7 +303,7 @@ export const PuzzleBoard = ({ id, initial }: PuzzleBoardProps) => {
           </Button>
         </div>
         {createError ? <CreateErrorAlert error={createError} onRetry={newPuzzle} /> : null}
-        <Toolbar />
+        <Toolbar fullscreen={{ active: false, onToggle: enterFocus }} />
         <ClueBar />
         <BoardViewport key={puzzle.id} columns={puzzle.width} rows={puzzle.height} className='mx-auto w-full' style={boardStyle}>
           <Grid focusOnOpen />

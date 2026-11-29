@@ -20,7 +20,7 @@ export const polishCrossword: Guide = {
     'krzyżówka szwedzka',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-11-29',
   intro: [
     'A Polish crossword, the **krzyżówka**, is a national pastime: puzzle magazines fill the kiosks, and a pen and a krzyżówka are standard equipment for a long train journey or a lazy afternoon at the allotment. If you are learning Polish, grew up in a Polish family abroad, or simply want a puzzle in your own language, this guide shows what makes Polish special in a grid.',
     'Every puzzle on this site is made in Polish from scratch: the words and clues are written natively in Polish, never translated from English, and code checks every answer against the Polish alphabet before it reaches the grid. The buttons at the end of this page open the Polish version of the site, where words, clues and menus are all in Polish.',
@@ -80,7 +80,7 @@ export const polishCrossword: Guide = {
       blocks: [
         {
           kind: 'p',
-          text: 'Polish spelling has a reputation for being hard, mostly because of the pairs that sound alike: ó and u, ż and rz, h and ch. A crossword is the friendliest way to settle them: the crossing words confirm each letter, and «check as I type» flags a wrong one the moment you enter it.',
+          text: 'Polish spelling has a reputation for being hard, mostly because of the pairs that sound alike: ó and u, ż and rz, h and ch. A crossword is the friendliest way to settle them: the crossing words confirm each letter, and «Check letter» flags a wrong one when you are unsure.',
         },
         {
           kind: 'list',

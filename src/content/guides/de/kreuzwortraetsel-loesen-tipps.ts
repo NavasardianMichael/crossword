@@ -20,7 +20,7 @@ export const kreuzwortraetselLoesenTipps: Guide = {
     'kreuzworträtsel hilfe',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-11-29',
   intro: [
     'Kreuzworträtsel lösen ist weniger eine Frage des Wissens als der Technik. Wer weiß, wo man anfängt, wie man Kreuzungen nutzt und was eine Frage eigentlich sagen will, kommt auch durch ein Rätsel, bei dem die Hälfte der Antworten zunächst ein Rätsel bleibt. Die gute Nachricht: Diese Technik lässt sich üben, und zwar schneller, als man denkt.',
     'Hier findest du die Tipps, die erfahrene Rätselfreunde meist gar nicht mehr bewusst anwenden, vom ersten Durchgang über die typischen Fragetypen bis zu den Momenten, in denen gar nichts mehr geht. Am Ende steht ein einfacher Plan, wie du dich vom leichten zum schweren Rätsel hocharbeitest.',
@@ -131,7 +131,7 @@ export const kreuzwortraetselLoesenTipps: Guide = {
         {
           kind: 'list',
           items: [
-            '„Beim Tippen prüfen“ markiert einen falschen Buchstaben, sobald er im Feld steht. Gut zum Lernen, für Ehrgeizige eher aus.',
+            '„Buchstabe prüfen“ und „Wort prüfen“ klären gezielt einen Zweifel, ohne das ganze Rätsel zu verraten. Am Ende musst du nichts prüfen: Das Rätsel endet von selbst, sobald jeder Buchstabe stimmt.',
             '„Gefüllte Felder überspringen“ lässt die Schreibmarke über Felder springen, die schon einen Buchstaben haben.',
             '„Falsche Buchstaben löschen“ räumt nach einer Prüfung auf, ohne die richtigen anzufassen.',
             'Der Timer zeigt, wie lange du brauchst, und mit dem Zoom behältst du auch ein großes Gitter auf dem Handy im Blick.',

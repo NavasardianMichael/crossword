@@ -25,11 +25,12 @@ type PaymentRefusalDialogProps = {
   onClose: () => void
   /** What the refused thing costs, in credits. */
   price: number
-  subject: 'puzzle' | 'reveal'
+  subject: 'puzzle' | 'help'
 }
 
 /**
- * Something the credits could not pay for (HTTP 402) — a new puzzle or a reveal: what it costs
+ * Something the credits could not pay for (HTTP 402) — a new puzzle, or help on the board (a check,
+ * a reveal, clearing wrong letters): what it costs
  * against what the player has, and the way on — sign in (a guest) or buy credits (an account),
  * with the credit packs one tap away for both.
  */
@@ -45,10 +46,10 @@ export const PaymentRefusalDialog = ({ error, onClose, price, subject }: Payment
   if (open && refusal !== shown) setShown(refusal)
 
   const guest = shown === 'signInRequired'
-  const reveal = subject === 'reveal'
+  const help = subject === 'help'
   const text = guest
-    ? t(reveal ? 'refusedRevealSignIn' : 'refusedSignIn', { count: FREE_MONTHLY_CREDITS })
-    : t(reveal ? 'refusedRevealCredits' : 'refusedCredits')
+    ? t(help ? 'refusedHelpSignIn' : 'refusedSignIn', { count: FREE_MONTHLY_CREDITS })
+    : t(help ? 'refusedHelpCredits' : 'refusedCredits')
 
   return (
     <Dialog
@@ -92,7 +93,7 @@ export const PaymentRefusalDialog = ({ error, onClose, price, subject }: Payment
       <div className='flex flex-col gap-4'>
         <p className='text-ink-700'>{text}</p>
         <p className='flex flex-wrap items-center justify-center gap-x-2 gap-y-1 rounded-control border-2 border-line-subtle bg-sun-100 p-3 text-center text-body-sm font-bold'>
-          <span>{t(reveal ? 'revealCost' : 'cost', { count: price })}</span>
+          <span>{t(help ? 'helpCost' : 'cost', { count: price })}</span>
           {status ? (
             <>
               <span aria-hidden>·</span>

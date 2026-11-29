@@ -31,7 +31,7 @@ export const ROUTES = {
 
 export type RouteKey = keyof typeof ROUTES
 
-/** Public pages, each emitted once per locale into the sitemap. */
+/** Public pages, indexable in every locale (`SITEMAP_ROUTES` are the ones the sitemap lists). */
 export const INDEXABLE_ROUTES: readonly RouteKey[] = [
   'home',
   'daily',
@@ -46,6 +46,14 @@ export const INDEXABLE_ROUTES: readonly RouteKey[] = [
   'privacy',
   'terms',
 ]
+
+/**
+ * The public pages the sitemap lists. Credits, contact and the legal pages stay indexable and
+ * linked from the footer, but out of the sitemap: nobody searches for them, and a young site's
+ * few crawls a day should go to the pages that bring players.
+ */
+const OFF_SITEMAP: readonly RouteKey[] = ['credits', 'contact', 'privacy', 'terms']
+export const SITEMAP_ROUTES: readonly RouteKey[] = INDEXABLE_ROUTES.filter((key) => !OFF_SITEMAP.includes(key))
 
 /** URL slugs for the topic landing pages (`/topics/local-culture`). */
 export const TOPIC_SLUGS: Record<Topic, string> = {

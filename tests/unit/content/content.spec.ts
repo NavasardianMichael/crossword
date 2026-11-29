@@ -1,4 +1,4 @@
-import { readdirSync } from 'node:fs'
+import { readdirSync, readFileSync } from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { isLocale, type Locale, LOCALES } from '@i18n/config'
@@ -199,6 +199,22 @@ describe('typography', () => {
 
   it('has no stray spaces', () => {
     for (const { page, text } of texts) expect(text, page).not.toMatch(/ {2}|^\s|\s$/)
+  })
+
+  it('has no control characters anywhere in a guide’s file', () => {
+    // A script's broken backreference once left U+0001 where French punctuation belonged.
+    const isControl = (char: string) => {
+      const code = char.charCodeAt(0)
+      return (code < 0x20 && !'\n\r\t'.includes(char)) || code === 0x7f
+    }
+    const hex = (char: string) => `U+${char.charCodeAt(0).toString(16).toUpperCase().padStart(4, '0')}`
+    for (const locale of GUIDE_LOCALES) {
+      for (const slug of fileSlugs(locale)) {
+        const source = readFileSync(path.join(GUIDES_DIR, locale, `${slug}.ts`), 'utf8')
+        const found = source.split('\n').flatMap((line, index) => [...line].filter(isControl).map((char) => `${hex(char)} on line ${index + 1}`))
+        expect(found, `${locale}/${slug}`).toEqual([])
+      }
+    }
   })
 
   describe('Armenian', () => {

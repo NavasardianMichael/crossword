@@ -3,15 +3,15 @@ import { axiosInstance } from '@api/axiosInstance'
 import type { APIResponse } from '@interfaces/api'
 import { API_PUZZLE_TIMEOUT_MS } from '@constants/app'
 import { ENDPOINTS } from './endpoints'
-import { processDailyResponse, processEmptyResponse, processPuzzleResponse, processRevealResponse, processSamplesResponse } from './processors'
+import { processDailyResponse, processEmptyResponse, processHelpResponse, processPuzzleResponse, processSamplesResponse } from './processors'
 import type {
   CreatePuzzleAPI,
   CreatePuzzlePayload,
   GetDailyAPI,
   GetPuzzleAPI,
   GetSamplesAPI,
+  HelpAPI,
   ReportWordAPI,
-  RevealAPI,
   SendResultAPI,
   SyncPlaysAPI,
 } from './types'
@@ -41,10 +41,10 @@ export const sendResultAPI: SendResultAPI['api'] = async ({ puzzleId, solved, re
   return processEmptyResponse({ value: null, error: null })
 }
 
-/** Pays for a reveal; the board fills the letters in only once this answers. */
-export const revealAPI: RevealAPI['api'] = async ({ puzzleId, scope }) => {
-  const { data } = await axiosInstance.post<APIResponse<RevealAPI['response']>>(ENDPOINTS.reveal(puzzleId), { scope })
-  return processRevealResponse(data)
+/** Pays for a check, a reveal or clearing wrong letters; the board applies it only once this answers. */
+export const helpAPI: HelpAPI['api'] = async ({ puzzleId, action, scope }) => {
+  const { data } = await axiosInstance.post<APIResponse<HelpAPI['response']>>(ENDPOINTS.help(puzzleId), { action, scope })
+  return processHelpResponse(data)
 }
 
 /** Signed in only: joins the puzzles to the account's seen-list. */

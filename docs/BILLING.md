@@ -24,7 +24,7 @@ Credits, no subscription. Setup steps: [PADDLE_SETUP.md](PADDLE_SETUP.md).
   hour. A puzzle paid wholly with bought credits never passes through it.
 - Free play (inline generation for a puzzle paid wholly with free credits, and the refill job) may spend 70%
   of the daily Gemini budget (`config.gemini.freeShare`); the rest is kept for puzzles that spend bought credits.
-- Opening a stored puzzle (shared link, history, the daily) is always free. **Building** one and **revealing** letters are charged.
+- Opening a stored puzzle (shared link, history, the daily) is always free. **Building** one and **help on the board** (check, reveal, clear wrong letters) are charged.
 
 ## Price of a puzzle (credits)
 
@@ -39,21 +39,25 @@ Credits, no subscription. Setup steps: [PADDLE_SETUP.md](PADDLE_SETUP.md).
 Format (crossword / scanword) does not change the price. If the pool can only fill a smaller grid,
 the smaller size is charged.
 
-## Price of a reveal (credits)
+## Price of help on the board (credits)
 
-`REVEAL_CREDITS` in the puzzle twins, on every puzzle — built here, opened from a link, or the daily.
+`CHECK_CREDITS`, `REVEAL_CREDITS` and `CLEAR_WRONG_CREDITS` in the puzzle twins (`helpCredits`), on every
+puzzle — built here, opened from a link, or the daily.
 
-| Reveal | Credits |
-|---|---|
-| A letter | 0.1 |
-| A word | 1 |
-| The whole puzzle | 3 |
+| Help | A letter | A word | The whole puzzle |
+|---|---|---|---|
+| Check | 0.1 | 0.5 | 1 |
+| Reveal | 0.1 | 1 | 3 |
+| Clear wrong letters | — | — | 0.5 |
 
-`POST /puzzles/:id/reveal` (`{ scope }`) charges it — free credits first, then bought ones, like a
-puzzle — and answers with the balance; the board fills the letters in only then. The solution is on
-the device (a casual game: check works offline), so a reveal needs a connection, and a reveal that
-would change no letter is never sent. Free credits spent on reveals do not count toward the hourly
-brake on free puzzles (`FreeSpend.reason`), since a reveal costs no Gemini call.
+`POST /puzzles/:id/help` (`{ action, scope }`; clearing has no scope) charges it — free credits first,
+then bought ones, like a puzzle — and answers with the balance; the board changes only then. The
+solution is on the device (a casual game), so help needs a connection, and help that would change or
+tell nothing is never sent: a reveal that would change no letter, a check of letters already marked
+(answered from the marks, free), clearing with no letter marked wrong. There is no "check as I type":
+it would be a free letter check. A puzzle ends by itself once every letter is right — no check needed.
+Free credits spent on help do not count toward the hourly brake on free puzzles (`FreeSpend.reason`),
+since help costs no Gemini call.
 
 ## Credit packs (one-time, credits never expire)
 
@@ -78,7 +82,7 @@ The real price is the Paddle price (`PADDLE_PRICE_ID_*`). Paddle localizes the c
 - **Amounts are in tenths of a credit** in the database (`CREDIT_TENTHS`, as money is kept in cents):
   `User.credits`, `CreditEntry.delta`/`balanceAfter`, `Payment.credits`/`refundedCredits`,
   `FreeSpend.amount`. Prices and the API speak credits; `toTenths`/`fromTenths` convert at the
-  charge and the status. (Migrated ×10 on 2026-11-28, when reveals became paid.)
+  charge and the status. (Migrated ×10 on 2026-11-28, when reveals became paid; checks and clearing followed on 2026-11-29.)
 
 - **Charge** = inside the transaction that stores the puzzle (`services/billing.ts › chargeForPuzzle`),
   under a per-holder advisory lock (and a per-address one for guests), so two builds at once cannot spend the
@@ -96,10 +100,10 @@ The real price is the Paddle price (`PADDLE_PRICE_ID_*`). Paddle localizes the c
 
 | Table | One row per | Notes |
 |---|---|---|
-| `CreditEntry` | balance change | append-only, in tenths: `delta`, `balanceAfter`, `reason` (`purchase`/`generation`/`reveal`/`refund`), `puzzleId`, `paymentId`, `adjustmentId` |
+| `CreditEntry` | balance change | append-only, in tenths: `delta`, `balanceAfter`, `reason` (`purchase`/`generation`/`check`/`reveal`/`clearWrong`/`refund`), `puzzleId`, `paymentId`, `adjustmentId` |
 | `Payment` | Paddle transaction (`txn_…`) | `pending` at checkout → `completed`/`failed`/`refunded`; customer `total`, `tax`, Paddle `fee`, our `earnings` (cents, `currency`), `payoutEarnings` (payout currency), `paymentMethod`, `refundedCredits` |
 | `PaymentEvent` | Paddle webhook | raw payload, `processedAt`; redeliveries are handled once |
-| `FreeSpend` | puzzle or reveal that took free credits | `month`, `holder` (`user:<id>`/`guest:<id>`), `ipKey`, `amount` in tenths (a holder's month adds up to at most 110), `reason` (`generation`/`reveal`) |
+| `FreeSpend` | puzzle or help that took free credits | `month`, `holder` (`user:<id>`/`guest:<id>`), `ipKey`, `amount` in tenths (a holder's month adds up to at most 110), `reason` (`generation`/`check`/`reveal`/`clearWrong`) |
 
 ```sql
 -- Revenue per month, in the payout currency
@@ -112,7 +116,7 @@ SELECT pack, count(*) AS opened, count(*) FILTER (WHERE status = 'completed') AS
 
 -- Bought credits spent per month, and free credits spent
 SELECT to_char("createdAt", 'YYYY-MM') AS month, reason, -sum(delta) / 10.0 AS credits_spent, count(*) AS charges
-FROM "CreditEntry" WHERE reason IN ('generation', 'reveal') GROUP BY 1, 2 ORDER BY 1, 2;
+FROM "CreditEntry" WHERE reason NOT IN ('purchase', 'refund') GROUP BY 1, 2 ORDER BY 1, 2;
 SELECT month, reason, sum(amount) / 10.0 AS free_credits, count(DISTINCT holder) FILTER (WHERE holder LIKE 'user:%') AS accounts,
        count(DISTINCT holder) FILTER (WHERE holder LIKE 'guest:%') AS guests
 FROM "FreeSpend" GROUP BY month, reason ORDER BY month, reason;
@@ -151,8 +155,9 @@ The admin inbox (the mail engine's internal endpoint) hears of every purchase st
 ## Changing prices
 
 - Puzzle price: `SIZE_CREDITS` / `DIFFICULTY_CREDITS` in both twin files.
-- Reveal price: `REVEAL_CREDITS` in both twin files (a tenth at the finest). The numbers are written out
-  in the copy too (Terms, `Rules`, the FAQ's reveal answer) — update every catalogue.
+- Help prices: `CHECK_CREDITS`, `REVEAL_CREDITS`, `CLEAR_WRONG_CREDITS` in both twin files (a tenth at the
+  finest). The numbers are written out in the copy too (Terms, `Rules`, the FAQ's check-and-reveal answer,
+  `helpers/llms.ts`) — update every catalogue.
 - Pack price: make a new price in Paddle, update `PADDLE_PRICE_ID_*` and `CREDIT_PACKS.usd`.
 - Pack size: `CREDIT_PACKS.credits`. Pending payments keep the credits they were opened with.
 - Free credits: `FREE_MONTHLY_CREDITS` in both twin files. The number is written out in the copy (FAQ, Terms,

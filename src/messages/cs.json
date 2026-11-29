@@ -193,9 +193,9 @@
     "guestUsed": "Bezplatné kredity na tento měsíc už máš vyčerpané. Přihlas se a každý měsíc získáš {count, plural, one {# další kredit zdarma} few {# další kredity zdarma} many {# dalšího kreditu zdarma} other {# dalších kreditů zdarma}} a možnost kupovat kredity.",
     "refusedSignIn": "Na tuto křížovku tvoje bezplatné kredity nestačí. Přihlas se a každý měsíc získáš {count, plural, one {# další kredit zdarma} few {# další kredity zdarma} many {# dalšího kreditu zdarma} other {# dalších kreditů zdarma}} a možnost kupovat kredity.",
     "refusedCredits": "Na tuto křížovku nemáš dostatek kreditů. Dobij si je a hraj dál.",
-    "revealCost": "Toto odhalení: {count, plural, one {# kredit} few {# kredity} many {# kreditu} other {# kreditů}}",
-    "refusedRevealSignIn": "Na toto odhalení tvoje bezplatné kredity nestačí. Přihlas se a každý měsíc získáš {count, plural, one {# další kredit zdarma} few {# další kredity zdarma} many {# dalšího kreditu zdarma} other {# dalších kreditů zdarma}} a možnost kupovat kredity.",
-    "refusedRevealCredits": "Na toto odhalení nemáš dostatek kreditů. Dobij si je a hraj dál.",
+    "helpCost": "Cena: {count, plural, one {# kredit} few {# kredity} many {# kreditu} other {# kreditů}}",
+    "refusedHelpSignIn": "Na tohle tvoje bezplatné kredity nestačí. Přihlas se a každý měsíc získáš {count, plural, one {# další kredit zdarma} few {# další kredity zdarma} many {# dalšího kreditu zdarma} other {# dalších kreditů zdarma}} a možnost kupovat kredity.",
+    "refusedHelpCredits": "Na tohle nemáš dostatek kreditů. Dobij si je a hraj dál.",
     "refusedFreeBusy": "Bezplatné kredity jsou na chvíli pozastavené – za poslední hodinu se s nimi vytvořilo opravdu hodně křížovek. Zkus to prosím později.",
     "signIn": "Přihlásit se",
     "buyCredits": "Koupit kredity",
@@ -236,7 +236,7 @@
     "topicsSubtitle": "Od ptáků na krmítku po známé řeky — nebo všechno najednou.",
     "faqTitle": "Otázky a odpovědi",
     "faq1Question": "Jsou Křížovky AI zdarma?",
-    "faq1Answer": "Každý měsíc dostaneš 11 kreditů zdarma — stačí na střední křížovku — bez registrace a přihlášení přidá dalších 11. Poté křížovky stojí kredity, které si kupuješ jednorázově bez předplatného. Otevření křížovky, kterou s tebou někdo sdílel, je vždy zdarma; odhalování písmen stojí kredity.",
+    "faq1Answer": "Každý měsíc dostaneš 11 kreditů zdarma — stačí na střední křížovku — bez registrace a přihlášení přidá dalších 11. Poté křížovky stojí kredity, které si kupuješ jednorázově bez předplatného. Otevření křížovky, kterou s tebou někdo sdílel, je vždy zdarma; kontrola a odhalování písmen stojí kredity.",
     "faq2Question": "Uvidím stejná slova znovu?",
     "faq2Answer": "Ne. Zařízení si vede seznam slov, která už ukázalo, a z nových křížovek je vynechá. Když smažete data webu v prohlížeči, seznam začne odznova. Po přihlášení si tento seznam vede i váš účet, a to na všech zařízeních.",
     "faq3Question": "V jakých jazycích se dá luštit?",
@@ -472,6 +472,10 @@
     },
     "clearWrong": "Smazat špatná písmena",
     "more": "Další",
+    "fullscreen": {
+      "enter": "Celá obrazovka",
+      "exit": "Ukončit celou obrazovku"
+    },
     "zoom": {
       "label": "Přiblížení",
       "in": "Přiblížit",
@@ -480,8 +484,6 @@
     },
     "settings": {
       "label": "Nastavení",
-      "autoCheck": "Kontrolovat při psaní",
-      "autoCheckHint": "Špatné písmeno se označí hned, jak ho napíšete.",
       "skipFilled": "Přeskakovat vyplněná políčka",
       "skipFilledHint": "Psaní přeskakuje políčka, ve kterých už písmeno je."
     },
@@ -582,8 +584,8 @@
       {
         "title": "Nápověda",
         "paragraphs": [
-          "Kontrola přeškrtne špatná písmena a správná zamkne. Odhalení doplní písmeno, slovo nebo celou křížovku za 0,1, 1 nebo 3 kredity; odhalená písmena mají malou fialovou značku.",
-          "V nastavení zapněte „Kontrolovat při psaní“, když chcete vědět hned."
+          "Kontrola přeškrtne špatná písmena a správná zamkne, za 0,1, 0,5 nebo 1 kredit (písmeno, slovo nebo celá křížovka). Odhalení doplní písmeno, slovo nebo celou křížovku za 0,1, 1 nebo 3 kredity; odhalená písmena mají malou fialovou značku.",
+          "Smazat špatná písmena (0,5 kreditu) vymaže všechna písmena, která kontrola označila jako špatná. Na konci nic kontrolovat nemusíš: křížovka skončí sama, jakmile jsou všechna písmena správně."
         ]
       },
       {
@@ -607,7 +609,7 @@
           },
           {
             "question": "Jsou Křížovky AI zdarma?",
-            "answer": "Částečně. Každý měsíc dostaneš 11 kreditů zdarma — stačí na střední křížovku — bez registrace a přihlášení ti každý měsíc přidá dalších 11. Bezplatné kredity se do dalšího měsíce nepřevádějí. Nad to se za křížovky platí koupenými kredity: balíček si koupíš jednorázově — neexistuje žádné předplatné, koupené kredity nikdy nepropadnou a nejsou tu žádné reklamy. Otevření křížovky, kterou s tebou někdo sdílel, je vždy zdarma; odhalování písmen stojí kredity."
+            "answer": "Částečně. Každý měsíc dostaneš 11 kreditů zdarma — stačí na střední křížovku — bez registrace a přihlášení ti každý měsíc přidá dalších 11. Bezplatné kredity se do dalšího měsíce nepřevádějí. Nad to se za křížovky platí koupenými kredity: balíček si koupíš jednorázově — neexistuje žádné předplatné, koupené kredity nikdy nepropadnou a nejsou tu žádné reklamy. Otevření křížovky, kterou s tebou někdo sdílel, je vždy zdarma; kontrola a odhalování písmen stojí kredity."
           },
           {
             "question": "Potřebuji účet?",
@@ -665,7 +667,7 @@
           },
           {
             "question": "Mohu si zkontrolovat odpovědi nebo získat nápovědu?",
-            "answer": "Ano. Funkce Kontrola označí špatná písmena v jedné buňce, jednom slově nebo celé křížovce a Odhalit vyplní písmeno, slovo nebo všechno, a to za 0,1, 1 nebo 3 kredity. V nastavení můžeš zapnout „Kontrolovat při psaní“ a uvidíš chyby hned, jak je uděláš."
+            "answer": "Ano. Funkce Kontrola označí špatná písmena v jednom políčku, jednom slově nebo celé křížovce za 0,1, 0,5 nebo 1 kredit a Odhalit vyplní písmeno, slovo nebo všechno za 0,1, 1 nebo 3 kredity. K dokončení kontrolu nepotřebuješ: křížovka skončí sama, jakmile jsou všechna písmena správně."
           },
           {
             "question": "Jak se zachází s arménskými ու a և nebo ruským Ё?",
@@ -790,7 +792,7 @@
       {
         "title": "Bezplatné a koupené kredity",
         "paragraphs": [
-          "Každé zařízení získá 11 kreditů zdarma každý kalendářní měsíc a každý účet dalších 11. Bezplatné kredity se čerpají před koupenými a do dalšího měsíce se nepřevádějí. Křížovky se platí kredity za cenu zobrazenou před vytvořením; křížovka je zaúčtována při jejím vygenerování. Odhalování písmen stojí kredity u každé křížovky: 0,1 kreditu za písmeno, 1 za slovo a 3 za celou křížovku, zaúčtované v okamžiku odhalení. Otevření uložené křížovky je zdarma.",
+          "Každé zařízení získá 11 kreditů zdarma každý kalendářní měsíc a každý účet dalších 11. Bezplatné kredity se čerpají před koupenými a do dalšího měsíce se nepřevádějí. Křížovky se platí kredity za cenu zobrazenou před vytvořením; křížovka je zaúčtována při jejím vygenerování. Nápověda stojí kredity u každé křížovky a zaúčtuje se v okamžiku použití: kontrola stojí 0,1 kreditu za písmeno, 0,5 za slovo a 1 za celou křížovku; odhalení 0,1 za písmeno, 1 za slovo a 3 za celou křížovku; smazání špatných písmen 0,5. Otevření uložené křížovky je zdarma.",
           "Kredity se kupují v balíčcích jednorázovou platbou — neexistuje žádné předplatné — a platnost koupených kreditů nikdy nekončí. Kredity nemají žádnou peněžní hodnotu a nelze je převádět."
         ]
       },
@@ -829,8 +831,8 @@
     "guestText": "Přihlas se a každý měsíc získáš na svůj účet {count, plural, one {# další kredit zdarma} few {# další kredity zdarma} many {# dalšího kreditu zdarma} other {# dalších kreditů zdarma}} a možnost kupovat kredity.",
     "pricesTitle": "Kolik stojí křížovka",
     "pricesText": "V kreditech, podle velikosti a obtížnosti. Otevření křížovky, kterou s tebou někdo sdílel, nebo křížovky z historie je vždy zdarma.",
-    "revealTitle": "Kolik stojí odhalení",
-    "revealText": "Nevíš si rady? Odhal písmeno, slovo nebo celou mřížku u jakékoli křížovky, včetně křížovky dne a sdílených.",
+    "helpTitle": "Kolik stojí nápověda",
+    "helpText": "Nevíš si rady? Zkontroluj nebo odhal písmeno, slovo nebo celou mřížku u jakékoli křížovky, včetně křížovky dne a sdílených.",
     "size": "Velikost",
     "packsTitle": "Balíčky kreditů",
     "packs": {

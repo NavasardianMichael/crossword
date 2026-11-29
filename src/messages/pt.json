@@ -193,9 +193,9 @@
     "guestUsed": "Você já usou os créditos grátis deste mês. Faça login para ganhar mais {count, plural, one {# crédito grátis} other {# créditos grátis}} todo mês e para comprar créditos.",
     "refusedSignIn": "Seus créditos grátis não cobrem este jogo. Faça login para ganhar mais {count, plural, one {# crédito grátis} other {# créditos grátis}} todo mês e para comprar créditos.",
     "refusedCredits": "Créditos insuficientes para este jogo. Recarregue para continuar jogando.",
-    "revealCost": "Custo para revelar: {count, plural, one {# crédito} other {# créditos}}",
-    "refusedRevealSignIn": "Seus créditos grátis não cobrem esta revelação. Faça login para ganhar mais {count, plural, one {# crédito grátis} other {# créditos grátis}} todo mês e para comprar créditos.",
-    "refusedRevealCredits": "Créditos insuficientes para esta revelação. Recarregue para continuar jogando.",
+    "helpCost": "Preço: {count, plural, one {# crédito} other {# créditos}}",
+    "refusedHelpSignIn": "Seus créditos grátis não cobrem esta ajuda. Faça login para ganhar mais {count, plural, one {# crédito grátis} other {# créditos grátis}} todo mês e para comprar créditos.",
+    "refusedHelpCredits": "Créditos insuficientes para esta ajuda. Recarregue para continuar jogando.",
     "refusedFreeBusy": "Os créditos grátis estão pausados por um tempo: muitos jogos foram criados com eles na última hora. Tente de novo mais tarde.",
     "signIn": "Entrar",
     "buyCredits": "Comprar créditos",
@@ -236,7 +236,7 @@
     "topicsSubtitle": "Dos passarinhos do quintal aos rios famosos, ou misture todos os temas.",
     "faqTitle": "Perguntas e respostas",
     "faq1Question": "O Palavras Cruzadas IA é gratuito?",
-    "faq1Answer": "Todo mês você ganha 11 créditos grátis — o suficiente para um jogo médio — sem precisar se cadastrar, e fazer login adiciona mais 11. Depois disso, os jogos custam créditos, comprados avulso sem assinatura. Abrir um jogo que alguém compartilhou com você é sempre grátis; revelar letras custa créditos.",
+    "faq1Answer": "Todo mês você ganha 11 créditos grátis — o suficiente para um jogo médio — sem precisar se cadastrar, e fazer login adiciona mais 11. Depois disso, os jogos custam créditos, comprados avulso sem assinatura. Abrir um jogo que alguém compartilhou com você é sempre grátis; conferir e revelar letras custa créditos.",
     "faq2Question": "Vou ver as mesmas palavras de novo?",
     "faq2Answer": "Não. Seu aparelho guarda a lista das palavras que já mostrou e deixa elas de fora de cada grade nova. Se você limpar os dados do site no navegador, a lista começa do zero. Se você entrar na sua conta, ela também guarda essa lista, em todos os seus aparelhos.",
     "faq3Question": "Em quais idiomas posso jogar?",
@@ -472,6 +472,10 @@
     },
     "clearWrong": "Apagar letras erradas",
     "more": "Mais",
+    "fullscreen": {
+      "enter": "Tela cheia",
+      "exit": "Sair da tela cheia"
+    },
     "zoom": {
       "label": "Zoom",
       "in": "Aproximar",
@@ -480,8 +484,6 @@
     },
     "settings": {
       "label": "Ajustes",
-      "autoCheck": "Conferir enquanto digito",
-      "autoCheckHint": "Marca uma letra errada assim que ela entra.",
       "skipFilled": "Pular casas preenchidas",
       "skipFilledHint": "Ao digitar, pula as casas que já têm letra."
     },
@@ -583,8 +585,8 @@
       {
         "title": "Pedir ajuda",
         "paragraphs": [
-          "Conferir risca as letras erradas e trava as certas. Revelar completa uma letra, uma palavra ou a grade inteira por 0,1, 1 ou 3 créditos; as letras reveladas levam uma marquinha roxa.",
-          "Ative «Conferir enquanto digito» nos ajustes se quiser saber na hora."
+          "Conferir risca as letras erradas e trava as certas por 0,1, 0,5 ou 1 crédito (uma letra, uma palavra ou a grade inteira). Revelar completa uma letra, uma palavra ou a grade inteira por 0,1, 1 ou 3 créditos; as letras reveladas levam uma marquinha roxa.",
+          "«Apagar letras erradas» (0,5 crédito) limpa todas as letras que uma conferência marcou como erradas. Não precisa conferir no final: o jogo termina sozinho assim que todas as letras estão certas."
         ]
       },
       {
@@ -608,7 +610,7 @@
           },
           {
             "question": "O Palavras Cruzadas IA é gratuito?",
-            "answer": "Em parte. Todo mês você ganha 11 créditos grátis — o suficiente para um jogo médio — sem precisar se cadastrar, e fazer login adiciona mais 11 por mês. Os créditos grátis não passam para o mês seguinte. Além disso, os jogos são pagos com créditos que você compra: um pacote é comprado uma vez — não há assinatura, os créditos comprados nunca expiram e não há anúncios. Abrir um jogo que compartilharam com você é sempre grátis; revelar letras custa créditos."
+            "answer": "Em parte. Todo mês você ganha 11 créditos grátis — o suficiente para um jogo médio — sem precisar se cadastrar, e fazer login adiciona mais 11 por mês. Os créditos grátis não passam para o mês seguinte. Além disso, os jogos são pagos com créditos que você compra: um pacote é comprado uma vez — não há assinatura, os créditos comprados nunca expiram e não há anúncios. Abrir um jogo que compartilharam com você é sempre grátis; conferir e revelar letras custa créditos."
           },
           {
             "question": "Preciso de uma conta?",
@@ -666,7 +668,7 @@
           },
           {
             "question": "Posso conferir minhas respostas ou pedir uma dica?",
-            "answer": "Sim. A opção 'Verificar' marca letras erradas em uma célula, palavra ou no jogo todo. A opção 'Revelar' preenche uma letra, palavra ou tudo, por 0,1, 1 ou 3 créditos. Ative 'Verificar ao digitar' nas configurações para ver erros no momento em que os comete."
+            "answer": "Sim. «Conferir» marca letras erradas em uma casa, uma palavra ou no jogo todo por 0,1, 0,5 ou 1 crédito, e «Revelar» preenche uma letra, uma palavra ou tudo por 0,1, 1 ou 3 créditos. Não precisa conferir para terminar: o jogo termina sozinho assim que todas as letras estão certas."
           },
           {
             "question": "Como são tratadas as letras especiais em armênio (ու, և) e russo (Ё)?",
@@ -791,7 +793,7 @@
       {
         "title": "Créditos grátis e comprados",
         "paragraphs": [
-          "Cada dispositivo ganha 11 créditos grátis por mês civil, e cada conta ganha mais 11. Os créditos grátis são gastos antes dos comprados e não passam para o mês seguinte. Os jogos são pagos com créditos, pelo preço exibido antes da criação; o jogo é cobrado quando é gerado. Revelar letras custa créditos em qualquer jogo: 0,1 crédito por letra, 1 por palavra e 3 pelo jogo inteiro, cobrados no momento em que você revela. Abrir um jogo salvo é grátis.",
+          "Cada dispositivo ganha 11 créditos grátis por mês civil, e cada conta ganha mais 11. Os créditos grátis são gastos antes dos comprados e não passam para o mês seguinte. Os jogos são pagos com créditos, pelo preço exibido antes da criação; o jogo é cobrado quando é gerado. A ajuda custa créditos em qualquer jogo, cobrada no momento em que é usada: conferir custa 0,1 crédito por letra, 0,5 por palavra e 1 pelo jogo inteiro; revelar, 0,1 por letra, 1 por palavra e 3 pelo jogo inteiro; apagar letras erradas, 0,5. Abrir um jogo salvo é grátis.",
           "Os créditos são comprados em pacotes com pagamento único — não há assinatura — e os créditos comprados nunca expiram. Os créditos não possuem valor em dinheiro e não podem ser transferidos."
         ]
       },
@@ -830,8 +832,8 @@
     "guestText": "Faça login para receber mais {count, plural, one {# crédito grátis} other {# créditos grátis}} todo mês na sua conta e para comprar créditos.",
     "pricesTitle": "Quanto custa um jogo",
     "pricesText": "Em créditos, por tamanho e dificuldade. Abrir um jogo compartilhado com você ou do seu histórico é sempre grátis.",
-    "revealTitle": "Quanto custa revelar",
-    "revealText": "Travou? Revele uma letra, uma palavra ou a grade inteira em qualquer jogo, inclusive nas palavras cruzadas do dia e nos jogos compartilhados.",
+    "helpTitle": "Quanto custa a ajuda",
+    "helpText": "Travou? Confira ou revele uma letra, uma palavra ou a grade inteira em qualquer jogo, inclusive nas palavras cruzadas do dia e nos jogos compartilhados.",
     "size": "Tamanho",
     "packsTitle": "Pacotes de créditos",
     "packs": {
