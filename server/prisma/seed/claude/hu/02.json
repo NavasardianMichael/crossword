@@ -1,0 +1,5002 @@
+[
+  {
+    "word": "hála",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Köszönettel teli, jóleső érzés",
+    "shortClue": "Köszönő érzés"
+  },
+  {
+    "word": "vigasz",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Szó vagy tett, amely a bánatot enyhíti",
+    "shortClue": "Bánat enyhítése"
+  },
+  {
+    "word": "aggodalom",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Nyugtalan gondolkodás a jövő miatt",
+    "shortClue": "Nyugtalan gond"
+  },
+  {
+    "word": "elégedettség",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Jóleső érzés, ha minden kedvünk szerint alakul",
+    "shortClue": "Jóleső érzés"
+  },
+  {
+    "word": "tisztelet",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Mély megbecsülés valaki iránt",
+    "shortClue": "Mély megbecsülés"
+  },
+  {
+    "word": "becsület",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Tisztességes, őszinte magatartás",
+    "shortClue": "Tisztesség"
+  },
+  {
+    "word": "lustaság",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Tétlenségre hajló természet",
+    "shortClue": "Tétlenség"
+  },
+  {
+    "word": "ügyesség",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Gyors és biztos mozgású tudás",
+    "shortClue": "Gyakorlott tudás"
+  },
+  {
+    "word": "kitartás",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Nehézségek közt sem adja fel az ember",
+    "shortClue": "Nem adja fel"
+  },
+  {
+    "word": "elszántság",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Határozott akarat a cél eléréséhez",
+    "shortClue": "Határozott akarat"
+  },
+  {
+    "word": "merészség",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Veszélytől nem riadó bátor viselkedés",
+    "shortClue": "Vakmerő bátorság"
+  },
+  {
+    "word": "óvatosság",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Kerüli a kockázatot, megfontoltan lép",
+    "shortClue": "Megfontolt lépés"
+  },
+  {
+    "word": "hanyagság",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Gondatlan, rendetlen munkavégzés",
+    "shortClue": "Gondatlan munka"
+  },
+  {
+    "word": "megbízhatóság",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Olyan tulajdonság, hogy számíthatunk rá",
+    "shortClue": "Számíthatunk rá"
+  },
+  {
+    "word": "szerénység",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Nem hivalkodó, visszafogott viselkedés",
+    "shortClue": "Nem hivalkodás"
+  },
+  {
+    "word": "hazugság",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Szándékosan mondott valótlanság",
+    "shortClue": "Valótlan állítás"
+  },
+  {
+    "word": "előny",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Fölény másokkal szemben",
+    "shortClue": "Fölény"
+  },
+  {
+    "word": "hátrány",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kedvezőtlen helyzet másokhoz képest",
+    "shortClue": "Kedvezőtlen helyzet"
+  },
+  {
+    "word": "lehetőség",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kínálkozó alkalom valamire",
+    "shortClue": "Kínálkozó alkalom"
+  },
+  {
+    "word": "alkalom",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Megfelelő pillanat egy cselekvésre",
+    "shortClue": "Jó pillanat"
+  },
+  {
+    "word": "eredmény",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Valamely munka vagy számolás végső kimenetele",
+    "shortClue": "Végső kimenetel"
+  },
+  {
+    "word": "következmény",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Egy cselekedetből fakadó utóhatás",
+    "shortClue": "Utóhatás"
+  },
+  {
+    "word": "változás",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Más állapotba kerülés",
+    "shortClue": "Új állapot"
+  },
+  {
+    "word": "fejlődés",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Egyre jobbá, nagyobbá válás",
+    "shortClue": "Egyre jobb lesz"
+  },
+  {
+    "word": "hagyomány",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Nemzedékről nemzedékre szálló szokás",
+    "shortClue": "Átadott szokás"
+  },
+  {
+    "word": "tapasztalat",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Gyakorlatban szerzett ismeret",
+    "shortClue": "Gyakorlati ismeret"
+  },
+  {
+    "word": "képesség",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Valamire való természetes alkalmasság",
+    "shortClue": "Alkalmasság"
+  },
+  {
+    "word": "szándék",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Valamit megtenni akaró elhatározás",
+    "shortClue": "Elhatározott terv"
+  },
+  {
+    "word": "szükség",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Valamire fennálló nélkülözhetetlen igény",
+    "shortClue": "Elengedhetetlenség"
+  },
+  {
+    "word": "találkozó",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Megbeszélt összejövetel két ember között",
+    "shortClue": "Megbeszélt randevú"
+  },
+  {
+    "word": "beszélgetés",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kötetlen eszmecsere két ember között",
+    "shortClue": "Eszmecsere"
+  },
+  {
+    "word": "vélemény",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Valamiről kialakított személyes álláspont",
+    "shortClue": "Személyes álláspont"
+  },
+  {
+    "word": "megegyezés",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Vita végén elért közös döntés",
+    "shortClue": "Közös döntés"
+  },
+  {
+    "word": "kivétel",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Szabály alól elmaradó eset",
+    "shortClue": "Szabályon kívüli"
+  },
+  {
+    "word": "szabadság",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Korlátozás nélküli állapot",
+    "shortClue": "Nincs korlát"
+  },
+  {
+    "word": "biztonság",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Veszélytől mentes helyzet",
+    "shortClue": "Veszélytelenség"
+  },
+  {
+    "word": "veszély",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kárral fenyegető helyzet",
+    "shortClue": "Fenyegető helyzet"
+  },
+  {
+    "word": "kockázat",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Esetleges kudarcnak való kitettség",
+    "shortClue": "Esélyes kudarc"
+  },
+  {
+    "word": "baleset",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Váratlan, szerencsétlen esemény",
+    "shortClue": "Szerencsétlen esemény"
+  },
+  {
+    "word": "hétfő",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "A munkanapok sorának nyitója",
+    "shortClue": "Munkanapok nyitója"
+  },
+  {
+    "word": "péntek",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "A munkahét utolsó napja",
+    "shortClue": "Hétvége előtti nap"
+  },
+  {
+    "word": "vasárnap",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "A hétvége záró, pihentető része",
+    "shortClue": "Heti pihenés"
+  },
+  {
+    "word": "szerda",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "A hét közepe",
+    "shortClue": "Hétközi nap"
+  },
+  {
+    "word": "csütörtök",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Szerda és péntek közötti nap",
+    "shortClue": "Szerda utáni nap"
+  },
+  {
+    "word": "kedd",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Hétfőt követő nap",
+    "shortClue": "Hétfő utáni nap"
+  },
+  {
+    "word": "évtized",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Tíz esztendő összessége",
+    "shortClue": "Tíz esztendő"
+  },
+  {
+    "word": "délután",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Ebéd és vacsora közötti napszak",
+    "shortClue": "Ebéd utáni idő"
+  },
+  {
+    "word": "alkonyat",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "A napnyugta körüli szürkület",
+    "shortClue": "Esti szürkület"
+  },
+  {
+    "word": "éjfél",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Tizenkét órakor a nap fordulópontja",
+    "shortClue": "Nap fordulópontja"
+  },
+  {
+    "word": "jelen",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Az éppen zajló, mostani idő",
+    "shortClue": "Az éppen most"
+  },
+  {
+    "word": "korszak",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Jellegzetes vonásokkal bíró hosszú időszak",
+    "shortClue": "Hosszú időszak"
+  },
+  {
+    "word": "határidő",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Teendő végső teljesítési napja",
+    "shortClue": "Végső nap"
+  },
+  {
+    "word": "késés",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Megérkezés a kitűzött idő után",
+    "shortClue": "Későn érkezés"
+  },
+  {
+    "word": "csoda",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Megmagyarázhatatlan, különleges esemény",
+    "shortClue": "Megmagyarázhatatlan"
+  },
+  {
+    "word": "rendetlenség",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "A holmik összevissza heverése",
+    "shortClue": "Összevisszaság"
+  },
+  {
+    "word": "zűrzavar",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Fejetlen, kaotikus állapot",
+    "shortClue": "Fejetlen állapot"
+  },
+  {
+    "word": "zörej",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Halk, érdes, szabálytalan hangjelenség",
+    "shortClue": "Halk neszezés"
+  },
+  {
+    "word": "nyugdíj",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Munkás évek utáni rendszeres járadék",
+    "shortClue": "Idős kori járadék"
+  },
+  {
+    "word": "szünet",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Rövid megállás a munkában",
+    "shortClue": "Rövid megállás"
+  },
+  {
+    "word": "füzet",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Összefűzött, írásra szánt lapok",
+    "shortClue": "Írólapok kötve"
+  },
+  {
+    "word": "kréta",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "A táblára író fehér rúd",
+    "shortClue": "Táblára író rúd"
+  },
+  {
+    "word": "ceruza",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Grafitot rejtő írószer",
+    "shortClue": "Grafitos írószer"
+  },
+  {
+    "word": "radír",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "A rossz vonást eltüntető gumi",
+    "shortClue": "Törlő gumi"
+  },
+  {
+    "word": "vonalzó",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Egyenes csíkot húzó mérőlap",
+    "shortClue": "Egyenes csíkhoz"
+  },
+  {
+    "word": "dolgozat",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Osztályzatot kapó írásbeli feladat",
+    "shortClue": "Írásbeli felmérés"
+  },
+  {
+    "word": "bizonyítvány",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Tanév végén kapott érdemjegylap",
+    "shortClue": "Év végi jegyek"
+  },
+  {
+    "word": "rokon",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Vérségi kapcsolatban álló személy",
+    "shortClue": "Családtag"
+  },
+  {
+    "word": "unoka",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "A gyermekünk gyermeke",
+    "shortClue": "Gyermek gyermeke"
+  },
+  {
+    "word": "szülő",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Édesanya vagy édesapa",
+    "shortClue": "Anya vagy apa"
+  },
+  {
+    "word": "talány",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Megfejtésre váró, rejtélyes kérdés",
+    "shortClue": "Rejtélyes kérdés"
+  },
+  {
+    "word": "véletlen",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Nem tervezett, váratlan egybeesés",
+    "shortClue": "Nem tervezett"
+  },
+  {
+    "word": "határ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Két terület elválasztó vonala",
+    "shortClue": "Elválasztó vonal"
+  },
+  {
+    "word": "mennyiség",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Mérhető vagy megszámolható nagyság",
+    "shortClue": "Mérhető nagyság"
+  },
+  {
+    "word": "részlet",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Egy egészből kiemelt apró darab",
+    "shortClue": "Apró darab"
+  },
+  {
+    "word": "egész",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Hiánytalan, osztatlan állapot",
+    "shortClue": "Hiánytalan"
+  },
+  {
+    "word": "tucat",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Tizenkét darabos mennyiség",
+    "shortClue": "Tizenkét darab"
+  },
+  {
+    "word": "pár",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Két összetartozó dolog",
+    "shortClue": "Két összetartozó"
+  },
+  {
+    "word": "csepp",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Folyadék legkisebb adagja",
+    "shortClue": "Apró folyadékrész"
+  },
+  {
+    "word": "köszönés",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Találkozáskor mondott üdvözlő szó",
+    "shortClue": "Üdvözlő szó"
+  },
+  {
+    "word": "kérés",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Valamire irányuló udvarias szándék",
+    "shortClue": "Udvarias szándék"
+  },
+  {
+    "word": "bók",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kedves, elismerő szó valakinek",
+    "shortClue": "Kedves szó"
+  },
+  {
+    "word": "megjegyzés",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Valamihez fűzött rövid észrevétel",
+    "shortClue": "Rövid észrevétel"
+  },
+  {
+    "word": "útlevél",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Külföldi utazáshoz szükséges irat",
+    "shortClue": "Határátlépő irat"
+  },
+  {
+    "word": "bőrönd",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Utazáskor ruhákat tartó táska",
+    "shortClue": "Utazótáska"
+  },
+  {
+    "word": "állomás",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Vonatok megállóhelye",
+    "shortClue": "Vonatmegálló"
+  },
+  {
+    "word": "peron",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Az állomás szegélyezett várakozó sávja",
+    "shortClue": "Vonat melletti sáv"
+  },
+  {
+    "word": "menetrend",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "A járatok indulási idejének jegyzéke",
+    "shortClue": "Indulási idők"
+  },
+  {
+    "word": "kirándulás",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Szabadidőben tett rövid kimozdulás a természetbe",
+    "shortClue": "Szabadidős séta"
+  },
+  {
+    "word": "kaland",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Izgalmas, váratlan élmény",
+    "shortClue": "Izgalmas élmény"
+  },
+  {
+    "word": "élmény",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Mélyen megragadó átélt esemény",
+    "shortClue": "Átélt esemény"
+  },
+  {
+    "word": "kapkodás",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Sietős, rendszertelen cselekvés",
+    "shortClue": "Rendszertelen sietés"
+  },
+  {
+    "word": "szórakozás",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kellemes, lazító időtöltés",
+    "shortClue": "Lazító időtöltés"
+  },
+  {
+    "word": "nyugtalanság",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Folyton izgő, békét nem találó állapot",
+    "shortClue": "Békétlen állapot"
+  },
+  {
+    "word": "makacsság",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Nem engedő, ellenkező természet",
+    "shortClue": "Nem engedés"
+  },
+  {
+    "word": "mohóság",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Telhetetlen kívánás a birtoklásra",
+    "shortClue": "Telhetetlenség"
+  },
+  {
+    "word": "fösvénység",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Görcsös spórolás, a birtok irigy őrzése",
+    "shortClue": "Görcsös spórolás"
+  },
+  {
+    "word": "lelkesedés",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Tettre kész, tüzes érdeklődés",
+    "shortClue": "Tüzes érdeklődés"
+  },
+  {
+    "word": "szorongás",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Gyomrot összehúzó, bizonytalan rettegés",
+    "shortClue": "Bizonytalan rettegés"
+  },
+  {
+    "word": "megértés",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Mások helyzetébe való beleélés",
+    "shortClue": "Beleérző készség"
+  },
+  {
+    "word": "gyanakvás",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Hitetlen, kételkedő figyelem",
+    "shortClue": "Kételkedő figyelem"
+  },
+  {
+    "word": "gyorsaság",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Sebes mozgás tulajdonsága",
+    "shortClue": "Sebes mozgás"
+  },
+  {
+    "word": "ízlés",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Szépérzék, amely szerint választunk",
+    "shortClue": "Szépérzék"
+  },
+  {
+    "word": "illat",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Virágok kellemes lehelete",
+    "shortClue": "Kellemes lehelet"
+  },
+  {
+    "word": "zamat",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Jó bor vagy étel jellegzetes íze és illata",
+    "shortClue": "Jellegzetes íz"
+  },
+  {
+    "word": "hőség",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Elviselhetetlen nyári forróság",
+    "shortClue": "Nyári forróság"
+  },
+  {
+    "word": "játék",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Gyermekek vidám időtöltése",
+    "shortClue": "Gyerekek időtöltése"
+  },
+  {
+    "word": "tréfa",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Nevetést kiváltó ártatlan csíny",
+    "shortClue": "Ártatlan csíny"
+  },
+  {
+    "word": "vicc",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Tömör, nevettető rövid elbeszélés",
+    "shortClue": "Nevettető elbeszélés"
+  },
+  {
+    "word": "dicséret",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Elismerő szó valaki teljesítményéért",
+    "shortClue": "Elismerő szó"
+  },
+  {
+    "word": "árnyalat",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Színek vagy hangulatok finom eltérése",
+    "shortClue": "Finom eltérés"
+  },
+  {
+    "word": "hangulat",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Pillanatnyi lelki állapot",
+    "shortClue": "Lelkiállapot"
+  },
+  {
+    "word": "akadály",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Utunkat elzáró tárgy vagy nehézség",
+    "shortClue": "Útban álló dolog"
+  },
+  {
+    "word": "megoldás",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Probléma feloldása",
+    "shortClue": "Feloldás"
+  },
+  {
+    "word": "gesztenye",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Tüskés burokban érő barna mag",
+    "shortClue": "Tüskés barna mag"
+  },
+  {
+    "word": "platán",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Foltosan hámló kérgű park- és fasori fa",
+    "shortClue": "Foltos kérgű fa"
+  },
+  {
+    "word": "nyárfa",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Gyorsan növő, remegő levelű fa",
+    "shortClue": "Remegő levelű fa"
+  },
+  {
+    "word": "kőris",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Szárnyas magú, tollas levelű lombhullató fa",
+    "shortClue": "Szárnyas magú fa"
+  },
+  {
+    "word": "fagyal",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Sövénynek ültetett, fekete bogyós cserje",
+    "shortClue": "Sövénycserje"
+  },
+  {
+    "word": "galagonya",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Tüskés cserje piros bogyókkal",
+    "shortClue": "Tüskés cserje"
+  },
+  {
+    "word": "kökény",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Kék bogyójú, tüskés vadcserje",
+    "shortClue": "Kék bogyós tövis"
+  },
+  {
+    "word": "csipkebogyó",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "A vadrózsa vörös, C-vitaminban gazdag termése",
+    "shortClue": "Vörös tüsketermés"
+  },
+  {
+    "word": "gyopár",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Sziklákon élő, molyhos fehér hegyi virág",
+    "shortClue": "Molyhos hegyi virág"
+  },
+  {
+    "word": "árvácska",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Bársonyos szirmú, tarka kerti virág",
+    "shortClue": "Bársonyos kerti virág"
+  },
+  {
+    "word": "nefelejcs",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Apró, égszínkék virágú rétnövény",
+    "shortClue": "Égszínkék virágocska"
+  },
+  {
+    "word": "margaréta",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Fehér szirmú, sárga közepű virág",
+    "shortClue": "Fehér szirmú virág"
+  },
+  {
+    "word": "bogáncs",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Tövises, lila fejű mezei növény",
+    "shortClue": "Tövises mezei növény"
+  },
+  {
+    "word": "pitypang",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Sárga virágú, fújható magú gyom",
+    "shortClue": "Fújható magú gyom"
+  },
+  {
+    "word": "lóhere",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Háromlevelű, rózsaszín fejű takarmánynövény",
+    "shortClue": "Háromlevelű növény"
+  },
+  {
+    "word": "sás",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Éles szélű levelű mocsári fűféle",
+    "shortClue": "Éles levelű fűféle"
+  },
+  {
+    "word": "gyékény",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Hosszú levelű, fonásra használt vízi növény",
+    "shortClue": "Fonni való vízinövény"
+  },
+  {
+    "word": "orchidea",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Különleges alakú, drága szobanövény",
+    "shortClue": "Díszes szobavirág"
+  },
+  {
+    "word": "csiperke",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Fehér kalapú, termesztett gomba",
+    "shortClue": "Termesztett gomba"
+  },
+  {
+    "word": "tinóru",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Barna kalapú, csöves erdei gomba",
+    "shortClue": "Csöves erdei gomba"
+  },
+  {
+    "word": "zápor",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Hirtelen jövő, rövid csapadék",
+    "shortClue": "Rövid csapadék"
+  },
+  {
+    "word": "szellő",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Gyenge, simogató légmozgás",
+    "shortClue": "Gyenge légmozgás"
+  },
+  {
+    "word": "orkán",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Pusztító erejű viharos légáramlás",
+    "shortClue": "Pusztító légáramlás"
+  },
+  {
+    "word": "pára",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Levegőben lebegő apró vízcseppek",
+    "shortClue": "Lebegő vízcseppek"
+  },
+  {
+    "word": "tavasz",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "A virágzás és újjászületés évszaka",
+    "shortClue": "Virágzás évszaka"
+  },
+  {
+    "word": "nyár",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "A legmelegebb évszak",
+    "shortClue": "Legmelegebb évszak"
+  },
+  {
+    "word": "kikelet",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "A természet tavaszi megújulása",
+    "shortClue": "Tavaszi megújulás"
+  },
+  {
+    "word": "napforduló",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Az év leghosszabb vagy legrövidebb világos szakaszának ideje",
+    "shortClue": "Fény csúcspontja"
+  },
+  {
+    "word": "kőzet",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Ásványokból álló földkérgi anyag",
+    "shortClue": "Földkéreg anyaga"
+  },
+  {
+    "word": "gránit",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Kemény, szemcsés, mélységi kőzet",
+    "shortClue": "Kemény kőzet"
+  },
+  {
+    "word": "mészkő",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Savtól habzó, fehéres üledékes kőzet",
+    "shortClue": "Habzó üledékkő"
+  },
+  {
+    "word": "homokkő",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Összecementálódott szemcsékből álló kőzet",
+    "shortClue": "Szemcsés kőzet"
+  },
+  {
+    "word": "lösz",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Sárgás, finom szemcséjű, szélhordta talaj",
+    "shortClue": "Szélhordta talaj"
+  },
+  {
+    "word": "tőzeg",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Mocsarakban képződő, éghető növényi réteg",
+    "shortClue": "Mocsári tüzelő"
+  },
+  {
+    "word": "posvány",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Állott vizű, sáros láp",
+    "shortClue": "Sáros, álló víz"
+  },
+  {
+    "word": "szakadék",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Mély, meredek falú hasadék",
+    "shortClue": "Mély hasadék"
+  },
+  {
+    "word": "nap",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Fényt és meleget adó égitest",
+    "shortClue": "Fényadó égitest"
+  },
+  {
+    "word": "szarka",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Fekete-fehér, hosszú farkú madár",
+    "shortClue": "Hosszú farkú madár"
+  },
+  {
+    "word": "veréb",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Szürkés-barna, apró városi madár",
+    "shortClue": "Apró városi madár"
+  },
+  {
+    "word": "varjú",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Fekete, károgó nagy madár",
+    "shortClue": "Károgó madár"
+  },
+  {
+    "word": "sólyom",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Villámgyors, karmos ragadozó madár",
+    "shortClue": "Gyors ragadozó"
+  },
+  {
+    "word": "fácán",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Díszes tollú, hosszú farkú vadmadár",
+    "shortClue": "Díszes vadmadár"
+  },
+  {
+    "word": "túzok",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Alföldi, nehéz testű védett madár",
+    "shortClue": "Alföldi védett madár"
+  },
+  {
+    "word": "galamb",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "A béke madara, a városok vendége",
+    "shortClue": "Béke madara"
+  },
+  {
+    "word": "kolibri",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Szárnyát zümmögve verő apró madár",
+    "shortClue": "Zümmögő apró madár"
+  },
+  {
+    "word": "papagáj",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Színes tollú, beszédet utánzó madár",
+    "shortClue": "Utánzó madár"
+  },
+  {
+    "word": "pingvin",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Repülni nem tudó, jégen élő madár",
+    "shortClue": "Jégen élő madár"
+  },
+  {
+    "word": "sirály",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Tengerparti, rikoltó fehér madár",
+    "shortClue": "Rikoltó madár"
+  },
+  {
+    "word": "csuka",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Hosszú testű, éles fogú ragadozó hal",
+    "shortClue": "Éles fogú hal"
+  },
+  {
+    "word": "süllő",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "A Balaton híres, ragadozó hala",
+    "shortClue": "Balatoni ragadozó"
+  },
+  {
+    "word": "angolna",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Kígyószerű testű vándorhal",
+    "shortClue": "Kígyószerű hal"
+  },
+  {
+    "word": "lazac",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Ívni felúszó, rózsaszín húsú hal",
+    "shortClue": "Rózsaszín húsú hal"
+  },
+  {
+    "word": "vaddisznó",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Erdei, agyaras, sörtés patás",
+    "shortClue": "Agyaras erdei patás"
+  },
+  {
+    "word": "vakond",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Föld alatt túró, bársonyos szőrű állat",
+    "shortClue": "Föld alatti túró"
+  },
+  {
+    "word": "patkány",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Hosszú farkú, csatornalakó rágcsáló",
+    "shortClue": "Csatorna rágcsálója"
+  },
+  {
+    "word": "bárány",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "A juh kicsinye",
+    "shortClue": "Juh kicsinye"
+  },
+  {
+    "word": "katicabogár",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Piros alapon fekete pettyes, hasznos kerti rovar",
+    "shortClue": "Pettyes rovar"
+  },
+  {
+    "word": "szúnyog",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Vérszívó, zümmögő apró rovar",
+    "shortClue": "Zümmögő vérszívó"
+  },
+  {
+    "word": "légy",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Zümmögő, tapadó lábú házi rovar",
+    "shortClue": "Zümmögő rovar"
+  },
+  {
+    "word": "tücsök",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Nyári estéken ciripelő rovar",
+    "shortClue": "Ciripelő rovar"
+  },
+  {
+    "word": "szöcske",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Hosszú hátsó lábú, ugráló rovar",
+    "shortClue": "Ugráló rovar"
+  },
+  {
+    "word": "szitakötő",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Átlátszó szárnyú, vízparti rovar",
+    "shortClue": "Vízparti rovar"
+  },
+  {
+    "word": "kígyó",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Lábatlan, tekergő hüllő",
+    "shortClue": "Tekergő hüllő"
+  },
+  {
+    "word": "vipera",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Hazai mérges kígyó cikkcakkos háttal",
+    "shortClue": "Mérges kígyó"
+  },
+  {
+    "word": "teve",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Púpos hátú sivatagi állat",
+    "shortClue": "Púpos sivatagi"
+  },
+  {
+    "word": "zsiráf",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "A leghosszabb nyakú szárazföldi állat",
+    "shortClue": "Hosszú nyakú állat"
+  },
+  {
+    "word": "tigris",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Csíkos nagymacska",
+    "shortClue": "Csíkos nagymacska"
+  },
+  {
+    "word": "gepárd",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "A leggyorsabb szárazföldi emlős",
+    "shortClue": "Leggyorsabb emlős"
+  },
+  {
+    "word": "majom",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Fán élő, ügyes kezű főemlős",
+    "shortClue": "Fán élő főemlős"
+  },
+  {
+    "word": "panda",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Bambuszt rágcsáló fekete-fehér állat",
+    "shortClue": "Bambuszevő állat"
+  },
+  {
+    "word": "kenguru",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Erszényében kölykét hordó ugráló állat",
+    "shortClue": "Ugráló erszényes"
+  },
+  {
+    "word": "zebra",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Csíkos szavannai patás",
+    "shortClue": "Csíkos patás"
+  },
+  {
+    "word": "víziló",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Folyók nagy, vaskos patása",
+    "shortClue": "Folyami óriás"
+  },
+  {
+    "word": "krokodil",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Folyókban élő, fogas hüllő",
+    "shortClue": "Fogas hüllő"
+  },
+  {
+    "word": "pulyka",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Karácsonyi díszmadár, gurgulázó",
+    "shortClue": "Gurgulázó madár"
+  },
+  {
+    "word": "kifli",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Holdsarló alakú péksütemény",
+    "shortClue": "Íves péksütemény"
+  },
+  {
+    "word": "lekvár",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Sűrűre főzött gyümölcsből készült kenhető",
+    "shortClue": "Kenhető gyümölcsíz"
+  },
+  {
+    "word": "vaj",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Tejszínből köpült sárga zsiradék",
+    "shortClue": "Sárga zsiradék"
+  },
+  {
+    "word": "joghurt",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Erjesztett, savanykás tejtermék",
+    "shortClue": "Savanykás tejtermék"
+  },
+  {
+    "word": "bor",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Szőlőből erjesztett ital",
+    "shortClue": "Erjesztett szőlőlé"
+  },
+  {
+    "word": "gyömbér",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Csípős, sárgás gyökérfűszer",
+    "shortClue": "Csípős gyökér"
+  },
+  {
+    "word": "fahéj",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kéregből őrölt illatos, barna fűszer",
+    "shortClue": "Illatos barna fűszer"
+  },
+  {
+    "word": "szegfűszeg",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Illatos, szárított virágbimbó fűszer",
+    "shortClue": "Szárított bimbófűszer"
+  },
+  {
+    "word": "kakukkfű",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Illatos, apró levelű fűszernövény",
+    "shortClue": "Apró levelű fűszer"
+  },
+  {
+    "word": "menta",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Hűsítő illatú zöld levelű növény",
+    "shortClue": "Hűsítő zöld levél"
+  },
+  {
+    "word": "gombóc",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Főtt, gömbölyű tésztaféle",
+    "shortClue": "Gömbölyű tészta"
+  },
+  {
+    "word": "nokedli",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Kanálból vízbe szaggatott tészta",
+    "shortClue": "Szaggatott tészta"
+  },
+  {
+    "word": "tarhonya",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Apró, szárított tésztaszemek",
+    "shortClue": "Apró tésztaszemek"
+  },
+  {
+    "word": "rizs",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Ázsiai gabona, főzve köret",
+    "shortClue": "Főtt köret"
+  },
+  {
+    "word": "dió",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kemény héjú, agyvelőre emlékeztető mag",
+    "shortClue": "Kemény héjas mag"
+  },
+  {
+    "word": "mandula",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Édes, ovális csonthéjas mag",
+    "shortClue": "Édes csonthéjas"
+  },
+  {
+    "word": "cseresznye",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Szárán csüngő, piros csonthéjas gyümölcs",
+    "shortClue": "Piros csonthéjas"
+  },
+  {
+    "word": "szőlő",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Fürtökben függő, édes, bor alapja",
+    "shortClue": "Fürtös gyümölcs"
+  },
+  {
+    "word": "dinnye",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Vörös húsú, nagy nyári gyümölcs",
+    "shortClue": "Nyári vörös gyümölcs"
+  },
+  {
+    "word": "répa",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Narancssárga gyökérzöldség",
+    "shortClue": "Narancs gyökérzöldség"
+  },
+  {
+    "word": "saláta",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Nyers, ropogós levélzöldség",
+    "shortClue": "Ropogós levél"
+  },
+  {
+    "word": "padlizsán",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Lila, hosszúkás bőrű zöldség",
+    "shortClue": "Lila zöldség"
+  },
+  {
+    "word": "tök",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Nagy, narancsszínű őszi termés",
+    "shortClue": "Őszi óriás termés"
+  },
+  {
+    "word": "főzelék",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Sűrűre főzött zöldségétel",
+    "shortClue": "Sűrű zöldségétel"
+  },
+  {
+    "word": "piskóta",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Könnyű, tojásos, szivacsos sütemény",
+    "shortClue": "Szivacsos sütemény"
+  },
+  {
+    "word": "torta",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Születésnapi díszes sütemény",
+    "shortClue": "Ünnepi sütemény"
+  },
+  {
+    "word": "fánk",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Olajban sült, lyukas vagy töltött tészta",
+    "shortClue": "Sült tésztagyűrű"
+  },
+  {
+    "word": "csokoládé",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kakaóból készült barna édesség",
+    "shortClue": "Barna édesség"
+  },
+  {
+    "word": "trappista",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Hazai félkemény sajtfajta",
+    "shortClue": "Félkemény sajt"
+  },
+  {
+    "word": "halászlé",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Paprikás, vörös folyami étel kondérban",
+    "shortClue": "Vörös folyami étel"
+  },
+  {
+    "word": "kocsonya",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Remegő, hideg, zselés húsétel",
+    "shortClue": "Zselés hideg étel"
+  },
+  {
+    "word": "bundáskenyér",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Tojásba mártott, kisütött szelet",
+    "shortClue": "Tojásos szelet"
+  },
+  {
+    "word": "szalonna",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Füstölt, szeletelt sertészsír",
+    "shortClue": "Füstölt zsírszelet"
+  },
+  {
+    "word": "zsír",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Állatból olvasztott főzési alapanyag",
+    "shortClue": "Olvasztott alap"
+  },
+  {
+    "word": "mustár",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Csípős, sárga szendvicskenő",
+    "shortClue": "Csípős kenő"
+  },
+  {
+    "word": "élesztő",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "A tésztát megkelesztő gomba",
+    "shortClue": "Kelesztő gomba"
+  },
+  {
+    "word": "liszt",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Őrölt gabonából készült por",
+    "shortClue": "Őrölt gabona"
+  },
+  {
+    "word": "kovász",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Régi módszer szerint kelesztő tésztarész",
+    "shortClue": "Kelesztő tésztarész"
+  },
+  {
+    "word": "kanyon",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Folyó vájta, mély és meredek falú völgy",
+    "shortClue": "Meredek falú völgy"
+  },
+  {
+    "word": "szurdok",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Szűk, sziklás hegyi hasadék patakkal",
+    "shortClue": "Sziklás hegyi hasadék"
+  },
+  {
+    "word": "gejzír",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Forró vizet időnként a magasba lövellő forrás",
+    "shortClue": "Lövellő forrás"
+  },
+  {
+    "word": "földnyelv",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Vízbe benyúló keskeny szárazulat",
+    "shortClue": "Vízbe nyúló szárazulat"
+  },
+  {
+    "word": "éghajlat",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Egy vidék tartós légköri jellemzői",
+    "shortClue": "Tartós időjárás"
+  },
+  {
+    "word": "trópus",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Az egyenlítő körüli forró öv",
+    "shortClue": "Forró égöv"
+  },
+  {
+    "word": "sarkvidék",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "A Föld jeges, hideg északi és déli csücske",
+    "shortClue": "Jeges tájak"
+  },
+  {
+    "word": "tengerpart",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "A szárazföld és a víz találkozása",
+    "shortClue": "Víz melletti sáv"
+  },
+  {
+    "word": "kikötő",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Hajók lehorgonyzásának helye",
+    "shortClue": "Hajók állomása"
+  },
+  {
+    "word": "csatorna",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Mesterségesen ásott vízi út",
+    "shortClue": "Ásott vízi út"
+  },
+  {
+    "word": "gát",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "A folyót megállító vagy védő töltés",
+    "shortClue": "Vízt tartó töltés"
+  },
+  {
+    "word": "delta",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "A folyó tengerbe torkolló legyezőszerű ága",
+    "shortClue": "Legyező torkolat"
+  },
+  {
+    "word": "domborzat",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Egy terület magassági viszonyai",
+    "shortClue": "Magassági viszonyok"
+  },
+  {
+    "word": "szélesség",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Az egyenlítőtől mért földrajzi koordináta",
+    "shortClue": "Fokhálózati adat"
+  },
+  {
+    "word": "meridián",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Sarktól sarkig húzott képzeletbeli vonal",
+    "shortClue": "Képzeletbeli vonal"
+  },
+  {
+    "word": "félgömb",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Az égitest egyik fele, északi vagy déli",
+    "shortClue": "Égitest fele"
+  },
+  {
+    "word": "vízválasztó",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Két folyórendszert elkülönítő hegyvonulat",
+    "shortClue": "Folyórendszerek határa"
+  },
+  {
+    "word": "kaldera",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Tűzhányó beomlott, hatalmas kráterszerű mélye",
+    "shortClue": "Beomlott kráter"
+  },
+  {
+    "word": "Szolnok",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "Tiszai megyeszékhely",
+    "shortClue": "Tiszai város"
+  },
+  {
+    "word": "Veszprém",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "A királynék városa a Bakony szélén",
+    "shortClue": "Királynék városa"
+  },
+  {
+    "word": "Esztergom",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "Dunakanyari bazilikás város",
+    "shortClue": "Dunakanyari város"
+  },
+  {
+    "word": "Kecskemét",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "Alföldi barackos város",
+    "shortClue": "Barackos város"
+  },
+  {
+    "word": "Szentendre",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "Dunakanyari művészváros",
+    "shortClue": "Művészváros"
+  },
+  {
+    "word": "Bakony",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "Dunántúli erdős hegység",
+    "shortClue": "Dunántúli hegység"
+  },
+  {
+    "word": "Dráva",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "A déli határt kísérő folyó",
+    "shortClue": "Déli határfolyó"
+  },
+  {
+    "word": "Körös",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "Alföldi folyó, Sebes, Fekete, Fehér ágakkal",
+    "shortClue": "Alföldi folyó"
+  },
+  {
+    "word": "Róma",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "proper",
+    "clue": "Az örök város Olaszországban",
+    "shortClue": "Örök város"
+  },
+  {
+    "word": "Alpok",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "proper",
+    "clue": "Svájcot és Ausztriát átszelő hegylánc",
+    "shortClue": "Svájci hegylánc"
+  },
+  {
+    "word": "Kárpátok",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "A magyar medencét körbefogó hegylánc",
+    "shortClue": "Medencét záró hegy"
+  },
+  {
+    "word": "Himalája",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "A Föld legmagasabb hegyvonulata",
+    "shortClue": "Legmagasabb hegység"
+  },
+  {
+    "word": "Szahara",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "A legnagyobb forró sivatag",
+    "shortClue": "Afrikai sivatag"
+  },
+  {
+    "word": "Nílus",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "Egyiptomon áthaladó hosszú afrikai folyó",
+    "shortClue": "Egyiptomi folyam"
+  },
+  {
+    "word": "várárok",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Erődfalat körülölelő, vízzel telt gödör",
+    "shortClue": "Vizes mélyedés"
+  },
+  {
+    "word": "palota",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Fényűző uralkodói lakóhely",
+    "shortClue": "Uralkodói lakhely"
+  },
+  {
+    "word": "számszeríj",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Csigával feszített, régi lövőeszköz",
+    "shortClue": "Régi lövőeszköz"
+  },
+  {
+    "word": "buzogány",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Díszes, súlyos fejű ütőfegyver és vezéri jelvény",
+    "shortClue": "Vezéri jelvény"
+  },
+  {
+    "word": "csatabárd",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Kétkezes, éles pengéjű régi fegyver",
+    "shortClue": "Éles régi fegyver"
+  },
+  {
+    "word": "felvonóhíd",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Láncokon emelhető vári átjáró",
+    "shortClue": "Láncos átjáró"
+  },
+  {
+    "word": "oklevél",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Pecsétes, hivatalos írásmű",
+    "shortClue": "Pecsétes irat"
+  },
+  {
+    "word": "tekercs",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Hengerre csavart régi irat",
+    "shortClue": "Hengerre csavart írás"
+  },
+  {
+    "word": "tinta",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Tollba szívott, folyékony írószer",
+    "shortClue": "Folyékony írószer"
+  },
+  {
+    "word": "nyomda",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Könyvek sokszorosításának műhelye",
+    "shortClue": "Könyvsokszorosító"
+  },
+  {
+    "word": "lexikon",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Betűrendbe szedett ismerettár",
+    "shortClue": "Betűrendes ismerettár"
+  },
+  {
+    "word": "kézirat",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Nyomtatás előtti, tollal írt eredeti szöveg",
+    "shortClue": "Tollal írt mű"
+  },
+  {
+    "word": "szekér",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Lovak húzta kerekes jármű",
+    "shortClue": "Lovak vontatta jármű"
+  },
+  {
+    "word": "gőzgép",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Vízgőz erejével hajtott szerkezet",
+    "shortClue": "Gőzhajtású szerkezet"
+  },
+  {
+    "word": "mozdony",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "A szerelvényt vontató vasúti jármű",
+    "shortClue": "Vonatot húzó jármű"
+  },
+  {
+    "word": "vasút",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Sínen közlekedő szállítási hálózat",
+    "shortClue": "Sínes közlekedés"
+  },
+  {
+    "word": "távíró",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Morzejeleket küldő régi készülék",
+    "shortClue": "Morzejelek eszköze"
+  },
+  {
+    "word": "gyufa",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Dörzsöléstől lángra lobbanó pálcika",
+    "shortClue": "Lángoló pálcika"
+  },
+  {
+    "word": "viasz",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Méhek építette, gyertyának való anyag",
+    "shortClue": "Gyertyaanyag"
+  },
+  {
+    "word": "kerék",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "A szekér forgó alkatrésze",
+    "shortClue": "Forgó alkatrész"
+  },
+  {
+    "word": "malom",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Gabonát lisztté őrlő épület",
+    "shortClue": "Őrlő épület"
+  },
+  {
+    "word": "inas",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Szakmát tanuló fiatal a mester mellett",
+    "shortClue": "Mester tanítványa"
+  },
+  {
+    "word": "rovásírás",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Fába vésett, ősi magyar jelrendszer",
+    "shortClue": "Ősi vésett jelek"
+  },
+  {
+    "word": "honfoglalás",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "A magyarok bejövetele a Kárpát-medencébe",
+    "shortClue": "Magyarok bejövetele"
+  },
+  {
+    "word": "nádor",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Középkori főméltóság, a király helyettese",
+    "shortClue": "Király helyettese"
+  },
+  {
+    "word": "akvadukt",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Vizet vezető római ívsor",
+    "shortClue": "Római vízvezeték"
+  },
+  {
+    "word": "obeliszk",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Négyoldalú, hegyes egyiptomi kőoszlop",
+    "shortClue": "Hegyes kőoszlop"
+  },
+  {
+    "word": "amfora",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Két füles, kerámia ókori tároló",
+    "shortClue": "Ókori tároló"
+  },
+  {
+    "word": "karavella",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Kolumbusz korabeli kis vitorlás",
+    "shortClue": "Kis vitorlás"
+  },
+  {
+    "word": "árboc",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Vitorlát tartó magas rúd",
+    "shortClue": "Vitorlatartó rúd"
+  },
+  {
+    "word": "oszlop",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Épületet tartó függőleges pillér",
+    "shortClue": "Tartó pillér"
+  },
+  {
+    "word": "hidrogén",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "A legkönnyebb elem",
+    "shortClue": "Legkönnyebb elem"
+  },
+  {
+    "word": "arany",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Sárga, nemes fém",
+    "shortClue": "Sárga nemesfém"
+  },
+  {
+    "word": "ezüst",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Fényes, fehér nemesfém",
+    "shortClue": "Fehér nemesfém"
+  },
+  {
+    "word": "higany",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Szobahőmérsékleten folyékony fém",
+    "shortClue": "Folyékony fém"
+  },
+  {
+    "word": "sav",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Lakmuszpapírt vörösre színező anyag",
+    "shortClue": "Maró anyag"
+  },
+  {
+    "word": "lúg",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "A savak ellentéte, a szappan alapanyaga",
+    "shortClue": "Savak ellentéte"
+  },
+  {
+    "word": "smaragd",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Zöld drágakő",
+    "shortClue": "Zöld drágakő"
+  },
+  {
+    "word": "borostyán",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Megkövült fenyőgyanta",
+    "shortClue": "Megkövült gyanta"
+  },
+  {
+    "word": "aszteroida",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Kisebb égitest a Mars és a Jupiter között",
+    "shortClue": "Kis égitest"
+  },
+  {
+    "word": "rakéta",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Hajtóművével az égbe lövellő jármű",
+    "shortClue": "Égbe lövellő jármű"
+  },
+  {
+    "word": "szív",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Vért pumpáló izmos szerv",
+    "shortClue": "Vérpumpa"
+  },
+  {
+    "word": "máj",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Az epét termelő nagy belső szerv",
+    "shortClue": "Epét termelő szerv"
+  },
+  {
+    "word": "gyomor",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Az emésztés zsákszerű szerve",
+    "shortClue": "Emésztőszerv"
+  },
+  {
+    "word": "agy",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "A gondolkodás szerve",
+    "shortClue": "Gondolkodás szerve"
+  },
+  {
+    "word": "csigolya",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "A gerincoszlop egy tagja",
+    "shortClue": "Gerinc tagja"
+  },
+  {
+    "word": "bőr",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Testünk külső védőburka",
+    "shortClue": "Külső burok"
+  },
+  {
+    "word": "koponya",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Az agyat védő csontdoboz",
+    "shortClue": "Csontos agyvédő"
+  },
+  {
+    "word": "áramkör",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Zárt pálya, amelyben töltések keringenek",
+    "shortClue": "Zárt töltéspálya"
+  },
+  {
+    "word": "elem",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Zseblámpába való energiaforrás",
+    "shortClue": "Zseblámpa tápja"
+  },
+  {
+    "word": "vezeték",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Elektromos energiát szállító huzal",
+    "shortClue": "Szállító huzal"
+  },
+  {
+    "word": "biztosíték",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Túlterhelésnél kiolvadó védőalkatrész",
+    "shortClue": "Kiolvadó védelem"
+  },
+  {
+    "word": "lendület",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "A tömeg és a sebesség szorzata",
+    "shortClue": "Tömeg és sebesség"
+  },
+  {
+    "word": "súrlódás",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Két felület közötti fékező hatás",
+    "shortClue": "Fékező hatás"
+  },
+  {
+    "word": "sebesség",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Megtett út és idő hányadosa",
+    "shortClue": "Út per idő"
+  },
+  {
+    "word": "energia",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Munkavégző képesség",
+    "shortClue": "Munkaképesség"
+  },
+  {
+    "word": "hőmérő",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Fokokat mutató eszköz",
+    "shortClue": "Fokmérő eszköz"
+  },
+  {
+    "word": "mérőhenger",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Folyadék térfogatát jelző üvegedény",
+    "shortClue": "Térfogatot jelző edény"
+  },
+  {
+    "word": "pipetta",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Cseppenként adagoló laboreszköz",
+    "shortClue": "Cseppadagoló cső"
+  },
+  {
+    "word": "tört",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Számlálóból és nevezőből álló szám",
+    "shortClue": "Számláló per nevező"
+  },
+  {
+    "word": "négyzet",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Egyenlő oldalú derékszögű síkidom",
+    "shortClue": "Egyenlő oldalú alak"
+  },
+  {
+    "word": "átmérő",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "A kör középpontján átmenő húr",
+    "shortClue": "Kör közepén át"
+  },
+  {
+    "word": "sugár",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "A kör középpontjától a kerületig érő szakasz",
+    "shortClue": "Középponttól kerületig"
+  },
+  {
+    "word": "egyenlet",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Ismeretlent tartalmazó matematikai állítás",
+    "shortClue": "Ismeretlenes állítás"
+  },
+  {
+    "word": "vírus",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Élő sejtekben szaporodó apró kórokozó",
+    "shortClue": "Apró kórokozó"
+  },
+  {
+    "word": "fehérje",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Húsban és tojásban is található tápanyag",
+    "shortClue": "Tápanyagfajta"
+  },
+  {
+    "word": "vitamin",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Gyümölcsökben is megtalálható életfontosságú anyag",
+    "shortClue": "Életfontosságú anyag"
+  },
+  {
+    "word": "dinoszaurusz",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kihalt hatalmas őshüllő",
+    "shortClue": "Kihalt őshüllő"
+  },
+  {
+    "word": "súlyemelés",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Rudat a feje fölé tartó erőpróba",
+    "shortClue": "Rudas erőpróba"
+  },
+  {
+    "word": "birkózás",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Szőnyegen vívott fogásos küzdősport",
+    "shortClue": "Fogásos küzdelem"
+  },
+  {
+    "word": "úszás",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Medencében végzett sportág",
+    "shortClue": "Víz alatti sport"
+  },
+  {
+    "word": "kosárlabda",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Palánkra és gyűrűre célzó csapatjáték",
+    "shortClue": "Gyűrűs csapatjáték"
+  },
+  {
+    "word": "röplabda",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Hálón át ütögetett csapatjáték",
+    "shortClue": "Hálós csapatjáték"
+  },
+  {
+    "word": "kézilabda",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Hetesekkel és hálóba lövéssel játszott teremsport",
+    "shortClue": "Hetes teremsport"
+  },
+  {
+    "word": "jégkorong",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Bottal és gumilappal, fagyott pályán játszott sport",
+    "shortClue": "Fagyott pályás sport"
+  },
+  {
+    "word": "kerékpár",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Lábbal hajtott, két gumikörös jármű",
+    "shortClue": "Pedálos jármű"
+  },
+  {
+    "word": "lovaglás",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Nyeregből irányított állatsport",
+    "shortClue": "Nyeregben ülés"
+  },
+  {
+    "word": "íjászat",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Célra nyílvesszőt kilövő sport",
+    "shortClue": "Nyílvessző sport"
+  },
+  {
+    "word": "csónak",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kis, evezős vízijármű",
+    "shortClue": "Kis vízijármű"
+  },
+  {
+    "word": "szörf",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Hullámokon vagy szélben siklatott deszka",
+    "shortClue": "Hullámlovaglás"
+  },
+  {
+    "word": "nyújtó",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Két párhuzamos rúdból álló tornaszer",
+    "shortClue": "Párhuzamos rudak"
+  },
+  {
+    "word": "gerenda",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Keskeny egyensúlyozó tornaszer",
+    "shortClue": "Egyensúlyozó szer"
+  },
+  {
+    "word": "magasugrás",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Lécen átlendülő atlétikai szám",
+    "shortClue": "Lécen átlendülés"
+  },
+  {
+    "word": "távolugrás",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Homokgödörbe érkező atlétikai szám",
+    "shortClue": "Homokba érkezés"
+  },
+  {
+    "word": "súlylökés",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Vasgolyót eldobó atlétikai szám",
+    "shortClue": "Vasgolyó dobása"
+  },
+  {
+    "word": "gátfutás",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Akadályokon átlépkedő sprintverseny",
+    "shortClue": "Akadályon átlépés"
+  },
+  {
+    "word": "büntető",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Tizenegy méterről rúgott lehetőség",
+    "shortClue": "Tizenegy méterről"
+  },
+  {
+    "word": "les",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Szabálytalan helyzet a védők mögött",
+    "shortClue": "Védők mögött"
+  },
+  {
+    "word": "védő",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "A kapus előtt akadályozó játékos",
+    "shortClue": "Kapu előtti játékos"
+  },
+  {
+    "word": "győzelem",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Mérkőzés megnyerése",
+    "shortClue": "Megnyert meccs"
+  },
+  {
+    "word": "vereség",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Elvesztett összecsapás",
+    "shortClue": "Elvesztett meccs"
+  },
+  {
+    "word": "döntetlen",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Egyik oldalnak sem kedvező végeredmény",
+    "shortClue": "Kiegyenlített végállás"
+  },
+  {
+    "word": "trófea",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Győztesnek átadott emléktárgy",
+    "shortClue": "Győztes díja"
+  },
+  {
+    "word": "szurkoló",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "A csapatot lelkesen biztató néző",
+    "shortClue": "Csapat híve"
+  },
+  {
+    "word": "teke",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Kilenc bábut ledöntő játék",
+    "shortClue": "Bábudöntő játék"
+  },
+  {
+    "word": "horgászat",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Zsinórral, csalival folyón üldögélés",
+    "shortClue": "Csalis üldögélés"
+  },
+  {
+    "word": "túra",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Gyalogos, hosszabb természetjárás",
+    "shortClue": "Gyalogos kirándulás"
+  },
+  {
+    "word": "hegymászás",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Sziklák és csúcsok meghódítása kötéllel",
+    "shortClue": "Csúcsok meghódítása"
+  },
+  {
+    "word": "gördeszka",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Négy kisebb kerékkel gurított sporteszköz",
+    "shortClue": "Trükkös sporteszköz"
+  },
+  {
+    "word": "háló",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Szálakból csomózott, fogó eszköz",
+    "shortClue": "Csomózott szálak"
+  },
+  {
+    "word": "dombormű",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Síkból kiemelkedő faragott alkotás",
+    "shortClue": "Kiemelkedő faragás"
+  },
+  {
+    "word": "portré",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Egyetlen arcot ábrázoló kép",
+    "shortClue": "Arcot ábrázoló kép"
+  },
+  {
+    "word": "tájkép",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Vidéket ábrázoló festmény",
+    "shortClue": "Vidéki festmény"
+  },
+  {
+    "word": "galéria",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Képeket bemutató terem",
+    "shortClue": "Képek terme"
+  },
+  {
+    "word": "múzeum",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Régiségek és műtárgyak gyűjteménye",
+    "shortClue": "Műtárgygyűjtemény"
+  },
+  {
+    "word": "vázlat",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Első, gyors terv egy műről",
+    "shortClue": "Gyors terv"
+  },
+  {
+    "word": "paletta",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "A színek keverésére használt festőlap",
+    "shortClue": "Színkeverő lap"
+  },
+  {
+    "word": "kerámia",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Égetett agyagból készült tárgy",
+    "shortClue": "Égetett tárgy"
+  },
+  {
+    "word": "hangszer",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Zenélésre használt eszköz",
+    "shortClue": "Zenélő eszköz"
+  },
+  {
+    "word": "hárfa",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Húrjait ujjal pengetik, keret alakú, magas hangszer",
+    "shortClue": "Pengetős hangszer"
+  },
+  {
+    "word": "trombita",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Fényes rézfúvós hangszer",
+    "shortClue": "Rézfúvós"
+  },
+  {
+    "word": "harsona",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Tolható csövű rézfúvós",
+    "shortClue": "Tolós rézfúvós"
+  },
+  {
+    "word": "klarinét",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Nádnyelves, fekete fafúvós hangszer",
+    "shortClue": "Fafúvós"
+  },
+  {
+    "word": "harmonika",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Fújtatóval hangot adó, billentyűs hangszer",
+    "shortClue": "Fújtatós hangszer"
+  },
+  {
+    "word": "duda",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Légzsákos népi fúvós hangszer",
+    "shortClue": "Légzsákos furulya"
+  },
+  {
+    "word": "citera",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Asztalra tett, húros népi hangszer",
+    "shortClue": "Húros népi hangszer"
+  },
+  {
+    "word": "bőgő",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "A vonós hangszerek legnagyobbika",
+    "shortClue": "Legnagyobb vonós"
+  },
+  {
+    "word": "hangverseny",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Közönségnek tartott zenei előadás",
+    "shortClue": "Zenei előadás"
+  },
+  {
+    "word": "kórus",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Együtt éneklő csoport",
+    "shortClue": "Éneklő csoport"
+  },
+  {
+    "word": "kotta",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Hangjegyekkel írt zenemű",
+    "shortClue": "Zenei jelek lapja"
+  },
+  {
+    "word": "szimfónia",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Zenekarra írt nagy, többtételes mű",
+    "shortClue": "Zenekari nagymű"
+  },
+  {
+    "word": "operett",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Dalokkal és párbeszédekkel tarkított vidám színpadi mű",
+    "shortClue": "Vidám színmű"
+  },
+  {
+    "word": "költő",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Verseket író alkotó",
+    "shortClue": "Versek alkotója"
+  },
+  {
+    "word": "súgó",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Színházban a szöveget halkan segítő személy",
+    "shortClue": "Szöveg segítője"
+  },
+  {
+    "word": "bohóc",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Cirkuszi nevettető",
+    "shortClue": "Cirkuszi nevettető"
+  },
+  {
+    "word": "cirkusz",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Zsonglőrök, bűvészek és akrobaták műsora",
+    "shortClue": "Porond műsora"
+  },
+  {
+    "word": "film",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Mozivásznon vetített alkotás",
+    "shortClue": "Vetített alkotás"
+  },
+  {
+    "word": "rendező",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Film vagy színdarab irányítója",
+    "shortClue": "Film irányítója"
+  },
+  {
+    "word": "operatőr",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "A kamerát kezelő filmes szakember",
+    "shortClue": "Kamerakezelő"
+  },
+  {
+    "word": "jelenet",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Egy színdarab vagy film rövid szakasza",
+    "shortClue": "Rövid szakasz"
+  },
+  {
+    "word": "fotó",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Géppel készített, megőrzött pillanat",
+    "shortClue": "Megörökített pillanat"
+  },
+  {
+    "word": "karikatúra",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Eltúlzott vonású gúnyrajz",
+    "shortClue": "Eltúlzott gúnyrajz"
+  },
+  {
+    "word": "plakát",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Falra ragasztott hirdető nagy lap",
+    "shortClue": "Hirdető nagy lap"
+  },
+  {
+    "word": "novella",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Rövidebb terjedelmű elbeszélés",
+    "shortClue": "Rövid elbeszélés"
+  },
+  {
+    "word": "mondóka",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Kisgyermeknek mondott ritmusos rövid szöveg",
+    "shortClue": "Ritmusos szöveg"
+  },
+  {
+    "word": "dráma",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Színpadra írt, komoly tárgyú mű",
+    "shortClue": "Komoly színmű"
+  },
+  {
+    "word": "komédia",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Vidám, nevettető színpadi mű",
+    "shortClue": "Vidám színmű"
+  },
+  {
+    "word": "szerző",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Művet alkotó személy",
+    "shortClue": "Mű alkotója"
+  },
+  {
+    "word": "kád",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Nagy fürdőedény a fürdőszobában",
+    "shortClue": "Fürdőedény"
+  },
+  {
+    "word": "csap",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Vizet elzáró és megnyitó szerkezet",
+    "shortClue": "Vízelzáró"
+  },
+  {
+    "word": "zuhany",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Szórófejből hulló vízsugár tisztálkodásra",
+    "shortClue": "Hulló vízsugarak"
+  },
+  {
+    "word": "fésű",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Fogas hajrendező eszköz",
+    "shortClue": "Fogas hajrendező"
+  },
+  {
+    "word": "fiók",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kihúzható szekrényrész",
+    "shortClue": "Kihúzható rész"
+  },
+  {
+    "word": "zár",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kulccsal nyitható szerkezet az ajtón",
+    "shortClue": "Ajtóbiztosító"
+  },
+  {
+    "word": "retesz",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Ajtót belülről rögzítő rúd",
+    "shortClue": "Rögzítő rúd"
+  },
+  {
+    "word": "padlás",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "A ház legfelső, tető alatti tere",
+    "shortClue": "Tető alatti tér"
+  },
+  {
+    "word": "pince",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Föld alatti tárolóhelyiség",
+    "shortClue": "Föld alatti terem"
+  },
+  {
+    "word": "kamra",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Élelem tárolására szánt kis helyiség",
+    "shortClue": "Élelmes kis szoba"
+  },
+  {
+    "word": "konyha",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Ételek elkészítésének helyisége",
+    "shortClue": "Főzés helye"
+  },
+  {
+    "word": "előszoba",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "A bejárat melletti kis helyiség",
+    "shortClue": "Bejárati helyiség"
+  },
+  {
+    "word": "nappali",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "A család közös társalgószobája",
+    "shortClue": "Közös szoba"
+  },
+  {
+    "word": "hálószoba",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "A pihenésre szánt helyiség",
+    "shortClue": "Alvásra való hely"
+  },
+  {
+    "word": "heverő",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Alacsony, párnázott fekvőbútor",
+    "shortClue": "Párnázott fekvőbútor"
+  },
+  {
+    "word": "lámpa",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Szobát megvilágító eszköz",
+    "shortClue": "Szobai világítás"
+  },
+  {
+    "word": "hűtő",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Élelmiszert hidegen tartó gép",
+    "shortClue": "Hideg konyhagép"
+  },
+  {
+    "word": "sütő",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Konyhai tűztér a tepsinek",
+    "shortClue": "Konyhai tűztér"
+  },
+  {
+    "word": "habverő",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Tojásfehérjét habbá vágó eszköz",
+    "shortClue": "Tojásfehérje verője"
+  },
+  {
+    "word": "szita",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Lisztet átrostáló, lyukacsos eszköz",
+    "shortClue": "Rostáló eszköz"
+  },
+  {
+    "word": "csésze",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kávé vagy tea tálalására való kis edény",
+    "shortClue": "Kis ivóedény"
+  },
+  {
+    "word": "kandalló",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Szobában lévő nyitott tűztér",
+    "shortClue": "Szobai tűztér"
+  },
+  {
+    "word": "cserép",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Tetőt fedő, égetett agyaglap",
+    "shortClue": "Tetőfedő darab"
+  },
+  {
+    "word": "vakolat",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "A falat borító simító réteg",
+    "shortClue": "Fali simítás"
+  },
+  {
+    "word": "csavarhúzó",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Menetes rögzítőt szoros állásba tekerő szerszám",
+    "shortClue": "Tekerő szerszám"
+  },
+  {
+    "word": "talicska",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Egykerekű, tolható kerti szállítóeszköz",
+    "shortClue": "Tolható szállító"
+  },
+  {
+    "word": "gereblye",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Fogas nyeles szerszám lomb gyűjtésére",
+    "shortClue": "Fogas kerti szerszám"
+  },
+  {
+    "word": "kerítés",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "A telket körülvevő akadály",
+    "shortClue": "Telekhatár"
+  },
+  {
+    "word": "veranda",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Üvegezett, fedett kiülő a ház előtt",
+    "shortClue": "Fedett kiülő"
+  },
+  {
+    "word": "szemetes",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Hulladék gyűjtésére való edény",
+    "shortClue": "Hulladékgyűjtő"
+  },
+  {
+    "word": "porszívó",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Hangosan zúgó, a padlót tisztító gép",
+    "shortClue": "Padlótisztító gép"
+  },
+  {
+    "word": "fogas",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Kabátok felakasztására való fali eszköz",
+    "shortClue": "Kabáttartó"
+  },
+  {
+    "word": "gomb",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Ruhát összefogó kis kerek tárgy",
+    "shortClue": "Kerek ruhazáró"
+  },
+  {
+    "word": "cipzár",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Fogakkal záródó ruhazáró",
+    "shortClue": "Fogas ruhazáró"
+  },
+  {
+    "word": "csengő",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Bejáratnál megszólaló jelzőkészülék",
+    "shortClue": "Ajtónál zengő"
+  },
+  {
+    "word": "padló",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "A szoba lábunk alatti burkolata",
+    "shortClue": "Szoba alja"
+  },
+  {
+    "word": "fal",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Függőleges, teret határoló építőelem",
+    "shortClue": "Térelválasztó"
+  },
+  {
+    "word": "sarok",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Két fal találkozása",
+    "shortClue": "Falak találkozása"
+  },
+  {
+    "word": "villanyszerelő",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Áramvezetékeket a falakba kötő szakember",
+    "shortClue": "Áramvezeték mester"
+  },
+  {
+    "word": "burkoló",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Csempét és padlót lerakó mester",
+    "shortClue": "Csempe lerakója"
+  },
+  {
+    "word": "tetőfedő",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Cserepet rakó szakember a magasban",
+    "shortClue": "Cserepet rakó"
+  },
+  {
+    "word": "mázoló",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Ajtókat és ablakkereteket lefestő iparos",
+    "shortClue": "Keretek festője"
+  },
+  {
+    "word": "mozdonyvezető",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "A vonat irányítója",
+    "shortClue": "Vonat irányítója"
+  },
+  {
+    "word": "kalauz",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Jegyeket ellenőrző vasúti dolgozó",
+    "shortClue": "Jegyellenőr"
+  },
+  {
+    "word": "kormányos",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "A hajó irányát tartó matróz",
+    "shortClue": "Hajó irányítója"
+  },
+  {
+    "word": "matróz",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Hajón szolgáló legénységi tag",
+    "shortClue": "Hajó legénysége"
+  },
+  {
+    "word": "kapitány",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "A hajó parancsnoka",
+    "shortClue": "Hajóparancsnok"
+  },
+  {
+    "word": "gyógytornász",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Sérült izmokat mozgatással rendbe hozó szakember",
+    "shortClue": "Mozgásgyógyító"
+  },
+  {
+    "word": "juhász",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Nyájat őrző pásztor",
+    "shortClue": "Nyájőrző"
+  },
+  {
+    "word": "gazda",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Földet művelő, birtokot vezető ember",
+    "shortClue": "Birtok vezetője"
+  },
+  {
+    "word": "hentes",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Húst mérő kereskedő",
+    "shortClue": "Húst mérő"
+  },
+  {
+    "word": "könyvelő",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Pénzügyi nyilvántartást vezető",
+    "shortClue": "Számadó"
+  },
+  {
+    "word": "pénztáros",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Fizetéskor a vevővel foglalkozó dolgozó",
+    "shortClue": "Fizetésnél ülő"
+  },
+  {
+    "word": "eladó",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Boltban a vevőt kiszolgáló",
+    "shortClue": "Boltban dolgozó"
+  },
+  {
+    "word": "újságíró",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Híreket tudósító munkatárs",
+    "shortClue": "Hírek tudósítója"
+  },
+  {
+    "word": "szerkesztő",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "A kéziratokat rendbe tevő munkatárs",
+    "shortClue": "Kéziratgondozó"
+  },
+  {
+    "word": "fordító",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Szöveget más nyelvre átültető",
+    "shortClue": "Szöveg átültetője"
+  },
+  {
+    "word": "takarító",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Rendben és tisztán tartó dolgozó",
+    "shortClue": "Rendteremtő"
+  },
+  {
+    "word": "kéményseprő",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Kormot eltávolító mester",
+    "shortClue": "Kormos mester"
+  },
+  {
+    "word": "favágó",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Erdőn fejszét forgató munkás",
+    "shortClue": "Fejszés munkás"
+  },
+  {
+    "word": "erdész",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Vadat és fát őrző szakember",
+    "shortClue": "Vadőrző szakember"
+  },
+  {
+    "word": "bányász",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Föld alatt szenet vagy ércet fejtő",
+    "shortClue": "Föld alatti fejtő"
+  },
+  {
+    "word": "fazekas",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Agyagedényeket készítő mester",
+    "shortClue": "Edénykészítő mester"
+  },
+  {
+    "word": "kosárfonó",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Vesszőből edényt font mester",
+    "shortClue": "Vesszős mester"
+  },
+  {
+    "word": "könyvkötő",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Lapokat fedél közé varró mester",
+    "shortClue": "Lapokat varró"
+  },
+  {
+    "word": "kutató",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Új ismereteket felderítő tudós",
+    "shortClue": "Új ismeretek tudósa"
+  },
+  {
+    "word": "professzor",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Egyetemen oktató, a legmagasabb címmel",
+    "shortClue": "Egyetemi tanár"
+  },
+  {
+    "word": "programozó",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Számítógépnek kódot író szakember",
+    "shortClue": "Kódíró"
+  },
+  {
+    "word": "geológus",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Kőzetek és ásványok kutatója",
+    "shortClue": "Kőzetek kutatója"
+  },
+  {
+    "word": "csillagász",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Égitesteket vizsgáló tudós",
+    "shortClue": "Égitestek kutatója"
+  },
+  {
+    "word": "térképész",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Szárazföldek és tengerek vonalait rajzoló szakember",
+    "shortClue": "Földfelszín rajzolója"
+  },
+  {
+    "word": "restaurátor",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Régi műtárgyakat megújító szakember",
+    "shortClue": "Műtárgy megújító"
+  },
+  {
+    "word": "futár",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Csomagokat házhoz szállító",
+    "shortClue": "Csomagkézbesítő"
+  },
+  {
+    "word": "kereskedő",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Árukat vevőknek értékesítő",
+    "shortClue": "Árusító ember"
+  },
+  {
+    "word": "cifraszűr",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Hímzett, díszes pásztorköpeny",
+    "shortClue": "Díszes köpeny"
+  },
+  {
+    "word": "tilinkó",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Pásztorok lyukas, csőszerű fúvós hangszere",
+    "shortClue": "Pásztorfurulya"
+  },
+  {
+    "word": "tulipánláda",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Festett, virágmintás hozománytároló",
+    "shortClue": "Festett láda"
+  },
+  {
+    "word": "kelengye",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "A menyasszony házasságba vitt kelme- és ruhakészlete",
+    "shortClue": "Menyasszony holmija"
+  },
+  {
+    "word": "hozomány",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "A menyasszonnyal járó javak",
+    "shortClue": "Menyasszony vagyona"
+  },
+  {
+    "word": "disznótor",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Téli, sertésvágással járó falusi mulatság",
+    "shortClue": "Téli falusi mulatság"
+  },
+  {
+    "word": "vásárfia",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Piacról hazavitt kedves apróság a gyerekeknek",
+    "shortClue": "Piaci ajándék"
+  },
+  {
+    "word": "népviselet",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Falvak jellegzetes ünnepi öltözete",
+    "shortClue": "Falusi díszruha"
+  },
+  {
+    "word": "fokos",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Fejszeszerű, díszes pásztoreszköz",
+    "shortClue": "Díszes pásztorbot"
+  },
+  {
+    "word": "mézeskalács",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Díszesen mázazott, gyakran szív alakú vásári sütemény",
+    "shortClue": "Szív alakú sütemény"
+  },
+  {
+    "word": "szaloncukor",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Fenyőfán csüngő, csillogó papírba csomagolt édesség",
+    "shortClue": "Fán lógó édesség"
+  },
+  {
+    "word": "locsolkodás",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Húsvéthétfői, vödörből zúdított szokás",
+    "shortClue": "Húsvéti szokás"
+  },
+  {
+    "word": "májfa",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Tavasszal állított, szalagos legényfa",
+    "shortClue": "Szalagos fa"
+  },
+  {
+    "word": "batyu",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Kendőbe kötött, vállra vethető csomag",
+    "shortClue": "Kendős csomag"
+  },
+  {
+    "word": "hungarikum",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Különleges magyar nemzeti érték",
+    "shortClue": "Magyar érték"
+  },
+  {
+    "word": "népzene",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Falvak hagyományos muzsikája",
+    "shortClue": "Falusi muzsika"
+  },
+  {
+    "word": "táncház",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Élő zenére lejtett, nyitott mulatság",
+    "shortClue": "Élő zenés mulatság"
+  },
+  {
+    "word": "tarisznya",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Vállra akasztott élelmes pásztortáska",
+    "shortClue": "Vállra akasztott"
+  },
+  {
+    "word": "kucsma",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Magas, szőrmés férfisapka",
+    "shortClue": "Szőrmés sapka"
+  },
+  {
+    "word": "mente",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Vállra vetett, zsinóros férfikabát",
+    "shortClue": "Zsinóros kabát"
+  },
+  {
+    "word": "bicska",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Összecsukható kis zsebkés",
+    "shortClue": "Zsebkés"
+  },
+  {
+    "word": "Petőfi",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "A Nemzeti dal költője",
+    "shortClue": "Nemzeti dal költője"
+  },
+  {
+    "word": "Erkel",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "A Himnusz megzenésítője",
+    "shortClue": "Himnusz zeneszerzője"
+  },
+  {
+    "word": "Puskás",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 1,
+    "kind": "proper",
+    "clue": "Az Aranycsapat híres játékosa",
+    "shortClue": "Aranycsapat sztárja"
+  },
+  {
+    "word": "Munkácsy",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "A Honfoglalás és a Siralomház festője",
+    "shortClue": "Világhírű festő"
+  },
+  {
+    "word": "homokpad",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Víz alá süllyedt, lerakódott szemcsehalom",
+    "shortClue": "Víz alatti halom"
+  },
+  {
+    "word": "tengerszint",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "A magasságmérés vízfelszíni alapja",
+    "shortClue": "Magasság alapszintje"
+  },
+  {
+    "word": "földrész",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Tengerekkel elválasztott hatalmas egység",
+    "shortClue": "Hatalmas egység"
+  },
+  {
+    "word": "jégtakaró",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Sarkvidéket borító vastag fagyréteg",
+    "shortClue": "Vastag jégréteg"
+  },
+  {
+    "word": "földrengés",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "A kéreg hirtelen megrázkódása a mélyből",
+    "shortClue": "Megrázkódó talaj"
+  }
+]
