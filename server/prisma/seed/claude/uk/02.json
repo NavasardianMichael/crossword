@@ -1,0 +1,5011 @@
+[
+  {
+    "word": "тривога",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Неспокійне передчуття біди",
+    "shortClue": "Неспокій"
+  },
+  {
+    "word": "заздрість",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Прикре бажання мати те, що є в іншого",
+    "shortClue": "Прикре бажання"
+  },
+  {
+    "word": "щирість",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Відвертість без лукавства",
+    "shortClue": "Відвертість"
+  },
+  {
+    "word": "терпіння",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Здатність довго чекати й витримувати",
+    "shortClue": "Вміння чекати"
+  },
+  {
+    "word": "відвага",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Сміливість перед небезпекою",
+    "shortClue": "Сміливість"
+  },
+  {
+    "word": "гордість",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Почуття власної гідності",
+    "shortClue": "Почуття гідності"
+  },
+  {
+    "word": "сумнів",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Вагання: вірити чи ні",
+    "shortClue": "Вагання"
+  },
+  {
+    "word": "жаль",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Співчуття до чужого горя",
+    "shortClue": "Співчуття"
+  },
+  {
+    "word": "спогад",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Образ минулого в пам’яті",
+    "shortClue": "Образ минулого"
+  },
+  {
+    "word": "намір",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Задум, який збираються здійснити",
+    "shortClue": "Задум"
+  },
+  {
+    "word": "привід",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Причина, що виправдовує вчинок",
+    "shortClue": "Причина вчинку"
+  },
+  {
+    "word": "вихід",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Двері назовні або розв’язок складної справи",
+    "shortClue": "Шлях назовні"
+  },
+  {
+    "word": "початок",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Перша мить будь-якої справи",
+    "shortClue": "Перша мить"
+  },
+  {
+    "word": "завтра",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Наступний день після нинішнього",
+    "shortClue": "Наступний день"
+  },
+  {
+    "word": "зараз",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "У цю саму мить",
+    "shortClue": "Цієї миті"
+  },
+  {
+    "word": "колись",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "У якийсь давній час",
+    "shortClue": "У давнину"
+  },
+  {
+    "word": "завжди",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Постійно, без винятку",
+    "shortClue": "Без винятку"
+  },
+  {
+    "word": "інколи",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Не часто, зрідка",
+    "shortClue": "Зрідка"
+  },
+  {
+    "word": "сезон",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Пора року або пора діяльності",
+    "shortClue": "Пора року"
+  },
+  {
+    "word": "хвилина",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Шістдесят секунд",
+    "shortClue": "Шістдесят секунд"
+  },
+  {
+    "word": "секунда",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Шістдесята частка хвилини",
+    "shortClue": "Частка хвилини"
+  },
+  {
+    "word": "година",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Шістдесят хвилин на циферблаті",
+    "shortClue": "Шістдесят хвилин"
+  },
+  {
+    "word": "епоха",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Тривалий період з особливим лицем",
+    "shortClue": "Тривалий період"
+  },
+  {
+    "word": "брат",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Син твоїх батьків, окрім тебе",
+    "shortClue": "Син ваших батьків"
+  },
+  {
+    "word": "сестра",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Дочка тих самих батьків",
+    "shortClue": "Дочка батьків"
+  },
+  {
+    "word": "бабуся",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Мама твоїх батьків",
+    "shortClue": "Мама батьків"
+  },
+  {
+    "word": "дідусь",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Тато твоїх батьків",
+    "shortClue": "Тато батьків"
+  },
+  {
+    "word": "онук",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Дитя вашої дитини",
+    "shortClue": "Дитя дитини"
+  },
+  {
+    "word": "мова",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Засіб спілкування народу",
+    "shortClue": "Засіб спілкування"
+  },
+  {
+    "word": "прохання",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Ввічливе звернення по допомогу",
+    "shortClue": "Звернення по допомогу"
+  },
+  {
+    "word": "запрошення",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Папірець, що кличе на свято",
+    "shortClue": "Клич на свято"
+  },
+  {
+    "word": "трійка",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Число після двох",
+    "shortClue": "Число після двох"
+  },
+  {
+    "word": "двійка",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Число після одиниці",
+    "shortClue": "Після одиниці"
+  },
+  {
+    "word": "нуль",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Число без величини",
+    "shortClue": "Порожнє число"
+  },
+  {
+    "word": "дюжина",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Дванадцять штук",
+    "shortClue": "Дванадцять штук"
+  },
+  {
+    "word": "довжина",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Протяжність від краю до краю",
+    "shortClue": "Протяжність"
+  },
+  {
+    "word": "висота",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Розмір знизу вгору",
+    "shortClue": "Знизу вгору"
+  },
+  {
+    "word": "глибина",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Відстань від поверхні до дна",
+    "shortClue": "Відстань до дна"
+  },
+  {
+    "word": "товщина",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Розмір між двома поверхнями",
+    "shortClue": "Між поверхнями"
+  },
+  {
+    "word": "форма",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Обриси предмета",
+    "shortClue": "Обриси"
+  },
+  {
+    "word": "колір",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Червоний, синій чи жовтий",
+    "shortClue": "Червоний чи синій"
+  },
+  {
+    "word": "відтінок",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Ледь помітна різниця барви",
+    "shortClue": "Різниця барви"
+  },
+  {
+    "word": "хитрість",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Спритна вигадка для досягнення мети",
+    "shortClue": "Спритна вигадка"
+  },
+  {
+    "word": "ледар",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Той, хто ухиляється від роботи",
+    "shortClue": "Уникає роботи"
+  },
+  {
+    "word": "скнара",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Надміру ощадна людина",
+    "shortClue": "Надто ощадний"
+  },
+  {
+    "word": "суперечка",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Обмін гострими доводами",
+    "shortClue": "Гострий обмін"
+  },
+  {
+    "word": "прощання",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Слова при розлуці",
+    "shortClue": "Слова при розлуці"
+  },
+  {
+    "word": "зустріч",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Мить, коли двоє сходяться",
+    "shortClue": "Двоє сходяться"
+  },
+  {
+    "word": "розлука",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Довге перебування нарізно",
+    "shortClue": "Життя нарізно"
+  },
+  {
+    "word": "сюрприз",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Подарунок, якого не чекали",
+    "shortClue": "Нежданий дар"
+  },
+  {
+    "word": "таємниця",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Те, що ховають від чужих",
+    "shortClue": "Ховане від чужих"
+  },
+  {
+    "word": "привид",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Примарна постать із легенд",
+    "shortClue": "Примара"
+  },
+  {
+    "word": "обман",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Свідома неправда",
+    "shortClue": "Свідома неправда"
+  },
+  {
+    "word": "пастка",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Прихована споруда для ловлі",
+    "shortClue": "Пристрій для ловлі"
+  },
+  {
+    "word": "шанс",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Нагода, яку не слід втрачати",
+    "shortClue": "Нагода"
+  },
+  {
+    "word": "ризик",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Можлива загроза за сміливий крок",
+    "shortClue": "Загроза за крок"
+  },
+  {
+    "word": "вибух",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Раптовий гуркіт і спалах",
+    "shortClue": "Гуркіт і спалах"
+  },
+  {
+    "word": "канікули",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Шкільний відпочинок між чвертями",
+    "shortClue": "Шкільний відпочинок"
+  },
+  {
+    "word": "перерва",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Коротка пауза між уроками",
+    "shortClue": "Коротка пауза"
+  },
+  {
+    "word": "розклад",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Таблиця уроків або рейсів",
+    "shortClue": "Таблиця уроків"
+  },
+  {
+    "word": "завдання",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Вправа, яку задали виконати",
+    "shortClue": "Задана вправа"
+  },
+  {
+    "word": "відмінник",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Учень із найвищими оцінками",
+    "shortClue": "Найкращий учень"
+  },
+  {
+    "word": "зошит",
+    "topics": [
+      "general",
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Тонкий блокнот для шкільних записів",
+    "shortClue": "Шкільний блокнот"
+  },
+  {
+    "word": "парта",
+    "topics": [
+      "general",
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Столик у класі",
+    "shortClue": "Столик у класі"
+  },
+  {
+    "word": "дошка",
+    "topics": [
+      "general",
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Темна поверхня, де пишуть крейдою",
+    "shortClue": "Пишуть крейдою"
+  },
+  {
+    "word": "крейда",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Біла паличка для письма на дошці",
+    "shortClue": "Біла паличка"
+  },
+  {
+    "word": "пенал",
+    "topics": [
+      "general",
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Футляр для ручок та олівців",
+    "shortClue": "Футляр для ручок"
+  },
+  {
+    "word": "олівець",
+    "topics": [
+      "general",
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Графітний стрижень у дерев’яній оправі",
+    "shortClue": "Графітний стрижень"
+  },
+  {
+    "word": "гумка",
+    "topics": [
+      "general",
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Стирає олівцеві сліди",
+    "shortClue": "Стирає сліди"
+  },
+  {
+    "word": "ранець",
+    "topics": [
+      "general",
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Шкільна торба за спиною",
+    "shortClue": "Торба школяра"
+  },
+  {
+    "word": "щоденник",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Книжка з оцінками й записами",
+    "shortClue": "Книжка оцінок"
+  },
+  {
+    "word": "підручник",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Книга для навчання предмета",
+    "shortClue": "Книга для навчання"
+  },
+  {
+    "word": "диктант",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Текст, що пишуть зі слуху",
+    "shortClue": "Пишуть зі слуху"
+  },
+  {
+    "word": "дзвінок",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Сигнал на урок або з телефона",
+    "shortClue": "Сигнал на урок"
+  },
+  {
+    "word": "нудьга",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Томління від браку цікавого",
+    "shortClue": "Брак цікавого"
+  },
+  {
+    "word": "поспіх",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Надмірна квапливість",
+    "shortClue": "Квапливість"
+  },
+  {
+    "word": "обережність",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Уважність, що береже від лиха",
+    "shortClue": "Уважність"
+  },
+  {
+    "word": "порядок",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Розташування речей на своїх місцях",
+    "shortClue": "Усе на місці"
+  },
+  {
+    "word": "безлад",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Розкидані як попало речі",
+    "shortClue": "Розкидані речі"
+  },
+  {
+    "word": "різниця",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Те, чим одне відрізняється від другого",
+    "shortClue": "Чим відрізняються"
+  },
+  {
+    "word": "причина",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Те, від чого щось сталося",
+    "shortClue": "Звідки взялося"
+  },
+  {
+    "word": "наслідок",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Результат певної дії чи події",
+    "shortClue": "Результат"
+  },
+  {
+    "word": "приклад",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Зразок для пояснення",
+    "shortClue": "Зразок"
+  },
+  {
+    "word": "правило",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Настанова, якої слід дотримуватися",
+    "shortClue": "Настанова"
+  },
+  {
+    "word": "виняток",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Те, що не підпадає під правило",
+    "shortClue": "Поза правилом"
+  },
+  {
+    "word": "спроба",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Перший крок до бажаного",
+    "shortClue": "Перший крок"
+  },
+  {
+    "word": "дивний",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Не схожий на звичне",
+    "shortClue": "Незвичний"
+  },
+  {
+    "word": "порожній",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Нічого всередині не маючий",
+    "shortClue": "Нічого всередині"
+  },
+  {
+    "word": "повний",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Заповнений до країв",
+    "shortClue": "До країв"
+  },
+  {
+    "word": "сухий",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Без краплі вологи",
+    "shortClue": "Без вологи"
+  },
+  {
+    "word": "мокрий",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Просякнутий водою",
+    "shortClue": "Просякнутий водою"
+  },
+  {
+    "word": "м’який",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Піддатливий на дотик",
+    "shortClue": "Піддатливий"
+  },
+  {
+    "word": "твердий",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Який не піддається натиску",
+    "shortClue": "Не піддається тиску"
+  },
+  {
+    "word": "гарячий",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Дуже нагрітий",
+    "shortClue": "Дуже нагрітий"
+  },
+  {
+    "word": "втома",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Стан після довгої праці",
+    "shortClue": "Після праці"
+  },
+  {
+    "word": "весна",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Пора, коли тане сніг і прокидається земля",
+    "shortClue": "Пора пробудження"
+  },
+  {
+    "word": "літо",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Найтепліша пора року",
+    "shortClue": "Теплий сезон"
+  },
+  {
+    "word": "осінь",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Пора золотого листя й дощів",
+    "shortClue": "Пора листопаду"
+  },
+  {
+    "word": "зима",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Холодна пора зі снігом",
+    "shortClue": "Пора снігів"
+  },
+  {
+    "word": "ясен",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Дерево з перистим листям і крилатими плодами",
+    "shortClue": "Дерево з крилатками"
+  },
+  {
+    "word": "трава",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Зелена килимова рослинність луків",
+    "shortClue": "Зелений килим"
+  },
+  {
+    "word": "кропива",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Жалка рослина, з якої варять зелений борщ",
+    "shortClue": "Жалка рослина"
+  },
+  {
+    "word": "льон",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Рослина з блакитними квітами й волокном для тканини",
+    "shortClue": "Волокниста рослина"
+  },
+  {
+    "word": "соняшник",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Жовта квітка, що повертається за світилом",
+    "shortClue": "Жовта квітка поля"
+  },
+  {
+    "word": "кульбаба",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Жовтий лугова квітка, що перетворюється на пухнасту кульку",
+    "shortClue": "Пухнаста кулька"
+  },
+  {
+    "word": "троянда",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Колюча красуня з ароматним цвітом",
+    "shortClue": "Колюча красуня"
+  },
+  {
+    "word": "півонія",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Пишна квітка з великими червоними чи рожевими бутонами",
+    "shortClue": "Пишна квітка"
+  },
+  {
+    "word": "бузок",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Весняний кущ із пахучими фіолетовими китицями",
+    "shortClue": "Весняний кущ"
+  },
+  {
+    "word": "райдуга",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Кольорова смуга після зливи",
+    "shortClue": "Семибарвна смуга"
+  },
+  {
+    "word": "сніжинка",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Шестипроменевий кристал, що кружляє взимку",
+    "shortClue": "Взимку кружляє"
+  },
+  {
+    "word": "буря",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Сильний вітер із хвилюванням на морі",
+    "shortClue": "Сильний вітер"
+  },
+  {
+    "word": "штиль",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Цілковитий спокій моря без вітру",
+    "shortClue": "Безвітря на морі"
+  },
+  {
+    "word": "ураган",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Руйнівний вихровий вітер величезної сили",
+    "shortClue": "Вихровий вітер"
+  },
+  {
+    "word": "зірка",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Світла цятка нічного неба",
+    "shortClue": "Цятка на небі"
+  },
+  {
+    "word": "пустеля",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Безводний край із барханами",
+    "shortClue": "Край барханів"
+  },
+  {
+    "word": "джунглі",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Густі вологі ліси спекотного поясу",
+    "shortClue": "Густі тропічні ліси"
+  },
+  {
+    "word": "скеля",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Крута кам’яна стіна на узбережжі чи в горах",
+    "shortClue": "Крута кам’яна стіна"
+  },
+  {
+    "word": "калюжа",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Невелика водойма після зливи на дорозі",
+    "shortClue": "Після зливи"
+  },
+  {
+    "word": "струмок",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Невелика водяна стрічка, що біжить через луку",
+    "shortClue": "Водяна стрічка"
+  },
+  {
+    "word": "ставок",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Штучна водойма з рибою",
+    "shortClue": "Штучна водойма"
+  },
+  {
+    "word": "корінь",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Підземна частина рослини",
+    "shortClue": "Підземна частина"
+  },
+  {
+    "word": "шишка",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Насіннєвий плід сосни чи ялини",
+    "shortClue": "Плід сосни"
+  },
+  {
+    "word": "жолудь",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Плід дуба, улюблений кабанами",
+    "shortClue": "Плід дуба"
+  },
+  {
+    "word": "каштан",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Дерево з колючими зеленими плодами й гладкими коричневими горіхами",
+    "shortClue": "Дерево з колючками"
+  },
+  {
+    "word": "мухомор",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Червоний гриб із білими цятками",
+    "shortClue": "Червоний отруйний гриб"
+  },
+  {
+    "word": "опеньок",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Гриб, що росте сімейками на пеньках",
+    "shortClue": "Гриб на пеньку"
+  },
+  {
+    "word": "підсніжник",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Перша біла квіточка весни",
+    "shortClue": "Перша квітка весни"
+  },
+  {
+    "word": "кролик",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Довговухий звірок, якого розводять заради м’яса й хутра",
+    "shortClue": "Довговухий звірок"
+  },
+  {
+    "word": "коза",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Рогата мешканка двору, що дає молоко",
+    "shortClue": "Рогата молочниця"
+  },
+  {
+    "word": "баран",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Самець вівці з витими рогами",
+    "shortClue": "Самець вівці"
+  },
+  {
+    "word": "теля",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Дитинча корови",
+    "shortClue": "Дитинча корови"
+  },
+  {
+    "word": "свиня",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Домашня тварина, що любить калюжі",
+    "shortClue": "Хрюкає в калюжі"
+  },
+  {
+    "word": "верблюд",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Пустельний корабель з горбами",
+    "shortClue": "Пустельний корабель"
+  },
+  {
+    "word": "панда",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Чорно-біла любителька бамбука",
+    "shortClue": "Любителька бамбука"
+  },
+  {
+    "word": "коала",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Австралійський сумчастий ведмедик на евкаліпті",
+    "shortClue": "Сумчастий з евкаліпта"
+  },
+  {
+    "word": "миша",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Сіра мала мешканка комор і нір",
+    "shortClue": "Сірий гризун"
+  },
+  {
+    "word": "щур",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Великий гризун каналізацій",
+    "shortClue": "Великий гризун"
+  },
+  {
+    "word": "кріт",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Підземний копач із бархатним хутром",
+    "shortClue": "Підземний копач"
+  },
+  {
+    "word": "лебідь",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Білий красень ставка",
+    "shortClue": "Білий красень"
+  },
+  {
+    "word": "чапля",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Довгонога птаха на болоті",
+    "shortClue": "Довгонога птаха"
+  },
+  {
+    "word": "горобець",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Дрібна сіра пташка біля людських осель",
+    "shortClue": "Сіра пташка"
+  },
+  {
+    "word": "голуб",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Міська птаха миру",
+    "shortClue": "Міська птаха"
+  },
+  {
+    "word": "ворона",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Сіро-чорна птаха, що каркає",
+    "shortClue": "Каркає"
+  },
+  {
+    "word": "фламінго",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Рожева птаха на довгих тонких ногах",
+    "shortClue": "Рожева птаха"
+  },
+  {
+    "word": "папуга",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Яскрава птиця, що повторює слова",
+    "shortClue": "Повторює слова"
+  },
+  {
+    "word": "страус",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Найбільший птах, що не літає",
+    "shortClue": "Птах без польоту"
+  },
+  {
+    "word": "крокодил",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Зубастий плазун тропічних річок",
+    "shortClue": "Зубастий плазун"
+  },
+  {
+    "word": "черепаха",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Повільна мандрівниця під панцирем",
+    "shortClue": "Під панциром"
+  },
+  {
+    "word": "ящірка",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Спритна плазунка, що скидає хвіст",
+    "shortClue": "Скидає хвіст"
+  },
+  {
+    "word": "гадюка",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Отруйна змія з зигзагом на спині",
+    "shortClue": "Отруйна змія"
+  },
+  {
+    "word": "восьминіг",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Морський мешканець із вісьмома щупальцями",
+    "shortClue": "Вісім щупалець"
+  },
+  {
+    "word": "медуза",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Прозорий жалкий мешканець моря",
+    "shortClue": "Прозора й жалка"
+  },
+  {
+    "word": "краб",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Боком ходить морем і береговим піском",
+    "shortClue": "Ходить боком"
+  },
+  {
+    "word": "акула",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Страшний морський хижак із гострими зубами",
+    "shortClue": "Морський хижак"
+  },
+  {
+    "word": "окунь",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Смугаста річкова риба з колючим плавцем",
+    "shortClue": "Смугаста риба"
+  },
+  {
+    "word": "оса",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Смугаста комаха з жалом",
+    "shortClue": "Смугаста з жалом"
+  },
+  {
+    "word": "джміль",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Волохатий родич бджоли",
+    "shortClue": "Волохатий запилювач"
+  },
+  {
+    "word": "цвіркун",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Невидимий співак літніх вечорів",
+    "shortClue": "Нічний співак"
+  },
+  {
+    "word": "міль",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Метелик, що псує вовняні речі",
+    "shortClue": "Псує вовну"
+  },
+  {
+    "word": "муха",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Дратівлива крилата комаха на кухні",
+    "shortClue": "Дратівна комаха"
+  },
+  {
+    "word": "равлик",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Повзе, несучи свій будиночок",
+    "shortClue": "Несе будиночок"
+  },
+  {
+    "word": "сніданок",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Перша трапеза дня",
+    "shortClue": "Перша трапеза"
+  },
+  {
+    "word": "вечеря",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Остання страва дня",
+    "shortClue": "Остання трапеза"
+  },
+  {
+    "word": "канапка",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Хліб із шматком ковбаси чи сиру зверху",
+    "shortClue": "Хліб із сиром"
+  },
+  {
+    "word": "ковбаса",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "М’ясна страва в оболонці, яку нарізають кружальцями",
+    "shortClue": "М’ясна в оболонці"
+  },
+  {
+    "word": "сосиска",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Тонка м’ясна ковбаска для варіння",
+    "shortClue": "Тонка ковбаска"
+  },
+  {
+    "word": "котлета",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Смажений виріб із м’ясного фаршу",
+    "shortClue": "Смажений фарш"
+  },
+  {
+    "word": "галушки",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Клейкі шматочки тіста, зварені в юшці",
+    "shortClue": "Тістові шматочки"
+  },
+  {
+    "word": "сирники",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Смажені кружальця з сиру",
+    "shortClue": "Смажені з сиру"
+  },
+  {
+    "word": "булка",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "М’яка хлібина з пшеничного борошна",
+    "shortClue": "М’яка хлібина"
+  },
+  {
+    "word": "торт",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Святковий солодкий корж із кремом і свічками",
+    "shortClue": "Святковий десерт"
+  },
+  {
+    "word": "цукерка",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Солодка штучка в обгортці",
+    "shortClue": "Солодка в обгортці"
+  },
+  {
+    "word": "халва",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Східна солодка маса з насіння",
+    "shortClue": "Східне ласощі"
+  },
+  {
+    "word": "абрикос",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Оранжевий південний плід із кісточкою",
+    "shortClue": "Оранжевий плід"
+  },
+  {
+    "word": "полуниця",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Червона ягода, що пахне літом",
+    "shortClue": "Червона ягода"
+  },
+  {
+    "word": "черешня",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Солодка ягода-вишня, що достигає раніше за вишню",
+    "shortClue": "Рання солодка"
+  },
+  {
+    "word": "лимон",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Кислий жовтий цитрус",
+    "shortClue": "Кислий цитрус"
+  },
+  {
+    "word": "апельсин",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Оранжевий цитрус із соковитими часточками",
+    "shortClue": "Оранжевий цитрус"
+  },
+  {
+    "word": "банан",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Жовтий плід із гладкою шкіркою, що очищається",
+    "shortClue": "Жовтий плід"
+  },
+  {
+    "word": "помідор",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Червоний соковитий овоч для салату",
+    "shortClue": "Червоний овоч"
+  },
+  {
+    "word": "капуста",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Білий гладкий кочан для борщу й голубців",
+    "shortClue": "Білий кочан"
+  },
+  {
+    "word": "гарбуз",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Велика оранжева ягода городу, з якої роблять кашу",
+    "shortClue": "Оранжевий велетень"
+  },
+  {
+    "word": "кріп",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Пахуча зелень для огірків",
+    "shortClue": "Зелень для огірків"
+  },
+  {
+    "word": "петрушка",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Зелень із ароматним листям і коренем",
+    "shortClue": "Ароматна зелень"
+  },
+  {
+    "word": "горох",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Зелені кульки в стручку",
+    "shortClue": "Зелені кульки"
+  },
+  {
+    "word": "кукурудза",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Золоті зерна на качані",
+    "shortClue": "Зерна на качані"
+  },
+  {
+    "word": "сік",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Напій, вичавлений із плодів",
+    "shortClue": "Вичавлений напій"
+  },
+  {
+    "word": "хребет",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Довгий ланцюг гір",
+    "shortClue": "Ланцюг гір"
+  },
+  {
+    "word": "каньйон",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Глибока вузька ущелина з крутими схилами",
+    "shortClue": "Глибока ущелина"
+  },
+  {
+    "word": "ущелина",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Вузька глибока щілина між горами",
+    "shortClue": "Щілина між горами"
+  },
+  {
+    "word": "рівнина",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Широкий край без гір",
+    "shortClue": "Край без гір"
+  },
+  {
+    "word": "дюна",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Піщаний пагорб, що вітер переміщує",
+    "shortClue": "Піщаний пагорб"
+  },
+  {
+    "word": "бархан",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Рухливий піщаний горб пустелі",
+    "shortClue": "Горб пустелі"
+  },
+  {
+    "word": "мис",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Виступ суходолу в море",
+    "shortClue": "Виступ у море"
+  },
+  {
+    "word": "гейзер",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Джерело, що вистрілює кип’ятком",
+    "shortClue": "Фонтан кип’ятку"
+  },
+  {
+    "word": "атол",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Кільцеподібний острів із коралів",
+    "shortClue": "Коралове кільце"
+  },
+  {
+    "word": "пляж",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Піщаний берег для купання",
+    "shortClue": "Береговий пісок"
+  },
+  {
+    "word": "гавань",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Захищена бухта для кораблів",
+    "shortClue": "Бухта для кораблів"
+  },
+  {
+    "word": "порт",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Місце, де зупиняються кораблі",
+    "shortClue": "Стоянка кораблів"
+  },
+  {
+    "word": "канал",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Штучна водна дорога",
+    "shortClue": "Штучна водна дорога"
+  },
+  {
+    "word": "Рим",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "proper",
+    "clue": "Вічне місто на сімох пагорбах",
+    "shortClue": "Вічне місто"
+  },
+  {
+    "word": "Лондон",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "proper",
+    "clue": "Столиця над Темзою",
+    "shortClue": "Столиця над Темзою"
+  },
+  {
+    "word": "Відень",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "Столиця над Дунаєм, батьківщина вальсу",
+    "shortClue": "Австрійська столиця"
+  },
+  {
+    "word": "Прага",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "Місто ста веж над Влтавою",
+    "shortClue": "Місто ста веж"
+  },
+  {
+    "word": "Єгипет",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "proper",
+    "clue": "Країна фараонів на Нілі",
+    "shortClue": "Країна фараонів"
+  },
+  {
+    "word": "Італія",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "proper",
+    "clue": "Чобіт на мапі Європи",
+    "shortClue": "Чобіт Європи"
+  },
+  {
+    "word": "Сицилія",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "Найбільший острів Середземного моря",
+    "shortClue": "Острів Італії"
+  },
+  {
+    "word": "Ельбрус",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "Найвища вершина Кавказу",
+    "shortClue": "Вершина Кавказу"
+  },
+  {
+    "word": "Еверест",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "Найвища гора планети",
+    "shortClue": "Найвища гора"
+  },
+  {
+    "word": "Анди",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "Найдовший гірський ланцюг Південної Америки",
+    "shortClue": "Гори Америки"
+  },
+  {
+    "word": "Сахара",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "proper",
+    "clue": "Найбільша гаряча пустеля планети",
+    "shortClue": "Найбільша пустеля"
+  },
+  {
+    "word": "Гімалаї",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "Найвищі гори світу в Азії",
+    "shortClue": "Найвищі гори"
+  },
+  {
+    "word": "Кавказ",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "Гірська країна між двома морями",
+    "shortClue": "Гори між морями"
+  },
+  {
+    "word": "Балкани",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "Півострів на півдні Європи з однойменними горами",
+    "shortClue": "Півострів Європи"
+  },
+  {
+    "word": "імперія",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Величезна держава під владою одного монарха",
+    "shortClue": "Велика держава"
+  },
+  {
+    "word": "цар",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Монарх, що правив у давніх державах",
+    "shortClue": "Давній монарх"
+  },
+  {
+    "word": "династія",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Низка правителів з одного роду",
+    "shortClue": "Рід правителів"
+  },
+  {
+    "word": "трон",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Престол, де сидить правитель",
+    "shortClue": "Престол"
+  },
+  {
+    "word": "скіпетр",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Жезл у руці монарха",
+    "shortClue": "Жезл монарха"
+  },
+  {
+    "word": "палац",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Розкішна споруда для королівської родини",
+    "shortClue": "Королівська резиденція"
+  },
+  {
+    "word": "вежа",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Висока частина замку для спостереження",
+    "shortClue": "Висока споруда замку"
+  },
+  {
+    "word": "рів",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Водяна канава довкола замку",
+    "shortClue": "Канава біля замку"
+  },
+  {
+    "word": "облога",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Довге оточення міста чи фортеці",
+    "shortClue": "Оточення фортеці"
+  },
+  {
+    "word": "шолом",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Металевий головний убір воїна",
+    "shortClue": "Захист голови"
+  },
+  {
+    "word": "стріла",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Тонкий снаряд, що летить із тятиви",
+    "shortClue": "Снаряд лука"
+  },
+  {
+    "word": "шабля",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Вигнутий клинок козаків",
+    "shortClue": "Козацький клинок"
+  },
+  {
+    "word": "гармата",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Важка зброя, що стріляє ядрами",
+    "shortClue": "Стріляє ядрами"
+  },
+  {
+    "word": "дзвіниця",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Вежа, на якій висять дзвони",
+    "shortClue": "Вежа з дзвонами"
+  },
+  {
+    "word": "собор",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Головний величний храм міста",
+    "shortClue": "Величний храм"
+  },
+  {
+    "word": "монастир",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Обитель для ченців",
+    "shortClue": "Обитель ченців"
+  },
+  {
+    "word": "свиток",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Згорнутий аркуш із давнім текстом",
+    "shortClue": "Згорнутий аркуш"
+  },
+  {
+    "word": "перо",
+    "topics": [
+      "history",
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Гусяче знаряддя писаря",
+    "shortClue": "Знаряддя писаря"
+  },
+  {
+    "word": "чорнило",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Рідка фарба для пера",
+    "shortClue": "Фарба для пера"
+  },
+  {
+    "word": "глина",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Матеріал для горщиків і цегли",
+    "shortClue": "Матеріал гончара"
+  },
+  {
+    "word": "амфора",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Давньогрецька глиняна посудина з двома ручками",
+    "shortClue": "Грецька посудина"
+  },
+  {
+    "word": "храм",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Споруда для молитви й богослужінь",
+    "shortClue": "Споруда для молитви"
+  },
+  {
+    "word": "мумія",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Забальзамоване тіло давніх єгиптян",
+    "shortClue": "Давньоєгипетське тіло"
+  },
+  {
+    "word": "сфінкс",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Кам’яна постать лева з людським обличчям",
+    "shortClue": "Загадковий кам’яний лев"
+  },
+  {
+    "word": "колесо",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Круглий винахід, що змінив подорожі",
+    "shortClue": "Круглий винахід"
+  },
+  {
+    "word": "плуг",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Знаряддя для оранки",
+    "shortClue": "Знаряддя оранки"
+  },
+  {
+    "word": "серп",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Вигнутий ніж для жнив",
+    "shortClue": "Ніж для жнив"
+  },
+  {
+    "word": "жорна",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Два камені для мелення зерна",
+    "shortClue": "Камені для зерна"
+  },
+  {
+    "word": "горн",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Вогнище коваля",
+    "shortClue": "Вогнище коваля"
+  },
+  {
+    "word": "ковадло",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Залізна основа, на якій кують метал",
+    "shortClue": "Основа коваля"
+  },
+  {
+    "word": "фосфор",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Хімічний елемент, що світиться в темряві",
+    "shortClue": "Світний елемент"
+  },
+  {
+    "word": "натрій",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "М’який метал, що в сполуці з хлором дає сіль",
+    "shortClue": "Метал у солі"
+  },
+  {
+    "word": "калій",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Лужний метал, потрібний серцю й рослинам",
+    "shortClue": "Лужний метал"
+  },
+  {
+    "word": "астероїд",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Невелике кам’янисте небесне тіло, що обертається навколо Сонця",
+    "shortClue": "Мала планета"
+  },
+  {
+    "word": "космос",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Простір за межами земного повітря",
+    "shortClue": "Простір за повітрям"
+  },
+  {
+    "word": "струм",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Рух зарядів у провіднику",
+    "shortClue": "Рух зарядів"
+  },
+  {
+    "word": "напруга",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Різниця потенціалів у вольтах",
+    "shortClue": "Вимірюється вольтами"
+  },
+  {
+    "word": "пульс",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Биття крові в артерії на зап’ясті",
+    "shortClue": "Биття крові"
+  },
+  {
+    "word": "кров",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Червона рідина в жилах",
+    "shortClue": "Червона рідина"
+  },
+  {
+    "word": "шкіра",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Захисна оболонка тіла",
+    "shortClue": "Захисна оболонка"
+  },
+  {
+    "word": "череп",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Кістка голови, що береже мозок",
+    "shortClue": "Кістки голови"
+  },
+  {
+    "word": "ребро",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Вигнута кістка грудної клітки",
+    "shortClue": "Кістка грудей"
+  },
+  {
+    "word": "шлунок",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Орган, де перетравлюється їжа",
+    "shortClue": "Орган травлення"
+  },
+  {
+    "word": "зуб",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Твердий елемент рота для жування",
+    "shortClue": "Жує їжу"
+  },
+  {
+    "word": "вухо",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Орган слуху",
+    "shortClue": "Орган слуху"
+  },
+  {
+    "word": "око",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Орган зору",
+    "shortClue": "Орган зору"
+  },
+  {
+    "word": "імунітет",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Захист організму від хвороб",
+    "shortClue": "Захист від хвороб"
+  },
+  {
+    "word": "щеплення",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Укол проти небезпечної хвороби",
+    "shortClue": "Укол від хвороби"
+  },
+  {
+    "word": "ліки",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Засіб від хвороби",
+    "shortClue": "Засіб від хвороби"
+  },
+  {
+    "word": "фізика",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Наука про закони природи, сили й рух",
+    "shortClue": "Наука про сили"
+  },
+  {
+    "word": "хімія",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Наука про речовини й їхні перетворення",
+    "shortClue": "Наука про речовини"
+  },
+  {
+    "word": "біологія",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Наука про живе",
+    "shortClue": "Наука про живе"
+  },
+  {
+    "word": "геометрія",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Розділ математики про фігури",
+    "shortClue": "Наука про фігури"
+  },
+  {
+    "word": "алгебра",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Розділ математики з буквеними виразами",
+    "shortClue": "Буквена математика"
+  },
+  {
+    "word": "відсоток",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Сота частка від числа",
+    "shortClue": "Сота частка"
+  },
+  {
+    "word": "сума",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Результат додавання",
+    "shortClue": "Результат додавання"
+  },
+  {
+    "word": "діаметр",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Відрізок, що проходить крізь центр кола",
+    "shortClue": "Через центр кола"
+  },
+  {
+    "word": "радіус",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Відстань від центра кола до його краю",
+    "shortClue": "Від центру кола"
+  },
+  {
+    "word": "плавець",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Спортсмен басейну",
+    "shortClue": "Спортсмен басейну"
+  },
+  {
+    "word": "стрибок",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Різкий відрив від землі в легкій атлетиці",
+    "shortClue": "Відрив від землі"
+  },
+  {
+    "word": "біг",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Швидке пересування ногами на доріжці",
+    "shortClue": "Швидкі ноги"
+  },
+  {
+    "word": "метання",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Кидок списа, диска чи молота",
+    "shortClue": "Кидок списа"
+  },
+  {
+    "word": "спринт",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Біг на коротку дистанцію",
+    "shortClue": "Коротка дистанція"
+  },
+  {
+    "word": "естафета",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Біг із передачею палички",
+    "shortClue": "Передача палички"
+  },
+  {
+    "word": "чемпіон",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Переможець змагань",
+    "shortClue": "Переможець"
+  },
+  {
+    "word": "арбітр",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Той, хто стежить за дотриманням правил",
+    "shortClue": "Слідкує за правилами"
+  },
+  {
+    "word": "свисток",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Судді вдуває в нього, щоб зупинити гру",
+    "shortClue": "Знак судді"
+  },
+  {
+    "word": "сітка",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Мережа між гравцями або в воротах",
+    "shortClue": "Мережа в воротах"
+  },
+  {
+    "word": "корт",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Майданчик для тенісу",
+    "shortClue": "Тенісне поле"
+  },
+  {
+    "word": "боротьба",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Двобій без ударів, зі захватами",
+    "shortClue": "Двобій захватів"
+  },
+  {
+    "word": "мішень",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Коло з очками для стрільців",
+    "shortClue": "Ціль стрільця"
+  },
+  {
+    "word": "регата",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Змагання вітрильних яхт",
+    "shortClue": "Змагання яхт"
+  },
+  {
+    "word": "ферзь",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Найсильніша фігура шахівниці",
+    "shortClue": "Фігура шахів"
+  },
+  {
+    "word": "пішак",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Найменша фігура на шахівниці",
+    "shortClue": "Мала фігура"
+  },
+  {
+    "word": "тура",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Шахова фігура, що ходить прямо",
+    "shortClue": "Шахова фігура"
+  },
+  {
+    "word": "лижник",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Спортсмен, що біжить на лижах по снігу",
+    "shortClue": "Біжить снігом"
+  },
+  {
+    "word": "тайм",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Половина футбольного матчу",
+    "shortClue": "Половина матчу"
+  },
+  {
+    "word": "пенальті",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Удар з одинадцяти метрів",
+    "shortClue": "Одинадцятиметровий"
+  },
+  {
+    "word": "нічия",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Гра без переможця",
+    "shortClue": "Без переможця"
+  },
+  {
+    "word": "рахунок",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Число голів чи очок у грі",
+    "shortClue": "Число голів"
+  },
+  {
+    "word": "спортзал",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Приміщення для тренувань із снарядами",
+    "shortClue": "Зал для тренувань"
+  },
+  {
+    "word": "гантелі",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Коротка вага, яку піднімають руками",
+    "shortClue": "Вага для рук"
+  },
+  {
+    "word": "турнік",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Перекладина для вправ",
+    "shortClue": "Перекладина"
+  },
+  {
+    "word": "розминка",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Легкі вправи перед тренуванням",
+    "shortClue": "Вправи перед грою"
+  },
+  {
+    "word": "симфонія",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Твір для великого оркестру з кількох частин",
+    "shortClue": "Твір для оркестру"
+  },
+  {
+    "word": "серенада",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Пісня під вікном коханої",
+    "shortClue": "Пісня під вікном"
+  },
+  {
+    "word": "скрипаль",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Музикант зі смичком",
+    "shortClue": "Музикант зі смичком"
+  },
+  {
+    "word": "піаніно",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Клавішний інструмент у вітальні",
+    "shortClue": "Клавішний інструмент"
+  },
+  {
+    "word": "акордеон",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Міхи, клавіші й кнопки в одному інструменті",
+    "shortClue": "Міхи з клавішами"
+  },
+  {
+    "word": "цимбали",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Струнний інструмент, по якому б’ють паличками",
+    "shortClue": "Струни під паличками"
+  },
+  {
+    "word": "саксофон",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Вигнутий мідний духовий із джазу",
+    "shortClue": "Джазовий духовий"
+  },
+  {
+    "word": "кларнет",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Дерев’яний духовий з одним язичком",
+    "shortClue": "Дерев’яний духовий"
+  },
+  {
+    "word": "ескіз",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Швидкий початковий начерк малюнка",
+    "shortClue": "Швидкий начерк"
+  },
+  {
+    "word": "графіка",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Малюнок олівцем, тушшю чи гравюрою",
+    "shortClue": "Малюнок і гравюра"
+  },
+  {
+    "word": "гуаш",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Непрозора водяна фарба",
+    "shortClue": "Непрозора фарба"
+  },
+  {
+    "word": "пастель",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "М’які кольорові крейдочки для малювання",
+    "shortClue": "Кольорові крейдочки"
+  },
+  {
+    "word": "рама",
+    "topics": [
+      "arts",
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Обрамлення картини",
+    "shortClue": "Обрамлення картини"
+  },
+  {
+    "word": "етюд",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Швидкий малюнок з натури",
+    "shortClue": "Малюнок з натури"
+  },
+  {
+    "word": "натюрморт",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Картина з предметами, фруктами й квітами",
+    "shortClue": "Картина з речами"
+  },
+  {
+    "word": "витраж",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Картина з кольорового скла у вікні",
+    "shortClue": "Кольорове скло"
+  },
+  {
+    "word": "сюжет",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Послідовність подій у творі",
+    "shortClue": "Хід подій"
+  },
+  {
+    "word": "персонаж",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Дійова особа в книзі чи виставі",
+    "shortClue": "Дійова особа"
+  },
+  {
+    "word": "рима",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Збіг закінчень у віршових рядках",
+    "shortClue": "Збіг закінчень"
+  },
+  {
+    "word": "байка",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Коротка повчальна історія з тваринами",
+    "shortClue": "Повчання про звірів"
+  },
+  {
+    "word": "казка",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Вигадана історія про чарівні події",
+    "shortClue": "Чарівна історія"
+  },
+  {
+    "word": "повість",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Прозовий твір середнього розміру",
+    "shortClue": "Проза середнього обсягу"
+  },
+  {
+    "word": "драма",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Серйозний сценічний твір",
+    "shortClue": "Серйозна п’єса"
+  },
+  {
+    "word": "комедія",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Смішна вистава чи фільм",
+    "shortClue": "Смішна вистава"
+  },
+  {
+    "word": "кіно",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Фільми для показу в залі",
+    "shortClue": "Фільми в залі"
+  },
+  {
+    "word": "афіша",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Оголошення про виставу чи концерт",
+    "shortClue": "Оголошення про виставу"
+  },
+  {
+    "word": "завіса",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Тканина, що відкриває сцену",
+    "shortClue": "Відкриває сцену"
+  },
+  {
+    "word": "антракт",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Перерва між діями вистави",
+    "shortClue": "Перерва вистави"
+  },
+  {
+    "word": "кімната",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Окреме приміщення в квартирі",
+    "shortClue": "Приміщення в оселі"
+  },
+  {
+    "word": "коридор",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Вузький прохід між кімнатами",
+    "shortClue": "Прохід між кімнатами"
+  },
+  {
+    "word": "балкон",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Відкрита площадка при вікні вище землі",
+    "shortClue": "Площадка над вулицею"
+  },
+  {
+    "word": "підвал",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Приміщення під будинком, де зберігають припаси",
+    "shortClue": "Під будинком"
+  },
+  {
+    "word": "комора",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Хатній сховок для харчів",
+    "shortClue": "Сховок харчів"
+  },
+  {
+    "word": "підлога",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Нижня поверхня кімнати",
+    "shortClue": "Нижня поверхня"
+  },
+  {
+    "word": "дах",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Верхнє покриття будинку",
+    "shortClue": "Верх будинку"
+  },
+  {
+    "word": "димохід",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Труба для виходу диму",
+    "shortClue": "Труба для диму"
+  },
+  {
+    "word": "камін",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Відкрите вогнище в кімнаті",
+    "shortClue": "Вогонь у кімнаті"
+  },
+  {
+    "word": "паркан",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Огорожа навколо двору",
+    "shortClue": "Огорожа двору"
+  },
+  {
+    "word": "хвіртка",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Маленькі двері в паркані",
+    "shortClue": "Двері в паркані"
+  },
+  {
+    "word": "шафка",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Мала шафа для речей",
+    "shortClue": "Мала шафа"
+  },
+  {
+    "word": "полиця",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Дошка на стіні для книжок",
+    "shortClue": "Дошка для книжок"
+  },
+  {
+    "word": "ваза",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Посудина для букета",
+    "shortClue": "Посудина для букета"
+  },
+  {
+    "word": "свічка",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Віск із ґнотом для світла",
+    "shortClue": "Віск із ґнотом"
+  },
+  {
+    "word": "пилосос",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Збирає пил із килимів",
+    "shortClue": "Збирає пил"
+  },
+  {
+    "word": "холодильник",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Шафа, що тримає їжу холодною",
+    "shortClue": "Тримає холод"
+  },
+  {
+    "word": "духовка",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Закрита шафа печі для запікання",
+    "shortClue": "Шафа для запікання"
+  },
+  {
+    "word": "сито",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Решето для просіювання борошна",
+    "shortClue": "Просіює борошно"
+  },
+  {
+    "word": "качалка",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Дерев’яний валик для розкочування тіста",
+    "shortClue": "Валик для тіста"
+  },
+  {
+    "word": "склянка",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Прозорий посуд для напою",
+    "shortClue": "Посуд для води"
+  },
+  {
+    "word": "таця",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Плаский піднос для чашок",
+    "shortClue": "Піднос"
+  },
+  {
+    "word": "електрик",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Майстер, що прокладає проводку",
+    "shortClue": "Прокладає проводку"
+  },
+  {
+    "word": "сантехнік",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Лагодить крани й труби",
+    "shortClue": "Лагодить крани"
+  },
+  {
+    "word": "шофер",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Керує вантажівкою чи авто за плату",
+    "shortClue": "Керує авто"
+  },
+  {
+    "word": "пілот",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Веде літак у небі",
+    "shortClue": "Веде літак"
+  },
+  {
+    "word": "касир",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Приймає плату в крамниці",
+    "shortClue": "Приймає плату"
+  },
+  {
+    "word": "хірург",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Лікар, що оперує",
+    "shortClue": "Лікар-оператор"
+  },
+  {
+    "word": "психолог",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Фахівець із душевних станів",
+    "shortClue": "Знавець душі"
+  },
+  {
+    "word": "ветеринар",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Лікар для тварин",
+    "shortClue": "Лікар тварин"
+  },
+  {
+    "word": "вчений",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Дослідник, що відкриває закони природи",
+    "shortClue": "Дослідник"
+  },
+  {
+    "word": "астроном",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Спостерігає за зорями",
+    "shortClue": "Спостерігає зорі"
+  },
+  {
+    "word": "геолог",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Вивчає надра й породи",
+    "shortClue": "Вивчає надра"
+  },
+  {
+    "word": "архітектор",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Проєктує будівлі",
+    "shortClue": "Проєктує будівлі"
+  },
+  {
+    "word": "дизайнер",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Створює вигляд речей",
+    "shortClue": "Створює вигляд"
+  },
+  {
+    "word": "фотограф",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Знімає на камеру портрети й пейзажі",
+    "shortClue": "Знімає на камеру"
+  },
+  {
+    "word": "редактор",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Виправляє тексти перед друком",
+    "shortClue": "Виправляє тексти"
+  },
+  {
+    "word": "поет",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Автор віршів",
+    "shortClue": "Автор віршів"
+  },
+  {
+    "word": "письменник",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Автор романів і оповідань",
+    "shortClue": "Автор книг"
+  },
+  {
+    "word": "актриса",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Виконує ролі на сцені чи в кіно",
+    "shortClue": "Виконує ролі"
+  },
+  {
+    "word": "рибалка",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Ловить рибу вудкою",
+    "shortClue": "Ловить рибу"
+  },
+  {
+    "word": "мисливець",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Полює в лісі на звіра",
+    "shortClue": "Полює на звіра"
+  },
+  {
+    "word": "садівник",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Доглядає сад",
+    "shortClue": "Доглядає сад"
+  },
+  {
+    "word": "пасічник",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Утримує вулики",
+    "shortClue": "Утримує вулики"
+  },
+  {
+    "word": "фермер",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Господарює на власній землі",
+    "shortClue": "Господар землі"
+  },
+  {
+    "word": "механік",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Лагодить двигуни й машини",
+    "shortClue": "Лагодить машини"
+  },
+  {
+    "word": "ювелір",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Майстер прикрас із золота",
+    "shortClue": "Майстер прикрас"
+  },
+  {
+    "word": "бринза",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Розсільний овечий сир із Карпат",
+    "shortClue": "Сир із Карпат"
+  },
+  {
+    "word": "бануш",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Гуцульська страва з кукурудзяної крупи та сметани",
+    "shortClue": "Гуцульська страва"
+  },
+  {
+    "word": "хустка",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Квадрат тканини, що пов’язують на голову",
+    "shortClue": "Пов’язують на голову"
+  },
+  {
+    "word": "намисто",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Нитки з коралів чи бісеру на шиї",
+    "shortClue": "Прикраса на шиї"
+  },
+  {
+    "word": "сорочка",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Основний вбрання з вишивкою",
+    "shortClue": "Вбрання з вишивкою"
+  },
+  {
+    "word": "плахта",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Жіноча вовняна спідниця з клітинчастим візерунком",
+    "shortClue": "Клітчаста спідниця"
+  },
+  {
+    "word": "крайка",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Вузька смужка тканини, що підв’язує запаску",
+    "shortClue": "Смужка тканини"
+  },
+  {
+    "word": "бриль",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Солом’яний капелюх хлібороба",
+    "shortClue": "Солом’яний капелюх"
+  },
+  {
+    "word": "постоли",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Старовинне взуття з шкіри чи лика",
+    "shortClue": "Старовинне взуття"
+  },
+  {
+    "word": "гуцул",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Мешканець Карпат у барвистому вбранні",
+    "shortClue": "Мешканець Карпат"
+  },
+  {
+    "word": "трембіта",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Довга дерев’яна труба карпатських пастухів",
+    "shortClue": "Карпатська труба"
+  },
+  {
+    "word": "дримба",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Малий інструмент, що дзвенить біля губ",
+    "shortClue": "Біля губ дзвенить"
+  },
+  {
+    "word": "гаївка",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Весняна обрядова пісня-гра",
+    "shortClue": "Весняна гра-пісня"
+  },
+  {
+    "word": "колискова",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Пісня для малечі перед сном",
+    "shortClue": "Пісня на сон"
+  },
+  {
+    "word": "діжа",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Дерев’яна посудина для замішування тіста",
+    "shortClue": "Для замішування тіста"
+  },
+  {
+    "word": "макітра",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Глиняна миска для розтирання маку",
+    "shortClue": "Глиняна миска"
+  },
+  {
+    "word": "ступа",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Посудина з товкачем для здрібнення",
+    "shortClue": "Посудина з товкачем"
+  },
+  {
+    "word": "корчага",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Велика глиняна посудина",
+    "shortClue": "Велика посудина"
+  },
+  {
+    "word": "дзбан",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Глиняний глек із вузьким горлом",
+    "shortClue": "Вузькогорлий глек"
+  },
+  {
+    "word": "кринка",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Глиняна посудина для молока",
+    "shortClue": "Для молока"
+  },
+  {
+    "word": "Полісся",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "Лісистий край півночі України",
+    "shortClue": "Лісистий край півночі"
+  },
+  {
+    "word": "Буковина",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "Карпатський край зі Чернівцями",
+    "shortClue": "Край зі Чернівцями"
+  },
+  {
+    "word": "Хрещатик",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "Головна вулиця столиці",
+    "shortClue": "Головна вулиця Києва"
+  },
+  {
+    "word": "Сковорода",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "Мандрівний філософ з Полтавщини",
+    "shortClue": "Мандрівний філософ"
+  },
+  {
+    "word": "Котляревський",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "Автор «Енеїди» українською",
+    "shortClue": "Автор «Енеїди»"
+  },
+  {
+    "word": "вік",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Скільки років людині",
+    "shortClue": "Років життя"
+  },
+  {
+    "word": "рік",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Дванадцять місяців",
+    "shortClue": "Дванадцять місяців"
+  },
+  {
+    "word": "доля",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Те, що судилося людині",
+    "shortClue": "Судилося"
+  },
+  {
+    "word": "хист",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Природжена здібність до чогось",
+    "shortClue": "Здібність"
+  },
+  {
+    "word": "роль",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Партія актора у виставі",
+    "shortClue": "Партія актора"
+  },
+  {
+    "word": "плюс",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Знак додавання або перевага",
+    "shortClue": "Знак додавання"
+  },
+  {
+    "word": "борг",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Гроші, взяті на певний час",
+    "shortClue": "Взяте на час"
+  },
+  {
+    "word": "тема",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Те, про що йдеться в розмові",
+    "shortClue": "Про що мова"
+  },
+  {
+    "word": "знак",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Позначка зі значенням",
+    "shortClue": "Позначка"
+  },
+  {
+    "word": "шум",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Гамір, що розганяє тишу",
+    "shortClue": "Гамір"
+  },
+  {
+    "word": "біль",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Неприємне відчуття від рани",
+    "shortClue": "Від рани"
+  },
+  {
+    "word": "зло",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Протилежність добра",
+    "shortClue": "Протилежність добра"
+  },
+  {
+    "word": "крик",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Гучний вигук від страху",
+    "shortClue": "Гучний вигук"
+  },
+  {
+    "word": "шепіт",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Розмова майже без голосу",
+    "shortClue": "Майже без голосу"
+  },
+  {
+    "word": "слід",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Відбиток ноги на землі",
+    "shortClue": "Відбиток ноги"
+  },
+  {
+    "word": "жест",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Рух рукою замість слів",
+    "shortClue": "Рух рукою"
+  },
+  {
+    "word": "обрій",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Лінія, де небо сходиться з землею",
+    "shortClue": "Лінія неба"
+  },
+  {
+    "word": "крок",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Одне переставлення ноги",
+    "shortClue": "Рух ноги"
+  },
+  {
+    "word": "лан",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Широке поле зі збіжжям",
+    "shortClue": "Поле зі збіжжям"
+  },
+  {
+    "word": "луг",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Трав’яниста рівнина біля річки",
+    "shortClue": "Рівнина біля річки"
+  },
+  {
+    "word": "гай",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Невеликий листяний лісок",
+    "shortClue": "Лісок"
+  },
+  {
+    "word": "бір",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Сосновий ліс",
+    "shortClue": "Сосновий ліс"
+  },
+  {
+    "word": "вогонь",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Полум’я багаття",
+    "shortClue": "Полум’я"
+  },
+  {
+    "word": "дим",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Сірий потік над багаттям",
+    "shortClue": "Сірий потік"
+  },
+  {
+    "word": "хміль",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Витка рослина з шишечками для пива",
+    "shortClue": "Витка рослина"
+  },
+  {
+    "word": "сад",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Ділянка з плодовими деревами",
+    "shortClue": "Плодові дерева"
+  },
+  {
+    "word": "жито",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Злак для чорного хліба",
+    "shortClue": "Злак для хліба"
+  },
+  {
+    "word": "рута",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Пахуча лікарська трава",
+    "shortClue": "Лікарська трава"
+  },
+  {
+    "word": "бик",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Самець корови",
+    "shortClue": "Самець корови"
+  },
+  {
+    "word": "вол",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Кастрований бик, що возить вантаж",
+    "shortClue": "Тягловий бик"
+  },
+  {
+    "word": "галка",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Чорний птах із сірою потилицею",
+    "shortClue": "Чорний птах"
+  },
+  {
+    "word": "дрізд",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Співочий лісовий птах",
+    "shortClue": "Співочий птах"
+  },
+  {
+    "word": "карась",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Золотава ставкова риба",
+    "shortClue": "Ставкова риба"
+  },
+  {
+    "word": "блоха",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Дрібний стрибучий кровосис",
+    "shortClue": "Стрибучий паразит"
+  },
+  {
+    "word": "ікра",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Дрібні яйця риби",
+    "shortClue": "Рибні яйця"
+  },
+  {
+    "word": "соус",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Густа підлива до страв",
+    "shortClue": "Підлива"
+  },
+  {
+    "word": "піца",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Італійський круглий корж із сиром",
+    "shortClue": "Італійський корж"
+  },
+  {
+    "word": "пиво",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Хмільний напій із солоду",
+    "shortClue": "Напій із солоду"
+  },
+  {
+    "word": "ріпа",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Жовтий коренеплід із казки",
+    "shortClue": "Коренеплід із казки"
+  },
+  {
+    "word": "хрін",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Гострий корінь до холодцю",
+    "shortClue": "Гострий корінь"
+  },
+  {
+    "word": "щавель",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Кислий зелений листок для борщу",
+    "shortClue": "Кислий листок"
+  },
+  {
+    "word": "кекс",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Солодкий здобний пиріг із родзинками",
+    "shortClue": "Здобний пиріг"
+  },
+  {
+    "word": "Кіпр",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "Острів Середземного моря",
+    "shortClue": "Острів у морі"
+  },
+  {
+    "word": "Крит",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "Найбільший острів Греції",
+    "shortClue": "Грецький острів"
+  },
+  {
+    "word": "бухта",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Невелика морська затока",
+    "shortClue": "Мала затока"
+  },
+  {
+    "word": "брід",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Мілке місце в річці",
+    "shortClue": "Мілке місце"
+  },
+  {
+    "word": "гать",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Настил через болото",
+    "shortClue": "Настил в болоті"
+  },
+  {
+    "word": "стежка",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Вузька протоптана дорога",
+    "shortClue": "Вузька дорога"
+  },
+  {
+    "word": "шосе",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Асфальтована траса",
+    "shortClue": "Траса"
+  },
+  {
+    "word": "віче",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Давні народні збори",
+    "shortClue": "Народні збори"
+  },
+  {
+    "word": "руїни",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Рештки давніх будівель",
+    "shortClue": "Рештки будівель"
+  },
+  {
+    "word": "вал",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Земляний насип навколо городища",
+    "shortClue": "Земляний насип"
+  },
+  {
+    "word": "газ",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Речовина без власної форми",
+    "shortClue": "Без власної форми"
+  },
+  {
+    "word": "лазер",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Прилад вузького світлового променя",
+    "shortClue": "Вузький промінь"
+  },
+  {
+    "word": "ген",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Носій спадкової ознаки",
+    "shortClue": "Носій ознаки"
+  },
+  {
+    "word": "луна",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Відбитий звук у горах",
+    "shortClue": "Відбитий звук"
+  },
+  {
+    "word": "вольт",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Одиниця електричної напруги",
+    "shortClue": "Одиниця напруги"
+  },
+  {
+    "word": "метр",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Одиниця довжини",
+    "shortClue": "Одиниця довжини"
+  },
+  {
+    "word": "літр",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Міра рідини",
+    "shortClue": "Міра рідини"
+  },
+  {
+    "word": "грам",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Мала одиниця ваги на кухонних терезах",
+    "shortClue": "Одиниця ваги"
+  },
+  {
+    "word": "куб",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Фігура з шістьма гранями",
+    "shortClue": "Шість граней"
+  },
+  {
+    "word": "ромб",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Чотирикутник із рівними сторонами",
+    "shortClue": "Рівносторонній"
+  },
+  {
+    "word": "конус",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Фігура з гострою вершиною й круглою основою",
+    "shortClue": "Гостра фігура"
+  },
+  {
+    "word": "вена",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Судина, що несе кров до серця",
+    "shortClue": "Судина крові"
+  },
+  {
+    "word": "удар",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Різкий поштовх по м’ячу",
+    "shortClue": "Поштовх по м’ячу"
+  },
+  {
+    "word": "пас",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Передача м’яча партнерові",
+    "shortClue": "Передача м’яча"
+  },
+  {
+    "word": "матч",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Одна гра двох команд",
+    "shortClue": "Гра команд"
+  },
+  {
+    "word": "мат",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Кінець партії в шахах",
+    "shortClue": "Кінець партії"
+  },
+  {
+    "word": "приз",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Нагорода переможцеві",
+    "shortClue": "Нагорода"
+  },
+  {
+    "word": "соло",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Виступ одного виконавця",
+    "shortClue": "Виступ одного"
+  },
+  {
+    "word": "бас",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Найнижчий чоловічий голос",
+    "shortClue": "Низький голос"
+  },
+  {
+    "word": "тенор",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Високий чоловічий голос",
+    "shortClue": "Високий голос"
+  },
+  {
+    "word": "арія",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Сольний номер в опері",
+    "shortClue": "Номер в опері"
+  },
+  {
+    "word": "дует",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Виступ двох співаків",
+    "shortClue": "Виступ удвох"
+  },
+  {
+    "word": "ліра",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Давній струнний інструмент",
+    "shortClue": "Давній струнний"
+  },
+  {
+    "word": "бюст",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Скульптура голови й плечей",
+    "shortClue": "Голова й плечі"
+  },
+  {
+    "word": "муза",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Покровителька мистецтв у легендах",
+    "shortClue": "Покровителька мистецтв"
+  },
+  {
+    "word": "жанр",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Різновид мистецького твору",
+    "shortClue": "Різновид твору"
+  },
+  {
+    "word": "стиль",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Манера творця",
+    "shortClue": "Манера творця"
+  },
+  {
+    "word": "миска",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Глибока посудина для супу",
+    "shortClue": "Глибока посудина"
+  },
+  {
+    "word": "кухоль",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Велика чашка з ручкою",
+    "shortClue": "Велика чашка"
+  },
+  {
+    "word": "банка",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Скляна посудина для консервів",
+    "shortClue": "Для консервів"
+  },
+  {
+    "word": "тапок",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Домашнє взуття",
+    "shortClue": "Домашнє взуття"
+  },
+  {
+    "word": "губка",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Пориста річ для миття посуду",
+    "shortClue": "Для миття"
+  },
+  {
+    "word": "щітка",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Щетина на ручці",
+    "shortClue": "Щетина на ручці"
+  },
+  {
+    "word": "ширма",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Складана перегородка в кімнаті",
+    "shortClue": "Складана перегородка"
+  },
+  {
+    "word": "швачка",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Шиє одяг",
+    "shortClue": "Шиє одяг"
+  },
+  {
+    "word": "різник",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Розбирає м’ясні туші",
+    "shortClue": "Розбирає туші"
+  },
+  {
+    "word": "доцент",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Викладач вишу",
+    "shortClue": "Викладач вишу"
+  },
+  {
+    "word": "токар",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Обточує деталі на верстаті",
+    "shortClue": "Обточує деталі"
+  },
+  {
+    "word": "гример",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Майстер, що розфарбовує обличчя акторам перед виставою",
+    "shortClue": "Розфарбовує обличчя"
+  },
+  {
+    "word": "диктор",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Читає новини перед мікрофоном",
+    "shortClue": "Читає новини"
+  },
+  {
+    "word": "хутір",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Окрема садиба далеко від села",
+    "shortClue": "Окрема садиба"
+  },
+  {
+    "word": "тин",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Огорожа з перепліту лози",
+    "shortClue": "Плетена огорожа"
+  },
+  {
+    "word": "стріха",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Солом’яний дах хати",
+    "shortClue": "Солом’яний дах"
+  },
+  {
+    "word": "лежанка",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Тепла лава на печі",
+    "shortClue": "Тепла лава"
+  },
+  {
+    "word": "мальва",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Висока квітка біля білих хат",
+    "shortClue": "Квітка біля хати"
+  },
+  {
+    "word": "шарф",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Довга смуга тканини навколо шиї",
+    "shortClue": "Тканина на шию"
+  },
+  {
+    "word": "дзьоб",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Твердий ніс птаха",
+    "shortClue": "Ніс птаха"
+  },
+  {
+    "word": "лапа",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Нога звіра з пазурами",
+    "shortClue": "Нога звіра"
+  },
+  {
+    "word": "хвіст",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Гнучкий придаток позаду тіла звіра",
+    "shortClue": "Позаду тіла"
+  },
+  {
+    "word": "ікло",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Довгий гострий зуб хижака",
+    "shortClue": "Зуб хижака"
+  }
+]
