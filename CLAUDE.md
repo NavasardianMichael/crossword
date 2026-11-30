@@ -17,17 +17,20 @@ PostgreSQL 16 · `@google/genai` · Sentry · GA4. Built from `../who-wants-to-b
 ```bash
 pnpm install                  # postinstall: prisma generate, then migrate deploy if Postgres is up (not in CI)
 pnpm db:up && pnpm db:setup   # Postgres in Docker (port 5007), migrate + seed the hand-written words
-pnpm dev                      # web :7007 + api :9007
+POOL_REFILL_ENABLED=false pnpm dev   # web :7007 + api :9007; without the flag the refill job may call Gemini
 pnpm verify                   # typecheck → typecheck:server → gates → lint → test → build — run before "done"
 pnpm test:unit                # fast, no database (layout fuzzing, alphabet, validation, board logic)
 pnpm test:integration         # real API against a throwaway crossword_test database, Gemini off
-pnpm test:e2e                 # Playwright, needs `RATE_LIMIT_ENABLED=false BILLING_ENABLED=false pnpm dev`
+pnpm test:e2e                 # Playwright, needs `POOL_REFILL_ENABLED=false RATE_LIMIT_ENABLED=false BILLING_ENABLED=false pnpm dev`
+node scripts/shot.mjs /en/credits [--mobile|--desktop] [--full]   # PNGs of one page (desktop + mobile), needs `pnpm dev`
 pnpm screenshots              # re-capture the manifest's install screenshots, needs `pnpm dev` running
 pnpm check:messages           # every catalogue matches en.json (keys, placeholders, plurals, nothing left in English)
+pnpm i18n:sync --from=copy.json   # apply copy written per language to every catalogue, no Gemini (also --remove=, --show=)
 pnpm --filter crossword-server exec tsx prisma/check-seed.ts [locale]   # validate seed words + prompt material
-pnpm --filter crossword-server exec tsx prisma/seed-status.ts          # seed counts per language, next file to write
+pnpm --filter crossword-server exec tsx prisma/seed-status.ts [locale [--sample=40]]   # seed counts per language; a language's words; a review sample
 pnpm build:api                # server/dist + the deployable out/api release
 pnpm env:base64 production | clip   # server/.env.production.local -> the ENV_API_BASE64 secret
+gh workflow run deploy.yml    # redeploy web + API with no code change (a changed secret) — never a placeholder commit
 ```
 
 ## Where things live
@@ -71,7 +74,16 @@ Per-layer rules: `src/CLAUDE.md` (web) and `server/CLAUDE.md` (API).
   `classifyError`), the original message added in development. Never render a server's message.
   A deliberate silence goes through `reportError`.
 - **Every user-visible string** is in `src/messages/en.json`, then written natively (not
-  translated word for word) in `ru.json` and `hy.json`; `pnpm check:messages` keeps them in step.
+  translated word for word) in all 33 catalogues; `pnpm check:messages` keeps them in step. Write
+  the copy for every language into one JSON file (scratchpad) and apply it with
+  `pnpm i18n:sync --from=<file>`; read a key everywhere with `--show=`. Never open or edit the
+  catalogues one by one.
+- **Never call Gemini without asking** (the owner's key): `pnpm i18n:sync` without
+  `--from`/`--remove`/`--show`, or the API with its refill job on — start it with
+  `POOL_REFILL_ENABLED=false`. A hook asks first (`.claude/hooks/ask-before-gemini.mjs`).
+- **Look at visual changes before calling them done:** `node scripts/shot.mjs <path>` (desktop
+  and mobile), then open the PNGs. If nothing runs on :7007, start
+  `POOL_REFILL_ENABLED=false pnpm dev` in the background.
 - **Light only.** No `dark:`, no dark colour-scheme query. No hex outside the token files, no bare
   antd `Modal`/`Drawer`, no `var(--ant-*)` outside globals.css §2 — `pnpm gates` enforces it.
 - **Server-render what crawlers should see.** Pages fetch through `src/helpers/serverData.ts`,

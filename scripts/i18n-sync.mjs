@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Fills keys that exist in `en.json` but are missing from the other catalogues (`ru`, `hy`),
+ * Fills keys that exist in `en.json` but are missing from the other 32 catalogues,
  * using Gemini — for the day a feature adds copy and they fall behind. A catalogue that does
  * not exist yet is created. Keys removed from `en.json` are dropped. Run
  * `pnpm check:messages` afterwards and review the diff before committing: machine output is
@@ -20,6 +20,19 @@
  * to a full rewrite.
  *
  * The key is read from the environment, or from server/.env.development.local when unset.
+ *
+ * Without Gemini, for copy written by hand (or by Claude, natively per language), in every
+ * catalogue at once:
+ *
+ *   pnpm i18n:sync --from=copy.json        # { "en": { "Play.help.title": "…" }, "ru": { … }, … }
+ *   pnpm i18n:sync --remove=Play.oldKey,Home.unused
+ *   pnpm i18n:sync --show=Play.help.title [hy ru]
+ *
+ * `--from` takes dotted or nested keys per locale; `en` goes first, and a new English key lands
+ * at the end of its section (edit en.json yourself to place it elsewhere). Every other key must
+ * exist in English. `--remove` drops the keys from every catalogue, `--show` prints one key in
+ * every language. Each catalogue is exactly `JSON.stringify(…, null, 2)` with its own line
+ * endings, so a rewrite changes only the touched lines.
  */
 import { createRequire } from 'node:module'
 import { existsSync, readFileSync, writeFileSync } from 'node:fs'
@@ -87,7 +100,91 @@ const parseArgs = (argv) => {
     // The developer's own pattern from the command line, matched against our own en.json.
     // eslint-disable-next-line security/detect-non-literal-regexp
     matching: option('matching') ? new RegExp(option('matching')) : null,
+    from: option('from'),
+    remove: option('remove')?.split(',').filter(Boolean) ?? [],
+    show: option('show'),
   }
+}
+
+const getPath = (object, dotted) => dotted.split('.').reduce((node, part) => node?.[part], object)
+
+/** Deletes a leaf, and any section it leaves empty. */
+const removePath = (object, dotted) => {
+  const [head, ...rest] = dotted.split('.')
+  if (!rest.length) return delete object[head]
+  if (!isBranch(object[head]) || !removePath(object[head], rest.join('.'))) return false
+  if (!Object.keys(object[head]).length) delete object[head]
+  return true
+}
+
+const readCatalogue = (locale) => {
+  const file = path.join(DIR, `${locale}.json`)
+  const text = readFileSync(file, 'utf8')
+  return { file, text, object: JSON.parse(text) }
+}
+
+/** A Windows checkout has CRLF; the rewrite keeps the file's own line endings. */
+const writeCatalogue = ({ file, text }, object) => {
+  const eol = text.includes('\r\n') ? '\r\n' : '\n'
+  writeFileSync(file, `${JSON.stringify(object, null, 2)}\n`.replace(/\n/g, eol))
+}
+
+/** `--from`, `--remove`, `--show`: no Gemini, no key read. */
+const runLocal = ({ from, remove, show, locales: requested }) => {
+  if (show) {
+    for (const locale of requested.length ? requested : LOCALES) {
+      const value = getPath(readCatalogue(locale).object, show)
+      console.log(`${locale.padEnd(4)}${value === undefined ? '(missing)' : typeof value === 'string' ? value : JSON.stringify(value)}`)
+    }
+    return
+  }
+
+  if (remove.length) {
+    const englishFlat = new Map(flatten(readCatalogue('en').object))
+    const unknown = remove.filter((dotted) => !englishFlat.has(dotted))
+    if (unknown.length) throw new Error(`Not a key in en.json: ${unknown.join(', ')}`)
+    for (const locale of LOCALES) {
+      const catalogue = readCatalogue(locale)
+      const removed = remove.filter((dotted) => removePath(catalogue.object, dotted)).length
+      if (removed) writeCatalogue(catalogue, catalogue.object)
+      console.log(`${locale}: ${removed} key(s) removed`)
+    }
+    return
+  }
+
+  const patch = JSON.parse(readFileSync(path.resolve(from), 'utf8'))
+  const unknownLocales = Object.keys(patch).filter((locale) => !LOCALES.includes(locale))
+  if (unknownLocales.length) throw new Error(`Unknown locale(s) in ${from}: ${unknownLocales.join(' ')}`)
+  const entriesOf = (locale) => {
+    const entries = flatten(patch[locale] ?? {})
+    const bad = entries.filter(([, value]) => typeof value !== 'string' && !Array.isArray(value))
+    if (bad.length) throw new Error(`${locale}: values must be strings or arrays (${bad.map(([key]) => key).join(', ')})`)
+    return entries
+  }
+
+  const englishCatalogue = readCatalogue('en')
+  const english = englishCatalogue.object
+  const englishEntries = entriesOf('en')
+  for (const [dotted, value] of englishEntries) setPath(english, dotted, value)
+  const englishKeys = new Set(flatten(english).map(([dotted]) => dotted))
+  const strays = Object.keys(patch).flatMap((locale) =>
+    entriesOf(locale)
+      .filter(([dotted]) => !englishKeys.has(dotted))
+      .map(([dotted]) => `${locale}:${dotted}`)
+  )
+  if (strays.length) throw new Error(`Keys missing from en.json (add them under "en"): ${strays.join(', ')}`)
+  if (englishEntries.length) writeCatalogue(englishCatalogue, english)
+  console.log(`en: ${englishEntries.length} key(s) set`)
+
+  for (const locale of LOCALES.filter((each) => each !== 'en' && patch[each])) {
+    const catalogue = readCatalogue(locale)
+    const entries = entriesOf(locale)
+    for (const [dotted, value] of entries) setPath(catalogue.object, dotted, value)
+    writeCatalogue(catalogue, reorder(english, catalogue.object))
+    console.log(`${locale}: ${entries.length} key(s) set`)
+  }
+  const missing = LOCALES.filter((locale) => !patch[locale])
+  if (missing.length) console.log(`Not in ${from}: ${missing.join(' ')} — pnpm check:messages lists what they lack.`)
 }
 
 const prompt = (locale, entries, knownName) =>
@@ -160,6 +257,9 @@ const patchText = (text, english, before, after) => {
 }
 
 const main = async () => {
+  const args = parseArgs(process.argv.slice(2))
+  if (args.from || args.remove.length || args.show) return runLocal(args)
+
   const key = readKey()
   if (!key) {
     console.error('GEMINI_KEY is not set (environment or server/.env.development.local).')
@@ -170,7 +270,7 @@ const main = async () => {
 
   const english = JSON.parse(readFileSync(path.join(DIR, 'en.json'), 'utf8'))
   const englishFlat = flatten(english)
-  const { locales: requested, retranslate, matching } = parseArgs(process.argv.slice(2))
+  const { locales: requested, retranslate, matching } = args
   const targets = LOCALES.filter((locale) => locale !== 'en')
   const unknown = requested.filter((locale) => !targets.includes(locale))
   if (unknown.length) {

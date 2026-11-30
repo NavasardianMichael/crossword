@@ -196,17 +196,20 @@ naming languages or a count). Each round:
    > code `<code>`. Output file: server/prisma/seed/claude/`<code>`/`<nn>`.json. Write 500 entries.
    > Other agents are writing other languages at the same time; touch only your file. Never run
    > anything that calls Gemini. Keep your working drafts in your own scratchpad subfolder.
-3. **No repeats, by construction:** the brief makes each writer read the hand-written file and every
-   existing `claude/<code>/*.json` and write only new words; the checker rejects any word repeated
+3. **No repeats, by construction:** the brief makes each writer print the language's existing words
+   (`seed-status.ts <code>`: every word of the hand-written file and of `claude/<code>/*.json`, a
+   twentieth of the files' tokens) and write only new ones; the checker rejects any word repeated
    across a language's files; and even a word Gemini already put in production merges into its
    existing `Entry` on deploy (same id, so nobody's seen-list breaks). Never edit or renumber an
    existing file's words to make room — add a new file.
 4. **Review** each report: check the entries the writer is least sure of yourself, and a random
-   sample (`node -e` over the file). Proper nouns carry their capital; fix facts in the JSON
-   yourself.
-5. `pnpm --filter crossword-server exec tsx prisma/check-seed.ts <codes>` and `pnpm verify`, then
-   commit and push **before** starting a round on another machine — two machines writing the same
-   `<nn>.json` would collide. The deploy loads the new words (`node dist/prisma/seed.js`).
+   sample (`seed-status.ts <code> --sample=40`, from the newest file). Proper nouns carry their
+   capital; fix facts in the JSON yourself.
+5. `pnpm --filter crossword-server exec tsx prisma/check-seed.ts <codes>` and `pnpm test` (unit runs
+   the checker for every language; integration loads the seed). A commit that changes only seed
+   files and docs needs no more; anything else runs the full `pnpm verify`. Then commit and push
+   **before** starting a round on another machine — two machines writing the same `<nn>.json`
+   would collide. The deploy loads the new words (`node dist/prisma/seed.js`).
 
 ## Sizes and cost (measured 2026-11-26 on the local database)
 

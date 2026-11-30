@@ -56,8 +56,13 @@ Write the number of entries you are given (usually 500) into that one file.
      speech. Clues use only the language's own script.
    - Facts are stable and verifiable. No politics, wars, tragedies, religious disputes, brands, or
      anything rude or sexual.
-3. `server/prisma/seed/entries.<code>.json` and every file already in
-   `server/prisma/seed/claude/<code>/` — **none of their words may appear again**.
+3. The words the language already has — **none of them may appear again**. Don't open the seed
+   files (hand-written `entries.<code>.json`, earlier `claude/<code>/*.json`); print just their
+   words, from the repo root:
+
+   ```bash
+   pnpm --filter crossword-server exec tsx prisma/seed-status.ts <code>
+   ```
 
 ## Balance (the checker enforces it across the language's Claude-written words)
 
