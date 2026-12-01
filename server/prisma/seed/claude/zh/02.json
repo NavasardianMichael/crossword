@@ -1,0 +1,5003 @@
+[
+  {
+    "word": "时候",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "某件事发生的那一刻或那一段",
+    "shortClue": "那一刻"
+  },
+  {
+    "word": "地方",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "能让人待着或做事的一处场所",
+    "shortClue": "某个处所"
+  },
+  {
+    "word": "东西",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "出门去买的各种物品",
+    "shortClue": "各种物品"
+  },
+  {
+    "word": "问题",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "需要回答的难点，或是遇到的麻烦",
+    "shortClue": "待解之事"
+  },
+  {
+    "word": "同事",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "在一个单位里一起干活的伙伴",
+    "shortClue": "一起干活者"
+  },
+  {
+    "word": "邻居",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "住在隔壁或附近的人家",
+    "shortClue": "隔壁住户"
+  },
+  {
+    "word": "孩子",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "年纪还小的人，也指儿女",
+    "shortClue": "年幼之辈"
+  },
+  {
+    "word": "客人",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "被请来或登门拜访的对象",
+    "shortClue": "上门拜访者"
+  },
+  {
+    "word": "礼物",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "送给别人表示心意的东西",
+    "shortClue": "表心意的赠品"
+  },
+  {
+    "word": "感谢",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "心里记着别人的好并开口道出",
+    "shortClue": "表示领情"
+  },
+  {
+    "word": "抱歉",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "做错事后向对方说的不好意思",
+    "shortClue": "赔不是"
+  },
+  {
+    "word": "欢喜",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "心里非常高兴的样子",
+    "shortClue": "满心高兴"
+  },
+  {
+    "word": "烦恼",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "愁闷不痛快的心情",
+    "shortClue": "愁闷不快"
+  },
+  {
+    "word": "担心",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "放不下，怕出事的情绪",
+    "shortClue": "忧虑挂念"
+  },
+  {
+    "word": "生气",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "因为不满而发起火来",
+    "shortClue": "怒起来"
+  },
+  {
+    "word": "难过",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "心里不好受，想哭的感觉",
+    "shortClue": "心里不好受"
+  },
+  {
+    "word": "温柔",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "说话做事轻声细语、体贴别人",
+    "shortClue": "轻声细语"
+  },
+  {
+    "word": "夜晚",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "太阳落山后到天亮前的时段",
+    "shortClue": "天黑之后"
+  },
+  {
+    "word": "白天",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "有太阳照着的这段时间",
+    "shortClue": "日出之后"
+  },
+  {
+    "word": "傍晚",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "太阳快要落山的时候",
+    "shortClue": "日落之前"
+  },
+  {
+    "word": "现在",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "说话的这一刻",
+    "shortClue": "此时此刻"
+  },
+  {
+    "word": "过去",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "已经成为从前的日子",
+    "shortClue": "从前岁月"
+  },
+  {
+    "word": "将来",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "现在之后的日子",
+    "shortClue": "往后日子"
+  },
+  {
+    "word": "平时",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "不是节日假日的寻常日子",
+    "shortClue": "寻常日子"
+  },
+  {
+    "word": "马上",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "说话间就到，表示非常快",
+    "shortClue": "说到就到"
+  },
+  {
+    "word": "东边",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "日出的那个方位",
+    "shortClue": "日出一侧"
+  },
+  {
+    "word": "西边",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "日落的那个方位",
+    "shortClue": "日落一侧"
+  },
+  {
+    "word": "南方",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "与北相对的朝向",
+    "shortClue": "与北相对"
+  },
+  {
+    "word": "北方",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "与南相对的朝向",
+    "shortClue": "与南相对"
+  },
+  {
+    "word": "上面",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "位置较高的一边",
+    "shortClue": "高处一侧"
+  },
+  {
+    "word": "下面",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "位置较低的一边",
+    "shortClue": "低处一侧"
+  },
+  {
+    "word": "里面",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "被围起来的内部",
+    "shortClue": "被围住处"
+  },
+  {
+    "word": "外面",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "墙壁另一边的地方",
+    "shortClue": "墙壁另一侧"
+  },
+  {
+    "word": "对面",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "正好相向的那一边",
+    "shortClue": "正相向处"
+  },
+  {
+    "word": "周围",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "四下环绕着的一带",
+    "shortClue": "四下一圈"
+  },
+  {
+    "word": "一些",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "数量不多的点儿",
+    "shortClue": "不多的点儿"
+  },
+  {
+    "word": "大量",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "数目极多，份额很重",
+    "shortClue": "多得很"
+  },
+  {
+    "word": "打扰",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "搅乱别人的安静，常用作客套话",
+    "shortClue": "惊动别人"
+  },
+  {
+    "word": "麻烦",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "给别人添了事，费了劲",
+    "shortClue": "添事添累"
+  },
+  {
+    "word": "辛苦",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "劳累费力，常用来慰问人",
+    "shortClue": "劳累不堪"
+  },
+  {
+    "word": "恭喜",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "向人道贺时说的话",
+    "shortClue": "开口道贺"
+  },
+  {
+    "word": "祝福",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "送上美好的心愿",
+    "shortClue": "美好心愿"
+  },
+  {
+    "word": "晚安",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "睡觉前互相说的问候",
+    "shortClue": "睡前问候"
+  },
+  {
+    "word": "你好",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "见面时的第一句招呼",
+    "shortClue": "见面招呼"
+  },
+  {
+    "word": "车站",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "乘客上下、班次停靠的地方",
+    "shortClue": "候乘处"
+  },
+  {
+    "word": "机场",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "航班起降的地方",
+    "shortClue": "航班起降处"
+  },
+  {
+    "word": "地铁",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "钻进隧道里跑的城市电车",
+    "shortClue": "隧道电车"
+  },
+  {
+    "word": "行程",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "一趟远门预先排好的路线与时间",
+    "shortClue": "旅途安排"
+  },
+  {
+    "word": "景点",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "旅游时值得一看的地方",
+    "shortClue": "游览去处"
+  },
+  {
+    "word": "门票",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "进景区要买的凭证",
+    "shortClue": "入园凭证"
+  },
+  {
+    "word": "学生",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "在校园里读书的人",
+    "shortClue": "读书之人"
+  },
+  {
+    "word": "操场",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "学校里供大家活动的空地",
+    "shortClue": "学校空地"
+  },
+  {
+    "word": "黑板",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "教室前方，供师写字的深色面",
+    "shortClue": "粉笔书写面"
+  },
+  {
+    "word": "粉笔",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "在黑板上书写的细白条",
+    "shortClue": "黑板书写物"
+  },
+  {
+    "word": "作文",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "课堂上命题写出的篇章",
+    "shortClue": "命题篇章"
+  },
+  {
+    "word": "校长",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "一所学堂的负责人",
+    "shortClue": "学堂负责人"
+  },
+  {
+    "word": "毕业",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "读完规定的课程，离开学校",
+    "shortClue": "学成离校"
+  },
+  {
+    "word": "放学",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "一天课程结束，孩子背起书包回家",
+    "shortClue": "背包回家"
+  },
+  {
+    "word": "惊喜",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "没想到的好事带来的高兴",
+    "shortClue": "意外高兴"
+  },
+  {
+    "word": "感动",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "被真挚的情意触及心弦",
+    "shortClue": "触及心弦"
+  },
+  {
+    "word": "孤独",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "身边没有人陪伴的寂静感觉",
+    "shortClue": "无人陪伴"
+  },
+  {
+    "word": "自信",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "对本身的能力很有把握",
+    "shortClue": "对己有把握"
+  },
+  {
+    "word": "失望",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "盼头落了空的心情",
+    "shortClue": "盼头落空"
+  },
+  {
+    "word": "悠闲",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "不慌不忙、自在安逸",
+    "shortClue": "安逸自在"
+  },
+  {
+    "word": "焦急",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "心里发慌，坐立不安",
+    "shortClue": "坐立不安"
+  },
+  {
+    "word": "满足",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "觉得够了，没有更多要求",
+    "shortClue": "觉得够了"
+  },
+  {
+    "word": "大方",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "不小气，举止自然得体",
+    "shortClue": "不小气"
+  },
+  {
+    "word": "开朗",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "性格乐观，不爱愁眉苦脸",
+    "shortClue": "心胸乐观"
+  },
+  {
+    "word": "固执",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "认准了就不肯改变",
+    "shortClue": "不肯改变"
+  },
+  {
+    "word": "马虎",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "做事不认真，不仔细",
+    "shortClue": "不仔细"
+  },
+  {
+    "word": "细心",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "办事周到，注意小地方",
+    "shortClue": "处处周到"
+  },
+  {
+    "word": "粗心",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "不留神，常犯小错",
+    "shortClue": "不留神"
+  },
+  {
+    "word": "机灵",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "反应快，头脑活络",
+    "shortClue": "反应快"
+  },
+  {
+    "word": "老实",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "为人诚恳，不说假话",
+    "shortClue": "不说假话"
+  },
+  {
+    "word": "调皮",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "孩子顽劣，爱捣乱",
+    "shortClue": "顽劣淘气"
+  },
+  {
+    "word": "害羞",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "见了生人脸红，不好意思",
+    "shortClue": "见生脸红"
+  },
+  {
+    "word": "叔叔",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "爸爸的亲弟弟",
+    "shortClue": "爸爸之弟"
+  },
+  {
+    "word": "阿姨",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "妈妈的姐妹，也是对年轻女性的称呼",
+    "shortClue": "妈妈姐妹"
+  },
+  {
+    "word": "舅舅",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "妈妈的亲兄弟",
+    "shortClue": "妈妈兄弟"
+  },
+  {
+    "word": "外婆",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "妈妈的亲生母亲",
+    "shortClue": "妈妈之母"
+  },
+  {
+    "word": "外公",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "妈妈的亲生父亲",
+    "shortClue": "妈妈之父"
+  },
+  {
+    "word": "儿子",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "父母生的男孩",
+    "shortClue": "家里男孩"
+  },
+  {
+    "word": "女儿",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "父母生的小姑娘",
+    "shortClue": "小姑娘"
+  },
+  {
+    "word": "丈夫",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "已婚女子的配偶",
+    "shortClue": "妻子的配偶"
+  },
+  {
+    "word": "妻子",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "已婚男士的配偶",
+    "shortClue": "丈夫的伴侣"
+  },
+  {
+    "word": "亲戚",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "沾着血缘或婚姻关系的家外人",
+    "shortClue": "沾边的家外人"
+  },
+  {
+    "word": "孙子",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "祖父母的儿辈所生的男孩",
+    "shortClue": "晚辈男孩"
+  },
+  {
+    "word": "姨妈",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "母亲的亲姐姐",
+    "shortClue": "母亲之姐"
+  },
+  {
+    "word": "伯父",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "爸爸的亲哥哥",
+    "shortClue": "爸爸之兄"
+  },
+  {
+    "word": "谨慎",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "做事小心，考虑周全，不冒失",
+    "shortClue": "小心周全"
+  },
+  {
+    "word": "坦率",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "说话直爽，不拐弯抹角",
+    "shortClue": "直言不讳"
+  },
+  {
+    "word": "吝啬",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "该花的钱也舍不得花",
+    "shortClue": "舍不得花"
+  },
+  {
+    "word": "傲慢",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "看不起别人，态度无礼",
+    "shortClue": "目中无人"
+  },
+  {
+    "word": "豪爽",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "性格痛快，出手大方",
+    "shortClue": "痛快大方"
+  },
+  {
+    "word": "迟钝",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "反应慢，感觉不灵敏",
+    "shortClue": "反应慢"
+  },
+  {
+    "word": "淳朴",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "为人厚道，没有心机",
+    "shortClue": "厚道无华"
+  },
+  {
+    "word": "嫉妒",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "看别人比自己强而心里不舒服",
+    "shortClue": "看人眼红"
+  },
+  {
+    "word": "羞愧",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "做了错事而感到脸上无光",
+    "shortClue": "脸上无光"
+  },
+  {
+    "word": "犹豫",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "拿不定主意，迟迟不决",
+    "shortClue": "拿不定"
+  },
+  {
+    "word": "疑惑",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "心里有不明白的事",
+    "shortClue": "心存不解"
+  },
+  {
+    "word": "无聊",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "闲着没事，觉得没意思",
+    "shortClue": "没意思"
+  },
+  {
+    "word": "忙碌",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "事情多，一刻不得闲",
+    "shortClue": "不得闲"
+  },
+  {
+    "word": "灵感",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "写作画画时突然冒出的好主意",
+    "shortClue": "突来妙想"
+  },
+  {
+    "word": "耐用",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "使上多年也不易损坏",
+    "shortClue": "经久不坏"
+  },
+  {
+    "word": "整齐",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "排得有条有理，不凌乱",
+    "shortClue": "有条不乱"
+  },
+  {
+    "word": "节约",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "不浪费，省着用",
+    "shortClue": "省着用"
+  },
+  {
+    "word": "浪费",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "白白用掉，不珍惜",
+    "shortClue": "白白耗用"
+  },
+  {
+    "word": "准时",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "不早不晚，正好赶上钟点",
+    "shortClue": "按钟点"
+  },
+  {
+    "word": "陌生",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "不熟悉，从来没见过",
+    "shortClue": "不熟悉"
+  },
+  {
+    "word": "熟悉",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "了解得很清楚，常打交道",
+    "shortClue": "了如指掌"
+  },
+  {
+    "word": "流行",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "一时间被许多人喜欢并仿效",
+    "shortClue": "风靡一时"
+  },
+  {
+    "word": "拥挤",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "人多地方小，堆在一起",
+    "shortClue": "人多地小"
+  },
+  {
+    "word": "客厅",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "家里招待来访者的房间",
+    "shortClue": "接待来访"
+  },
+  {
+    "word": "卧室",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "家里睡觉的房间",
+    "shortClue": "睡觉房间"
+  },
+  {
+    "word": "厨房",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "家里做饭的屋子",
+    "shortClue": "做饭之处"
+  },
+  {
+    "word": "浴室",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "家里洗澡的房间",
+    "shortClue": "洗澡房间"
+  },
+  {
+    "word": "阳台",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "楼房外侧可晾晒衣物的凸出平面",
+    "shortClue": "晾衣凸面"
+  },
+  {
+    "word": "楼梯",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "连接上下层的一级级踏步",
+    "shortClue": "上下踏步"
+  },
+  {
+    "word": "走廊",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "连接房间的狭长通道",
+    "shortClue": "房间通道"
+  },
+  {
+    "word": "屋檐",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "房顶向外伸出的边沿",
+    "shortClue": "房顶边沿"
+  },
+  {
+    "word": "墙壁",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "围起房间的竖直隔断",
+    "shortClue": "竖直隔断"
+  },
+  {
+    "word": "地板",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "室内铺在脚下的木条",
+    "shortClue": "脚下铺面"
+  },
+  {
+    "word": "天花板",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "房间顶上的平面",
+    "shortClue": "屋顶内面"
+  },
+  {
+    "word": "门铃",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "按一下就叮咚响的装置",
+    "shortClue": "叮咚装置"
+  },
+  {
+    "word": "门锁",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "防止别人随便进来的装置",
+    "shortClue": "防盗装置"
+  },
+  {
+    "word": "门把手",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "拉开或推开房间出入口时握住的部分",
+    "shortClue": "开启握处"
+  },
+  {
+    "word": "抽屉",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "桌柜里能拉出来放东西的小盒",
+    "shortClue": "拉出小盒"
+  },
+  {
+    "word": "衣架",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "挂外套的支撑物",
+    "shortClue": "挂外套物"
+  },
+  {
+    "word": "床单",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "铺在睡觉的家具上的布",
+    "shortClue": "铺垫布"
+  },
+  {
+    "word": "毯子",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "盖在身上保暖的厚织物",
+    "shortClue": "保暖织物"
+  },
+  {
+    "word": "枕套",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "包在软垫外面的布袋",
+    "shortClue": "软垫外衣"
+  },
+  {
+    "word": "窗台",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "玻璃下面的平面",
+    "shortClue": "玻璃下平面"
+  },
+  {
+    "word": "灯泡",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "通电后发亮的玻璃球体",
+    "shortClue": "通电发亮"
+  },
+  {
+    "word": "插座",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "电器接电的墙上孔位",
+    "shortClue": "墙上电孔"
+  },
+  {
+    "word": "开关",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "控制电路通断的小装置",
+    "shortClue": "控制通断"
+  },
+  {
+    "word": "电饭煲",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "专门用来焖米粒的炊具",
+    "shortClue": "焖米炊具"
+  },
+  {
+    "word": "微波炉",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "能用高频辐射快速加热食物的厨房家电",
+    "shortClue": "快速加热"
+  },
+  {
+    "word": "洗衣机",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "自动搓揉脏外套的家电",
+    "shortClue": "自动搓揉"
+  },
+  {
+    "word": "吸尘器",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "靠气流抽走地上脏东西的清洁家电",
+    "shortClue": "抽走脏物"
+  },
+  {
+    "word": "垃圾桶",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "扔废弃物的容器",
+    "shortClue": "废物容器"
+  },
+  {
+    "word": "碗柜",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "收放餐具的橱子",
+    "shortClue": "餐具橱子"
+  },
+  {
+    "word": "茶几",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "沙发前放水杯的矮桌",
+    "shortClue": "沙发矮桌"
+  },
+  {
+    "word": "书桌",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "孩子做功课的台子",
+    "shortClue": "做功课台"
+  },
+  {
+    "word": "暖气",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "冬天靠热水管给室内供热的设备",
+    "shortClue": "冬季供热"
+  },
+  {
+    "word": "火炉",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "烧煤烧柴取暖做饭的设备",
+    "shortClue": "取暖设备"
+  },
+  {
+    "word": "篱笆",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "围在院子外面的竹木矮墙",
+    "shortClue": "院外矮墙"
+  },
+  {
+    "word": "院子",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "房屋前后围起来的空地",
+    "shortClue": "围起空地"
+  },
+  {
+    "word": "医生",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "在门诊给病人把脉开方的专业人士",
+    "shortClue": "坐诊行家"
+  },
+  {
+    "word": "牙医",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "专门治疗口腔毛病的大夫",
+    "shortClue": "口腔大夫"
+  },
+  {
+    "word": "药师",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "在配方柜台后调剂发放的专业人士",
+    "shortClue": "调剂专业人士"
+  },
+  {
+    "word": "兽医",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "给牲畜宠物看病的大夫",
+    "shortClue": "动物大夫"
+  },
+  {
+    "word": "厨子",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "旧时对做饭菜的人的叫法",
+    "shortClue": "灶台能手"
+  },
+  {
+    "word": "面点师",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "擅长揉粉发酵做糕饼的行家",
+    "shortClue": "糕饼行家"
+  },
+  {
+    "word": "农夫",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "在田里种庄稼的人",
+    "shortClue": "田间劳作者"
+  },
+  {
+    "word": "牧羊人",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "赶着一群绵毛畜生去吃草的倌",
+    "shortClue": "草场倌"
+  },
+  {
+    "word": "渔民",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "靠捕捞为生的人",
+    "shortClue": "捕捞为生者"
+  },
+  {
+    "word": "樵夫",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "上山砍柴为生的人",
+    "shortClue": "上山砍柴者"
+  },
+  {
+    "word": "猎人",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "以捕获野兽为生的行当",
+    "shortClue": "山中捕兽者"
+  },
+  {
+    "word": "船夫",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "摇橹撑篙渡人过河的人",
+    "shortClue": "摇橹之人"
+  },
+  {
+    "word": "建筑工",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "在盖房现场砌墙的劳动者",
+    "shortClue": "盖房劳动者"
+  },
+  {
+    "word": "瓦匠",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "砌砖抹灰的手艺人",
+    "shortClue": "砌砖手艺人"
+  },
+  {
+    "word": "漆匠",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "给家具墙面上色的手艺人",
+    "shortClue": "刷色手艺人"
+  },
+  {
+    "word": "石匠",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "开采雕凿岩料的手艺人",
+    "shortClue": "凿岩手艺人"
+  },
+  {
+    "word": "编辑",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "审读稿子并修改加工的人",
+    "shortClue": "审稿人员"
+  },
+  {
+    "word": "画家",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "以丹青为业的艺术工作者",
+    "shortClue": "丹青高手"
+  },
+  {
+    "word": "设计师",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "专门构思图样的人",
+    "shortClue": "构思图样者"
+  },
+  {
+    "word": "作曲家",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "专门谱写乐章的人",
+    "shortClue": "谱写乐章者"
+  },
+  {
+    "word": "指挥家",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "站在乐队前面舞动细棒的人",
+    "shortClue": "舞棒之人"
+  },
+  {
+    "word": "演说家",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "善于当众讲话打动听众的人",
+    "shortClue": "当众讲话者"
+  },
+  {
+    "word": "主持人",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "在节目里串联流程的角色",
+    "shortClue": "串联节目者"
+  },
+  {
+    "word": "店主",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "开铺子做买卖的老板",
+    "shortClue": "铺子老板"
+  },
+  {
+    "word": "摊贩",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "在路边支起小桌卖东西的人",
+    "shortClue": "路边卖货者"
+  },
+  {
+    "word": "收银员",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "在超市结账台负责算钱的人",
+    "shortClue": "结账台职工"
+  },
+  {
+    "word": "快递员",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "给人送包裹上门的人",
+    "shortClue": "送包裹者"
+  },
+  {
+    "word": "保姆",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "受雇照顾孩子家务的人",
+    "shortClue": "家政人员"
+  },
+  {
+    "word": "消防员",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "专门扑灭火灾的人",
+    "shortClue": "扑火英雄"
+  },
+  {
+    "word": "园艺师",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "修剪花木、布置庭院的专业人员",
+    "shortClue": "修剪花木者"
+  },
+  {
+    "word": "养蜂人",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "照看嗡嗡小飞虫并割蜜的行家",
+    "shortClue": "割蜜行家"
+  },
+  {
+    "word": "织工",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "在布机前纺纱成匹的劳动者",
+    "shortClue": "布机前劳动者"
+  },
+  {
+    "word": "绣娘",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "擅长拿彩线在布上飞针走线的女手艺人",
+    "shortClue": "飞针走线"
+  },
+  {
+    "word": "掌柜",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "旧时对店铺主管的称呼",
+    "shortClue": "旧时店主"
+  },
+  {
+    "word": "账房",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "旧时店铺里管理收支的人",
+    "shortClue": "旧店会计"
+  },
+  {
+    "word": "镖师",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "旧时护送货物的武士",
+    "shortClue": "护货武士"
+  },
+  {
+    "word": "郎中",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "旧时对大夫的称呼",
+    "shortClue": "旧时大夫"
+  },
+  {
+    "word": "立春",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "二十四节气之首，万物开始复苏",
+    "shortClue": "节气之首"
+  },
+  {
+    "word": "立秋",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "夏去凉来的节气",
+    "shortClue": "夏去凉来"
+  },
+  {
+    "word": "立冬",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "寒冷季节开始的节气",
+    "shortClue": "寒季开始"
+  },
+  {
+    "word": "大寒",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "一年里最冷的节气",
+    "shortClue": "最冷节气"
+  },
+  {
+    "word": "小暑",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "夏季炎热开始的节气",
+    "shortClue": "盛夏前夕"
+  },
+  {
+    "word": "霜降",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "深秋天气渐冷、地上开始结白色冰晶的节气",
+    "shortClue": "深秋节气"
+  },
+  {
+    "word": "谷雨",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "春季最后一个节气，降水增多",
+    "shortClue": "暮春节气"
+  },
+  {
+    "word": "惊蛰",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "春雷唤醒冬眠虫子的节气",
+    "shortClue": "春雷节气"
+  },
+  {
+    "word": "压岁钱",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "过年时长辈给晚辈的红色小包",
+    "shortClue": "长辈红包"
+  },
+  {
+    "word": "守岁",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "除夕夜通宵不睡迎接新年",
+    "shortClue": "除夕不眠"
+  },
+  {
+    "word": "爆竹",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "过年时点燃发出巨响的纸筒",
+    "shortClue": "节日纸筒"
+  },
+  {
+    "word": "福字",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "过年时常倒着贴在门上的吉祥图形",
+    "shortClue": "倒贴门上"
+  },
+  {
+    "word": "年画",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "过春节时贴在墙上的喜庆图案",
+    "shortClue": "节日墙饰"
+  },
+  {
+    "word": "龙灯",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "元宵节由人举着舞动的长条吉兽",
+    "shortClue": "舞动吉兽"
+  },
+  {
+    "word": "花灯",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "元宵节悬挂的各色彩笼",
+    "shortClue": "元宵彩笼"
+  },
+  {
+    "word": "香包",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "端午时挂在孩子胸前的小布袋",
+    "shortClue": "端午布袋"
+  },
+  {
+    "word": "艾草",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "端午时挂在门上驱蚊的野生植物",
+    "shortClue": "门上驱蚊"
+  },
+  {
+    "word": "嫦娥",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "传说中奔向月亮的仙女",
+    "shortClue": "奔月仙女"
+  },
+  {
+    "word": "牛郎",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "七夕传说里与织女相会的人",
+    "shortClue": "七夕故事"
+  },
+  {
+    "word": "织女",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "七夕传说里的天上纺纱仙子",
+    "shortClue": "天上纺纱"
+  },
+  {
+    "word": "大禹",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "传说中三过家门而不入的治水英雄",
+    "shortClue": "治水英雄"
+  },
+  {
+    "word": "苏轼",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "宋代文人，号东坡居士",
+    "shortClue": "东坡居士"
+  },
+  {
+    "word": "西游记",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "唐僧师徒取经的古典小说",
+    "shortClue": "取经小说"
+  },
+  {
+    "word": "雪花",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "冬天空中飘落的白色小片",
+    "shortClue": "冬日飘落"
+  },
+  {
+    "word": "雾气",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "清晨贴地飘着的白蒙蒙水汽",
+    "shortClue": "白茫茫"
+  },
+  {
+    "word": "冰雹",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "夏天从云里砸下的硬粒",
+    "shortClue": "天降硬粒"
+  },
+  {
+    "word": "雷声",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "闪电之后传来的轰隆巨响",
+    "shortClue": "轰隆之响"
+  },
+  {
+    "word": "微风",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "轻轻拂过脸颊的小气流",
+    "shortClue": "轻拂脸颊"
+  },
+  {
+    "word": "乌云",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "下雨前天上堆积的黑沉沉的块状水汽",
+    "shortClue": "黑沉沉水汽"
+  },
+  {
+    "word": "晚霞",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "日落时西边天空的红彤彤彩光",
+    "shortClue": "日落彩光"
+  },
+  {
+    "word": "山谷",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "两座高峰之间低凹的狭长地带",
+    "shortClue": "两峰之间"
+  },
+  {
+    "word": "山坡",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "高峰倾斜的一面",
+    "shortClue": "倾斜之面"
+  },
+  {
+    "word": "小溪",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "山间细细流淌的水",
+    "shortClue": "细细流水"
+  },
+  {
+    "word": "礁石",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "水里露出的硬岩块",
+    "shortClue": "水中硬岩"
+  },
+  {
+    "word": "樱花",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "春天满树粉白，成片开放的赏玩佳品",
+    "shortClue": "春日粉白"
+  },
+  {
+    "word": "菊花",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "深秋开放，可以泡茶的植物",
+    "shortClue": "秋日名卉"
+  },
+  {
+    "word": "梅花",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "寒冬里傲雪开放的名卉",
+    "shortClue": "寒冬傲雪"
+  },
+  {
+    "word": "兰花",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "姿态清雅、香气幽远的名卉",
+    "shortClue": "幽香雅卉"
+  },
+  {
+    "word": "向日葵",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "花盘总朝着太阳转的植物",
+    "shortClue": "朝阳花盘"
+  },
+  {
+    "word": "杨树",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "北方常见的高大乔木，叶子哗哗响",
+    "shortClue": "北方乔木"
+  },
+  {
+    "word": "蒲公英",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "吹一口气，白色绒球四散飞去",
+    "shortClue": "绒球飞散"
+  },
+  {
+    "word": "青苔",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "潮湿的石头上长出的绿色小植物",
+    "shortClue": "石上绿毯"
+  },
+  {
+    "word": "麦田",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "金黄一片的庄稼地",
+    "shortClue": "金黄庄稼"
+  },
+  {
+    "word": "银杏",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "秋天叶子金黄、形如小扇的古老树种",
+    "shortClue": "金黄扇叶"
+  },
+  {
+    "word": "流星",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "划过夜空、一闪即逝的亮光",
+    "shortClue": "划过夜空"
+  },
+  {
+    "word": "露珠",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "清晨挂在叶尖上的小水点",
+    "shortClue": "叶尖水点"
+  },
+  {
+    "word": "沙丘",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "荒漠里被风堆起的小山包",
+    "shortClue": "风堆小山"
+  },
+  {
+    "word": "火山灰",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "喷发时飘散的细碎粉末",
+    "shortClue": "喷发粉末"
+  },
+  {
+    "word": "钟乳石",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "溶洞顶上缓慢长出的倒挂柱子",
+    "shortClue": "洞顶柱子"
+  },
+  {
+    "word": "地震",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "脚下大陆突然摇晃的自然现象",
+    "shortClue": "脚下摇晃"
+  },
+  {
+    "word": "洪水",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "江河暴涨，漫过堤岸",
+    "shortClue": "暴涨江河"
+  },
+  {
+    "word": "干旱",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "长期不下雨，土地缺水",
+    "shortClue": "久不下雨"
+  },
+  {
+    "word": "海啸",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "大洋底部震动引起的滔天巨浪",
+    "shortClue": "滔天巨浪"
+  },
+  {
+    "word": "河岸",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "江流两边的陆地边缘",
+    "shortClue": "水边陆地"
+  },
+  {
+    "word": "海风",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "从大洋上吹来、带着咸味的气流",
+    "shortClue": "咸味气流"
+  },
+  {
+    "word": "海湾",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "大洋伸进陆地的弯曲水域",
+    "shortClue": "伸入陆地的水域"
+  },
+  {
+    "word": "泉眼",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "地下水冒出来的小洞口",
+    "shortClue": "冒水洞口"
+  },
+  {
+    "word": "杂草",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "田里与庄稼争养分的绿色野生植物",
+    "shortClue": "与庄稼争肥"
+  },
+  {
+    "word": "梯田",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "山坡上一层层的耕地",
+    "shortClue": "层层耕地"
+  },
+  {
+    "word": "夜空",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "天黑后头顶的那片天幕",
+    "shortClue": "天黑的苍穹"
+  },
+  {
+    "word": "梅雨",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "初夏江南连绵不断的阴湿时节",
+    "shortClue": "江南连阴"
+  },
+  {
+    "word": "阵雨",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "来得快去得也快的一场降水",
+    "shortClue": "来去匆匆"
+  },
+  {
+    "word": "奶牛",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "农场里产乳的黑白花家畜",
+    "shortClue": "产乳家畜"
+  },
+  {
+    "word": "黄牛",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "农村常用来耕地拉车的家畜",
+    "shortClue": "耕地家畜"
+  },
+  {
+    "word": "山羊",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "头上长角、爱攀岩石的家畜",
+    "shortClue": "攀岩家畜"
+  },
+  {
+    "word": "母鸡",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "下蛋并孵出雏儿的家禽",
+    "shortClue": "下蛋家禽"
+  },
+  {
+    "word": "小鸡",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "毛茸茸、叽叽叫的家禽幼崽",
+    "shortClue": "毛茸茸幼禽"
+  },
+  {
+    "word": "野鸭",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "湖边水泽里自由生活的游禽",
+    "shortClue": "湖边游禽"
+  },
+  {
+    "word": "啄木鸟",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "用尖嘴敲树干找虫子的益禽",
+    "shortClue": "敲树找虫"
+  },
+  {
+    "word": "翠鸟",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "羽色蓝绿，扎进水里叼小鱼的小禽",
+    "shortClue": "蓝羽捕鱼"
+  },
+  {
+    "word": "猫头鹰",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "夜里捉老鼠，眼睛又大又圆的鸟",
+    "shortClue": "夜行猛禽"
+  },
+  {
+    "word": "白鹭",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "长腿、一身雪色的涉水禽类",
+    "shortClue": "雪羽涉禽"
+  },
+  {
+    "word": "丹顶鹤",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "头冠一点红的长腿大禽，象征长寿",
+    "shortClue": "红冠长寿禽"
+  },
+  {
+    "word": "海鸥",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "常跟着轮船、在港口盘旋的白色鸟",
+    "shortClue": "港口白鸟"
+  },
+  {
+    "word": "知了",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "夏天树上不停鸣叫的昆虫",
+    "shortClue": "夏日鸣虫"
+  },
+  {
+    "word": "螳螂",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "举着一对大刀似前足的昆虫",
+    "shortClue": "举刀昆虫"
+  },
+  {
+    "word": "蚊子",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "夏夜嗡嗡叫、叮人吸血的小飞虫",
+    "shortClue": "叮人小虫"
+  },
+  {
+    "word": "苍蝇",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "爱落在食物上的嗡嗡小虫",
+    "shortClue": "嗡嗡小虫"
+  },
+  {
+    "word": "蜗牛",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "背着硬壳慢慢爬行的软体动物",
+    "shortClue": "背壳慢爬"
+  },
+  {
+    "word": "毛毛虫",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "将来会变成蝴蝶或蛾的幼体",
+    "shortClue": "蝶蛾幼体"
+  },
+  {
+    "word": "蚯蚓",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "在土里钻来钻去，能松土的软长虫",
+    "shortClue": "松土软虫"
+  },
+  {
+    "word": "甲虫",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "身披硬壳翅膀的一大类六足小动物",
+    "shortClue": "硬翅六足"
+  },
+  {
+    "word": "犀牛",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "鼻子上长着坚硬大角的非洲兽类",
+    "shortClue": "鼻上长角"
+  },
+  {
+    "word": "河马",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "整天泡在水里、嘴巴巨大的兽类",
+    "shortClue": "大嘴水兽"
+  },
+  {
+    "word": "野猪",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "山林里长着獠牙的凶猛兽类",
+    "shortClue": "獠牙山兽"
+  },
+  {
+    "word": "黑熊",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "胸前有一块白月牙的大兽",
+    "shortClue": "胸有白月"
+  },
+  {
+    "word": "灰狼",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "嗥叫声悠长、成群出没的山林猛兽",
+    "shortClue": "山林嗥叫者"
+  },
+  {
+    "word": "豹子",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "身上长着斑点、奔跑极快的猛兽",
+    "shortClue": "斑点猛兽"
+  },
+  {
+    "word": "考拉",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "抱着桉树、爱睡觉的澳洲有袋动物",
+    "shortClue": "抱树瞌睡"
+  },
+  {
+    "word": "猩猩",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "与人类最相近的大型灵长类",
+    "shortClue": "近亲灵长类"
+  },
+  {
+    "word": "海龟",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "寿命很长、会在沙滩上产卵的爬行动物",
+    "shortClue": "沙滩产卵"
+  },
+  {
+    "word": "蜥蜴",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "遇险时会断尾逃生的爬行动物",
+    "shortClue": "断尾求生"
+  },
+  {
+    "word": "壁虎",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "能在墙上爬行、会断尾的小爬行动物",
+    "shortClue": "墙上攀爬"
+  },
+  {
+    "word": "眼镜蛇",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "受惊时颈部会膨大的剧毒爬行动物",
+    "shortClue": "颈部膨大"
+  },
+  {
+    "word": "小狗",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "最受欢迎的宠物的幼崽",
+    "shortClue": "汪汪幼崽"
+  },
+  {
+    "word": "小猫",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "爱玩毛线球的喵喵幼崽",
+    "shortClue": "喵喵幼崽"
+  },
+  {
+    "word": "鲤鱼",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "年画里常见、象征年年有余的淡水水族",
+    "shortClue": "年画吉祥水族"
+  },
+  {
+    "word": "草鱼",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "爱啃水生植物的常见淡水养殖水族",
+    "shortClue": "食水生植物"
+  },
+  {
+    "word": "带鱼",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "身体细长扁平、像银色缎子的海产",
+    "shortClue": "银色长条"
+  },
+  {
+    "word": "鲨鱼",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "海里牙齿锋利的凶猛大型水族",
+    "shortClue": "海中凶兽"
+  },
+  {
+    "word": "海马",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "由雄性孵育后代的奇特小水族",
+    "shortClue": "雄性育儿"
+  },
+  {
+    "word": "海星",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "形似五角形、趴在浅水底的棘皮动物",
+    "shortClue": "五角水底客"
+  },
+  {
+    "word": "虾米",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "晒干后的小型甲壳动物，常做汤配料",
+    "shortClue": "干制海味"
+  },
+  {
+    "word": "米线",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "云南人爱吃的细长白色稻谷制品",
+    "shortClue": "云南细条"
+  },
+  {
+    "word": "炒饭",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "用前一晚剩的主食加蛋和葱花在锅里翻着做",
+    "shortClue": "翻锅主食"
+  },
+  {
+    "word": "稀饭",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "加了很多水熬得软烂的粥",
+    "shortClue": "熬烂的米汤"
+  },
+  {
+    "word": "烧饼",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "表面撒芝麻、烤得香脆的面制主食",
+    "shortClue": "芝麻烤制"
+  },
+  {
+    "word": "馄饨",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "薄皮包肉馅、在汤里煮的小吃",
+    "shortClue": "汤里薄皮包"
+  },
+  {
+    "word": "春卷",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "薄皮裹着菜丝油炸的节令点心",
+    "shortClue": "油炸薄皮"
+  },
+  {
+    "word": "麻花",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "拧成股状、油炸得酥脆的零食",
+    "shortClue": "拧股油炸"
+  },
+  {
+    "word": "烤鸭",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "皮脆肉嫩、卷着薄饼吃的名菜",
+    "shortClue": "脆皮名菜"
+  },
+  {
+    "word": "鱼香肉丝",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "川菜里调味特别、不含水产的炒菜",
+    "shortClue": "川味炒菜"
+  },
+  {
+    "word": "宫保鸡丁",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "花生米与辣椒同炒的川味炒菜",
+    "shortClue": "花生炒肉"
+  },
+  {
+    "word": "番茄",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "炒蛋常用的红色蔬果",
+    "shortClue": "红色蔬果"
+  },
+  {
+    "word": "茄子",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "紫色长形、可烧可蒸的蔬菜",
+    "shortClue": "紫色蔬菜"
+  },
+  {
+    "word": "南瓜",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "金黄圆滚、蒸着吃很甜的蔬果",
+    "shortClue": "金黄圆滚"
+  },
+  {
+    "word": "芹菜",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "茎秆细长、有特殊清香的蔬食",
+    "shortClue": "清香长茎"
+  },
+  {
+    "word": "菠菜",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "深绿叶子、据说富含铁的蔬食",
+    "shortClue": "深绿叶子"
+  },
+  {
+    "word": "洋葱",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "切开时让人流泪的圆形蔬菜",
+    "shortClue": "切时流泪"
+  },
+  {
+    "word": "大蒜",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "一瓣瓣的，有辛辣味的调味品",
+    "shortClue": "辛辣小瓣"
+  },
+  {
+    "word": "芝麻",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "细小的籽，磨成酱香气扑鼻",
+    "shortClue": "香喷小籽"
+  },
+  {
+    "word": "八角",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "形似星星、炖肉常放的香料",
+    "shortClue": "星形香料"
+  },
+  {
+    "word": "红枣",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "晒干后甜糯滋补的小果，常入粥",
+    "shortClue": "晒干小果"
+  },
+  {
+    "word": "瓜子",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "嗑着消遣的零食",
+    "shortClue": "嗑着消遣"
+  },
+  {
+    "word": "柿子",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "秋天成熟的橙红色圆果",
+    "shortClue": "橙红圆果"
+  },
+  {
+    "word": "荔枝",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "外壳粗糙、果肉雪白多汁的南方水果",
+    "shortClue": "岭南鲜果"
+  },
+  {
+    "word": "芒果",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "黄皮、核大、味甜多汁的热带鲜货",
+    "shortClue": "热带黄皮"
+  },
+  {
+    "word": "菠萝",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "表皮长满疙瘩、顶上有一撮叶子的水果",
+    "shortClue": "疙瘩外皮"
+  },
+  {
+    "word": "梨子",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "清甜多汁、煮汤润喉的水果",
+    "shortClue": "润喉鲜果"
+  },
+  {
+    "word": "柠檬",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "黄色、味道极酸的水果",
+    "shortClue": "极酸黄果"
+  },
+  {
+    "word": "西米",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "由棕榈树干髓提制的小圆粒",
+    "shortClue": "圆粒甜品料"
+  },
+  {
+    "word": "茶叶",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "沸水冲泡后可喝出清香",
+    "shortClue": "冲泡清香"
+  },
+  {
+    "word": "绿茶",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "不发酵、汤色清碧的饮叶",
+    "shortClue": "清碧汤色"
+  },
+  {
+    "word": "乌龙",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "半发酵茶，铁观音属此类",
+    "shortClue": "半发酵茶"
+  },
+  {
+    "word": "奶茶",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "冲泡叶片加牛乳调成的甜饮",
+    "shortClue": "叶乳甜饮"
+  },
+  {
+    "word": "酸梅汤",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "夏天解暑，用熏制的乌色干果煮成的甜饮",
+    "shortClue": "解暑饮料"
+  },
+  {
+    "word": "冰糖",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "结晶成块、做梨汤常用的甜料",
+    "shortClue": "晶块甜料"
+  },
+  {
+    "word": "红糖",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "颜色深褐、常给产妇补身的甜料",
+    "shortClue": "深褐甜料"
+  },
+  {
+    "word": "蜂蜜",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "采花粉的小飞虫酿成的黏稠甜汁",
+    "shortClue": "酿成甜汁"
+  },
+  {
+    "word": "酸奶",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "经过发酵、味道微涩的乳制品",
+    "shortClue": "发酵乳品"
+  },
+  {
+    "word": "广州",
+    "topics": [
+      "geography",
+      "localCulture"
+    ],
+    "difficulty": 1,
+    "kind": "proper",
+    "clue": "粤地省会，号称花城，也有羊城之称",
+    "shortClue": "花城羊城"
+  },
+  {
+    "word": "南京",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "proper",
+    "clue": "江苏省会，六朝古都",
+    "shortClue": "江苏省会"
+  },
+  {
+    "word": "武汉",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "proper",
+    "clue": "长江与其最大支流交汇处的湖北省会",
+    "shortClue": "三镇之城"
+  },
+  {
+    "word": "重庆",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "proper",
+    "clue": "西南的山城，以火锅和雾闻名",
+    "shortClue": "西南山城"
+  },
+  {
+    "word": "拉萨",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "雪域高原上宫殿依山而建的城市",
+    "shortClue": "雪域名城"
+  },
+  {
+    "word": "哈尔滨",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "冬天冰雕闻名的东北大城",
+    "shortClue": "北国冰城"
+  },
+  {
+    "word": "敦煌",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "莫高窟所在的西北绿洲城",
+    "shortClue": "莫高窟所在"
+  },
+  {
+    "word": "丽江",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "云南的古城，纳西族聚居",
+    "shortClue": "滇西古城"
+  },
+  {
+    "word": "长白山",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "东北最高峰，顶上有天池",
+    "shortClue": "顶有天池"
+  },
+  {
+    "word": "太行山",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "纵贯华北、愚公故事发生的巍峨岭脉",
+    "shortClue": "愚公故事地"
+  },
+  {
+    "word": "华山",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "五岳之一，以险峻著称的西岳",
+    "shortClue": "西岳险峰"
+  },
+  {
+    "word": "峨眉山",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "四川的佛教名峰，以金顶云海闻名",
+    "shortClue": "川西名峰"
+  },
+  {
+    "word": "青海湖",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "我国面积最大的咸水水域",
+    "shortClue": "最大咸水域"
+  },
+  {
+    "word": "洞庭湖",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "岳阳楼旁的浩渺水域",
+    "shortClue": "岳阳楼旁"
+  },
+  {
+    "word": "黄海",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "我国东部的近岸水域，因泥沙而浑浊",
+    "shortClue": "东部水域"
+  },
+  {
+    "word": "内蒙古",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "有辽阔草原的北疆自治区",
+    "shortClue": "草原自治区"
+  },
+  {
+    "word": "湿地",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "水草丰茂、鸟类栖息的浅水一带",
+    "shortClue": "浅水栖息处"
+  },
+  {
+    "word": "戈壁",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "砂石遍地、几乎不长草的荒原",
+    "shortClue": "砂石荒原"
+  },
+  {
+    "word": "草甸",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "高山上低矮柔软的绿毯",
+    "shortClue": "高山绿毯"
+  },
+  {
+    "word": "沿海",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "靠近大洋边缘的一带",
+    "shortClue": "临近大洋"
+  },
+  {
+    "word": "内陆",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "不靠大洋的腹心一带",
+    "shortClue": "不靠大洋"
+  },
+  {
+    "word": "省会",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "一个行政区政府所在的城市",
+    "shortClue": "政府所在"
+  },
+  {
+    "word": "郊区",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "城市边缘的农村地带",
+    "shortClue": "城边乡野"
+  },
+  {
+    "word": "乡镇",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "农村里的小型行政单位",
+    "shortClue": "农村小城"
+  },
+  {
+    "word": "热带",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "赤道两侧终年酷暑的地区",
+    "shortClue": "终年酷暑"
+  },
+  {
+    "word": "温带",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "四季分明、气候适中的地区",
+    "shortClue": "四季分明"
+  },
+  {
+    "word": "寒带",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "极圈附近终年冰冷的地区",
+    "shortClue": "极圈冰冷"
+  },
+  {
+    "word": "山口",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "两座高峰之间可供通行的低处",
+    "shortClue": "翻岭通道"
+  },
+  {
+    "word": "河口",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "江流汇入大洋的地方",
+    "shortClue": "入洋之处"
+  },
+  {
+    "word": "海角",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "伸入水中的尖形陆地",
+    "shortClue": "伸水陆地"
+  },
+  {
+    "word": "火山口",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "岩浆喷出后留下的碗状凹坑",
+    "shortClue": "碗形凹坑"
+  },
+  {
+    "word": "绿地",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "城市里种着花草树木的空场",
+    "shortClue": "城中草木"
+  },
+  {
+    "word": "战车",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "古代沙场上由骏马牵引的轮式座驾",
+    "shortClue": "骏马牵引"
+  },
+  {
+    "word": "长矛",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "古代兵器，杆子细细的，头尖",
+    "shortClue": "细杆兵器"
+  },
+  {
+    "word": "盾牌",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "古代用来挡住刀箭的防具",
+    "shortClue": "挡刀防具"
+  },
+  {
+    "word": "弓箭",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "古代远距离兵器，弦一松便飞出",
+    "shortClue": "远射兵器"
+  },
+  {
+    "word": "城楼",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "架在大门上方的高大阁子",
+    "shortClue": "门上高阁"
+  },
+  {
+    "word": "烽台",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "古代边防传递信号的高处",
+    "shortClue": "传信高处"
+  },
+  {
+    "word": "城堡",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "有厚墙与塔楼的防御建筑",
+    "shortClue": "厚墙防御"
+  },
+  {
+    "word": "玉器",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "古人以美石雕琢的礼仪饰品",
+    "shortClue": "美石雕琢"
+  },
+  {
+    "word": "青花",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "白瓷上用蓝色颜料绘出图案的瓷",
+    "shortClue": "蓝白瓷器"
+  },
+  {
+    "word": "龙袍",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "皇帝穿的绣着神兽的礼服",
+    "shortClue": "天子礼服"
+  },
+  {
+    "word": "玉玺",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "皇帝的御用大印",
+    "shortClue": "皇帝大印"
+  },
+  {
+    "word": "圣旨",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "皇帝下达的命令文书",
+    "shortClue": "皇帝文书"
+  },
+  {
+    "word": "奏折",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "大臣写给皇帝的书面报告",
+    "shortClue": "臣子上书"
+  },
+  {
+    "word": "太监",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "古代在宫中服侍皇室的男仆",
+    "shortClue": "宫中侍者"
+  },
+  {
+    "word": "书生",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "旧时苦读应考的年轻人",
+    "shortClue": "应考青年"
+  },
+  {
+    "word": "举人",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "乡试中榜后获得的功名",
+    "shortClue": "乡试中榜"
+  },
+  {
+    "word": "进士",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "科举中通过殿试的人",
+    "shortClue": "殿试登科"
+  },
+  {
+    "word": "秀才",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "旧时县里考试合格的读书人",
+    "shortClue": "县考合格"
+  },
+  {
+    "word": "翰林",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "旧时负责起草诏书的文学官署",
+    "shortClue": "皇家文官"
+  },
+  {
+    "word": "太学",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "古代设在都城的最高教育机构",
+    "shortClue": "都城最高书院"
+  },
+  {
+    "word": "石磨",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "把粮食碾成粉的两块圆岩",
+    "shortClue": "碾粉圆岩"
+  },
+  {
+    "word": "锄头",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "农民松土除草用的带柄农具",
+    "shortClue": "松土农具"
+  },
+  {
+    "word": "镰刀",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "收割庄稼用的弯形农具",
+    "shortClue": "收割弯具"
+  },
+  {
+    "word": "水井",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "从地下取用清泉的深洞",
+    "shortClue": "地下取用处"
+  },
+  {
+    "word": "沙漏",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "靠细粒流下来计时的玻璃器",
+    "shortClue": "流粒计时"
+  },
+  {
+    "word": "日晷",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "古人靠影子长短计时的石盘",
+    "shortClue": "影子计时"
+  },
+  {
+    "word": "更鼓",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "旧时夜里报时的敲击器",
+    "shortClue": "夜里报时"
+  },
+  {
+    "word": "铜钟",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "古代寺庙里悬挂敲响的器物",
+    "shortClue": "悬挂响器"
+  },
+  {
+    "word": "马鞍",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "放在坐骑背上供人乘坐的垫具",
+    "shortClue": "坐骑坐具"
+  },
+  {
+    "word": "驿道",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "古时传递公文、官员往来的大路",
+    "shortClue": "官家大路"
+  },
+  {
+    "word": "货郎",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "旧时挑担走街串巷卖杂物的小贩",
+    "shortClue": "挑担小贩"
+  },
+  {
+    "word": "钱庄",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "旧时办理存款、汇兑的商号",
+    "shortClue": "旧式银行"
+  },
+  {
+    "word": "票号",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "清代经营汇兑的商业机构",
+    "shortClue": "清代汇兑"
+  },
+  {
+    "word": "算筹",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "古人用小棍摆放来数数的工具",
+    "shortClue": "摆棍数数"
+  },
+  {
+    "word": "古董",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "年代久远、有收藏价值的旧物",
+    "shortClue": "久远旧物"
+  },
+  {
+    "word": "遗址",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "古代人类留下的建筑或生活痕迹",
+    "shortClue": "古人旧地"
+  },
+  {
+    "word": "文物",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "历史上遗留下来的有价值的老东西",
+    "shortClue": "传世珍藏"
+  },
+  {
+    "word": "碑文",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "镌刻在竖立岩板上的字句",
+    "shortClue": "岩板字句"
+  },
+  {
+    "word": "卫星",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "月亮之于地球，正是这样的天体",
+    "shortClue": "绕大天体转"
+  },
+  {
+    "word": "陨石",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "从太空坠落到地面的岩块",
+    "shortClue": "太空坠岩"
+  },
+  {
+    "word": "黑洞",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "连光都逃不出来的天体",
+    "shortClue": "吞光天体"
+  },
+  {
+    "word": "日冕",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "太阳最外层稀薄炽热的大气",
+    "shortClue": "太阳外层"
+  },
+  {
+    "word": "月相",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "夜里天上那颗明亮天体每隔四周圆缺的样子",
+    "shortClue": "圆缺形态"
+  },
+  {
+    "word": "大气",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "包裹地球的那层空中混合物",
+    "shortClue": "地球外衣"
+  },
+  {
+    "word": "肌肉",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "附着在骨头上、让身体能动的组织",
+    "shortClue": "牵动组织"
+  },
+  {
+    "word": "血管",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "输送心脏泵出的红色液体的通路",
+    "shortClue": "红色液体通路"
+  },
+  {
+    "word": "大脑",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "人体负责思考的中枢",
+    "shortClue": "思考中枢"
+  },
+  {
+    "word": "指甲",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "手端最前方坚硬的角质薄片",
+    "shortClue": "末端硬片"
+  },
+  {
+    "word": "瞳孔",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "眼球中央、随光线放大缩小的圆洞",
+    "shortClue": "眼中圆洞"
+  },
+  {
+    "word": "弹力",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "被拉长的发条想缩回的作用",
+    "shortClue": "恢复原状"
+  },
+  {
+    "word": "电流",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "导线里荷粒定向移动形成的现象",
+    "shortClue": "导线中移动"
+  },
+  {
+    "word": "电压",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "家用插座标着二百二十伏，说的就是它",
+    "shortClue": "以伏为单位"
+  },
+  {
+    "word": "磁场",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "吸铁石周围能吸引铁的空间",
+    "shortClue": "吸铁空间"
+  },
+  {
+    "word": "光线",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "从发亮物体射出的笔直亮条",
+    "shortClue": "笔直亮条"
+  },
+  {
+    "word": "棱镜",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "能把白光分成七色的三角玻璃",
+    "shortClue": "分光玻璃"
+  },
+  {
+    "word": "折射",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "筷子插进水里看起来弯了，就是这种现象",
+    "shortClue": "筷子变弯"
+  },
+  {
+    "word": "温室",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "玻璃房子，也指气体使地球变暖的效应",
+    "shortClue": "玻璃暖房"
+  },
+  {
+    "word": "厘米",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "常用的小长度单位，约一个指甲盖宽",
+    "shortClue": "常用长度单位"
+  },
+  {
+    "word": "公里",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "一千米的另一种叫法",
+    "shortClue": "千米长度"
+  },
+  {
+    "word": "圆形",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "周边每一点离中心相等的平面图案",
+    "shortClue": "等距曲线"
+  },
+  {
+    "word": "三角形",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "最少边数的封闭平面图案",
+    "shortClue": "最少边数"
+  },
+  {
+    "word": "长方形",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "对边相等、四个角都是直角的图案",
+    "shortClue": "四角皆直"
+  },
+  {
+    "word": "钢铁",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "建桥盖楼最常用的坚硬金属材料",
+    "shortClue": "桥梁骨架"
+  },
+  {
+    "word": "橡胶",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "有弹性，轮胎的主要原料",
+    "shortClue": "轮胎原料"
+  },
+  {
+    "word": "陶土",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "烧制瓷罐的黏性泥料",
+    "shortClue": "烧罐泥料"
+  },
+  {
+    "word": "食盐",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "厨房里最常用的咸味调料，化学上是氯化钠",
+    "shortClue": "咸味调料"
+  },
+  {
+    "word": "酸雨",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "被污染的空气使天上落下的水变得有腐蚀性",
+    "shortClue": "腐蚀降水"
+  },
+  {
+    "word": "叶绿素",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "让植物呈现青翠的那种物质",
+    "shortClue": "植物青色物质"
+  },
+  {
+    "word": "染色体",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "细胞核里携带遗传信息的丝状物",
+    "shortClue": "遗传丝状物"
+  },
+  {
+    "word": "温度计",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "量体热或气冷用的玻璃管仪器",
+    "shortClue": "测冷热仪器"
+  },
+  {
+    "word": "试管",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "化学实验里细长的玻璃筒",
+    "shortClue": "实验玻璃筒"
+  },
+  {
+    "word": "烧杯",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "实验室里用来加热液体的玻璃容器",
+    "shortClue": "实验容器"
+  },
+  {
+    "word": "天文台",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "用望远镜观测星空的机构",
+    "shortClue": "观星机构"
+  },
+  {
+    "word": "橄榄球",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "椭圆形的皮囊，双方抱着冲撞得分",
+    "shortClue": "椭圆抱撞"
+  },
+  {
+    "word": "棒球",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "用长棍击打后沿垒位跑动得分的运动",
+    "shortClue": "棍击跑垒"
+  },
+  {
+    "word": "高尔夫",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "用杆把小球打进远处洞穴的运动",
+    "shortClue": "杆击入洞"
+  },
+  {
+    "word": "曲棍球",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "用弯头长杆在草场上击打圆体的运动",
+    "shortClue": "弯杆击打"
+  },
+  {
+    "word": "保龄球",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "把大圆体滚过去撞倒十个瓶子",
+    "shortClue": "滚体撞瓶"
+  },
+  {
+    "word": "台球",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "用杆撞击彩色圆体入袋的室内运动",
+    "shortClue": "杆击入袋"
+  },
+  {
+    "word": "马术",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "骑手驾驭骏骑完成障碍或盛装表演的项目",
+    "shortClue": "骑手项目"
+  },
+  {
+    "word": "赛艇",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "划手背对前进方向的狭长小舟竞速",
+    "shortClue": "长舟竞速"
+  },
+  {
+    "word": "帆船",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "靠风吹动布面前进的运动",
+    "shortClue": "借风而行"
+  },
+  {
+    "word": "冲浪",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "踩着板子在翻涌的水头上滑行",
+    "shortClue": "水头滑行"
+  },
+  {
+    "word": "潜水",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "屏住呼吸或背着气瓶沉入海里",
+    "shortClue": "沉入海里"
+  },
+  {
+    "word": "蛙泳",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "模仿一种两栖动物双腿蹬水的姿势",
+    "shortClue": "蹬腿姿势"
+  },
+  {
+    "word": "仰泳",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "脸朝上浮在水面前进的姿势",
+    "shortClue": "面朝天空"
+  },
+  {
+    "word": "短跑",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "百米赛是它的代表",
+    "shortClue": "百米项目"
+  },
+  {
+    "word": "长跑",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "考验耐力的远距离奔驰",
+    "shortClue": "耐力奔驰"
+  },
+  {
+    "word": "跨栏",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "边跑边跳过一道道横杆的比赛",
+    "shortClue": "飞越横杆"
+  },
+  {
+    "word": "铅球",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "田径中把沉重金属圆体推出去",
+    "shortClue": "推出沉体"
+  },
+  {
+    "word": "标枪",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "田径中把长杆投向远方",
+    "shortClue": "投掷长杆"
+  },
+  {
+    "word": "撑杆跳",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "借助一根长棍越过横梁的项目",
+    "shortClue": "借棍飞越"
+  },
+  {
+    "word": "滑板",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "脚踩带轮木片在街头玩的运动",
+    "shortClue": "脚踩带轮"
+  },
+  {
+    "word": "攀岩",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "徒手或借工具向上爬陡峭石壁",
+    "shortClue": "爬陡壁"
+  },
+  {
+    "word": "冰球",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "在冻结的场地上穿刃鞋、用长杆击打硬饼的激烈运动",
+    "shortClue": "杆击硬饼"
+  },
+  {
+    "word": "太极",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "动作缓慢圆润的传统健身拳法",
+    "shortClue": "慢圆拳法"
+  },
+  {
+    "word": "武术",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "中国传统的攻防格斗技艺",
+    "shortClue": "传统格斗"
+  },
+  {
+    "word": "柔道",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "以摔倒对手为主的格斗运动",
+    "shortClue": "摔投格斗"
+  },
+  {
+    "word": "跆拳道",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "以腿法为主的朝鲜半岛格斗运动",
+    "shortClue": "腿法格斗"
+  },
+  {
+    "word": "拳击",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "戴着手套在擂台上对打的运动",
+    "shortClue": "戴套对打"
+  },
+  {
+    "word": "射门",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "足球场上把圆体踢向对方网窝的动作",
+    "shortClue": "踢向网窝"
+  },
+  {
+    "word": "犯规",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "违反比赛章程的举动",
+    "shortClue": "违例行为"
+  },
+  {
+    "word": "决赛",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "冠军争夺的最后一场",
+    "shortClue": "争冠一战"
+  },
+  {
+    "word": "热身",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "运动前先活动开筋骨",
+    "shortClue": "先动筋骨"
+  },
+  {
+    "word": "跑道",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "运动场上供人奔驰的环形路",
+    "shortClue": "环形赛路"
+  },
+  {
+    "word": "油画",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "用黏稠的颜料涂在亚麻布上完成的作品",
+    "shortClue": "黏稠颜料"
+  },
+  {
+    "word": "国画",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "用毛笔、墨和宣纸完成的传统绘制",
+    "shortClue": "传统水墨"
+  },
+  {
+    "word": "版画",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "在木板上刻出图案再印出来的作品",
+    "shortClue": "刻印图案"
+  },
+  {
+    "word": "素描",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "只用铅笔单色画出明暗的画",
+    "shortClue": "单色明暗"
+  },
+  {
+    "word": "漫画",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "用夸张线条讲故事的连环图册",
+    "shortClue": "夸张连环册"
+  },
+  {
+    "word": "壁画",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "绘在墙面或洞窟上的图",
+    "shortClue": "墙上彩绘"
+  },
+  {
+    "word": "画廊",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "陈列和出售丹青作品的场所",
+    "shortClue": "作品展厅"
+  },
+  {
+    "word": "展览",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "把作品摆出来让人参观",
+    "shortClue": "陈列参观"
+  },
+  {
+    "word": "雕刻",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "用刀在木头石头上凿出形象",
+    "shortClue": "刀下成形"
+  },
+  {
+    "word": "剪影",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "只显示轮廓的黑色人像",
+    "shortClue": "黑色轮廓"
+  },
+  {
+    "word": "唱腔",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "戏曲中演员咏吟的曲调",
+    "shortClue": "戏曲曲调"
+  },
+  {
+    "word": "花旦",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "京剧里活泼女角",
+    "shortClue": "活泼女角"
+  },
+  {
+    "word": "老生",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "京剧里中年以上的男角",
+    "shortClue": "成年男角"
+  },
+  {
+    "word": "脸谱",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "京剧演员面部画的彩色图案",
+    "shortClue": "戏台彩面"
+  },
+  {
+    "word": "锣鼓",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "戏曲和舞狮常敲的打击乐器",
+    "shortClue": "打击乐器"
+  },
+  {
+    "word": "宋词",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "长短句形式，与唐诗并称的古典文学",
+    "shortClue": "长短句体"
+  },
+  {
+    "word": "对联",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "上下两行字数相等、互相配合的文字",
+    "shortClue": "上下两行"
+  },
+  {
+    "word": "谜语",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "让人猜答案的有趣话",
+    "shortClue": "猜答案"
+  },
+  {
+    "word": "童话",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "专为孩子编的幻想故事",
+    "shortClue": "孩子故事"
+  },
+  {
+    "word": "寓言",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "借小故事说出大道理",
+    "shortClue": "小故事大理"
+  },
+  {
+    "word": "小品",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "短短几分钟的喜剧表演，春晚常见",
+    "shortClue": "短喜剧"
+  },
+  {
+    "word": "话剧",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "主要靠对白和动作演出的舞台表演",
+    "shortClue": "对白舞台戏"
+  },
+  {
+    "word": "歌剧",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "从头唱到尾的大型舞台艺术",
+    "shortClue": "全唱舞台戏"
+  },
+  {
+    "word": "乐谱",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "记录曲调的符号纸页",
+    "shortClue": "曲调记录"
+  },
+  {
+    "word": "旋律",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "歌曲中高低起伏的主要调子",
+    "shortClue": "主调起伏"
+  },
+  {
+    "word": "节奏",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "音乐中强弱快慢有规律的变化",
+    "shortClue": "强弱快慢"
+  },
+  {
+    "word": "小提琴",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "用弓拉四根弦的西洋拉弦乐器",
+    "shortClue": "弓拉四弦"
+  },
+  {
+    "word": "吉他",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "六根弦、可弹可唱的流行乐器",
+    "shortClue": "六弦乐器"
+  },
+  {
+    "word": "秧歌",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "北方农村扭着身子表演的民间舞",
+    "shortClue": "北方民舞"
+  },
+  {
+    "word": "街舞",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "在马路边流行、节奏强烈的肢体表演",
+    "shortClue": "马路边表演"
+  },
+  {
+    "word": "动画",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "一张张图连起来看就会活的影片",
+    "shortClue": "会活影片"
+  },
+  {
+    "word": "导演",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "指挥拍摄、掌握全片的人",
+    "shortClue": "掌镜指挥"
+  },
+  {
+    "word": "剧院",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "上演戏曲和舞台演出的大建筑",
+    "shortClue": "演出场馆"
+  },
+  {
+    "word": "篆刻",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "在石头上凿印章的艺术",
+    "shortClue": "石上凿章"
+  },
+  {
+    "word": "灯谜",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "元宵节挂在彩笼上让人猜答案的题",
+    "shortClue": "笼上猜题"
+  },
+  {
+    "word": "窗花",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "贴在玻璃上的红色镂空装饰",
+    "shortClue": "红色剪饰"
+  },
+  {
+    "word": "慷慨",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "愿意大方拿出东西帮助别人",
+    "shortClue": "乐善好施"
+  },
+  {
+    "word": "腼腆",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "性格羞涩，在人前不自然",
+    "shortClue": "怕生害臊"
+  },
+  {
+    "word": "喧闹",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "声音嘈杂，吵吵嚷嚷",
+    "shortClue": "吵吵嚷嚷"
+  }
+]
