@@ -1,0 +1,5055 @@
+[
+  {
+    "word": "ভালোবাসা",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "মনের গভীর টান, প্রিয়জনের প্রতি মায়া",
+    "shortClue": "প্রেম"
+  },
+  {
+    "word": "ঘৃণা",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "তীব্র অপছন্দ আর বিদ্বেষের অনুভূতি",
+    "shortClue": "বিদ্বেষ"
+  },
+  {
+    "word": "গর্ব",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "নিজের বা আপনজনের কৃতিত্বে মাথা উঁচু করা ভাব",
+    "shortClue": "গৌরব"
+  },
+  {
+    "word": "ক্লান্তি",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "অনেক খাটুনির পর শরীরের অবসাদ",
+    "shortClue": "শ্রান্তি"
+  },
+  {
+    "word": "উৎসাহ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "কোনো কাজে মন মাতানো উদ্দীপনা",
+    "shortClue": "উদ্দীপনা"
+  },
+  {
+    "word": "আতঙ্ক",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "হঠাৎ বিপদে মনে জাগা প্রবল ভয়",
+    "shortClue": "প্রবল ভয়"
+  },
+  {
+    "word": "লোভ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "আরও আরও পাওয়ার অতিরিক্ত বাসনা",
+    "shortClue": "অতি বাসনা"
+  },
+  {
+    "word": "দয়া",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "অন্যের দুঃখে সাহায্য করার কোমল মন",
+    "shortClue": "করুণা"
+  },
+  {
+    "word": "মমতা",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "মায়ের মতো স্নেহ আর আদর",
+    "shortClue": "স্নেহ"
+  },
+  {
+    "word": "বিরক্তি",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "বারবার জ্বালাতনে মনে জাগা অসন্তোষ",
+    "shortClue": "জ্বালাতনের ভাব"
+  },
+  {
+    "word": "হতাশা",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "সব চেষ্টা বিফল হলে মনের ভেঙে পড়া দশা",
+    "shortClue": "মনভাঙা দশা"
+  },
+  {
+    "word": "কষ্ট",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "শরীর বা মনের যন্ত্রণা",
+    "shortClue": "দুর্ভোগ"
+  },
+  {
+    "word": "সুখ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "মনের তৃপ্তি আর আনন্দের অবস্থা",
+    "shortClue": "তৃপ্তি"
+  },
+  {
+    "word": "হাসি",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "খুশিতে মুখে ফোটা ভাব, কখনো শব্দ করে",
+    "shortClue": "খুশির প্রকাশ"
+  },
+  {
+    "word": "কান্না",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "দুঃখে চোখ দিয়ে জল ঝরানো",
+    "shortClue": "চোখের জল ঝরা"
+  },
+  {
+    "word": "সম্মান",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "গুণী বা বড়দের প্রতি যে মর্যাদা দেখানো হয়",
+    "shortClue": "মর্যাদা"
+  },
+  {
+    "word": "বিনয়",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "অহংকারহীন নম্র আচরণ",
+    "shortClue": "নম্রতা"
+  },
+  {
+    "word": "সততা",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "কাউকে না ঠকানো আর মিথ্যা না বলার গুণ",
+    "shortClue": "ন্যায়নিষ্ঠা"
+  },
+  {
+    "word": "কৃতজ্ঞতা",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "উপকারীর প্রতি মনে রাখা ঋণের ভাব",
+    "shortClue": "উপকার স্মরণ"
+  },
+  {
+    "word": "ধন্যবাদ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "উপকার পেলে যে কথায় কৃতজ্ঞতা জানানো হয়",
+    "shortClue": "কৃতজ্ঞতার কথা"
+  },
+  {
+    "word": "নমস্কার",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "দুই হাত জুড়ে কপালে ঠেকিয়ে জানানো অভিবাদন",
+    "shortClue": "হাতজোড় অভিবাদন"
+  },
+  {
+    "word": "বিদায়",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "চলে যাওয়ার সময় জানানো শুভকামনা",
+    "shortClue": "যাওয়ার সম্ভাষণ"
+  },
+  {
+    "word": "স্বাগত",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "অতিথি এলে বলা সাদর আহ্বান",
+    "shortClue": "অভ্যর্থনা"
+  },
+  {
+    "word": "প্রতিবেশী",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "পাশের বাড়িতে যে থাকে",
+    "shortClue": "পাশের বাসিন্দা"
+  },
+  {
+    "word": "তাড়া",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "দেরি না করে জলদি করার চাপ",
+    "shortClue": "জলদির চাপ"
+  },
+  {
+    "word": "দেরি",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ঠিক সময় পেরিয়ে যাওয়া",
+    "shortClue": "বিলম্ব"
+  },
+  {
+    "word": "ভোর",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "সূর্য ওঠার ঠিক আগের সময়",
+    "shortClue": "প্রত্যুষ"
+  },
+  {
+    "word": "সপ্তাহ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "শনিবার থেকে শুক্রবার পর্যন্ত সময়",
+    "shortClue": "বারের পালা"
+  },
+  {
+    "word": "মাস",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "বছরের বারো ভাগের এক ভাগ",
+    "shortClue": "ত্রিশ দিন"
+  },
+  {
+    "word": "ঘণ্টা",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ষাট মিনিটের সময়, আবার স্কুলে বাজানো ধাতুর জিনিস",
+    "shortClue": "ষাট মিনিট"
+  },
+  {
+    "word": "মিনিট",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ষাট সেকেন্ডের সময়",
+    "shortClue": "ষাট সেকেন্ড"
+  },
+  {
+    "word": "শতাব্দী",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "দশ দশক জুড়ে সময়কাল",
+    "shortClue": "দশ দশক"
+  },
+  {
+    "word": "যুগ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ইতিহাসের দীর্ঘ এক কালপর্ব",
+    "shortClue": "কালপর্ব"
+  },
+  {
+    "word": "গতকাল",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "আজকের ঠিক আগের দিন",
+    "shortClue": "আগের দিন"
+  },
+  {
+    "word": "পরশু",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "আজ থেকে দুদিন বাদের দিন",
+    "shortClue": "দুদিন বাদে"
+  },
+  {
+    "word": "শুরু",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "কোনো কাজের প্রথম ধাপ",
+    "shortClue": "আরম্ভ"
+  },
+  {
+    "word": "জয়",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "লড়াই বা খেলায় প্রতিপক্ষকে হারানো",
+    "shortClue": "খেলায় সাফল্য"
+  },
+  {
+    "word": "বিপদ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ক্ষতির আশঙ্কা থাকা অবস্থা",
+    "shortClue": "সংকট"
+  },
+  {
+    "word": "ঝুঁকি",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "লোকসানের সম্ভাবনা মেনে নেওয়া",
+    "shortClue": "লোকসানের আশঙ্কা"
+  },
+  {
+    "word": "উপায়",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "সমস্যা মেটানোর পথ বা কৌশল",
+    "shortClue": "কৌশল"
+  },
+  {
+    "word": "কারণ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "কোনো ঘটনা যে জন্য ঘটে",
+    "shortClue": "হেতু"
+  },
+  {
+    "word": "ফলাফল",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "পরীক্ষা শেষে প্রকাশিত নম্বরের হিসাব",
+    "shortClue": "পরিণাম"
+  },
+  {
+    "word": "সিদ্ধান্ত",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ভেবেচিন্তে স্থির করা মত",
+    "shortClue": "স্থির মত"
+  },
+  {
+    "word": "মতামত",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "কোনো বিষয়ে নিজের ভাবনা বা রায়",
+    "shortClue": "নিজের রায়"
+  },
+  {
+    "word": "তর্ক",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "মত না মেলায় যুক্তির লড়াই",
+    "shortClue": "বাদানুবাদ"
+  },
+  {
+    "word": "পার্থক্য",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "দুটি জিনিসের মধ্যে অমিল",
+    "shortClue": "ফারাক"
+  },
+  {
+    "word": "তুলনা",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "দুটি জিনিস পাশাপাশি রেখে মিল-অমিল দেখা",
+    "shortClue": "মিলিয়ে দেখা"
+  },
+  {
+    "word": "মিথ্যা",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "যা সত্য নয়, বানানো কথা",
+    "shortClue": "অসত্য"
+  },
+  {
+    "word": "ধাঁধা",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "বুদ্ধি খাটিয়ে মেলাতে হয় এমন প্রশ্ন",
+    "shortClue": "হেঁয়ালি"
+  },
+  {
+    "word": "চিঠি",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "খামে ভরে ডাকে পাঠানো লেখা",
+    "shortClue": "পত্র"
+  },
+  {
+    "word": "ঠিকানা",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "কে কোথায় থাকে, তার বাড়ি ও রাস্তার বিবরণ",
+    "shortClue": "বাসার হদিস"
+  },
+  {
+    "word": "টাকা",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "কেনাবেচায় লাগে, বাংলাদেশের মুদ্রাও এই নামে",
+    "shortClue": "অর্থ"
+  },
+  {
+    "word": "দাম",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "কোনো জিনিস কিনতে যত অর্থ লাগে",
+    "shortClue": "মূল্য"
+  },
+  {
+    "word": "ধার",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "পরে ফেরত দেওয়ার কথায় নেওয়া অর্থ",
+    "shortClue": "কর্জ"
+  },
+  {
+    "word": "সঞ্চয়",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ভবিষ্যতের জন্য জমিয়ে রাখা অর্থ",
+    "shortClue": "জমানো অর্থ"
+  },
+  {
+    "word": "খরচ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "কেনাকাটায় যে অর্থ বেরিয়ে যায়",
+    "shortClue": "ব্যয়"
+  },
+  {
+    "word": "লাভ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "বেচাকেনায় খরচ বাদে বাড়তি আয়",
+    "shortClue": "মুনাফা"
+  },
+  {
+    "word": "ক্ষতি",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "কোনো কিছু হারানো বা নষ্ট হওয়ার হানি",
+    "shortClue": "লোকসান"
+  },
+  {
+    "word": "ভিড়",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "এক জায়গায় অনেক মানুষের জটলা",
+    "shortClue": "জনতার ঠাসাঠাসি"
+  },
+  {
+    "word": "শব্দ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "কানে যা শোনা যায়, আবার ভাষার অর্থপূর্ণ একক",
+    "shortClue": "ধ্বনি"
+  },
+  {
+    "word": "বাক্য",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "পূর্ণ অর্থ প্রকাশ করা পদের সারি",
+    "shortClue": "পূর্ণ বক্তব্য"
+  },
+  {
+    "word": "গতি",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "কোনো কিছু কত জোরে চলে তার মাপ",
+    "shortClue": "বেগ"
+  },
+  {
+    "word": "দিক",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "উত্তর, দক্ষিণ, পূর্ব বা পশ্চিম, যেকোনোটি",
+    "shortClue": "অভিমুখ"
+  },
+  {
+    "word": "কোণ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "দুটি রেখা মিলে যা তৈরি করে, ডিগ্রিতে মাপা হয়",
+    "shortClue": "রেখার মিলনস্থল"
+  },
+  {
+    "word": "মাঝখান",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "দুই প্রান্ত থেকে সমান দূরের জায়গা",
+    "shortClue": "কেন্দ্রস্থল"
+  },
+  {
+    "word": "কিনারা",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "নদী, পুকুর বা টেবিলের শেষ সীমা",
+    "shortClue": "প্রান্তরেখা"
+  },
+  {
+    "word": "গভীরতা",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ওপর থেকে তলা পর্যন্ত মাপ",
+    "shortClue": "তলদেশের মাপ"
+  },
+  {
+    "word": "প্রস্থ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "দৈর্ঘ্যের আড়াআড়ি মাপ",
+    "shortClue": "চওড়া"
+  },
+  {
+    "word": "দৈর্ঘ্য",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "এক মাথা থেকে অন্য মাথার লম্বা মাপ",
+    "shortClue": "লম্বা কতটা"
+  },
+  {
+    "word": "আয়তন",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "কোনো জিনিস কতটা জায়গা জুড়ে থাকে তার মাপ",
+    "shortClue": "ব্যাপ্তি"
+  },
+  {
+    "word": "টুকরা",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ভেঙে বা কেটে আলাদা হওয়া অংশ",
+    "shortClue": "খণ্ড"
+  },
+  {
+    "word": "অর্ধেক",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "সমান দুই ভাগে ভাগ করলে যে একটি",
+    "shortClue": "সমান ভাগের এক"
+  },
+  {
+    "word": "জোড়া",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "একসঙ্গে থাকা দুটি জিনিস",
+    "shortClue": "যুগল"
+  },
+  {
+    "word": "সারি",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "পরপর এক রেখায় সাজানো মানুষ বা জিনিস",
+    "shortClue": "লাইন"
+  },
+  {
+    "word": "স্তূপ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "একটার ওপর একটা জমে ওঠা জিনিসের গাদা",
+    "shortClue": "উঁচু ঢিবি"
+  },
+  {
+    "word": "বোঝা",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "মাথায় বা কাঁধে বয়ে নেওয়া ভারী জিনিস",
+    "shortClue": "ভারী মাল"
+  },
+  {
+    "word": "চাপ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "কোনো কিছুর ওপর পড়া ঠেলা বা ভার",
+    "shortClue": "ঠেলার জোর"
+  },
+  {
+    "word": "স্বাদ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "জিভে টের পাওয়া মিষ্টি, টক বা ঝাল",
+    "shortClue": "জিভের অনুভব"
+  },
+  {
+    "word": "স্পর্শ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "হাত বা ত্বক দিয়ে ছুঁয়ে দেখা",
+    "shortClue": "ছোঁয়া"
+  },
+  {
+    "word": "দৃষ্টি",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "চোখের সাহায্যে চারপাশ বোঝার ক্ষমতা",
+    "shortClue": "চাহনি"
+  },
+  {
+    "word": "ঘাম",
+    "topics": [
+      "science",
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "গরমে বা খাটুনিতে ত্বক থেকে ঝরা লবণাক্ত জল",
+    "shortClue": "স্বেদ"
+  },
+  {
+    "word": "হাঁচি",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "নাকে সুড়সুড়ি লাগলে জোরে বেরোনো বাতাস",
+    "shortClue": "সর্দির উপসর্গ"
+  },
+  {
+    "word": "কাশি",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "গলা খুসখুস করলে বুক থেকে বেরোনো আওয়াজ",
+    "shortClue": "গলার খুসখুসানি"
+  },
+  {
+    "word": "তৃষ্ণা",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "জল খাওয়ার তীব্র ইচ্ছা",
+    "shortClue": "পিপাসা"
+  },
+  {
+    "word": "আপত্তি",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "কোনো প্রস্তাবে রাজি না হওয়ার কথা",
+    "shortClue": "অসম্মতি"
+  },
+  {
+    "word": "অভিযোগ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "কারও দোষ বা অন্যায়ের কথা জানানো",
+    "shortClue": "নালিশ"
+  },
+  {
+    "word": "প্রশংসা",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ভালো কাজের জন্য গুণগান",
+    "shortClue": "তারিফ"
+  },
+  {
+    "word": "নিন্দা",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "কারও দোষ নিয়ে বাজে কথা বলা",
+    "shortClue": "দুর্নাম"
+  },
+  {
+    "word": "কৃপণ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "অর্থ খরচ করতে যে খুব নারাজ",
+    "shortClue": "কঞ্জুস"
+  },
+  {
+    "word": "উদার",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "খোলা মনের, দান করতে যে কার্পণ্য করে না",
+    "shortClue": "মহৎ মনের"
+  },
+  {
+    "word": "ভীতু",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "অল্পতেই যে ঘাবড়ে যায়",
+    "shortClue": "কাপুরুষ"
+  },
+  {
+    "word": "চালাক",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "বুদ্ধি খাটিয়ে সহজে কাজ হাসিল করে এমন",
+    "shortClue": "ধূর্ত"
+  },
+  {
+    "word": "বোকা",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "বুদ্ধি কম, সহজে ঠকে যায় এমন",
+    "shortClue": "নির্বোধ"
+  },
+  {
+    "word": "ব্যস্ত",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "হাতে একটুও ফুরসত নেই এমন",
+    "shortClue": "কাজে ডুবে"
+  },
+  {
+    "word": "দুষ্টু",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "শিশুর মতো চঞ্চল আর অবাধ্য",
+    "shortClue": "চঞ্চল"
+  },
+  {
+    "word": "জেদ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "নিজের ইচ্ছায় অনড় থাকার একরোখা ভাব",
+    "shortClue": "গোঁ ধরা"
+  },
+  {
+    "word": "আগ্রহ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "কিছু জানার বা করার টান",
+    "shortClue": "উৎসুকতা"
+  },
+  {
+    "word": "মনোযোগ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "একটি কাজে চিত্ত স্থির রাখা",
+    "shortClue": "একাগ্রতা"
+  },
+  {
+    "word": "অধ্যবসায়",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "বারবার ব্যর্থ হয়েও লেগে থাকার গুণ",
+    "shortClue": "লেগে থাকা"
+  },
+  {
+    "word": "উচ্চাকাঙ্ক্ষা",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "জীবনে অনেক বড় হওয়ার প্রবল বাসনা",
+    "shortClue": "বড় স্বপ্ন"
+  },
+  {
+    "word": "আন্তরিকতা",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "মন থেকে করা খাঁটি ব্যবহার",
+    "shortClue": "হৃদ্যতা"
+  },
+  {
+    "word": "নিষ্ঠা",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "কাজে গভীর একাগ্রতা আর ভক্তি",
+    "shortClue": "অটল ভক্তি"
+  },
+  {
+    "word": "ঘটনা",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "কোথাও যা হয়ে গেল, এমন কিছু",
+    "shortClue": "ব্যাপার"
+  },
+  {
+    "word": "উপলক্ষ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "কোনো আয়োজনের নির্দিষ্ট কারণ বা দিন",
+    "shortClue": "আয়োজনের হেতু"
+  },
+  {
+    "word": "ছুটি",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "কাজ বা স্কুল বন্ধ থাকার দিন",
+    "shortClue": "অবকাশ"
+  },
+  {
+    "word": "পড়াশোনা",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "স্কুল কলেজে বিদ্যা অর্জনের নিয়মিত চর্চা",
+    "shortClue": "বিদ্যাচর্চা"
+  },
+  {
+    "word": "খাতা",
+    "topics": [
+      "general",
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "লেখার জন্য সাদা পাতা বাঁধানো বই",
+    "shortClue": "লেখার পাতা"
+  },
+  {
+    "word": "পেনসিল",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "কাঠের খোলে শিস ভরা লেখার কাঠি, দাগ মোছা যায়",
+    "shortClue": "শিসের কলম"
+  },
+  {
+    "word": "রাবার",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "পেনসিলের দাগ মোছার নরম জিনিস",
+    "shortClue": "দাগ মোছার জিনিস"
+  },
+  {
+    "word": "শ্রেণি",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "স্কুলে একই বছরে পড়া ছাত্রছাত্রীর দল",
+    "shortClue": "ক্লাস"
+  },
+  {
+    "word": "ছাত্র",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "যে বিদ্যালয়ে বা কলেজে পড়ে",
+    "shortClue": "শিক্ষার্থী"
+  },
+  {
+    "word": "টিফিন",
+    "topics": [
+      "general",
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "স্কুলে দুপুরের বিরতিতে খাওয়া হালকা খাবার",
+    "shortClue": "বিরতির খাবার"
+  },
+  {
+    "word": "পাঠ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "শিক্ষক এক দিনে বইয়ের যে অংশ পড়ান",
+    "shortClue": "অধ্যায়"
+  },
+  {
+    "word": "নামতা",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "গুণের তালিকা, স্কুলে মুখস্থ করতে হয়",
+    "shortClue": "গুণের ছক"
+  },
+  {
+    "word": "বিয়োগ",
+    "topics": [
+      "general",
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "একটি সংখ্যা থেকে আরেকটি বাদ দেওয়ার অঙ্ক",
+    "shortClue": "বাদ দেওয়া"
+  },
+  {
+    "word": "শূন্য",
+    "topics": [
+      "general",
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "যে সংখ্যার কোনো মান নেই, কিছুই না",
+    "shortClue": "খালি"
+  },
+  {
+    "word": "হাজার",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "দশ শত, একের পরে তিনটি শূন্য",
+    "shortClue": "দশ শত"
+  },
+  {
+    "word": "কোটি",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "একশো লাখের সমান সংখ্যা",
+    "shortClue": "একশো লাখ"
+  },
+  {
+    "word": "শুক্রবার",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "বাংলাদেশে সাপ্তাহিক ছুটির দিন, বৃহস্পতির পরে",
+    "shortClue": "ছুটির দিন"
+  },
+  {
+    "word": "স্বস্তি",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "দুশ্চিন্তা কেটে গেলে মনের হালকা ভাব",
+    "shortClue": "নিশ্চিন্ত ভাব"
+  },
+  {
+    "word": "আরাম",
+    "topics": [
+      "general",
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "শরীর ও মনের সুখকর বিশ্রাম ভাব",
+    "shortClue": "আয়েশ"
+  },
+  {
+    "word": "আবেগ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "মনের তীব্র অনুভূতির ঢেউ",
+    "shortClue": "অনুভূতি"
+  },
+  {
+    "word": "বেদনা",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "মনে বা শরীরে টনটনে কষ্ট",
+    "shortClue": "ব্যথা"
+  },
+  {
+    "word": "বিরহ",
+    "topics": [
+      "general",
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "প্রিয়জন দূরে থাকায় মনের ব্যাকুলতা, কবিতার চেনা বিষয়",
+    "shortClue": "মিলনের অভাব"
+  },
+  {
+    "word": "কেনাকাটা",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "দোকান ঘুরে প্রয়োজনের জিনিস সংগ্রহ",
+    "shortClue": "বাজার করা"
+  },
+  {
+    "word": "গোসল",
+    "topics": [
+      "general",
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "পানিতে শরীর ধোয়া",
+    "shortClue": "স্নান"
+  },
+  {
+    "word": "বিশ্ববিদ্যালয়",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "স্নাতক আর উচ্চশিক্ষার বড় প্রতিষ্ঠান",
+    "shortClue": "উচ্চশিক্ষাকেন্দ্র"
+  },
+  {
+    "word": "পর্যটক",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "নানা দেশ ঘুরে দেখেন যিনি",
+    "shortClue": "ভ্রমণকারী"
+  },
+  {
+    "word": "পতাকা",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "দেশের প্রতীক রঙিন কাপড়, খুঁটিতে ওড়ে",
+    "shortClue": "জাতীয় প্রতীক"
+  },
+  {
+    "word": "পুরস্কার",
+    "topics": [
+      "general",
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ভালো কাজ বা জয়ের জন্য দেওয়া সম্মাননা",
+    "shortClue": "সম্মাননা"
+  },
+  {
+    "word": "লক্ষ্য",
+    "topics": [
+      "general",
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "যে নিশানায় তির ছোড়া হয়, আবার জীবনের উদ্দেশ্য",
+    "shortClue": "নিশানা"
+  },
+  {
+    "word": "বিরতি",
+    "topics": [
+      "general",
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "খেলা বা কাজের মাঝে অল্প জিরোনোর সময়",
+    "shortClue": "জিরোনোর সময়"
+  },
+  {
+    "word": "পাতা",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "গাছের ডালে গজানো সবুজ চ্যাপ্টা অংশ",
+    "shortClue": "গাছের সবুজ অংশ"
+  },
+  {
+    "word": "শাখা",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "গাছের কাণ্ড থেকে বেরোনো বাহু",
+    "shortClue": "ডালপালা"
+  },
+  {
+    "word": "কাণ্ড",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "গাছের মূল খাড়া অংশ, যার থেকে ডাল বেরোয়",
+    "shortClue": "গাছের গুঁড়ি"
+  },
+  {
+    "word": "বীজ",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "যা মাটিতে পুঁতলে চারা গজায়",
+    "shortClue": "চারার উৎস"
+  },
+  {
+    "word": "কুঁড়ি",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "না ফোটা ফুলের মুকুল",
+    "shortClue": "মুকুল"
+  },
+  {
+    "word": "পাপড়ি",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ফুলের রঙিন কোমল দল",
+    "shortClue": "ফুলের দল"
+  },
+  {
+    "word": "কাঁটা",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "গোলাপ বা বাবলা গাছের ধারালো খোঁচা",
+    "shortClue": "ধারালো খোঁচা"
+  },
+  {
+    "word": "শিমুল",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "বসন্তে লাল ফুলে ভরা গাছ, যার তুলা বালিশে ভরা হয়",
+    "shortClue": "লাল ফুলের গাছ"
+  },
+  {
+    "word": "বকুল",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ছোট সুগন্ধি তারার মতো ফুল, ঝরে পড়লে মালা গাঁথা হয়",
+    "shortClue": "সুগন্ধি ফুল"
+  },
+  {
+    "word": "হাসনাহেনা",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "রাতে তীব্র সুবাস ছড়ানো সাদা ফুল",
+    "shortClue": "রাতের সুবাস"
+  },
+  {
+    "word": "জবা",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "লাল টকটকে ফুল, পূজায় লাগে",
+    "shortClue": "লাল ফুল"
+  },
+  {
+    "word": "টগর",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "পাঁচ পাপড়ির সাদা ফুল, ঝোপে ফোটে",
+    "shortClue": "সাদা ফুল"
+  },
+  {
+    "word": "বট",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ঝুরি নামানো বিশাল ছায়াদার গাছ",
+    "shortClue": "ঝুরির গাছ"
+  },
+  {
+    "word": "অশ্বত্থ",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "হৃদয়ের আকারের পাতাওয়ালা বিশাল গাছ, পিপুল নামেও চেনা",
+    "shortClue": "পিপুল গাছ"
+  },
+  {
+    "word": "বেত",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "কাঁটাওয়ালা লতানো গাছ, এর ছিলায় ঝুড়ি বোনা হয়",
+    "shortClue": "ঝুড়ির লতা"
+  },
+  {
+    "word": "শ্যাওলা",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ভেজা জায়গায় জন্মানো সবুজ পিচ্ছিল আস্তরণ",
+    "shortClue": "সবুজ আস্তরণ"
+  },
+  {
+    "word": "কচুরিপানা",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "পুকুর আর খালে ভাসা বেগুনি ফুলের জলজ উদ্ভিদ",
+    "shortClue": "ভাসমান জলজ"
+  },
+  {
+    "word": "মাটি",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "যেখানে গাছ জন্মায়, ভূমির ওপরের স্তর",
+    "shortClue": "ভূমির স্তর"
+  },
+  {
+    "word": "কাদা",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "জলে ভেজা নরম মাটি",
+    "shortClue": "ভেজা মাটি"
+  },
+  {
+    "word": "বালি",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "নদীর চরে বা সৈকতে ছড়ানো দানাদার কণা",
+    "shortClue": "দানাদার কণা"
+  },
+  {
+    "word": "নুড়ি",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "জলের স্রোতে মসৃণ হওয়া ছোট পাথর",
+    "shortClue": "ছোট পাথর"
+  },
+  {
+    "word": "ঢল",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "পাহাড় থেকে হঠাৎ নামা বৃষ্টির প্রবল ধারা",
+    "shortClue": "পাহাড়ি ধারা"
+  },
+  {
+    "word": "খরা",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "দীর্ঘদিন বৃষ্টি না হয়ে মাটি ফেটে যাওয়া",
+    "shortClue": "অনাবৃষ্টি"
+  },
+  {
+    "word": "রোদ",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "সূর্যের তাপ আর আলো",
+    "shortClue": "সূর্যালোক"
+  },
+  {
+    "word": "কালবৈশাখী",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "গ্রীষ্মের বিকেলে আচমকা ওঠা প্রবল ঝড়",
+    "shortClue": "গ্রীষ্মের ঝড়"
+  },
+  {
+    "word": "শিলাবৃষ্টি",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "আকাশ থেকে বরফের দানা ঝরে পড়া",
+    "shortClue": "বরফের দানা"
+  },
+  {
+    "word": "দিগন্ত",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "যেখানে আকাশ আর মাটি মিশে আছে বলে মনে হয়",
+    "shortClue": "আকাশের সীমা"
+  },
+  {
+    "word": "সূর্যাস্ত",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "সন্ধ্যায় রবির পশ্চিমে ডুবে যাওয়া",
+    "shortClue": "রবির বিদায়"
+  },
+  {
+    "word": "পূর্ণিমা",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "যে রাতে চাঁদ গোল থালার মতো দেখায়",
+    "shortClue": "ভরা চাঁদের রাত"
+  },
+  {
+    "word": "নক্ষত্র",
+    "topics": [
+      "nature",
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "নিজের আলোয় জ্বলা আকাশের জ্যোতিষ্ক",
+    "shortClue": "তারা"
+  },
+  {
+    "word": "উল্কা",
+    "topics": [
+      "nature",
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "রাতের আকাশে জ্বলে ছুটে যাওয়া পাথর",
+    "shortClue": "খসা তারা"
+  },
+  {
+    "word": "প্রবাল",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "সাগরের তলায় ছোট প্রাণীর তৈরি পাথুরে প্রাচীর",
+    "shortClue": "সাগরতলের প্রাচীর"
+  },
+  {
+    "word": "ঝিনুক",
+    "topics": [
+      "nature",
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "শক্ত খোলের জলজ প্রাণী, ভেতরে মুক্তো জন্মায়",
+    "shortClue": "মুক্তোর খোল"
+  },
+  {
+    "word": "ঘাস",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "মাঠ জুড়ে জন্মানো সবুজ সরু উদ্ভিদ",
+    "shortClue": "মাঠের সবুজ"
+  },
+  {
+    "word": "লতা",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "অন্য গাছ বা মাচা বেয়ে ওঠা নরম গাছ",
+    "shortClue": "বেয়ে ওঠা গাছ"
+  },
+  {
+    "word": "ঝোপ",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ছোট ছোট গাছের ঘন জটলা",
+    "shortClue": "ঝাড়"
+  },
+  {
+    "word": "পরাগ",
+    "topics": [
+      "nature",
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ফুলের পুংকেশরের হলুদ গুঁড়া, মৌমাছি বয়ে নেয়",
+    "shortClue": "ফুলের রেণু"
+  },
+  {
+    "word": "স্রোত",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "নদীর জলের বয়ে চলা টান",
+    "shortClue": "জলের টান"
+  },
+  {
+    "word": "চারা",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "বীজ থেকে সদ্য গজানো ছোট গাছ",
+    "shortClue": "কচি গাছ"
+  },
+  {
+    "word": "ভেড়া",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "লোমশ গৃহপালিত পশু, যার পশমে উল হয়",
+    "shortClue": "পশমি পশু"
+  },
+  {
+    "word": "খরগোশ",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "লম্বা কান আর ছোট লেজের লাফানো প্রাণী",
+    "shortClue": "লম্বা কানের প্রাণী"
+  },
+  {
+    "word": "ইঁদুর",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ধান খেয়ে ফেলে এমন ছোট দাঁতাল প্রাণী",
+    "shortClue": "গর্তবাসী প্রাণী"
+  },
+  {
+    "word": "বেজি",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "সাপের সঙ্গে লড়াই করা ছোট চটপটে প্রাণী",
+    "shortClue": "সাপের শত্রু"
+  },
+  {
+    "word": "গাধা",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "লম্বা কানের ভারবাহী পশু, বোকামির প্রতীক",
+    "shortClue": "ভারবাহী পশু"
+  },
+  {
+    "word": "উটপাখি",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "সবচেয়ে বড় ডানাওয়ালা জীব, উড়তে পারে না তবে জোরে ছোটে",
+    "shortClue": "উড়তে অক্ষম"
+  },
+  {
+    "word": "জিরাফ",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "সবচেয়ে লম্বা গলার প্রাণী",
+    "shortClue": "লম্বা গলা"
+  },
+  {
+    "word": "জেব্রা",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "সাদা-কালো ডোরাকাটা ঘোড়াজাতীয় প্রাণী",
+    "shortClue": "ডোরাকাটা ঘোড়া"
+  },
+  {
+    "word": "গরিলা",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "আফ্রিকার বনের সবচেয়ে বড় বনমানুষ",
+    "shortClue": "বড় বনমানুষ"
+  },
+  {
+    "word": "শিম্পাঞ্জি",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "মানুষের সবচেয়ে কাছের আত্মীয়, আফ্রিকার বুদ্ধিমান বনমানুষ",
+    "shortClue": "বুদ্ধিমান বনমানুষ"
+  },
+  {
+    "word": "চিল",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "আকাশে চক্কর দিয়ে ছোঁ মারা বাদামি শিকারি পাখি",
+    "shortClue": "ছোঁ মারা পাখি"
+  },
+  {
+    "word": "ঈগল",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "তীক্ষ্ণ দৃষ্টির বিশাল শিকারি পাখি",
+    "shortClue": "পাখিদের রাজা"
+  },
+  {
+    "word": "শকুন",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "মরা পশু খেয়ে পরিবেশ সাফ রাখা পাখি",
+    "shortClue": "মড়াখেকো পাখি"
+  },
+  {
+    "word": "পেঁচা",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "রাতে জেগে থাকা বড় চোখের পাখি",
+    "shortClue": "রাতজাগা পাখি"
+  },
+  {
+    "word": "টিয়া",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "সবুজ পালক আর বাঁকা লাল ঠোঁটের পাখি",
+    "shortClue": "সবুজ পাখি"
+  },
+  {
+    "word": "চড়ুই",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ঘরের কোণে বাসা বাঁধা ছোট বাদামি পাখি",
+    "shortClue": "ছোট পাখি"
+  },
+  {
+    "word": "ময়না",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "মানুষের কথা নকল করতে পারা কালো পাখি",
+    "shortClue": "কথা বলা পাখি"
+  },
+  {
+    "word": "কবুতর",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "বকবকম ডাকা পোষা পাখি, শান্তির প্রতীক",
+    "shortClue": "পায়রা"
+  },
+  {
+    "word": "মুরগি",
+    "topics": [
+      "animals",
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ডিম দেওয়া পোষা পাখি",
+    "shortClue": "ডিমের পাখি"
+  },
+  {
+    "word": "সারস",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "লম্বা পা আর গলার বড় জলচর পাখি",
+    "shortClue": "লম্বা পায়ের পাখি"
+  },
+  {
+    "word": "চাতক",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "কবিতায় বৃষ্টির জলের অপেক্ষায় থাকা পাখি",
+    "shortClue": "তৃষ্ণার্ত পাখি"
+  },
+  {
+    "word": "গুইসাপ",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "লম্বা লেজ আর চেরা জিভের বড় সরীসৃপ",
+    "shortClue": "বড় সরীসৃপ"
+  },
+  {
+    "word": "টিকটিকি",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "দেয়ালে পোকা ধরে খাওয়া ছোট সরীসৃপ",
+    "shortClue": "দেয়ালের সরীসৃপ"
+  },
+  {
+    "word": "কেঁচো",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "মাটির নিচে থাকা লম্বা নরম প্রাণী, জমি উর্বর করে",
+    "shortClue": "মাটির প্রাণী"
+  },
+  {
+    "word": "মাকড়সা",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "আট পায়ের প্রাণী, জাল বুনে পোকা ধরে",
+    "shortClue": "জাল বোনা প্রাণী"
+  },
+  {
+    "word": "তেলাপোকা",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "রান্নাঘরে লুকিয়ে থাকা বাদামি চ্যাপ্টা কীট",
+    "shortClue": "রান্নাঘরের কীট"
+  },
+  {
+    "word": "উইপোকা",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "দল বেঁধে কাঠ আর কাগজ খেয়ে ঝাঁঝরা করা কীট, ঢিবি বানায়",
+    "shortClue": "কাঠখেকো কীট"
+  },
+  {
+    "word": "মাছি",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "খাবারে বসে রোগ ছড়ানো ভনভনে পতঙ্গ",
+    "shortClue": "ভনভনে পতঙ্গ"
+  },
+  {
+    "word": "চামচিকা",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "বাদুড়ের মতো ছোট উড়ন্ত প্রাণী, রাতে ঘোরে",
+    "shortClue": "ছোট বাদুড়"
+  },
+  {
+    "word": "বোয়াল",
+    "topics": [
+      "animals",
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "বড় হাঁ-ওয়ালা রাক্ষুসে মিঠাপানির মাছ",
+    "shortClue": "রাক্ষুসে মাছ"
+  },
+  {
+    "word": "শোল",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "সাপের মতো মাথার কালচে লম্বা মিঠাপানির মাছ",
+    "shortClue": "কালচে লম্বা মাছ"
+  },
+  {
+    "word": "পাঙাশ",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "আঁশহীন বড় নদীর মাছ, এখন পুকুরে চাষও হয়",
+    "shortClue": "আঁশহীন মাছ"
+  },
+  {
+    "word": "টেংরা",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "কাঁটাওয়ালা ছোট গোঁফওয়ালা মাছ",
+    "shortClue": "গোঁফওয়ালা মাছ"
+  },
+  {
+    "word": "কই",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ডাঙায় হেঁটে বেড়াতে পারে বলে খ্যাত শক্ত আঁশের মাছ",
+    "shortClue": "জিয়ল মাছ"
+  },
+  {
+    "word": "মাগুর",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "কালো আঁশহীন জিয়ল মাছ, শিঙের জ্ঞাতি",
+    "shortClue": "কালো জিয়ল মাছ"
+  },
+  {
+    "word": "চিতল",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "পিঠ কুঁজো চ্যাপ্টা বড় মাছ, মুইঠার জন্য খ্যাত",
+    "shortClue": "কুঁজো মাছ"
+  },
+  {
+    "word": "কাঁকড়া",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "দাঁড়া আর শক্ত খোলের, আড়াআড়ি হাঁটা জলজ প্রাণী",
+    "shortClue": "দাঁড়াওয়ালা প্রাণী"
+  },
+  {
+    "word": "তিমি",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "সমুদ্রের সবচেয়ে বড় স্তন্যপায়ী প্রাণী",
+    "shortClue": "বৃহত্তম প্রাণী"
+  },
+  {
+    "word": "সজারু",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "গায়ে লম্বা কাঁটাওয়ালা নিশাচর প্রাণী",
+    "shortClue": "কাঁটাওয়ালা প্রাণী"
+  },
+  {
+    "word": "হায়েনা",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "আফ্রিকার তৃণভূমিতে দল বেঁধে শিকার করে, হাসির মতো ডাকে",
+    "shortClue": "তৃণভূমির শিকারি"
+  },
+  {
+    "word": "বাসা",
+    "topics": [
+      "animals",
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "পাখি খড়কুটো দিয়ে যা বানায়",
+    "shortClue": "পাখির ঘর"
+  },
+  {
+    "word": "নাস্তা",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "সকালের বা বিকেলের হালকা খাবার",
+    "shortClue": "জলখাবার"
+  },
+  {
+    "word": "পরোটা",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "তেলে ভাজা স্তরে স্তরে ভাঁজ করা রুটি",
+    "shortClue": "ভাজা রুটি"
+  },
+  {
+    "word": "লুচি",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ঘিয়ে ভাজা ফুলকো ময়দার রুটি",
+    "shortClue": "ফুলকো রুটি"
+  },
+  {
+    "word": "জিলাপি",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "রসে ডোবানো প্যাঁচানো কমলা রঙের মিষ্টি",
+    "shortClue": "প্যাঁচানো মিষ্টি"
+  },
+  {
+    "word": "পানতুয়া",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ছানা ভেজে রসে ডোবানো বাদামি মিষ্টি",
+    "shortClue": "ভাজা রসের মিষ্টি"
+  },
+  {
+    "word": "দই",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "দুধ জমিয়ে তৈরি টক বা মিষ্টি খাবার",
+    "shortClue": "জমানো দুধ"
+  },
+  {
+    "word": "ছানা",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "দুধ কেটে তৈরি নরম জিনিস, সন্দেশের উপকরণ",
+    "shortClue": "সন্দেশের উপকরণ"
+  },
+  {
+    "word": "মুড়ি",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "বালিতে ভাজা ফোলা চাল",
+    "shortClue": "ফোলা চাল"
+  },
+  {
+    "word": "চিড়া",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ধান ভিজিয়ে ভেজে চ্যাপ্টা করা চাল",
+    "shortClue": "চ্যাপ্টা চাল"
+  },
+  {
+    "word": "খই",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ধান ভেজে ফোটানো হালকা সাদা খাবার",
+    "shortClue": "ফোটানো ধান"
+  },
+  {
+    "word": "তেল",
+    "topics": [
+      "food",
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "রান্নায় লাগে, সরিষা বা সয়াবিন পিষে তৈরি তরল",
+    "shortClue": "রান্নার তরল"
+  },
+  {
+    "word": "সরিষা",
+    "topics": [
+      "food",
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "হলুদ ফুলের ঝাঁঝালো তেলবীজ, এর বাটায় ইলিশ রাঁধা হয়",
+    "shortClue": "তেলের বীজ"
+  },
+  {
+    "word": "আদা",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ঝাঁঝালো স্বাদের মূলজাতীয় মসলা, চায়েও দেওয়া হয়",
+    "shortClue": "ঝাঁঝালো মসলা"
+  },
+  {
+    "word": "রসুন",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "কোয়া কোয়া সাদা ঝাঁঝালো মসলা",
+    "shortClue": "কোয়ার মসলা"
+  },
+  {
+    "word": "জিরা",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ছোট লম্বাটে বাদামি মসলা, ফোড়নে দেওয়া হয়",
+    "shortClue": "ফোড়নের মসলা"
+  },
+  {
+    "word": "ধনিয়া",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "সবুজ পাতা আর গোল বীজের সুগন্ধি মসলা",
+    "shortClue": "সবুজ মসলা পাতা"
+  },
+  {
+    "word": "তেজপাতা",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "পোলাও আর পায়েসে ফেলা শুকনো সুগন্ধি পত্র",
+    "shortClue": "রান্নার সুগন্ধি পত্র"
+  },
+  {
+    "word": "গোলমরিচ",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "কালো ঝাঁঝালো দানার মসলা",
+    "shortClue": "কালো মসলা"
+  },
+  {
+    "word": "জাফরান",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ফুলের লাল সুতোর মতো দামি মসলা, বিরিয়ানিতে রং আনে",
+    "shortClue": "দামি মসলা"
+  },
+  {
+    "word": "আলু",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "মাটির নিচে জন্মানো বহুল খাওয়া কন্দ",
+    "shortClue": "মাটির নিচের কন্দ"
+  },
+  {
+    "word": "শসা",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "সালাদে কাঁচা খাওয়া লম্বা সবুজ সবজি",
+    "shortClue": "সালাদের সবজি"
+  },
+  {
+    "word": "লাউ",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "লতায় ঝোলা বড় সবুজ সবজি, ঘণ্টের জন্য প্রিয়",
+    "shortClue": "লতার সবজি"
+  },
+  {
+    "word": "করলা",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "তেতো স্বাদের খাঁজকাটা সবুজ সবজি",
+    "shortClue": "তেতো সবজি"
+  },
+  {
+    "word": "ঢেঁড়স",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ভেতরটা আঠালো, সরু সবুজ সবজি",
+    "shortClue": "আঠালো সবজি"
+  },
+  {
+    "word": "মুলা",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "সাদা লম্বা ঝাঁঝালো শিকড়ের সবজি",
+    "shortClue": "সাদা শিকড়"
+  },
+  {
+    "word": "গাজর",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "কমলা রঙের মিষ্টি শিকড়, কাঁচাও খাওয়া যায়",
+    "shortClue": "কমলা শিকড়"
+  },
+  {
+    "word": "কমলা",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "কোয়া ছাড়িয়ে খাওয়া গোল রসালো লেবুজাতীয় ফল",
+    "shortClue": "শীতের ফল"
+  },
+  {
+    "word": "লেবু",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "টক রসের ছোট গোল ফল, শরবতে লাগে",
+    "shortClue": "টক ফল"
+  },
+  {
+    "word": "লিচু",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "লাল খোসার ভেতর সাদা রসালো শাঁস, জ্যৈষ্ঠে পাকে",
+    "shortClue": "গ্রীষ্মের ফল"
+  },
+  {
+    "word": "তরমুজ",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "সবুজ খোসা আর লাল শাঁসের বড় রসালো ফল",
+    "shortClue": "রসালো বড় ফল"
+  },
+  {
+    "word": "জাম",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "গ্রীষ্মে পাকা বেগুনি রঙের ছোট টক-মিষ্টি ফল",
+    "shortClue": "বেগুনি ফল"
+  },
+  {
+    "word": "বেল",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "শক্ত খোলের সুগন্ধি ফল, গরমে শরবত হয়",
+    "shortClue": "শক্ত খোলের ফল"
+  },
+  {
+    "word": "আমড়া",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "টক স্বাদের সবুজ ফল, আচার আর চাটনিতে লাগে",
+    "shortClue": "টক সবুজ ফল"
+  },
+  {
+    "word": "ডাব",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "যার মিষ্টি জল গরমে প্রাণ জুড়ায়, সবুজ খোসার ফল",
+    "shortClue": "কচি নারকেল"
+  },
+  {
+    "word": "হালুয়া",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "সুজি বা গাজর ঘিয়ে নেড়ে বানানো মিষ্টি",
+    "shortClue": "ঘিয়ের মিষ্টি"
+  },
+  {
+    "word": "কাবাব",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "শিকে গেঁথে আগুনে ঝলসানো মাংস",
+    "shortClue": "ঝলসানো মাংস"
+  },
+  {
+    "word": "কোরমা",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "দই আর মসলায় রাঁধা মৃদু স্বাদের মাংসের পদ",
+    "shortClue": "মাংসের তরকারি"
+  },
+  {
+    "word": "চপ",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "আলু বা মাছের পুর বেসনে ডুবিয়ে ভাজা খাবার",
+    "shortClue": "ভাজা পুর"
+  },
+  {
+    "word": "মোয়া",
+    "topics": [
+      "food",
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "গুড়ে পাক দেওয়া মুড়ি বা খইয়ের গোল্লা",
+    "shortClue": "মুড়ির গোল্লা"
+  },
+  {
+    "word": "গুড়",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "খেজুর বা আখের রস জ্বাল দিয়ে বানানো মিষ্টি",
+    "shortClue": "খেজুরের মিষ্টি"
+  },
+  {
+    "word": "উপমহাদেশ",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "হিমালয়ের দক্ষিণে ভারত, নেপাল, শ্রীলঙ্কা নিয়ে বিশাল ভূখণ্ড",
+    "shortClue": "দক্ষিণ এশীয় ভূখণ্ড"
+  },
+  {
+    "word": "গ্রাম",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "খেত আর মাঠে ঘেরা ছোট লোকালয়",
+    "shortClue": "পল্লি"
+  },
+  {
+    "word": "শহর",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "অনেক মানুষ আর দালানকোঠার বড় জনপদ",
+    "shortClue": "নগর"
+  },
+  {
+    "word": "জেলা",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "বিভাগের ভেতরের প্রশাসনিক অঞ্চল",
+    "shortClue": "বিভাগের অংশ"
+  },
+  {
+    "word": "বিভাগ",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "কয়েকটি জেলা নিয়ে গড়া বড় প্রশাসনিক এলাকা",
+    "shortClue": "জেলার সমষ্টি"
+  },
+  {
+    "word": "খাল",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "নদী থেকে কেটে আনা সরু জলপথ",
+    "shortClue": "কাটা নালা"
+  },
+  {
+    "word": "বিল",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "নিচু জমিতে জমে থাকা বড় জলাভূমি",
+    "shortClue": "জলা"
+  },
+  {
+    "word": "হাওর",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "সিলেট অঞ্চলের বর্ষায় সাগর হয়ে ওঠা বিশাল জলাভূমি",
+    "shortClue": "সিলেটের জলাভূমি"
+  },
+  {
+    "word": "টিলা",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ছোট নিচু পাহাড়, সিলেটে অনেক",
+    "shortClue": "ছোট পাহাড়"
+  },
+  {
+    "word": "সমভূমি",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "উঁচুনিচুহীন বিস্তীর্ণ চ্যাপ্টা প্রান্তর",
+    "shortClue": "খোলা প্রান্তর"
+  },
+  {
+    "word": "অন্তরীপ",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "সাগরের দিকে ঠেলে বেরোনো ডাঙার সরু অংশ",
+    "shortClue": "সাগরমুখী ডাঙা"
+  },
+  {
+    "word": "উপদ্বীপ",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "তিন দিকে জল, এক দিকে মূল ভূখণ্ডে জোড়া স্থল",
+    "shortClue": "তিনদিক জলঘেরা স্থল"
+  },
+  {
+    "word": "দ্রাঘিমা",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "পূর্ব-পশ্চিমে অবস্থান মাপার কাল্পনিক রেখা",
+    "shortClue": "অক্ষাংশের সঙ্গী"
+  },
+  {
+    "word": "মানচিত্র",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "কাগজে আঁকা দেশ বা পৃথিবীর নকশা",
+    "shortClue": "নকশা"
+  },
+  {
+    "word": "গিরিখাত",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "দুই খাড়া পাহাড়ের মাঝে গভীর সরু উপত্যকা",
+    "shortClue": "গভীর খাদ"
+  },
+  {
+    "word": "জলাশয়",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "পুকুর, দিঘি, বিল জাতীয় পানি জমার জায়গা",
+    "shortClue": "পানির আধার"
+  },
+  {
+    "word": "দিঘি",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "রাজারা খনন করাতেন এমন বড় পুকুর",
+    "shortClue": "বড় পুকুর"
+  },
+  {
+    "word": "অববাহিকা",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "একটি নদী আর তার শাখারা যত এলাকার জল বয়ে নেয়",
+    "shortClue": "নদীর এলাকা"
+  },
+  {
+    "word": "কর্কটক্রান্তি",
+    "topics": [
+      "geography",
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "বাংলাদেশের মাঝখান দিয়ে যাওয়া উত্তরের কাল্পনিক রেখা",
+    "shortClue": "উত্তরের অয়নরেখা"
+  },
+  {
+    "word": "রংপুর",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "বাংলাদেশের উত্তরের বিভাগীয় শহর, তিস্তার কাছে",
+    "shortClue": "উত্তরের শহর"
+  },
+  {
+    "word": "কুমিল্লা",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "রসমালাই আর খাদির জন্য খ্যাত বাংলাদেশের জেলা",
+    "shortClue": "রসমালাইয়ের শহর"
+  },
+  {
+    "word": "বগুড়া",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "দইয়ের জন্য বিখ্যাত উত্তরবঙ্গের শহর",
+    "shortClue": "দইয়ের শহর"
+  },
+  {
+    "word": "শিলিগুড়ি",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "দার্জিলিং যাওয়ার পথে পশ্চিমবঙ্গের বড় শহর",
+    "shortClue": "পাহাড়ের দুয়ার"
+  },
+  {
+    "word": "হাওড়া",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "গঙ্গার পশ্চিম তীরে কলকাতার যমজ শহর, বড় সেতু আর স্টেশন",
+    "shortClue": "কলকাতার যমজ"
+  },
+  {
+    "word": "ভুটান",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "হিমালয়ের কোলে ছোট পাহাড়ি দেশ, রাজধানী থিম্পু",
+    "shortClue": "থিম্পুর দেশ"
+  },
+  {
+    "word": "সুরমা",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "সিলেট শহরের পাশ দিয়ে বয়ে যাওয়া নদী",
+    "shortClue": "সিলেটের নদী"
+  },
+  {
+    "word": "কপোতাক্ষ",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "মধুসূদনের কবিতায় অমর যশোরের নদ",
+    "shortClue": "মধুকবির নদ"
+  },
+  {
+    "word": "রাঙামাটি",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "কাপ্তাই হ্রদের তীরের পাহাড়ি জেলা",
+    "shortClue": "হ্রদের জেলা"
+  },
+  {
+    "word": "বান্দরবান",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "নীলগিরি আর নীলাচলের পাহাড়ি জেলা",
+    "shortClue": "পাহাড়ি জেলা"
+  },
+  {
+    "word": "সাতক্ষীরা",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "সুন্দরবনঘেঁষা বাংলাদেশের দক্ষিণ-পশ্চিমের জেলা",
+    "shortClue": "দক্ষিণের জেলা"
+  },
+  {
+    "word": "যশোর",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "খেজুর গুড় আর ফুলের চাষে খ্যাত দক্ষিণ-পশ্চিমের জেলা",
+    "shortClue": "ফুলের জেলা"
+  },
+  {
+    "word": "আসাম",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "চায়ের জন্য খ্যাত ভারতের উত্তর-পূর্বের রাজ্য",
+    "shortClue": "চায়ের রাজ্য"
+  },
+  {
+    "word": "ওড়িশা",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "পুরীর সমুদ্র আর জগন্নাথ মন্দিরের রাজ্য",
+    "shortClue": "পুরীর রাজ্য"
+  },
+  {
+    "word": "ঢাল",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "তলোয়ারের আঘাত ঠেকাতে যোদ্ধা যা হাতে ধরে",
+    "shortClue": "যোদ্ধার আড়াল"
+  },
+  {
+    "word": "গদা",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "মাথায় ভারী গোলা লাগানো প্রাচীন অস্ত্র",
+    "shortClue": "ভারী অস্ত্র"
+  },
+  {
+    "word": "কুড়াল",
+    "topics": [
+      "history",
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "কাঠ কাটার ধারালো ফলার হাতিয়ার",
+    "shortClue": "কাঠুরের হাতিয়ার"
+  },
+  {
+    "word": "সুলতান",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "মধ্যযুগে বাংলাসহ নানা রাজ্যের মুসলিম শাসকের উপাধি",
+    "shortClue": "মুসলিম শাসক"
+  },
+  {
+    "word": "বাদশাহ",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "মোগল সম্রাটদের ফারসি উপাধি",
+    "shortClue": "মোগল সম্রাট"
+  },
+  {
+    "word": "দেওয়ান",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "নবাবি আমলে রাজস্ব দেখাশোনার প্রধান কর্মকর্তা",
+    "shortClue": "রাজস্ব কর্তা"
+  },
+  {
+    "word": "কোতোয়াল",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "মোগল আমলে শহরের শান্তিরক্ষার প্রধান",
+    "shortClue": "নগররক্ষক"
+  },
+  {
+    "word": "পরিখা",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "দুর্গ ঘিরে খোঁড়া জলভরা গভীর খাদ",
+    "shortClue": "দুর্গের খাদ"
+  },
+  {
+    "word": "শিলালিপি",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "পাথরে খোদাই করা প্রাচীন লেখা",
+    "shortClue": "পাথরের লেখা"
+  },
+  {
+    "word": "বিহার",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "পাহাড়পুরের মতো প্রাচীন বৌদ্ধ ভিক্ষুদের আবাস",
+    "shortClue": "বৌদ্ধ মঠ"
+  },
+  {
+    "word": "বণিক",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "দূর দেশে পণ্য বেচাকেনা করা পুরোনো দিনের সওদাগর",
+    "shortClue": "সওদাগর"
+  },
+  {
+    "word": "জাহাজ",
+    "topics": [
+      "history",
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "সাগর পাড়ি দেওয়া বড় জলযান",
+    "shortClue": "বড় জলযান"
+  },
+  {
+    "word": "পাল",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "বাতাস ধরে নৌকা চালানোর কাপড়",
+    "shortClue": "নৌকার কাপড়"
+  },
+  {
+    "word": "মাস্তুল",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "পাল টাঙানোর জন্য নৌকার খাড়া খুঁটি",
+    "shortClue": "নৌকার খুঁটি"
+  },
+  {
+    "word": "নোঙর",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "জাহাজ এক জায়গায় আটকে রাখার ভারী লোহার আঁকশি",
+    "shortClue": "জাহাজের আঁকশি"
+  },
+  {
+    "word": "চাকা",
+    "topics": [
+      "history",
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "গোল ঘোরানো যন্ত্রাংশ, প্রাচীন যুগের বড় আবিষ্কার",
+    "shortClue": "গাড়ির গোল অংশ"
+  },
+  {
+    "word": "হাতিয়ার",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "কাজ বা লড়াইয়ের যন্ত্র ও অস্ত্র",
+    "shortClue": "যন্ত্রপাতি"
+  },
+  {
+    "word": "পাণ্ডুলিপি",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "হাতে লেখা মূল খসড়া বা প্রাচীন পুঁথি",
+    "shortClue": "হাতের লেখা খসড়া"
+  },
+  {
+    "word": "ফরমান",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "বাদশাহের লিখিত আদেশপত্র",
+    "shortClue": "রাজকীয় আদেশ"
+  },
+  {
+    "word": "মোহর",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "পুরোনো আমলের স্বর্ণমুদ্রা, আবার দলিলে দেওয়া ছাপ",
+    "shortClue": "সোনার মুদ্রা"
+  },
+  {
+    "word": "কড়ি",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "প্রাচীন বাংলায় টাকার বদলে চলত এমন সামুদ্রিক খোল",
+    "shortClue": "খোলের মুদ্রা"
+  },
+  {
+    "word": "গড়",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "মাটির প্রাচীর ঘেরা পুরোনো দুর্গ",
+    "shortClue": "মাটির দুর্গ"
+  },
+  {
+    "word": "প্রাচীর",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "শহর বা দুর্গ ঘিরে রাখা উঁচু দেয়াল",
+    "shortClue": "উঁচু দেয়াল"
+  },
+  {
+    "word": "স্তম্ভ",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "প্রাচীন রাজাদের কীর্তি লিখে রাখা খাড়া পাথরের থাম",
+    "shortClue": "পাথরের থাম"
+  },
+  {
+    "word": "ছাপাখানা",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "বই আর পত্রিকা মুদ্রিত হওয়ার প্রতিষ্ঠান",
+    "shortClue": "মুদ্রণালয়"
+  },
+  {
+    "word": "অণু",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "পদার্থের ক্ষুদ্রতম কণা যা তার গুণ ধরে রাখে",
+    "shortClue": "ক্ষুদ্র কণা"
+  },
+  {
+    "word": "মৌল",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "এক রকম পরমাণুতে গড়া পদার্থ, যেমন লোহা বা সোনা",
+    "shortClue": "রাসায়নিক একক"
+  },
+  {
+    "word": "যৌগ",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "একাধিক মৌলের রাসায়নিক মিলনে তৈরি পদার্থ",
+    "shortClue": "মৌলের মিলন"
+  },
+  {
+    "word": "লোহা",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "মরিচা ধরে এমন শক্ত ধূসর ধাতু",
+    "shortClue": "মরিচার ধাতু"
+  },
+  {
+    "word": "তামা",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "বিদ্যুতের তারে ব্যবহৃত লালচে ধাতু",
+    "shortClue": "লালচে ধাতু"
+  },
+  {
+    "word": "রুপা",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "সাদা উজ্জ্বল দামি ধাতু, গয়নায় লাগে",
+    "shortClue": "সাদা ধাতু"
+  },
+  {
+    "word": "ধাতু",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "লোহা, তামা, সোনার মতো চকচকে শক্ত পদার্থ",
+    "shortClue": "চকচকে পদার্থ"
+  },
+  {
+    "word": "কয়লা",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "মাটির নিচে জমা কালো জ্বালানি পাথর",
+    "shortClue": "কালো জ্বালানি"
+  },
+  {
+    "word": "অম্ল",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "লেবুর রসের মতো টক স্বাদের রাসায়নিক পদার্থ",
+    "shortClue": "এসিড"
+  },
+  {
+    "word": "ক্ষার",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "সাবানে থাকে, অম্লের বিপরীত রাসায়নিক পদার্থ",
+    "shortClue": "অম্লের বিপরীত"
+  },
+  {
+    "word": "দ্রবণ",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "জলে চিনি বা নুন গুলে তৈরি মিশ্রণ",
+    "shortClue": "গোলা মিশ্রণ"
+  },
+  {
+    "word": "হিমাঙ্ক",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "যে তাপমাত্রায় জল জমে বরফ হয়",
+    "shortClue": "বরফ জমার তাপমাত্রা"
+  },
+  {
+    "word": "স্ফুটনাঙ্ক",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "যে তাপমাত্রায় তরল টগবগ করে বাষ্প হতে থাকে",
+    "shortClue": "টগবগের তাপমাত্রা"
+  },
+  {
+    "word": "শিরা",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "শরীরের রক্ত হৃদয়ে ফিরিয়ে নেওয়া নালি",
+    "shortClue": "রক্তনালি"
+  },
+  {
+    "word": "ধমনি",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "হৃৎপিণ্ড থেকে সারা দেহে রক্ত বয়ে নেওয়া নালি",
+    "shortClue": "রক্তবাহী নালি"
+  },
+  {
+    "word": "বৃক্ক",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "রক্ত ছেঁকে বর্জ্য বের করা শিমের আকারের অঙ্গ",
+    "shortClue": "কিডনি"
+  },
+  {
+    "word": "চামড়া",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "শরীর ঢেকে রাখা বাইরের আবরণ",
+    "shortClue": "ত্বক"
+  },
+  {
+    "word": "নখ",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "আঙুলের ডগার শক্ত আবরণ",
+    "shortClue": "আঙুলের আবরণ"
+  },
+  {
+    "word": "আঙুল",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "হাত বা পায়ের পাঁচটি সরু অংশের প্রতিটি",
+    "shortClue": "হাতের শাখা"
+  },
+  {
+    "word": "কনুই",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "বাহুর মাঝখানে ভাঁজ হওয়ার জোড়",
+    "shortClue": "বাহুর জোড়"
+  },
+  {
+    "word": "হাঁটু",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "পায়ের মাঝখানে ভাঁজ হওয়ার জোড়",
+    "shortClue": "পায়ের জোড়"
+  },
+  {
+    "word": "গলা",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "মাথা আর ধড়ের মাঝের অংশ, যেখান দিয়ে স্বর বেরোয়",
+    "shortClue": "কণ্ঠ"
+  },
+  {
+    "word": "চুল",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "মাথায় গজানো সরু সুতোর মতো জিনিস",
+    "shortClue": "কেশ"
+  },
+  {
+    "word": "জিভ",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "মুখের ভেতরের যে অঙ্গে স্বাদ বোঝা যায়",
+    "shortClue": "স্বাদের অঙ্গ"
+  },
+  {
+    "word": "চোখ",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "যে অঙ্গ দিয়ে দেখা যায়",
+    "shortClue": "দেখার অঙ্গ"
+  },
+  {
+    "word": "রোগ",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "শরীর বা মনের অসুস্থতা",
+    "shortClue": "ব্যাধি"
+  },
+  {
+    "word": "চিকিৎসা",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "রোগ সারানোর ব্যবস্থা",
+    "shortClue": "নিরাময়"
+  },
+  {
+    "word": "নীহারিকা",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "মহাকাশে গ্যাস আর ধুলোর উজ্জ্বল মেঘ",
+    "shortClue": "মহাকাশের মেঘ"
+  },
+  {
+    "word": "কক্ষপথ",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "সূর্যের চারপাশে গ্রহের ঘোরার নির্দিষ্ট বৃত্তাকার রেখা",
+    "shortClue": "প্রদক্ষিণরেখা"
+  },
+  {
+    "word": "তাপমাত্রা",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "থার্মোমিটারে মাপা গরম বা ঠান্ডার পরিমাপ",
+    "shortClue": "উষ্ণতার মাপ"
+  },
+  {
+    "word": "কম্পন",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "দ্রুত এদিক-ওদিক দোলা, যা থেকে শব্দ জন্মায়",
+    "shortClue": "স্পন্দন"
+  },
+  {
+    "word": "ঘনত্ব",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "নির্দিষ্ট আয়তনে কতটা ভর আছে তার মাপ",
+    "shortClue": "ভর বনাম আয়তন"
+  },
+  {
+    "word": "ভর",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "কোনো বস্তুতে পদার্থের পরিমাণ, কিলোগ্রামে মাপা",
+    "shortClue": "পদার্থের পরিমাণ"
+  },
+  {
+    "word": "বাস্তুতন্ত্র",
+    "topics": [
+      "science",
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "একটি এলাকার প্রাণী, উদ্ভিদ আর পরিবেশের পারস্পরিক জাল",
+    "shortClue": "পরিবেশের জাল"
+  },
+  {
+    "word": "খাদ্যশৃঙ্খল",
+    "topics": [
+      "science",
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ঘাস থেকে হরিণ, হরিণ থেকে বাঘ, এমন শিকার ও আহারের পর্যায়",
+    "shortClue": "আহারের পর্যায়"
+  },
+  {
+    "word": "বিবর্তন",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ডারউইনের তত্ত্বে লাখো বছরে জীবের ধীরে ধীরে বদলে যাওয়া",
+    "shortClue": "জীবের ক্রমবিকাশ"
+  },
+  {
+    "word": "ব্যাট",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ক্রিকেটে বল পেটানোর কাঠের তক্তা",
+    "shortClue": "কাঠের তক্তা"
+  },
+  {
+    "word": "বোলার",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ক্রিকেটে যে বল ছুড়ে ব্যাটসম্যানকে আউট করতে চায়",
+    "shortClue": "বল ছোড়া খেলোয়াড়"
+  },
+  {
+    "word": "রান",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ক্রিকেটে উইকেটের মাঝে দৌড়ে পাওয়া পয়েন্ট",
+    "shortClue": "ক্রিকেটের পয়েন্ট"
+  },
+  {
+    "word": "ছক্কা",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ক্রিকেটে মাটি না ছুঁয়ে সীমানা পেরোনো মার",
+    "shortClue": "ছয় রানের মার"
+  },
+  {
+    "word": "গ্যালারি",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "স্টেডিয়ামে দর্শকদের বসার ধাপে ধাপে সাজানো আসন",
+    "shortClue": "দর্শকের আসন"
+  },
+  {
+    "word": "জার্সি",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "খেলোয়াড়ের নম্বর লেখা দলের জামা",
+    "shortClue": "দলের জামা"
+  },
+  {
+    "word": "দাঁড়িয়াবান্ধা",
+    "topics": [
+      "sport",
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "দাগ কাটা ঘরে পাহারাদার এড়িয়ে পার হওয়ার গ্রামের খেলা",
+    "shortClue": "গ্রামের খেলা"
+  },
+  {
+    "word": "ডাংগুলি",
+    "topics": [
+      "sport",
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "লম্বা লাঠির ঘায়ে ছোট কাঠি উড়িয়ে দেওয়ার গ্রামীণ খেলা",
+    "shortClue": "লাঠি-কাঠির খেলা"
+  },
+  {
+    "word": "এক্কাদোক্কা",
+    "topics": [
+      "sport",
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "মাটিতে দাগ কাটা ঘরে চাড়া ফেলে লাফিয়ে খেলা",
+    "shortClue": "লাফানোর খেলা"
+  },
+  {
+    "word": "তিরন্দাজি",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ধনুক থেকে লক্ষ্যে বাণ ছোড়ার খেলা",
+    "shortClue": "ধনুকের খেলা"
+  },
+  {
+    "word": "ব্যায়াম",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "শরীর সুস্থ রাখতে নিয়মিত কসরত",
+    "shortClue": "শরীরচর্চা"
+  },
+  {
+    "word": "শিরোপা",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "প্রতিযোগিতায় চ্যাম্পিয়ন দল যা জিতে নেয়",
+    "shortClue": "জয়ের পুরস্কার"
+  },
+  {
+    "word": "প্রতিপক্ষ",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "খেলায় যে দলের বিরুদ্ধে লড়তে হয়",
+    "shortClue": "উল্টো দল"
+  },
+  {
+    "word": "কিস্তিমাত",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "দাবায় রাজাকে আর বাঁচানোর পথ না থাকা চাল",
+    "shortClue": "শেষ চাল"
+  },
+  {
+    "word": "বৈঠা",
+    "topics": [
+      "sport",
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "নৌকাবাইচে মাঝিদের হাতে থাকা জল ঠেলার কাঠ",
+    "shortClue": "নৌকার দাঁড়"
+  },
+  {
+    "word": "লুডু",
+    "topics": [
+      "sport",
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ছক্কা চেলে ঘুঁটি এগোনোর বোর্ডের খেলা",
+    "shortClue": "ঘুঁটির খেলা"
+  },
+  {
+    "word": "তাস",
+    "topics": [
+      "sport",
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "রুইতন, হরতন, ইস্কাপন আর চিড়িতনের বাহান্নটি কার্ড",
+    "shortClue": "কার্ডের খেলা"
+  },
+  {
+    "word": "টস",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "খেলা শুরুর আগে মুদ্রা ছুড়ে কে আগে খেলবে ঠিক করা",
+    "shortClue": "মুদ্রা ছোড়া"
+  },
+  {
+    "word": "লাঠিখেলা",
+    "topics": [
+      "sport",
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ঢোলের তালে বাঁশের দণ্ড ঘুরিয়ে কসরত দেখানো লোকক্রীড়া",
+    "shortClue": "দণ্ডের কসরত"
+  },
+  {
+    "word": "পর্বতারোহণ",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "দড়ি আর গাঁইতি নিয়ে উঁচু শৃঙ্গে চড়ার অভিযান",
+    "shortClue": "শৃঙ্গে চড়া"
+  },
+  {
+    "word": "ক্যাচ",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ব্যাটে লাগা বল মাটিতে পড়ার আগে লুফে নেওয়া",
+    "shortClue": "লুফে নেওয়া"
+  },
+  {
+    "word": "হ্যাটট্রিক",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "এক ম্যাচে পরপর তিন উইকেট বা এক খেলোয়াড়ের তিন গোল",
+    "shortClue": "তিনের কৃতিত্ব"
+  },
+  {
+    "word": "দাবাড়ু",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "সাদা-কালো ছকে রাজা-মন্ত্রী সাজিয়ে খেলেন যিনি",
+    "shortClue": "ছকের খেলোয়াড়"
+  },
+  {
+    "word": "ছড়া",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "শিশুদের জন্য ছন্দে বাঁধা ছোট মজার পদ্য",
+    "shortClue": "শিশুপদ্য"
+  },
+  {
+    "word": "গদ্য",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ছন্দ ছাড়া সাধারণ বাক্যে লেখা রচনা",
+    "shortClue": "ছন্দহীন লেখা"
+  },
+  {
+    "word": "প্রবন্ধ",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "কোনো বিষয়ে যুক্তি দিয়ে লেখা গদ্য রচনা",
+    "shortClue": "যুক্তির রচনা"
+  },
+  {
+    "word": "চরিত্র",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "গল্প বা নাটকে যে মানুষেরা থাকে",
+    "shortClue": "পাত্রপাত্রী"
+  },
+  {
+    "word": "সংলাপ",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "নাটকে চরিত্রদের মুখের কথা",
+    "shortClue": "কথোপকথন"
+  },
+  {
+    "word": "মঞ্চ",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "যে উঁচু পাটাতনে দাঁড়িয়ে নাটক অভিনীত হয়",
+    "shortClue": "নাটকের পাটাতন"
+  },
+  {
+    "word": "দৃশ্য",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "নাটকের এক একটি অংশ, আবার চোখের সামনের ছবি",
+    "shortClue": "নাটকের অংশ"
+  },
+  {
+    "word": "মহড়া",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "অনুষ্ঠানের আগে বারবার অভ্যাস",
+    "shortClue": "আগাম অনুশীলন"
+  },
+  {
+    "word": "শিল্পী",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ছবি আঁকেন, গান করেন বা মূর্তি গড়েন যিনি",
+    "shortClue": "গুণী স্রষ্টা"
+  },
+  {
+    "word": "গজল",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "উর্দু-ফারসি ধারার প্রেমের গান, নজরুলও লিখেছেন",
+    "shortClue": "প্রেমের গান"
+  },
+  {
+    "word": "লোকগীতি",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "গ্রামের মানুষের মুখে মুখে চলা গান",
+    "shortClue": "গ্রামের গান"
+  },
+  {
+    "word": "গম্ভীরা",
+    "topics": [
+      "arts",
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "চাঁপাইনবাবগঞ্জের নানা-নাতির রসালো লোকগান",
+    "shortClue": "রাজশাহীর লোকগান"
+  },
+  {
+    "word": "তানপুরা",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "গানের সঙ্গে সুর ধরে রাখা লম্বা গলার তারের যন্ত্র",
+    "shortClue": "তারের যন্ত্র"
+  },
+  {
+    "word": "সরোদ",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ধাতুর পাতে আঙুল বুলিয়ে বাজানো তারের যন্ত্র",
+    "shortClue": "আলী আকবরের যন্ত্র"
+  },
+  {
+    "word": "মৃদঙ্গ",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "কীর্তনে বাজানো দুই মুখের লম্বাটে মাটির ঢোল",
+    "shortClue": "খোল"
+  },
+  {
+    "word": "খঞ্জনি",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "কীর্তনে বাজে এমন ছোট জোড়া পিতলের করতাল",
+    "shortClue": "ছোট করতাল"
+  },
+  {
+    "word": "দোতারা",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "বাউল আর লোকশিল্পীদের হাতের কাঠের বাদ্য, আঙুলে টোকা দিয়ে বাজে",
+    "shortClue": "বাউলের বাদ্য"
+  },
+  {
+    "word": "সুরকার",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "গানের কথায় ধুন বসিয়ে গান বাঁধেন যিনি",
+    "shortClue": "সংগীত রচয়িতা"
+  },
+  {
+    "word": "আবৃত্তি",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "কবিতা সুন্দর উচ্চারণে জোরে পড়ে শোনানো",
+    "shortClue": "কবিতা পাঠ"
+  },
+  {
+    "word": "পরিচালক",
+    "topics": [
+      "arts",
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "সিনেমা বা নাটক কীভাবে হবে তা ঠিক করেন যিনি",
+    "shortClue": "নির্দেশক"
+  },
+  {
+    "word": "কারুকাজ",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "সূক্ষ্ম হাতের নকশা বা অলংকরণ",
+    "shortClue": "সূক্ষ্ম অলংকরণ"
+  },
+  {
+    "word": "প্রচ্ছদ",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "বইয়ের মলাটে আঁকা ছবি বা নকশা",
+    "shortClue": "মলাটের ছবি"
+  },
+  {
+    "word": "কত্থক",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ঘুঙুরের ঝংকারে দ্রুত পা ফেলা উত্তর ভারতীয় ধ্রুপদি নাচ",
+    "shortClue": "ধ্রুপদি নাচ"
+  },
+  {
+    "word": "ঘুঙুর",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "নাচের সময় পায়ে বাঁধা ছোট ঘণ্টির মালা",
+    "shortClue": "পায়ের ঘণ্টি"
+  },
+  {
+    "word": "দেয়ালচিত্র",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "দালানের গায়ে আঁকা বিশাল ছবি",
+    "shortClue": "দালানের ছবি"
+  },
+  {
+    "word": "অন্ত্যমিল",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "কবিতার দুই চরণের শেষ ধ্বনি একরকম হওয়া",
+    "shortClue": "চরণশেষের ঐক্য"
+  },
+  {
+    "word": "উপমা",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "কবিতায় একটির সঙ্গে আরেকটির তুলনা, যেমন চাঁদের মতো মুখ",
+    "shortClue": "তুলনার অলংকার"
+  },
+  {
+    "word": "ছদ্মনাম",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "লেখক আসল পরিচয় ঢাকতে যে বানানো পদবি ব্যবহার করেন, যেমন বনফুল",
+    "shortClue": "কলমের পরিচয়"
+  },
+  {
+    "word": "প্রকাশক",
+    "topics": [
+      "arts",
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "বই ছাপিয়ে বাজারে আনেন যিনি",
+    "shortClue": "বইয়ের কারবারি"
+  },
+  {
+    "word": "জীবনী",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "কোনো মানুষের জন্ম থেকে শেষ পর্যন্ত কাজের লেখা বৃত্তান্ত",
+    "shortClue": "ব্যক্তির কাহিনি"
+  },
+  {
+    "word": "সাহিত্য",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "গল্প, কবিতা, নাটক মিলিয়ে লেখার শিল্প",
+    "shortClue": "লেখার শিল্প"
+  },
+  {
+    "word": "থালা",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ভাত বেড়ে খাওয়ার বড় গোল পাত্র",
+    "shortClue": "খাওয়ার পাত্র"
+  },
+  {
+    "word": "বাটি",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "তরকারি বা ডাল রাখার ছোট গোল পাত্র",
+    "shortClue": "ছোট পাত্র"
+  },
+  {
+    "word": "গ্লাস",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "জল বা শরবত খাওয়ার পাত্র",
+    "shortClue": "পানপাত্র"
+  },
+  {
+    "word": "জগ",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "হাতলওয়ালা পানি রাখার বড় পাত্র",
+    "shortClue": "পানির পাত্র"
+  },
+  {
+    "word": "কলসি",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "কাঁখে করে পুকুর থেকে জল আনার মাটির পাত্র",
+    "shortClue": "মাটির পাত্র"
+  },
+  {
+    "word": "ঝাড়ু",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ঘর থেকে ধুলোবালি সরানোর শলার গোছা",
+    "shortClue": "শলার গোছা"
+  },
+  {
+    "word": "বালতি",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "হাতলওয়ালা জল রাখার বড় পাত্র",
+    "shortClue": "জলের পাত্র"
+  },
+  {
+    "word": "তালা",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "চাবি দিয়ে খোলা-বন্ধ করা দরজার আটকানি",
+    "shortClue": "দরজার আটকানি"
+  },
+  {
+    "word": "পেয়ালা",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "চা খাওয়ার হাতলওয়ালা ছোট পাত্র",
+    "shortClue": "চায়ের পাত্র"
+  },
+  {
+    "word": "খুন্তি",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "রান্নার সময় নাড়াচাড়ার চ্যাপ্টা হাতা",
+    "shortClue": "রান্নার হাতা"
+  },
+  {
+    "word": "ছাঁকনি",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "চা বা ডালের পানি ঝরানোর জালিদার বাসন",
+    "shortClue": "চায়ের জালি"
+  },
+  {
+    "word": "শিলপাটা",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "হলুদ-মরিচ বাটার চ্যাপ্টা পাথর আর নোড়া",
+    "shortClue": "বাটার পাথর"
+  },
+  {
+    "word": "পিঁড়ি",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "মেঝেতে বসার নিচু কাঠের আসন",
+    "shortClue": "নিচু আসন"
+  },
+  {
+    "word": "ঘড়ি",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "দেয়ালে ঝোলে বা হাতে বাঁধা, সময় দেখায়",
+    "shortClue": "সময়যন্ত্র"
+  },
+  {
+    "word": "আয়না",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "যাতে নিজের মুখ দেখা যায়",
+    "shortClue": "দর্পণ"
+  },
+  {
+    "word": "খাট",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "কাঠের পায়াওয়ালা শোয়ার বড় আসবাব",
+    "shortClue": "শোয়ার আসবাব"
+  },
+  {
+    "word": "মোড়া",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "বেত বা বাঁশে বোনা ছোট গোল আসন",
+    "shortClue": "বেতের আসন"
+  },
+  {
+    "word": "দেরাজ",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "টেবিল বা আলমারির টেনে খোলা খোপ",
+    "shortClue": "টানা খোপ"
+  },
+  {
+    "word": "সিন্দুক",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "টাকা-গয়না রাখার মজবুত লোহার বাক্স",
+    "shortClue": "লোহার বাক্স"
+  },
+  {
+    "word": "বাক্স",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "জিনিস রাখার ঢাকনাওয়ালা চৌকো আধার",
+    "shortClue": "ঢাকনার আধার"
+  },
+  {
+    "word": "ঝুড়ি",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "বাঁশ বা বেতের বোনা খোলা পাত্র",
+    "shortClue": "বোনা পাত্র"
+  },
+  {
+    "word": "হারিকেন",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "কাচে ঘেরা কেরোসিনের লন্ঠন",
+    "shortClue": "কেরোসিনের বাতি"
+  },
+  {
+    "word": "পাখা",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "গরমে হাওয়া দেওয়ার জিনিস, হাতে বা বিদ্যুতে চলে",
+    "shortClue": "হাওয়ার যন্ত্র"
+  },
+  {
+    "word": "সুই",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "সুতা পরিয়ে সেলাইয়ের সরু ধারালো কাঠি",
+    "shortClue": "সেলাইয়ের কাঠি"
+  },
+  {
+    "word": "সুতা",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "সেলাই আর বোনার জন্য পাকানো আঁশ",
+    "shortClue": "সেলাইয়ের আঁশ"
+  },
+  {
+    "word": "বোতল",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "সরু মুখের কাচ বা প্লাস্টিকের পাত্র",
+    "shortClue": "সরু মুখের পাত্র"
+  },
+  {
+    "word": "বস্তা",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "চাল-ডাল ভরার চটের বড় থলে",
+    "shortClue": "চটের থলে"
+  },
+  {
+    "word": "দড়ি",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "পাট বা সুতা পাকিয়ে তৈরি লম্বা রশি",
+    "shortClue": "রশি"
+  },
+  {
+    "word": "গামছা",
+    "topics": [
+      "home",
+      "localCulture"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "লাল-সাদা চেকের পাতলা সুতি তোয়ালে",
+    "shortClue": "সুতি তোয়ালে"
+  },
+  {
+    "word": "লেপ",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "শীতে গায়ে দেওয়ার তুলাভরা মোটা আবরণ",
+    "shortClue": "শীতের আবরণ"
+  },
+  {
+    "word": "মেঝে",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ঘরের নিচের পাকা বা মাটির তল",
+    "shortClue": "ঘরের তল"
+  },
+  {
+    "word": "চৌকাঠ",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "দরজার চার দিকের ফ্রেম, বিশেষ করে নিচের দিকটি",
+    "shortClue": "দরজার ফ্রেম"
+  },
+  {
+    "word": "ছুরি",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ফল বা সবজি কাটার ধারালো ফলা",
+    "shortClue": "কাটার ফলা"
+  },
+  {
+    "word": "হাতুড়ি",
+    "topics": [
+      "home",
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "পেরেক ঠোকার ভারী মাথার যন্ত্র",
+    "shortClue": "পেরেক ঠোকা"
+  },
+  {
+    "word": "টব",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "গাছ লাগানোর মাটি ভরা পাত্র",
+    "shortClue": "গাছের পাত্র"
+  },
+  {
+    "word": "দেশলাই",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "কাঠির মাথা ঘষে আগুন জ্বালানোর ছোট বাক্স",
+    "shortClue": "আগুনের কাঠি"
+  },
+  {
+    "word": "আলনা",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "জামাকাপড় ঝুলিয়ে রাখার কাঠের তাক",
+    "shortClue": "কাপড়ের তাক"
+  },
+  {
+    "word": "গয়না",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "সোনা-রুপার হার, চুড়ি, দুল",
+    "shortClue": "অলংকার"
+  },
+  {
+    "word": "পুলিশ",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "আইন রক্ষা আর অপরাধী ধরার বাহিনীর সদস্য",
+    "shortClue": "আইনরক্ষী"
+  },
+  {
+    "word": "দারোয়ান",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "বাড়ি বা অফিসের ফটক পাহারা দেন যিনি",
+    "shortClue": "ফটকরক্ষী"
+  },
+  {
+    "word": "চালক",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "বাস, ট্রাক বা গাড়ির স্টিয়ারিং ধরেন যিনি",
+    "shortClue": "ড্রাইভার"
+  },
+  {
+    "word": "মালি",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "বাগানে গাছের যত্ন নেন যিনি",
+    "shortClue": "বাগানের কর্মী"
+  },
+  {
+    "word": "কসাই",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "পশু জবাই করে মাংস বিক্রি করেন যিনি",
+    "shortClue": "মাংস বিক্রেতা"
+  },
+  {
+    "word": "মুদি",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "চাল, ডাল, তেলের মতো নিত্যপণ্যের দোকানদার",
+    "shortClue": "দোকানদার"
+  },
+  {
+    "word": "স্বর্ণকার",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "হার, চুড়ি, দুলের মতো দামি গয়না গড়েন যিনি",
+    "shortClue": "স্যাকরা"
+  },
+  {
+    "word": "কুলি",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "স্টেশনে মাথায় করে মালপত্র বয়ে দেন যিনি",
+    "shortClue": "মালবাহক"
+  },
+  {
+    "word": "হিসাবরক্ষক",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "অফিসের আয়-ব্যয়ের খাতা মেলান যিনি",
+    "shortClue": "খাতা মেলানো কর্মী"
+  },
+  {
+    "word": "গ্রন্থাগারিক",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "লাইব্রেরির বই সাজিয়ে রাখেন আর ধার দেন যিনি",
+    "shortClue": "লাইব্রেরির কর্মী"
+  },
+  {
+    "word": "মাহুত",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "হাতির পিঠে বসে তাকে চালান যিনি",
+    "shortClue": "হাতির চালক"
+  },
+  {
+    "word": "রাখাল",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "মাঠে গরু-ছাগল চরান যিনি",
+    "shortClue": "গোচারক"
+  },
+  {
+    "word": "সাপুড়ে",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ঝাঁপি খুলে বাঁশির সুরে ফণা তোলা দেখান যিনি",
+    "shortClue": "ঝাঁপির খেলোয়াড়"
+  },
+  {
+    "word": "কবিরাজ",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "গাছগাছড়ার ওষুধে চিকিৎসা করেন যিনি",
+    "shortClue": "দেশি চিকিৎসক"
+  },
+  {
+    "word": "কারিগর",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "হাতের কাজে দক্ষ শ্রমিক",
+    "shortClue": "দক্ষ কর্মী"
+  },
+  {
+    "word": "শ্রমিক",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "কারখানায় গায়ে খেটে মজুরি পান যিনি",
+    "shortClue": "মজুর"
+  },
+  {
+    "word": "কাঁসারি",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "পিতল আর মিশ্র ধাতুর থালাবাটি গড়েন যিনি",
+    "shortClue": "বাসনের কারিগর"
+  },
+  {
+    "word": "উপস্থাপক",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "অনুষ্ঠানে মঞ্চে দাঁড়িয়ে সবাইকে পরিচয় করিয়ে দেন যিনি",
+    "shortClue": "অনুষ্ঠান সঞ্চালক"
+  },
+  {
+    "word": "দোকানি",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "পসরা সাজিয়ে খদ্দেরের কাছে জিনিস বেচেন যিনি",
+    "shortClue": "বিক্রেতা"
+  },
+  {
+    "word": "কাণ্ডারি",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "নৌকার হাল ধরে দিক ঠিক রাখেন যিনি",
+    "shortClue": "হালের মাঝি"
+  },
+  {
+    "word": "বিমানবালা",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "উড়োজাহাজে যাত্রীদের খাবার আর নিরাপত্তার খেয়াল রাখেন যিনি",
+    "shortClue": "আকাশসেবিকা"
+  },
+  {
+    "word": "ঠিকাদার",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "চুক্তিতে দালান বা রাস্তা তৈরির কাজ নেন যিনি",
+    "shortClue": "চুক্তির কারবারি"
+  },
+  {
+    "word": "ডুবুরি",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "জলের তলায় নেমে খোঁজাখুঁজি করেন যিনি",
+    "shortClue": "পানিতলের কর্মী"
+  },
+  {
+    "word": "আলোকচিত্রী",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ক্যামেরা হাতে ছবি তোলেন যিনি",
+    "shortClue": "ফটো শিল্পী"
+  },
+  {
+    "word": "দোভাষী",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "দুই জবানের মানুষের কথা মুখে মুখে তরজমা করেন যিনি",
+    "shortClue": "মৌখিক অনুবাদক"
+  },
+  {
+    "word": "জাদুকর",
+    "topics": [
+      "professions",
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "হাতের কারসাজিতে তাক লাগানো খেলা দেখান যিনি",
+    "shortClue": "ভেলকিবাজ"
+  },
+  {
+    "word": "ভূতত্ত্ববিদ",
+    "topics": [
+      "professions",
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "মাটি আর শিলার গঠন নিয়ে গবেষণা করেন যিনি",
+    "shortClue": "শিলার বিজ্ঞানী"
+  },
+  {
+    "word": "জ্যৈষ্ঠ",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "বৈশাখের পরের বাংলা মাস, আম-কাঁঠালের মধুমাস",
+    "shortClue": "মধুমাস"
+  },
+  {
+    "word": "আষাঢ়",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "বর্ষার প্রথম বাংলা মাস, রথ টানা হয় এ সময়ে",
+    "shortClue": "বর্ষার প্রথম মাস"
+  },
+  {
+    "word": "ভাদ্র",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "শ্রাবণের পরের বাংলা মাস, তাল পাকে",
+    "shortClue": "তাল পাকার মাস"
+  },
+  {
+    "word": "আশ্বিন",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "শরতের বাংলা মাস, কাশফুল আর পূজার সময়",
+    "shortClue": "দুর্গাপূজার মাস"
+  },
+  {
+    "word": "কার্তিক",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "আশ্বিনের পরের বাংলা মাস, হেমন্তের শুরু",
+    "shortClue": "হেমন্তের প্রথম মাস"
+  },
+  {
+    "word": "অগ্রহায়ণ",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "নবান্নের বাংলা মাস, নতুন ধান কাটা হয়",
+    "shortClue": "নবান্নের মাস"
+  },
+  {
+    "word": "মাঘ",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "পৌষের পরের কনকনে শীতের বাংলা মাস",
+    "shortClue": "শীতের মাস"
+  },
+  {
+    "word": "পুতুলনাচ",
+    "topics": [
+      "localCulture",
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "সুতোয় বাঁধা কাঠের ছোট মূর্তি দিয়ে মঞ্চে পালা দেখানো",
+    "shortClue": "সুতোর পালা"
+  },
+  {
+    "word": "বায়োস্কোপ",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "মেলায় বাক্সের ফুটোয় চোখ রেখে ছবি দেখার খেলা",
+    "shortClue": "বাক্সের ছবি"
+  },
+  {
+    "word": "ভাইফোঁটা",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "কার্তিকে বোনেরা ভ্রাতার কপালে চন্দনের টিপ পরায় যে উৎসবে",
+    "shortClue": "বোনের শুভকামনা"
+  },
+  {
+    "word": "দোল",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ফাল্গুনী পূর্ণিমায় আবির খেলার রঙের উৎসব",
+    "shortClue": "রঙের উৎসব"
+  },
+  {
+    "word": "আবির",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "দোলে একে অন্যকে মাখানো রঙিন গুঁড়া",
+    "shortClue": "রঙের গুঁড়া"
+  },
+  {
+    "word": "শীতলপাটি",
+    "topics": [
+      "localCulture",
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "মুর্তা বেতে বোনা ঠান্ডা আরামের সিলেটি মাদুর",
+    "shortClue": "সিলেটি মাদুর"
+  },
+  {
+    "word": "টিপ",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "কপালে পরা রঙিন ছোট ফোঁটা",
+    "shortClue": "কপালের ফোঁটা"
+  },
+  {
+    "word": "চুড়ি",
+    "topics": [
+      "localCulture",
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "হাতে পরা কাচ বা সোনার গোল বালা",
+    "shortClue": "হাতের বালা"
+  },
+  {
+    "word": "নূপুর",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "পায়ে পরা রুনুঝুনু বাজা গয়না",
+    "shortClue": "পায়ের গয়না"
+  },
+  {
+    "word": "পাঞ্জাবি",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "উৎসবে ছেলেরা পরে এমন লম্বা ঢিলা জামা",
+    "shortClue": "লম্বা জামা"
+  },
+  {
+    "word": "ফতুয়া",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "খাটো হাতার ঢিলা সুতি জামা",
+    "shortClue": "খাটো জামা"
+  },
+  {
+    "word": "পান",
+    "topics": [
+      "localCulture",
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "সুপারি আর চুন দিয়ে খাওয়া সবুজ পাতা",
+    "shortClue": "সুপারির সঙ্গী"
+  },
+  {
+    "word": "নাড়ু",
+    "topics": [
+      "localCulture",
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "নারকেল আর গুড়ের ছোট গোল মিষ্টি",
+    "shortClue": "নারকেলের গোল্লা"
+  },
+  {
+    "word": "ঢাক",
+    "topics": [
+      "localCulture",
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "দুর্গাপূজায় কাঠি দিয়ে বাজানো বড় ঢোল",
+    "shortClue": "পূজার বাদ্য"
+  },
+  {
+    "word": "পালা",
+    "topics": [
+      "localCulture",
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "যাত্রা বা লোকগানের কাহিনিভিত্তিক পুরো একটি আসর",
+    "shortClue": "যাত্রার কাহিনি"
+  },
+  {
+    "word": "সাম্পান",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "চট্টগ্রামের উঁচু গলুইয়ের বাঁকা নৌকা",
+    "shortClue": "চাটগাঁর নৌকা"
+  },
+  {
+    "word": "ডিঙি",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "খাল-বিলে চলা ছোট সরু নৌকা",
+    "shortClue": "ছোট নৌকা"
+  },
+  {
+    "word": "হাট",
+    "topics": [
+      "localCulture",
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "গ্রামে সপ্তাহের নির্দিষ্ট দিনে বসা খোলা বাজার",
+    "shortClue": "গ্রামের বাজার"
+  },
+  {
+    "word": "উৎসব",
+    "topics": [
+      "localCulture",
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "পার্বণ বা আনন্দ-আয়োজনের সময়, যেমন পূজা বা ঈদ",
+    "shortClue": "পার্বণ"
+  },
+  {
+    "word": "শান্তিনিকেতন",
+    "topics": [
+      "localCulture",
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "বীরভূমে রবীন্দ্রনাথের বিশ্বভারতীর শহর",
+    "shortClue": "কবিগুরুর আশ্রম"
+  },
+  {
+    "word": "মধুসূদন",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "মেঘনাদবধ কাব্যের কবি, অমিত্রাক্ষর ছন্দের জনক",
+    "shortClue": "মেঘনাদবধের কবি"
+  },
+  {
+    "word": "বিদ্যাসাগর",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "বর্ণপরিচয় লিখে শিশুশিক্ষার পথ দেখানো সমাজসংস্কারক",
+    "shortClue": "বর্ণপরিচয়ের লেখক"
+  },
+  {
+    "word": "শরৎচন্দ্র",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "দেবদাস আর শ্রীকান্তের জনপ্রিয় কথাসাহিত্যিক",
+    "shortClue": "দেবদাসের লেখক"
+  },
+  {
+    "word": "রোকেয়া",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "সুলতানার স্বপ্ন লিখে নারীশিক্ষার পথ দেখানো সমাজসংস্কারক",
+    "shortClue": "নারীশিক্ষার অগ্রদূত"
+  },
+  {
+    "word": "জয়নুল",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "বাংলাদেশের শিল্পাচার্য, ঢাকা চারুকলার প্রতিষ্ঠাতা",
+    "shortClue": "শিল্পাচার্য"
+  },
+  {
+    "word": "অবনীন্দ্রনাথ",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "ক্ষীরের পুতুলের লেখক, বেঙ্গল স্কুলের পথিকৃৎ চিত্রশিল্পী",
+    "shortClue": "ক্ষীরের পুতুলের লেখক"
+  },
+  {
+    "word": "মহাস্থানগড়",
+    "topics": [
+      "geography",
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "বগুড়ায় প্রাচীন পুণ্ড্রনগরের ধ্বংসাবশেষ",
+    "shortClue": "প্রাচীন পুণ্ড্রনগর"
+  },
+  {
+    "word": "পাহাড়পুর",
+    "topics": [
+      "geography",
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "নওগাঁয় প্রাচীন বৌদ্ধ মহাবিহারের প্রত্নস্থল, বিশ্ব ঐতিহ্য",
+    "shortClue": "বৌদ্ধ মহাবিহার"
+  }
+]
