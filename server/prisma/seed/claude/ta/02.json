@@ -1,0 +1,5036 @@
+[
+  {
+    "word": "மனம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "எண்ணமும் உணர்வும் தங்கும் உள்ளம்",
+    "shortClue": "உள்ளம்"
+  },
+  {
+    "word": "பசி",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "உணவு வேண்டும் என்று தோன்றும் உணர்வு",
+    "shortClue": "உணவு ஏக்கம்"
+  },
+  {
+    "word": "தாகம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "நீர் அருந்தத் தூண்டும் உணர்வு",
+    "shortClue": "நீர் வேட்கை"
+  },
+  {
+    "word": "சிந்தனை",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ஆழ்ந்து யோசிக்கும் மனச் செயல்",
+    "shortClue": "ஆழ்ந்த யோசனை"
+  },
+  {
+    "word": "பாசம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "குடும்பத்தினரிடம் காட்டும் அன்பு",
+    "shortClue": "உறவு அன்பு"
+  },
+  {
+    "word": "சினம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "கோபத்தைக் குறிக்கும் இலக்கியச் சொல்",
+    "shortClue": "கடுங்கோபம்"
+  },
+  {
+    "word": "வருத்தம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "மனத்தில் தோன்றும் துயர உணர்வு",
+    "shortClue": "மனக்கவலை"
+  },
+  {
+    "word": "துன்பம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "வாழ்வில் வரும் கஷ்டமும் வேதனையும்",
+    "shortClue": "இடர்"
+  },
+  {
+    "word": "ஆனந்தம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "உள்ளம் பொங்கும் பெருமகிழ்வு",
+    "shortClue": "பேருவகை"
+  },
+  {
+    "word": "நிம்மதி",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "கவலை நீங்கிய அமைதியான மனநிலை",
+    "shortClue": "மன அமைதி"
+  },
+  {
+    "word": "பதற்றம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "அச்சத்தால் வரும் படபடப்பு",
+    "shortClue": "படபடப்பு நிலை"
+  },
+  {
+    "word": "தைரியம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ஆபத்தை அஞ்சாமல் எதிர்கொள்ளும் மனவலிமை",
+    "shortClue": "மனவுறுதி"
+  },
+  {
+    "word": "அடக்கம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "தற்பெருமை காட்டாத பணிவு",
+    "shortClue": "பணிவு"
+  },
+  {
+    "word": "கர்வம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "தன்னைப் பற்றிய மிகையான பெருமிதம்",
+    "shortClue": "தலைக்கனம்"
+  },
+  {
+    "word": "சோர்வு",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "கடும் உழைப்புக்குப் பின் வரும் களைப்பு",
+    "shortClue": "களைப்பு"
+  },
+  {
+    "word": "உற்சாகம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "செயலில் காட்டும் துடிப்பான ஊக்கம்",
+    "shortClue": "உள்ளக் களிப்பு"
+  },
+  {
+    "word": "ஆர்வம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ஒன்றை அறிய விரும்பும் ஈடுபாடு",
+    "shortClue": "ஈடுபாடு"
+  },
+  {
+    "word": "பிடிவாதம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "தன் கருத்தை விட்டுக்கொடுக்காத அடம்",
+    "shortClue": "அடம்"
+  },
+  {
+    "word": "சந்தேகம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "உண்மைதானா என்ற ஐயப்பாடு",
+    "shortClue": "ஐயப்பாடு உணர்வு"
+  },
+  {
+    "word": "மன்னிப்பு",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "பிறர் செய்த தவறைப் பொறுத்தருளுதல்",
+    "shortClue": "பிழை பொறுத்தல்"
+  },
+  {
+    "word": "நன்றி",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "உதவியவருக்குத் தெரிவிக்கும் கைம்மாறு உணர்வு",
+    "shortClue": "கைம்மாறு உணர்வு"
+  },
+  {
+    "word": "மரியாதை",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "பெரியோருக்குக் காட்டும் கண்ணியம்",
+    "shortClue": "கண்ணியம்"
+  },
+  {
+    "word": "புன்னகை",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "உதடுகளில் மலரும் மென்சிரிப்பு",
+    "shortClue": "மென்சிரிப்பு"
+  },
+  {
+    "word": "விழிப்பு",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "உறக்கம் கலைந்த நிலை",
+    "shortClue": "துயில் நீக்கம்"
+  },
+  {
+    "word": "காலம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "கடந்து செல்லும் பொழுதின் ஓட்டம்",
+    "shortClue": "பொழுது"
+  },
+  {
+    "word": "விடியல்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "இருள் விலகிக் கதிரொளி வரும் நேரம்",
+    "shortClue": "அதிகாலை"
+  },
+  {
+    "word": "அந்தி",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "பகல் முடிந்து இருள் சூழும் நேரம்",
+    "shortClue": "மாலைப்பொழுது"
+  },
+  {
+    "word": "இளமை",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "வாலிபம் ததும்பும் பருவம்",
+    "shortClue": "வாலிபம்"
+  },
+  {
+    "word": "முதுமை",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "வயதான பிற்காலப் பருவம்",
+    "shortClue": "மூப்பு"
+  },
+  {
+    "word": "குடும்பம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "பெற்றோரும் பிள்ளைகளும் சேர்ந்து வாழும் அமைப்பு",
+    "shortClue": "இல்லறம்"
+  },
+  {
+    "word": "தாத்தா",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "அப்பாவின் அல்லது அம்மாவின் தந்தை",
+    "shortClue": "பாட்டனார்"
+  },
+  {
+    "word": "பாட்டி",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "அப்பாவின் அல்லது அம்மாவின் தாய்",
+    "shortClue": "மூதாட்டி"
+  },
+  {
+    "word": "மாமா",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "அம்மாவின் உடன்பிறந்த ஆண்",
+    "shortClue": "தாயின் சகோதரன்"
+  },
+  {
+    "word": "உறவினர்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "குடும்ப வழியில் தொடர்புடையவர்",
+    "shortClue": "சொந்தக்காரர்"
+  },
+  {
+    "word": "தோழி",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "நெருக்கமான பெண் நண்பர்",
+    "shortClue": "சிநேகிதி"
+  },
+  {
+    "word": "வினா",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "விடை தேடும் கேள்வி",
+    "shortClue": "கேள்வி"
+  },
+  {
+    "word": "விடை",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "கேள்விக்குரிய சரியான பதில்",
+    "shortClue": "பதில்"
+  },
+  {
+    "word": "வாக்கியம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "முழுக் கருத்தைத் தரும் சொற்றொடர்",
+    "shortClue": "சொற்றொடர்"
+  },
+  {
+    "word": "சாலை",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "வாகனங்கள் ஓடும் அகன்ற பாதை",
+    "shortClue": "பெருவழி"
+  },
+  {
+    "word": "பேருந்து",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "பலர் ஒன்றாகப் பயணிக்கும் பெரிய வாகனம்",
+    "shortClue": "பொது வாகனம்"
+  },
+  {
+    "word": "தொடருந்து",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "தண்டவாளத்தில் ஓடும் நீண்ட ஊர்தி",
+    "shortClue": "இரயில்"
+  },
+  {
+    "word": "பெட்டி",
+    "topics": [
+      "general",
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "பொருட்களை வைக்கும் மூடியுள்ள கலன்",
+    "shortClue": "பேழை"
+  },
+  {
+    "word": "கோடி",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "நூறு இலட்சம் கொண்ட எண்ணிக்கை",
+    "shortClue": "பெரும் எண்"
+  },
+  {
+    "word": "இரட்டை",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ஒரே பிரசவத்தில் பிறந்த இருவர்",
+    "shortClue": "இணைப் பிறப்பு"
+  },
+  {
+    "word": "மர்மம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "விளங்காமல் மறைந்திருக்கும் நிகழ்வு",
+    "shortClue": "புதிர்நிலை"
+  },
+  {
+    "word": "ஆரம்பம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ஒரு செயல் தொடங்கும் முதல் நிலை",
+    "shortClue": "தொடக்கநிலை"
+  },
+  {
+    "word": "அதிர்ஷ்டம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "எதிர்பாராமல் கிடைக்கும் நல்ல பேறு",
+    "shortClue": "நற்பேறு"
+  },
+  {
+    "word": "விதி",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "முன்பே எழுதப்பட்டதாக நம்பும் வாழ்வின் போக்கு",
+    "shortClue": "ஊழ்வினை"
+  },
+  {
+    "word": "தோல்வி",
+    "topics": [
+      "general",
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "முயற்சி பலிக்காத நிலை",
+    "shortClue": "பின்னடைவு"
+  },
+  {
+    "word": "நீலம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "தெளிந்த வானத்தின் நிறம்",
+    "shortClue": "வான் நிறம்"
+  },
+  {
+    "word": "வெண்மை",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "பாலும் பனியும் கொண்ட நிறம்",
+    "shortClue": "பால் நிறம்"
+  },
+  {
+    "word": "செவ்வகம்",
+    "topics": [
+      "general",
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "நீண்ட சதுர வடிவம்",
+    "shortClue": "நீள்சதுரம்"
+  },
+  {
+    "word": "வடிவம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "பொருளின் உருவ அமைப்பு",
+    "shortClue": "உருவம்"
+  },
+  {
+    "word": "ஓய்வு",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "உழைப்புக்குப் பின் எடுக்கும் இளைப்பாறல்",
+    "shortClue": "இளைப்பாறல்"
+  },
+  {
+    "word": "பேச்சு",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "வாயால் கருத்தைச் சொல்லும் செயல்",
+    "shortClue": "உரை"
+  },
+  {
+    "word": "உயரம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "அடியிலிருந்து மேல் நுனி வரையான அளவு",
+    "shortClue": "நெடுமை"
+  },
+  {
+    "word": "வேடிக்கை",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "சிரிக்க வைக்கும் விளையாட்டுச் செயல்",
+    "shortClue": "நகைச்சுவை"
+  },
+  {
+    "word": "விருப்பம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "மனம் நாடி விழையும் ஒன்று",
+    "shortClue": "விழைவு"
+  },
+  {
+    "word": "சுதந்திரம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "யாருக்கும் அடிமைப்படாத நிலை",
+    "shortClue": "விடுதலை"
+  },
+  {
+    "word": "அனுபவம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "வாழ்க்கையில் பெற்ற பட்டறிவு",
+    "shortClue": "பட்டறிவு"
+  },
+  {
+    "word": "கதை",
+    "topics": [
+      "general",
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "கேட்போரைக் கவரும் நிகழ்வுகளின் புனைவு",
+    "shortClue": "புனைவு"
+  },
+  {
+    "word": "உரிமை",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ஒருவருக்கு நியாயமாகச் சேர வேண்டியது",
+    "shortClue": "தகுதிப் பங்கு"
+  },
+  {
+    "word": "ஒப்பந்தம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "இரு தரப்பும் ஏற்கும் உடன்படிக்கை",
+    "shortClue": "உடன்படிக்கை"
+  },
+  {
+    "word": "வேறுபாடு",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "இரண்டுக்கு இடையிலான மாறுதல்",
+    "shortClue": "வித்தியாசம்"
+  },
+  {
+    "word": "மாற்றம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "பழையது புதிய நிலைக்குச் செல்லுதல்",
+    "shortClue": "திரிபு"
+  },
+  {
+    "word": "சந்திப்பு",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "இருவர் நேரில் கண்டு பேசும் நிகழ்வு",
+    "shortClue": "நேர்காணல்"
+  },
+  {
+    "word": "வாழ்த்து",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "நலம் பெற வேண்டிக் கூறும் சொல்",
+    "shortClue": "ஆசி மொழி"
+  },
+  {
+    "word": "கொண்டாட்டம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "மகிழ்ச்சியுடன் விழா எடுக்கும் நிகழ்வு",
+    "shortClue": "குதூகலம்"
+  },
+  {
+    "word": "பரபரப்பு",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "அவசரம் கலந்த கலக்கம்",
+    "shortClue": "அமளி"
+  },
+  {
+    "word": "கட்டளை",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "மேலிருப்பவர் இடும் ஆணை",
+    "shortClue": "ஆணை"
+  },
+  {
+    "word": "எச்சரிக்கை",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "வரும் ஆபத்தை முன்கூட்டியே அறிவித்தல்",
+    "shortClue": "முன்னறிவிப்பு"
+  },
+  {
+    "word": "சேமிப்பு",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "எதிர்காலத்துக்காக ஒதுக்கி வைத்த பணம்",
+    "shortClue": "ஒதுக்கிய பணம்"
+  },
+  {
+    "word": "வலிமை",
+    "topics": [
+      "general",
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "உடலிலும் உள்ளத்திலும் உள்ள பலம்",
+    "shortClue": "பலம்"
+  },
+  {
+    "word": "படகு",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "துடுப்பால் செலுத்தும் சிறு நீர் ஊர்தி",
+    "shortClue": "தோணி"
+  },
+  {
+    "word": "நாடோடி",
+    "topics": [
+      "general",
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ஊர் ஊராய்த் திரிந்து வாழ்பவர்",
+    "shortClue": "அலைகுடி"
+  },
+  {
+    "word": "முன்னேற்றம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "வாழ்வில் படிப்படியாக உயர்ந்து செல்லுதல்",
+    "shortClue": "வளர்ச்சி"
+  },
+  {
+    "word": "பொழுதுபோக்கு",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ஓய்வு நேரத்தில் மனம் விரும்பிச் செய்வது",
+    "shortClue": "ஓய்வுநேர விருப்பம்"
+  },
+  {
+    "word": "மரம்",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "கிளைகளும் இலைகளும் கொண்ட நெடிய தாவரம்",
+    "shortClue": "விருட்சம்"
+  },
+  {
+    "word": "கிளை",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "அடிமரத்திலிருந்து பிரிந்து செல்லும் பகுதி",
+    "shortClue": "கொப்பு"
+  },
+  {
+    "word": "மொட்டு",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "இன்னும் மலராத பூ",
+    "shortClue": "அரும்பு"
+  },
+  {
+    "word": "விதை",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "முளைத்துச் செடியாக வளரும் கரு",
+    "shortClue": "முளைக்கும் கரு"
+  },
+  {
+    "word": "புல்",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "பசுக்கள் மேயும் தரைத் தாவரம்",
+    "shortClue": "மேய்ச்சல் தழை"
+  },
+  {
+    "word": "கொடி",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "பற்றிப் படர்ந்து வளரும் தாவரம்",
+    "shortClue": "படர் தாவரம்"
+  },
+  {
+    "word": "முள்",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ரோசாச் செடியில் குத்தும் கூர்முனை",
+    "shortClue": "கூர்முனை"
+  },
+  {
+    "word": "பனி",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "குளிர்கால அதிகாலையில் புல்லில் படியும் ஈரம்",
+    "shortClue": "குளிர் துளி"
+  },
+  {
+    "word": "இடி",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "மின்னலைத் தொடர்ந்து கேட்கும் பெருமுழக்கம்",
+    "shortClue": "வான் முழக்கம்"
+  },
+  {
+    "word": "தூறல்",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "மெல்லிய சிறு மழைத்துளிகள்",
+    "shortClue": "சாரல்"
+  },
+  {
+    "word": "வெள்ளம்",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "கரை மீறிப் பாயும் பெருநீர்",
+    "shortClue": "பெருக்கு"
+  },
+  {
+    "word": "சூறாவளி",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "சுழன்றடிக்கும் கடும் காற்று",
+    "shortClue": "சுழல்காற்று"
+  },
+  {
+    "word": "அலை",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "கடலில் எழுந்து கரையில் விழும் நீர்",
+    "shortClue": "கடல் எழுச்சி"
+  },
+  {
+    "word": "மணல்",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "கடற்கரையில் பரவிக் கிடக்கும் நுண் துகள்",
+    "shortClue": "கடற்கரைத் துகள்"
+  },
+  {
+    "word": "கரை",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ஆற்றின் இருபுறமும் உள்ள ஓரப் பகுதி",
+    "shortClue": "நீர் ஓரம்"
+  },
+  {
+    "word": "பாறை",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "கடினமான பெரிய கல்",
+    "shortClue": "பெருங்கல்"
+  },
+  {
+    "word": "கல்",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "தெருவில் கிடக்கும் கடினமான சிறு துண்டு",
+    "shortClue": "சிறு பாறை"
+  },
+  {
+    "word": "மண்",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "பயிர் வளரும் நிலத்தின் மேற்பரப்பு",
+    "shortClue": "பயிர் நிலம்"
+  },
+  {
+    "word": "சேறு",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "நீர் கலந்து குழைந்த மண்",
+    "shortClue": "குழைமண்"
+  },
+  {
+    "word": "குகை",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "மலையில் உள்ள இயற்கைக் குடைவு",
+    "shortClue": "மலைக்குடைவு"
+  },
+  {
+    "word": "சரிவு",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "மலையின் சாய்வான பக்கம்",
+    "shortClue": "சாய்வு"
+  },
+  {
+    "word": "உச்சி",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "மலையின் மிக மேலான முனை",
+    "shortClue": "முகடு"
+  },
+  {
+    "word": "நட்சத்திரம்",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "இரவு வானில் மின்னும் தொலைதூர ஒளி",
+    "shortClue": "தாரகை"
+  },
+  {
+    "word": "கோடை",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "வெப்பம் மிகுந்த பருவம்",
+    "shortClue": "வேனில்"
+  },
+  {
+    "word": "குளிர்",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "உடல் நடுங்கும் தட்பநிலை",
+    "shortClue": "தட்பம்"
+  },
+  {
+    "word": "தண்டு",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "இலைகளையும் பூக்களையும் தாங்கும் செடியின் நடுப்பகுதி",
+    "shortClue": "காம்பு"
+  },
+  {
+    "word": "பட்டை",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "மரத்தின் வெளித்தோல்",
+    "shortClue": "மரத்தோல்"
+  },
+  {
+    "word": "விழுது",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ஆலின் கிளையிலிருந்து நிலம் நோக்கித் தொங்கும் வேர்",
+    "shortClue": "தொங்கு வேர்"
+  },
+  {
+    "word": "ரோசா",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "முள்ளுடைய மணமிக்க சிவப்பு மலர்",
+    "shortClue": "முள் மலர்"
+  },
+  {
+    "word": "சூரியகாந்தி",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "கதிரவனை நோக்கித் திரும்பும் மஞ்சள் மலர்",
+    "shortClue": "கதிர் மலர்"
+  },
+  {
+    "word": "அல்லி",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "குளத்தில் இரவில் மலரும் நீர்ப்பூ",
+    "shortClue": "நீர் மலர்"
+  },
+  {
+    "word": "குளம்",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "நீர் தேங்கியுள்ள சிறு நிலப்பள்ளம்",
+    "shortClue": "தடாகம்"
+  },
+  {
+    "word": "நதி",
+    "topics": [
+      "nature",
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "மலையில் தோன்றிக் கடலில் கலக்கும் நீரோட்டம்",
+    "shortClue": "ஆறு"
+  },
+  {
+    "word": "பாசி",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "நீரில் படரும் பச்சை நிறத் தாவரம்",
+    "shortClue": "நீர்ப்படலம்"
+  },
+  {
+    "word": "புதர்",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "அடர்ந்து வளர்ந்த செடிகளின் கூட்டம்",
+    "shortClue": "அடர் செடிகள்"
+  },
+  {
+    "word": "சோலை",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "நிழல் தரும் அடர்ந்த மரத்தோப்பு",
+    "shortClue": "தோப்பு"
+  },
+  {
+    "word": "வனம்",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "அடர்ந்த மரங்கள் நிறைந்த பெரும்பகுதி",
+    "shortClue": "அடவி"
+  },
+  {
+    "word": "பசு",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "பால் தரும் வீட்டு விலங்கு",
+    "shortClue": "கறவை"
+  },
+  {
+    "word": "காளை",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "வண்டி இழுக்கும் ஆண் மாடு",
+    "shortClue": "எருது"
+  },
+  {
+    "word": "ஆடு",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "புல்லும் தழையும் மேயும் வீட்டு விலங்கு",
+    "shortClue": "மேய்ச்சல் விலங்கு"
+  },
+  {
+    "word": "கழுதை",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "பொதி சுமக்கும் நீண்ட காது விலங்கு",
+    "shortClue": "பொதி விலங்கு"
+  },
+  {
+    "word": "பன்றி",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "சேற்றில் புரண்டு மகிழும் விலங்கு",
+    "shortClue": "சேற்று விலங்கு"
+  },
+  {
+    "word": "வாத்து",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "நீரில் நீந்தும் தட்டை அலகுப் பறவை",
+    "shortClue": "நீர்ப்பறவை"
+  },
+  {
+    "word": "சேவல்",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "விடியலில் கூவும் ஆண் கோழி",
+    "shortClue": "கூவும் பறவை"
+  },
+  {
+    "word": "புறா",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "அமைதியின் சின்னமான சாம்பல் நிறப் பறவை",
+    "shortClue": "அமைதிச் சின்னம்"
+  },
+  {
+    "word": "கிளி",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "பேசக் கற்கும் பச்சைப் பறவை",
+    "shortClue": "பச்சைப் பறவை"
+  },
+  {
+    "word": "காகம்",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "கரைந்து உறவை அழைக்கும் கருநிறப் பறவை",
+    "shortClue": "கரையும் பறவை"
+  },
+  {
+    "word": "குருவி",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "வீட்டு முற்றத்தில் தத்தித் திரியும் சிறு பறவை",
+    "shortClue": "சிட்டு"
+  },
+  {
+    "word": "கொக்கு",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "வயலில் ஒற்றைக் காலில் நின்று மீன் பிடிக்கும் பறவை",
+    "shortClue": "வெண்ணிறப் பறவை"
+  },
+  {
+    "word": "கரடி",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "தேனை விரும்பும் அடர்ந்த உரோம விலங்கு",
+    "shortClue": "தேன் விரும்பி"
+  },
+  {
+    "word": "ஓநாய்",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "கூட்டமாக வேட்டையாடி ஊளையிடும் காட்டு விலங்கு",
+    "shortClue": "ஊளையிடும் விலங்கு"
+  },
+  {
+    "word": "பல்லி",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "சுவரில் ஊர்ந்து பூச்சி பிடிக்கும் சிறு ஊர்வன",
+    "shortClue": "சுவர் ஊர்வன"
+  },
+  {
+    "word": "தவளை",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "நிலத்திலும் நீரிலும் வாழ்ந்து மழைக்காலத்தில் கத்தும் உயிரி",
+    "shortClue": "நீர்நில வாழி"
+  },
+  {
+    "word": "ஆமை",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ஓட்டுக்குள் தலையை இழுத்துக்கொள்ளும் ஊர்வன",
+    "shortClue": "ஓட்டு ஊர்வன"
+  },
+  {
+    "word": "நாகம்",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "படமெடுத்து ஆடும் நச்சுப் பாம்பு",
+    "shortClue": "நல்ல பாம்பு"
+  },
+  {
+    "word": "கொசு",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "கடித்து இரத்தம் உறிஞ்சும் சிறு பூச்சி",
+    "shortClue": "இரத்தப் பூச்சி"
+  },
+  {
+    "word": "தேள்",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "கொடுக்கால் கொட்டும் நச்சு உயிரி",
+    "shortClue": "கொடுக்கு உயிரி"
+  },
+  {
+    "word": "நத்தை",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "முதுகில் ஓட்டைச் சுமந்து மெல்ல ஊரும் உயிரி",
+    "shortClue": "மெல்லுடலி"
+  },
+  {
+    "word": "நண்டு",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "பக்கவாட்டில் நடக்கும் கொடுக்குள்ள நீருயிரி",
+    "shortClue": "பக்க நடையன்"
+  },
+  {
+    "word": "வஞ்சிரம்",
+    "topics": [
+      "animals",
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "சுவைமிக்க பெரிய கடல் மீன்",
+    "shortClue": "கடல் மீன்"
+  },
+  {
+    "word": "மத்தி",
+    "topics": [
+      "animals",
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "கூட்டமாக வாழும் சிறிய எண்ணெய் மீன்",
+    "shortClue": "சாளை"
+  },
+  {
+    "word": "கெண்டை",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "குளங்களில் வளர்க்கும் நன்னீர் மீன்",
+    "shortClue": "நன்னீர் மீன்"
+  },
+  {
+    "word": "விலாங்கு",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "பாம்பு போல் நீண்டு வழுக்கும் மீன்",
+    "shortClue": "நீள் மீன்"
+  },
+  {
+    "word": "கன்று",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "பசுவின் குட்டி",
+    "shortClue": "மாட்டுக் குட்டி"
+  },
+  {
+    "word": "குஞ்சு",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "முட்டையிலிருந்து வெளிவந்த பறவைக் குட்டி",
+    "shortClue": "கோழிக் குட்டி"
+  },
+  {
+    "word": "முட்டை",
+    "topics": [
+      "animals",
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "கோழி இடும் ஓடுள்ள உணவுப் பொருள்",
+    "shortClue": "அடைகாக்கும் பொருள்"
+  },
+  {
+    "word": "கூடு",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "பறவை குச்சிகளால் கட்டும் வாழிடம்",
+    "shortClue": "பறவை வீடு"
+  },
+  {
+    "word": "தொழுவம்",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "மாடுகளைக் கட்டி வைக்கும் கொட்டில்",
+    "shortClue": "மாட்டுக் கொட்டில்"
+  },
+  {
+    "word": "சிறகு",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "பறவை பறக்க உதவும் உறுப்பு",
+    "shortClue": "பறக்கும் உறுப்பு"
+  },
+  {
+    "word": "அலகு",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "பறவையின் கூரிய வாய்ப்பகுதி",
+    "shortClue": "பறவை மூக்கு"
+  },
+  {
+    "word": "வால்",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "விலங்கின் பின்புறம் நீளும் உறுப்பு",
+    "shortClue": "பின் உறுப்பு"
+  },
+  {
+    "word": "கொம்பு",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "மாட்டின் தலையில் உள்ள கூரிய உறுப்பு",
+    "shortClue": "தலைக்கூர்"
+  },
+  {
+    "word": "தந்தம்",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "யானையின் வாயிலிருந்து நீளும் வெண்பல்",
+    "shortClue": "யானைப் பல்"
+  },
+  {
+    "word": "தும்பிக்கை",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "யானையின் நீண்ட மூக்கு",
+    "shortClue": "யானை மூக்கு"
+  },
+  {
+    "word": "கங்காரு",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "குட்டியை வயிற்றுப் பையில் சுமக்கும் விலங்கு",
+    "shortClue": "பை விலங்கு"
+  },
+  {
+    "word": "தட்டான்",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "நீர்நிலை அருகே பறக்கும் நீள் உடல் பூச்சி",
+    "shortClue": "தும்பி"
+  },
+  {
+    "word": "கீரி",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "பாம்புடன் சண்டையிடும் சிறு விலங்கு",
+    "shortClue": "பாம்பின் பகைவன்"
+  },
+  {
+    "word": "எலி",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "தானியங்களைக் கொறிக்கும் சிறு விலங்கு",
+    "shortClue": "கொறிவிலங்கு"
+  },
+  {
+    "word": "குளவி",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "கொட்டும் மஞ்சள் வரிப் பூச்சி",
+    "shortClue": "கொட்டும் பூச்சி"
+  },
+  {
+    "word": "பருப்பு",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "சாம்பாருக்கு வேகவைக்கும் உடைத்த தானியம்",
+    "shortClue": "துவரை"
+  },
+  {
+    "word": "கீரை",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "இலைகளை உணவாகக் கொள்ளும் பச்சைத் தாவரம்",
+    "shortClue": "பச்சைக் கறி"
+  },
+  {
+    "word": "முள்ளங்கி",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "வெண்ணிற நீண்ட கிழங்கு",
+    "shortClue": "வெண் கிழங்கு"
+  },
+  {
+    "word": "பூண்டு",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "பல் பல்லாகப் பிரியும் கடுமணக் குமிழ்",
+    "shortClue": "மணக் குமிழ்"
+  },
+  {
+    "word": "இஞ்சி",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "காரச்சுவை தரும் நார்க் கிழங்கு",
+    "shortClue": "காரக் கிழங்கு"
+  },
+  {
+    "word": "மிளகு",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "கருப்புத் தங்கம் எனப்படும் காரமான விதை",
+    "shortClue": "காரவிதை"
+  },
+  {
+    "word": "சீரகம்",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "மணமூட்டும் சிறிய நீள்விதை",
+    "shortClue": "தாளிப்பு விதை"
+  },
+  {
+    "word": "கடுகு",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "எண்ணெயில் வெடித்துத் தாளிக்கும் கருப்பு விதை",
+    "shortClue": "தாளிப்பு மணி"
+  },
+  {
+    "word": "புளி",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ரசத்துக்குச் சுவையூட்டும் பழுப்புக் கனி",
+    "shortClue": "பழுப்புக் கனி"
+  },
+  {
+    "word": "தேன்",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "மலர்ச்சாற்றிலிருந்து உருவாகும் இனிய திரவம்",
+    "shortClue": "மலர்ச்சாறு"
+  },
+  {
+    "word": "நெய்",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "பருப்புச் சோற்றில் ஊற்றும் மணமுள்ள கொழுப்பு",
+    "shortClue": "உருக்கிய கொழுப்பு"
+  },
+  {
+    "word": "மோர்",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "தயிரைக் கடைந்து நீர் சேர்த்த பானம்",
+    "shortClue": "கடைந்த பானம்"
+  },
+  {
+    "word": "லட்டு",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "பூந்தியை உருண்டையாகப் பிடித்த இனிப்பு",
+    "shortClue": "இனிப்பு உருண்டை"
+  },
+  {
+    "word": "ஜிலேபி",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "சுருள் வடிவில் பொரித்துப் பாகில் ஊறிய இனிப்பு",
+    "shortClue": "சுருள் இனிப்பு"
+  },
+  {
+    "word": "அல்வா",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "நெய் மிதக்கும் குழைந்த இனிப்பு",
+    "shortClue": "நெல்லை இனிப்பு"
+  },
+  {
+    "word": "வடை",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "உளுந்து அரைத்துப் பொரிக்கும் சிற்றுண்டி",
+    "shortClue": "மெது பலகாரம்"
+  },
+  {
+    "word": "கஞ்சி",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "அரிசியை நீரில் குழைய வேகவைத்த உணவு",
+    "shortClue": "நீராகாரம்"
+  },
+  {
+    "word": "பிரியாணி",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "இறைச்சியும் அரிசியும் மசாலாவுடன் சமைத்த உணவு",
+    "shortClue": "மசாலா சோறு"
+  },
+  {
+    "word": "குழம்பு",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "புளி சேர்த்துக் கொதிக்கவைத்த கெட்டிக் கறி",
+    "shortClue": "கெட்டிக் கறி"
+  },
+  {
+    "word": "ரொட்டி",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "அடுப்பில் சுட்ட மாவுப் பண்டம்",
+    "shortClue": "சுட்ட மாவு"
+  },
+  {
+    "word": "பரோட்டா",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "அடுக்கடுக்கான மைதா உணவு",
+    "shortClue": "அடுக்கு மாவு"
+  },
+  {
+    "word": "ஊத்தப்பம்",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "மேலே வெங்காயம் தூவிய தடித்த தோசை",
+    "shortClue": "தடித்த தோசை"
+  },
+  {
+    "word": "கொய்யா",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "சிறு விதைகள் நிறைந்த பச்சைப் பழம்",
+    "shortClue": "விதைப் பழம்"
+  },
+  {
+    "word": "சப்போட்டா",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "பழுப்புத் தோலுள்ள இனிய பழம்",
+    "shortClue": "பழுப்புப் பழம்"
+  },
+  {
+    "word": "மாதுளை",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "சிவந்த முத்துகள் நிறைந்த பழம்",
+    "shortClue": "முத்துப் பழம்"
+  },
+  {
+    "word": "அன்னாசி",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "முள் தோலும் மகுடமும் உள்ள பழம்",
+    "shortClue": "மகுடப் பழம்"
+  },
+  {
+    "word": "இலந்தை",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "முட்செடியில் காய்க்கும் சிறிய புளிப்பு இனிப்புப் பழம்",
+    "shortClue": "முட்செடிப் பழம்"
+  },
+  {
+    "word": "தக்காளி",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "சிவந்த சாறுள்ள காய்கறி",
+    "shortClue": "சிவப்புக் காய்கறி"
+  },
+  {
+    "word": "கிழங்கு",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "மண்ணுக்கடியில் விளையும் உணவுப் பகுதி",
+    "shortClue": "வேர் உணவு"
+  },
+  {
+    "word": "சோளம்",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "கதிரில் மணிகள் வரிசையாக உள்ள தானியம்",
+    "shortClue": "கதிர் தானியம்"
+  },
+  {
+    "word": "கோதுமை",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "சப்பாத்தி மாவுக்கான தானியம்",
+    "shortClue": "ரொட்டித் தானியம்"
+  },
+  {
+    "word": "நெல்",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "உமி மூடிய அரிசி மணி",
+    "shortClue": "உமி மணி"
+  },
+  {
+    "word": "மாவு",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "அரைத்த தானியப் பொடி",
+    "shortClue": "அரைத்த பொடி"
+  },
+  {
+    "word": "காபி",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "வறுத்த கொட்டையை அரைத்துத் தயாரிக்கும் சூடான பானம்",
+    "shortClue": "சூடான பானம்"
+  },
+  {
+    "word": "அடை",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "பல பருப்புகளை அரைத்துச் சுடும் தடித்த பலகாரம்",
+    "shortClue": "பருப்புப் பலகாரம்"
+  },
+  {
+    "word": "இனிப்பு",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "சர்க்கரையின் சுவை",
+    "shortClue": "தித்திப்பு"
+  },
+  {
+    "word": "கசப்பு",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "பாகற்காயின் சுவை",
+    "shortClue": "கைப்புச் சுவை"
+  },
+  {
+    "word": "காரம்",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "மிளகாயின் சுவை",
+    "shortClue": "உறைப்பு"
+  },
+  {
+    "word": "இறைச்சி",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "உணவாகும் விலங்கின் சதை",
+    "shortClue": "மாமிசம்"
+  },
+  {
+    "word": "நாடு",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "எல்லையும் அரசும் கொண்ட நிலப்பரப்பு",
+    "shortClue": "தேசம்"
+  },
+  {
+    "word": "நகரம்",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "மக்கள் நெருக்கமாக வாழும் பெரிய ஊர்",
+    "shortClue": "பட்டணம்"
+  },
+  {
+    "word": "ஊர்",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ஒருவர் பிறந்து வளர்ந்த இடம்",
+    "shortClue": "சொந்த இடம்"
+  },
+  {
+    "word": "எல்லை",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "இரு நாடுகளைப் பிரிக்கும் கோடு",
+    "shortClue": "வரம்பு"
+  },
+  {
+    "word": "திசை",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "கிழக்கு மேற்கு போன்ற பக்கம்",
+    "shortClue": "திக்கு"
+  },
+  {
+    "word": "மேற்கு",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "கதிரவன் மறையும் திசை",
+    "shortClue": "மறையும் திக்கு"
+  },
+  {
+    "word": "வடக்கு",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "இமயம் இருக்கும் திசை",
+    "shortClue": "இமயத் திக்கு"
+  },
+  {
+    "word": "தெற்கு",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "குமரி முனை இருக்கும் திசை",
+    "shortClue": "குமரித் திக்கு"
+  },
+  {
+    "word": "துருவம்",
+    "topics": [
+      "geography",
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "பூமியின் வட அல்லது தென் முனை",
+    "shortClue": "புவி முனை"
+  },
+  {
+    "word": "கால்வாய்",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "வயலுக்கு நீர் கொண்டு செல்லும் வெட்டிய வழி",
+    "shortClue": "வெட்டிய நீர்வழி"
+  },
+  {
+    "word": "அணை",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ஆற்றின் குறுக்கே கட்டிய நீர்த்தடுப்பு",
+    "shortClue": "நீர்த்தேக்கம்"
+  },
+  {
+    "word": "கணவாய்",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "இரு மலைகளுக்கு இடையிலான குறுகிய வழி",
+    "shortClue": "மலை வழி"
+  },
+  {
+    "word": "நிலம்",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "நீரற்ற பூமியின் பகுதி",
+    "shortClue": "தரைப்பகுதி"
+  },
+  {
+    "word": "பாலம்",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ஆற்றைக் கடக்க உதவும் கட்டுமானம்",
+    "shortClue": "கடவு வழி"
+  },
+  {
+    "word": "மக்கள்தொகை",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ஒரு நாட்டில் வாழ்வோரின் எண்ணிக்கை",
+    "shortClue": "குடிக் கணக்கு"
+  },
+  {
+    "word": "மேடு",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "சுற்றியுள்ள தரையைவிட உயர்ந்த நிலம்",
+    "shortClue": "திடல்"
+  },
+  {
+    "word": "பள்ளம்",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "தரையில் தாழ்ந்த குழி",
+    "shortClue": "குழி"
+  },
+  {
+    "word": "புவியியல்",
+    "topics": [
+      "geography",
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "நிலம், கடல், காலநிலை பற்றிய அறிவுத்துறை",
+    "shortClue": "நில அறிவு"
+  },
+  {
+    "word": "நீர்வீழ்ச்சி",
+    "topics": [
+      "geography",
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "மலையிலிருந்து கீழே பாயும் அருவி",
+    "shortClue": "பாயும் அருவி"
+  },
+  {
+    "word": "பருவநிலை",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ஒரு பகுதியின் நீண்டகாலத் தட்பவெப்பப் போக்கு",
+    "shortClue": "தட்பவெப்பம்"
+  },
+  {
+    "word": "மாகாணம்",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "இலங்கையின் பெரும் நிர்வாகப் பிரிவு",
+    "shortClue": "நிர்வாகப் பிரிவு"
+  },
+  {
+    "word": "திருச்சி",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "proper",
+    "clue": "காவிரிக் கரையில் மலைக்கோட்டை உள்ள நகரம்",
+    "shortClue": "மலைக்கோட்டை நகர்"
+  },
+  {
+    "word": "சேலம்",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "மாம்பழத்துக்குப் புகழ்பெற்ற தமிழக நகரம்",
+    "shortClue": "மாங்கனி நகர்"
+  },
+  {
+    "word": "வேலூர்",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "பழம்பெரும் கோட்டை உள்ள வடதமிழக நகரம்",
+    "shortClue": "கோட்டை நகர்"
+  },
+  {
+    "word": "நெல்லை",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "அல்வாவுக்குப் புகழ்பெற்ற தாமிரபரணிக் கரை நகர்",
+    "shortClue": "அல்வா நகர்"
+  },
+  {
+    "word": "தூத்துக்குடி",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "முத்துக் குளிப்புக்குப் பெயர்போன துறைமுக நகரம்",
+    "shortClue": "முத்து நகர்"
+  },
+  {
+    "word": "புதுச்சேரி",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "proper",
+    "clue": "பிரெஞ்சுத் தாக்கமுள்ள கடற்கரை ஒன்றியப் பகுதி",
+    "shortClue": "பிரெஞ்சு நகர்"
+  },
+  {
+    "word": "கொடைக்கானல்",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "மலைகளின் இளவரசி எனப்படும் மலைவாழிடம்",
+    "shortClue": "மலை இளவரசி"
+  },
+  {
+    "word": "நுவரெலியா",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "தேயிலைத் தோட்டங்கள் சூழ்ந்த இலங்கை மலைநகர்",
+    "shortClue": "குட்டி இங்கிலாந்து"
+  },
+  {
+    "word": "மட்டக்களப்பு",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "வாவி சூழ்ந்த கிழக்கிலங்கை நகர்",
+    "shortClue": "கிழக்கிலங்கை நகர்"
+  },
+  {
+    "word": "நேபாளம்",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "இமயத்தின் மடியில் உள்ள நாடு",
+    "shortClue": "இமய நாடு"
+  },
+  {
+    "word": "சீனா",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "proper",
+    "clue": "பெருஞ்சுவர் உள்ள ஆசிய நாடு",
+    "shortClue": "பெருஞ்சுவர் நாடு"
+  },
+  {
+    "word": "கங்கை",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "proper",
+    "clue": "வடஇந்தியாவில் பாயும் புனித நதி",
+    "shortClue": "வடநாட்டு நதி"
+  },
+  {
+    "word": "ஐரோப்பா",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "proper",
+    "clue": "பிரான்சும் செருமனியும் உள்ள கண்டம்",
+    "shortClue": "மேற்குக் கண்டம்"
+  },
+  {
+    "word": "சகாரா",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "உலகின் மிகப்பெரிய வெப்பப் பாலைவனம்",
+    "shortClue": "ஆப்பிரிக்கப் பாலை"
+  },
+  {
+    "word": "மாமல்லபுரம்",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "கடற்கரைக் கோயிலும் ஒற்றைக்கல் ரதங்களும் உள்ள ஊர்",
+    "shortClue": "சிற்ப ஊர்"
+  },
+  {
+    "word": "அரசி",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "மன்னனின் பட்டத்து மனைவி",
+    "shortClue": "மகாராணி"
+  },
+  {
+    "word": "படை",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "மன்னனுக்காகப் போரிடும் வீரர்களின் திரள்",
+    "shortClue": "சேனை"
+  },
+  {
+    "word": "வில்",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "அம்பு எய்யும் வளைந்த ஆயுதம்",
+    "shortClue": "வளைந்த ஆயுதம்"
+  },
+  {
+    "word": "அம்பு",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "நாணிலிருந்து எய்யும் கூரிய கோல்",
+    "shortClue": "கணை"
+  },
+  {
+    "word": "வேல்",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "நீண்ட கம்பில் இலை வடிவக் கூர்முனையுள்ள ஆயுதம்",
+    "shortClue": "கூர் ஆயுதம்"
+  },
+  {
+    "word": "கவண்",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "கல் எறியப் பயன்படும் கயிற்றுக் கருவி",
+    "shortClue": "கல்லெறி கருவி"
+  },
+  {
+    "word": "சாசனம்",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "அரசர் வெளியிட்ட எழுத்து ஆணை",
+    "shortClue": "அரச ஆணை"
+  },
+  {
+    "word": "ஆவணம்",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "சான்றாக வைக்கும் எழுத்துப் பதிவு",
+    "shortClue": "பதிவேடு"
+  },
+  {
+    "word": "அகழ்வாய்வு",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "மண்ணைத் தோண்டிப் பழம்பொருள் காணும் பணி",
+    "shortClue": "தோண்டுதல் பணி"
+  },
+  {
+    "word": "வணிகம்",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "பொருட்களை வாங்கி விற்கும் தொழில்",
+    "shortClue": "வியாபாரம்"
+  },
+  {
+    "word": "மாளிகை",
+    "topics": [
+      "history",
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "செல்வந்தர் வாழும் பெரிய வீடு",
+    "shortClue": "பெருவீடு"
+  },
+  {
+    "word": "நாகரிகம்",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "மக்களின் பண்பட்ட வாழ்க்கை முறை",
+    "shortClue": "பண்பட்ட நிலை"
+  },
+  {
+    "word": "பண்பாடு",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ஒரு சமூகத்தின் மரபும் கலையும் வாழ்முறையும்",
+    "shortClue": "கலாசாரம்"
+  },
+  {
+    "word": "பாரம்பரியம்",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "தலைமுறைகளாகத் தொடர்ந்து வரும் மரபு",
+    "shortClue": "தொன்மரபு"
+  },
+  {
+    "word": "சிலை",
+    "topics": [
+      "history",
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "கல்லில் செதுக்கிய உருவம்",
+    "shortClue": "படிமம்"
+  },
+  {
+    "word": "தூண்",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "கூரையைத் தாங்கி நிற்கும் நெடிய கல்",
+    "shortClue": "தாங்குகல்"
+  },
+  {
+    "word": "குடைவரை",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "பாறையைச் செதுக்கி அமைத்த கோயில்",
+    "shortClue": "பாறைக் கோயில்"
+  },
+  {
+    "word": "ரதம்",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "குதிரைகள் இழுக்கும் பழங்காலப் போர் வண்டி",
+    "shortClue": "போர் வண்டி"
+  },
+  {
+    "word": "அரண்",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "பகைவரைத் தடுக்கும் பாதுகாப்பு மதில்",
+    "shortClue": "காப்பு மதில்"
+  },
+  {
+    "word": "கப்பம்",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "சிற்றரசன் பேரரசுக்குச் செலுத்தும் வரி",
+    "shortClue": "திறை"
+  },
+  {
+    "word": "வரி",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "மக்கள் அரசுக்குச் செலுத்தும் கட்டணம்",
+    "shortClue": "தீர்வை"
+  },
+  {
+    "word": "உலா",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "அரசன் வீதிகளில் வலம் வருதல்",
+    "shortClue": "வீதி வலம்"
+  },
+  {
+    "word": "சத்திரம்",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "பழங்காலத்தில் பயணிகள் இலவசமாகத் தங்கிய விடுதி",
+    "shortClue": "வழிப்போக்கர் விடுதி"
+  },
+  {
+    "word": "பாசறை",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "போர்க்காலத்தில் படைவீரர் தங்கும் இடம்",
+    "shortClue": "படை முகாம்"
+  },
+  {
+    "word": "போர்வாள்",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "களத்தில் வீரர் ஏந்தும் நீண்ட கத்தி",
+    "shortClue": "நீள் கத்தி"
+  },
+  {
+    "word": "கண்",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "பார்வைக்கான உறுப்பு",
+    "shortClue": "விழி"
+  },
+  {
+    "word": "காது",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ஒலியைக் கேட்கும் உறுப்பு",
+    "shortClue": "செவி"
+  },
+  {
+    "word": "மூக்கு",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "மணம் உணரும் உறுப்பு",
+    "shortClue": "நாசி"
+  },
+  {
+    "word": "நாக்கு",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "சுவை உணரும் உறுப்பு",
+    "shortClue": "சுவையறி உறுப்பு"
+  },
+  {
+    "word": "பல்",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "உணவைக் கடித்து மெல்லும் வெண்ணிற உறுப்பு",
+    "shortClue": "கடிக்கும் உறுப்பு"
+  },
+  {
+    "word": "தோல்",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "உடலை மூடியுள்ள மேலுறை",
+    "shortClue": "சருமம்"
+  },
+  {
+    "word": "மூளை",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "தலைக்குள் இருந்து உடலை இயக்கும் உறுப்பு",
+    "shortClue": "சிந்தனை உறுப்பு"
+  },
+  {
+    "word": "வயிறு",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "உணவு செரிக்கும் உடல் பகுதி",
+    "shortClue": "இரைப்பை"
+  },
+  {
+    "word": "கால்",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "நடக்கப் பயன்படும் உறுப்பு",
+    "shortClue": "பாதம்"
+  },
+  {
+    "word": "விரல்",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "கையிலும் பாதத்திலும் ஐந்தைந்தாக உள்ள உறுப்பு",
+    "shortClue": "நகமுடைய உறுப்பு"
+  },
+  {
+    "word": "நகம்",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "விரல் நுனியில் வளரும் கடின உறை",
+    "shortClue": "விரல் உறை"
+  },
+  {
+    "word": "நாடி",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "மணிக்கட்டில் உணரும் இதயத் துடிப்பு",
+    "shortClue": "துடிப்பு"
+  },
+  {
+    "word": "சுவாசம்",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "மூச்சை உள்ளிழுத்து வெளிவிடுதல்",
+    "shortClue": "மூச்சு"
+  },
+  {
+    "word": "நோய்",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "உடல் நலம் கெட்ட நிலை",
+    "shortClue": "பிணி"
+  },
+  {
+    "word": "விண்வெளி",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "பூமிக்கு அப்பால் விரியும் அண்டம்",
+    "shortClue": "அண்டப்பரப்பு"
+  },
+  {
+    "word": "ஒளி",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "இருளை அகற்றும் வெளிச்சம்",
+    "shortClue": "வெளிச்சம்"
+  },
+  {
+    "word": "ஊசல்",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "முன்னும் பின்னும் சீராக ஆடும் தொங்கு எடை",
+    "shortClue": "தொங்கு எடை"
+  },
+  {
+    "word": "திரவம்",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "பாயும் தன்மையுள்ள பொருள்நிலை",
+    "shortClue": "நீர்மம்"
+  },
+  {
+    "word": "திண்மம்",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "உறுதியான வடிவமுள்ள பொருள்நிலை",
+    "shortClue": "திடப்பொருள்"
+  },
+  {
+    "word": "அழுத்தம்",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "பரப்பின் மீது செயல்படும் விசையின் அளவு",
+    "shortClue": "அமுக்கம்"
+  },
+  {
+    "word": "சோதனை",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "உண்மையை அறிய மேற்கொள்ளும் ஆய்வு",
+    "shortClue": "ஆய்வுச் செயல்"
+  },
+  {
+    "word": "ஆய்வகம்",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "அறிவியல் சோதனைகள் நடக்கும் இடம்",
+    "shortClue": "சோதனைக்கூடம்"
+  },
+  {
+    "word": "கண்டுபிடிப்பு",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "புதிதாக அறிந்து உருவாக்கிய ஒன்று",
+    "shortClue": "புத்தாக்கம்"
+  },
+  {
+    "word": "தசை",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "உடலை அசைக்க உதவும் நார்த்திசு",
+    "shortClue": "சதை"
+  },
+  {
+    "word": "உமிழ்நீர்",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "வாயில் சுரந்து உணவை ஈரமாக்கும் திரவம்",
+    "shortClue": "எச்சில்"
+  },
+  {
+    "word": "நீர்",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "உயிர் வாழ இன்றியமையாத திரவம்",
+    "shortClue": "புனல்"
+  },
+  {
+    "word": "நெருப்பு",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "சுட்டெரிக்கும் தீ",
+    "shortClue": "அனல்"
+  },
+  {
+    "word": "புகை",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "எரியும் பொருளிலிருந்து எழும் கரும் ஆவி",
+    "shortClue": "தூமம்"
+  },
+  {
+    "word": "செம்பு",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "மின்கம்பிகளுக்குப் பயன்படும் சிவந்த உலோகம்",
+    "shortClue": "தாமிரம்"
+  },
+  {
+    "word": "ஈயம்",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "மென்மையான கனமான சாம்பல் நிற உலோகம்",
+    "shortClue": "கன உலோகம்"
+  },
+  {
+    "word": "துத்தநாகம்",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "இரும்பு துருப்பிடிக்காமல் பூசப்படும் உலோகம்",
+    "shortClue": "துருத்தடுப்பு உலோகம்"
+  },
+  {
+    "word": "துரு",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "இரும்பில் படியும் செம்பழுப்புப் படலம்",
+    "shortClue": "இரும்புக் கறை"
+  },
+  {
+    "word": "கந்தகம்",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "தீக்குச்சியின் முனையில் உள்ள மஞ்சள் தனிமம்",
+    "shortClue": "மஞ்சள் தனிமம்"
+  },
+  {
+    "word": "கரி",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "மரம் எரிந்தபின் மிஞ்சும் எரிபொருள் எச்சம்",
+    "shortClue": "அடுப்பு எரிபொருள்"
+  },
+  {
+    "word": "படிகம்",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ஒழுங்கான முகங்கள் கொண்ட திண்மம்",
+    "shortClue": "பளிங்கு"
+  },
+  {
+    "word": "விலங்கியல்",
+    "topics": [
+      "science",
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "மிருகங்களை ஆராயும் அறிவுத்துறை",
+    "shortClue": "மிருக அறிவு"
+  },
+  {
+    "word": "புரதம்",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "தசை வளர்ச்சிக்குத் தேவையான ஊட்டச்சத்து",
+    "shortClue": "தசைச்சத்து"
+  },
+  {
+    "word": "உயிர்",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "உடலை இயங்க வைக்கும் சக்தி",
+    "shortClue": "ஆவி"
+  },
+  {
+    "word": "பெருக்கல்",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ஒரு எண்ணைப் பலமுறை கூட்டும் கணிதச் செயல்",
+    "shortClue": "மடங்காக்கல்"
+  },
+  {
+    "word": "கழித்தல்",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ஒரு எண்ணிலிருந்து மற்றொன்றை எடுக்கும் செயல்",
+    "shortClue": "குறைத்தல்"
+  },
+  {
+    "word": "பின்னம்",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "முழு எண்ணின் ஒரு பகுதியைக் குறிக்கும் அளவு",
+    "shortClue": "பகுதி எண்"
+  },
+  {
+    "word": "சுழியம்",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ஒன்றுக்கு முந்தைய எண்",
+    "shortClue": "பூச்சியம்"
+  },
+  {
+    "word": "கோணம்",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "இரு கோடுகள் சந்திக்கும் இடத்தின் சாய்வு",
+    "shortClue": "சாய்வு அளவு"
+  },
+  {
+    "word": "அணி",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ஒன்றாகச் சேர்ந்து விளையாடும் குழு",
+    "shortClue": "குழு"
+  },
+  {
+    "word": "ஆட்டம்",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "விளையாட்டுப் போட்டியின் ஒரு சுற்று",
+    "shortClue": "போட்டிச் சுற்று"
+  },
+  {
+    "word": "போட்டி",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "வெற்றிக்காக இருவர் மோதும் நிகழ்வு",
+    "shortClue": "பந்தயம்"
+  },
+  {
+    "word": "வலை",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "மீன் பிடிக்கவும் பந்தைத் தடுக்கவும் கட்டும் கண்ணிப் பின்னல்",
+    "shortClue": "கண்ணிப் பின்னல்"
+  },
+  {
+    "word": "கேரம்",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "பலகையில் காய்களைச் சுண்டி ஆடும் விளையாட்டு",
+    "shortClue": "சுண்டு பலகை"
+  },
+  {
+    "word": "பூப்பந்து",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "இறகுக் குஞ்சத்தை மட்டையால் வலைக்கு மேல் அடிக்கும் ஆட்டம்",
+    "shortClue": "இறகாட்டம்"
+  },
+  {
+    "word": "ஹாக்கி",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "வளைந்த கம்பால் பந்தை அடித்து ஆடும் விளையாட்டு",
+    "shortClue": "வளைகோல் ஆட்டம்"
+  },
+  {
+    "word": "யோகா",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "மூச்சும் உடல்நிலையும் இணைந்த பயிற்சி",
+    "shortClue": "ஆசனப் பயிற்சி"
+  },
+  {
+    "word": "சீருடை",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "அணியினர் அணியும் ஒரே மாதிரியான ஆடை",
+    "shortClue": "ஒத்த ஆடை"
+  },
+  {
+    "word": "அரங்கம்",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "இருக்கைகள் சூழ்ந்த போட்டி நடக்கும் இடம்",
+    "shortClue": "விளையாட்டுக் கூடம்"
+  },
+  {
+    "word": "வாகையர்",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "போட்டியில் முதலிடம் பெற்றவர்",
+    "shortClue": "வெற்றியாளர்"
+  },
+  {
+    "word": "துடுப்பு",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "படகைச் செலுத்தும் தட்டையான கோல்",
+    "shortClue": "படகுக்கோல்"
+  },
+  {
+    "word": "கோலி",
+    "topics": [
+      "sport",
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "சிறுவர் குழியை நோக்கிச் சுண்டி ஆடும் கண்ணாடிக் குண்டு",
+    "shortClue": "கண்ணாடி உருண்டை"
+  },
+  {
+    "word": "வட்டு",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "தடகளத்தில் சுழன்று வீசி எறியும் தட்டைக் கருவி",
+    "shortClue": "எறிதட்டு"
+  },
+  {
+    "word": "கராத்தே",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "கையாலும் காலாலும் தாக்கும் தற்காப்புக் கலை",
+    "shortClue": "தற்காப்புக் கலை"
+  },
+  {
+    "word": "வர்மம்",
+    "topics": [
+      "sport",
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "உடலின் நுண்புள்ளிகளைத் தாக்கும் தமிழ்த் தற்காப்புக் கலை",
+    "shortClue": "நரம்புப் புள்ளிக் கலை"
+  },
+  {
+    "word": "தாவல்",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ஓரிடத்திலிருந்து எழும்பிக் குதித்தல்",
+    "shortClue": "குதிப்பு"
+  },
+  {
+    "word": "சறுக்கு",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "பூங்காவில் குழந்தைகள் வழுக்கி இறங்கும் சாய்தளம்",
+    "shortClue": "வழுக்குப் பலகை"
+  },
+  {
+    "word": "ஊதல்",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "நடுவர் வாயில் வைத்து ஒலிக்கும் சிறு கருவி",
+    "shortClue": "நடுவர் கருவி"
+  },
+  {
+    "word": "தலைக்கவசம்",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "வண்டி ஓட்டும்போது மண்டையைக் காக்க அணியும் கடினத் தொப்பி",
+    "shortClue": "காப்புத் தொப்பி"
+  },
+  {
+    "word": "தூண்டில்",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "மீன் பிடிக்கும் முள் கொண்ட நூல் கோல்",
+    "shortClue": "மீன் முள்"
+  },
+  {
+    "word": "வாள்வீச்சு",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "கூர்முனை ஆயுதத்துடன் இருவர் மோதும் விளையாட்டு",
+    "shortClue": "கத்திச் சண்டை"
+  },
+  {
+    "word": "கூடைப்பந்து",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "உயரமான வளையத்துக்குள் எறிந்து புள்ளி பெறும் ஆட்டம்",
+    "shortClue": "வளைய ஆட்டம்"
+  },
+  {
+    "word": "குண்டு",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "தடகளத்தில் தோளிலிருந்து தள்ளி வீசும் இரும்பு உருண்டை",
+    "shortClue": "இரும்பு உருண்டை"
+  },
+  {
+    "word": "காலணி",
+    "topics": [
+      "sport",
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "நடக்கும்போது பாதத்தைக் காக்கும் செருப்பு",
+    "shortClue": "செருப்பு"
+  },
+  {
+    "word": "ஆசனம்",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "யோகத்தில் உடலை நிலைநிறுத்தும் முறை",
+    "shortClue": "யோக நிலை"
+  },
+  {
+    "word": "ஆடுகளம்",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "போட்டி நடக்கும் தளம்",
+    "shortClue": "போட்டித் தளம்"
+  },
+  {
+    "word": "அபிநயம்",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "நடனத்தில் முகத்தாலும் கையாலும் காட்டும் பாவனை",
+    "shortClue": "முகபாவம்"
+  },
+  {
+    "word": "ராகம்",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "கர்நாடக இசையின் சுர அமைப்பு",
+    "shortClue": "சுர அமைப்பு"
+  },
+  {
+    "word": "பல்லவி",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "பாடலின் தொடக்கமாக மீண்டும் மீண்டும் வரும் பகுதி",
+    "shortClue": "பாடல் முதற்பகுதி"
+  },
+  {
+    "word": "நாதசுரம்",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "கோயில் விழாவில் இசைக்கும் நீண்ட ஊதுகருவி",
+    "shortClue": "மங்கல இசைக்கருவி"
+  },
+  {
+    "word": "உடுக்கை",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "இடுப்பு வடிவச் சிறு தோல் இசைக்கருவி",
+    "shortClue": "சிறு மேளம்"
+  },
+  {
+    "word": "கடம்",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "மண்பானை வடிவத் தாள இசைக்கருவி",
+    "shortClue": "பானை வாத்தியம்"
+  },
+  {
+    "word": "சங்கு",
+    "topics": [
+      "arts",
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ஊதினால் ஒலி எழுப்பும் கடல் ஓடு",
+    "shortClue": "வலம்புரி"
+  },
+  {
+    "word": "மேடை",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "நாடகம் நடக்கும் உயர்ந்த தளம்",
+    "shortClue": "அரங்கு"
+  },
+  {
+    "word": "வசனம்",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "நாடகத்திலும் திரைப்படத்திலும் பேசும் உரையாடல்",
+    "shortClue": "உரையாடல்"
+  },
+  {
+    "word": "காட்சி",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "நாடகத்தின் ஒரு பகுதி அல்லது கண்ணில் படுவது",
+    "shortClue": "தோற்றம்"
+  },
+  {
+    "word": "இதிகாசம்",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "இராமாயணம் போன்ற பெருங்காப்பியம்",
+    "shortClue": "பழம் பெருங்கதை"
+  },
+  {
+    "word": "பழமொழி",
+    "topics": [
+      "arts",
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "தலைமுறைகளாகச் சொல்லப்படும் அனுபவ அறிவுரைத் தொடர்",
+    "shortClue": "முதுசொல்"
+  },
+  {
+    "word": "விடுகதை",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "பதில் கண்டுபிடிக்க வேண்டிய மறைபொருள் வினா",
+    "shortClue": "புதிர்"
+  },
+  {
+    "word": "சந்தம்",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "பாடலின் ஓசை ஒழுங்கு",
+    "shortClue": "ஓசை நயம்"
+  },
+  {
+    "word": "எதுகை",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "அடிகளின் இரண்டாம் எழுத்து ஒன்றி வரும் தொடை",
+    "shortClue": "தொடை வகை"
+  },
+  {
+    "word": "மோனை",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "சீர்களின் முதல் எழுத்து ஒன்றி வரும் தொடை",
+    "shortClue": "முதலெழுத்துத் தொடை"
+  },
+  {
+    "word": "உவமை",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ஒன்றை மற்றொன்றோடு ஒப்பிட்டுச் சொல்லும் அணி",
+    "shortClue": "ஒப்புமை"
+  },
+  {
+    "word": "கட்டுரை",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ஒரு தலைப்பில் விரித்து எழுதும் படைப்பு",
+    "shortClue": "எழுத்துப் படைப்பு"
+  },
+  {
+    "word": "தலைப்பு",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "நூலுக்கு அல்லது கட்டுரைக்கு இடும் பெயர்",
+    "shortClue": "முகப்புப் பெயர்"
+  },
+  {
+    "word": "கலை",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "இசை, நடனம், ஓவியம் போன்ற படைப்புத் திறன்",
+    "shortClue": "நுண்திறன்"
+  },
+  {
+    "word": "தம்புரா",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "சுருதி தரும் நான்கு தந்திகள் கொண்ட நரம்பிசைக்கருவி",
+    "shortClue": "சுருதிக் கருவி"
+  },
+  {
+    "word": "சுருதி",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "பாடகர் குரலுக்கு அடிப்படையாக அமையும் ஒலி நிலை",
+    "shortClue": "அடிநாதம்"
+  },
+  {
+    "word": "கீர்த்தனை",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "கர்நாடக இசையில் பாடும் பக்திப் பாடல்",
+    "shortClue": "இசைப் பாடல்"
+  },
+  {
+    "word": "சொற்பொழிவு",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "மேடையில் ஆற்றும் நீண்ட உரை",
+    "shortClue": "பேருரை"
+  },
+  {
+    "word": "வேடம்",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "நடிகர் ஏற்று நடிக்கும் உருவம்",
+    "shortClue": "நடிப்பு உருவம்"
+  },
+  {
+    "word": "குறும்படம்",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "சில நிமிடங்களே ஓடும் சிறிய திரைக்காவியம்",
+    "shortClue": "சிறு திரைக்காவியம்"
+  },
+  {
+    "word": "நவரசம்",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "நடிப்பில் வெளிப்படும் ஒன்பது சுவைகள்",
+    "shortClue": "ஒன்பது சுவை"
+  },
+  {
+    "word": "பாராட்டு",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "நல்ல செயலுக்குக் கிடைக்கும் புகழுரை",
+    "shortClue": "புகழுரை"
+  },
+  {
+    "word": "வீடு",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "குடும்பத்தினர் வசிக்கும் இல்லம்",
+    "shortClue": "இல்லம்"
+  },
+  {
+    "word": "அறை",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "சுவர்களால் பிரிக்கப்பட்ட வீட்டின் பகுதி",
+    "shortClue": "சுவர்ப் பிரிவு"
+  },
+  {
+    "word": "சுவர்",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "கூரையைத் தாங்கும் செங்குத்தான அமைப்பு",
+    "shortClue": "செங்கல் அடுக்கு"
+  },
+  {
+    "word": "கூரை",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "வீட்டின் மேலே மூடியிருக்கும் பகுதி",
+    "shortClue": "வீட்டுக் கவிகை"
+  },
+  {
+    "word": "மாடி",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "படிக்கட்டு ஏறிச் செல்லும் மேல்தளம்",
+    "shortClue": "மேல்தளம்"
+  },
+  {
+    "word": "வாசல்",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "வீட்டின் முன்புற நுழைவிடம்",
+    "shortClue": "நுழைவாயில்"
+  },
+  {
+    "word": "பூட்டு",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "சாவியால் திறக்கும் கதவுக் காப்பு",
+    "shortClue": "கதவுக் காப்பு"
+  },
+  {
+    "word": "சாவி",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "பூட்டைத் திறக்கும் சிறு கருவி",
+    "shortClue": "திறவுகோல்"
+  },
+  {
+    "word": "விசிறி",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "காற்று வீசச் சுழலும் அல்லது அசையும் கருவி",
+    "shortClue": "காற்றாடி"
+  },
+  {
+    "word": "மெத்தை",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "கட்டிலில் விரிக்கும் மென்மையான படுக்கை",
+    "shortClue": "பஞ்சணை"
+  },
+  {
+    "word": "போர்வை",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "குளிரில் உடலை மூடும் துணி",
+    "shortClue": "கம்பளி"
+  },
+  {
+    "word": "பாய்",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "கோரையால் பின்னிய தரை விரிப்பு",
+    "shortClue": "தரை விரிப்பு"
+  },
+  {
+    "word": "துண்டு",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "குளித்தபின் உடல் துடைக்கும் துணி",
+    "shortClue": "துவாலை"
+  },
+  {
+    "word": "சீப்பு",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "தலைமுடியை வாரும் பற்கள் உள்ள கருவி",
+    "shortClue": "முடி வாரி"
+  },
+  {
+    "word": "குடம்",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "நீர் சுமக்கும் உருண்டையான கலன்",
+    "shortClue": "நீர்க்கலம்"
+  },
+  {
+    "word": "பானை",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "மண்ணால் செய்த சமையல் கலன்",
+    "shortClue": "மட்கலம்"
+  },
+  {
+    "word": "தட்டு",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "சாப்பாடு பரிமாறும் வட்டக் கலன்",
+    "shortClue": "உணவுக் கலன்"
+  },
+  {
+    "word": "கிண்ணம்",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "குழம்பு ஊற்றும் சிறிய குழிவுக் கலன்",
+    "shortClue": "சிறு குவளை"
+  },
+  {
+    "word": "வாளி",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "கிணற்றில் நீர் இறைக்கும் கைப்பிடியுள்ள கலன்",
+    "shortClue": "இறைக்கும் கலன்"
+  },
+  {
+    "word": "இஸ்திரி",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "துணிகளின் சுருக்கம் நீக்கும் சூடான கருவி",
+    "shortClue": "தேய்ப்புக் கருவி"
+  },
+  {
+    "word": "படுக்கை",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "தூங்குவதற்காக விரித்த இடம்",
+    "shortClue": "உறங்குமிடம்"
+  },
+  {
+    "word": "பாத்திரம்",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "சமைக்கவும் சேமிக்கவும் பயன்படும் கலன்",
+    "shortClue": "கலன்"
+  },
+  {
+    "word": "வேலி",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "தோட்டத்தைச் சுற்றியுள்ள தடுப்பு",
+    "shortClue": "முள் அரண்"
+  },
+  {
+    "word": "கொட்டகை",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "பொருட்கள் வைக்கும் கூரை வேய்ந்த இடம்",
+    "shortClue": "தட்டி அமைப்பு"
+  },
+  {
+    "word": "பந்தல்",
+    "topics": [
+      "home",
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "விழாவுக்காக வீட்டு முன் போடும் நிழல் கூரை",
+    "shortClue": "விழாக் கூரை"
+  },
+  {
+    "word": "ஏணி",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "உயரத்தைத் தொட உதவும் படிகளுள்ள கருவி",
+    "shortClue": "படிக் கருவி"
+  },
+  {
+    "word": "ஆணி",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "சுத்தியால் அடித்து இறக்கும் கூரிய உலோகத் துண்டு",
+    "shortClue": "இரும்பு முள்"
+  },
+  {
+    "word": "சாக்கு",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "தானியம் கட்டி வைக்கும் சணல் பை",
+    "shortClue": "கோணிப்பை"
+  },
+  {
+    "word": "குடை",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "மழையிலும் வெயிலிலும் தலைக்கு மேல் பிடிக்கும் கருவி",
+    "shortClue": "மழைக் காப்பு"
+  },
+  {
+    "word": "ஆட்டுக்கல்",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "தோசை மாவு அரைக்கும் குழிவுள்ள கனமான அரவைக் கருவி",
+    "shortClue": "அரவைக் கருவி"
+  },
+  {
+    "word": "தபால்காரர்",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "கடிதங்களை வீடுதோறும் கொண்டுசேர்ப்பவர்",
+    "shortClue": "அஞ்சல் ஊழியர்"
+  },
+  {
+    "word": "வியாபாரி",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "பொருட்களை விற்றுப் பிழைப்பவர்",
+    "shortClue": "வணிகர்"
+  },
+  {
+    "word": "அறிவிப்பாளர்",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "வானொலியில் நிகழ்ச்சிகளையும் செய்திகளையும் வாசிப்பவர்",
+    "shortClue": "ஒலிபரப்புக் குரல்"
+  },
+  {
+    "word": "விற்பனையாளர்",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "கடைக்கு வருவோருக்குப் பொருள் எடுத்துக் காட்டும் ஊழியர்",
+    "shortClue": "கடை ஊழியர்"
+  },
+  {
+    "word": "வாடிக்கையாளர்",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "கடையில் தொடர்ந்து பொருள் வாங்குபவர்",
+    "shortClue": "நுகர்வோர்"
+  },
+  {
+    "word": "முதலாளி",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "தொழிலாளர்களுக்குச் சம்பளம் தருபவர்",
+    "shortClue": "உரிமையாளர்"
+  },
+  {
+    "word": "தொகுப்பாளர்",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "மேடை அல்லது தொலைக்காட்சி நிகழ்ச்சியை நடத்திச் செல்பவர்",
+    "shortClue": "நிகழ்ச்சி நடத்துநர்"
+  },
+  {
+    "word": "பொருளாளர்",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "சங்கத்தின் வரவு செலவுக் கணக்கைப் பேணுபவர்",
+    "shortClue": "நிதிப் பொறுப்பாளர்"
+  },
+  {
+    "word": "பணிப்பெண்",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "வீட்டு வேலைகளுக்கு அமர்த்தப்படும் உதவியாளர்",
+    "shortClue": "வீட்டு உதவியாள்"
+  },
+  {
+    "word": "ஆலோசகர்",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "சிக்கலான நேரத்தில் வழிகாட்டும் அறிவுரையாளர்",
+    "shortClue": "அறிவுரையாளர்"
+  },
+  {
+    "word": "தலைவர்",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "குழுவை முன்னின்று வழிநடத்துபவர்",
+    "shortClue": "முதல்வர்"
+  },
+  {
+    "word": "தயாரிப்பாளர்",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "திரைப்படத்துக்குப் பணம் முதலீடு செய்பவர்",
+    "shortClue": "திரைப்பட முதலீடு"
+  },
+  {
+    "word": "உளவியலாளர்",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "மனத்தின் இயக்கத்தை ஆராயும் வல்லுநர்",
+    "shortClue": "மன நிபுணர்"
+  },
+  {
+    "word": "கைவினைஞர்",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "சிறு கலைப்பொருட்களை உருவாக்கும் தொழிலாளி",
+    "shortClue": "கலைப்பொருள் படைப்பவர்"
+  },
+  {
+    "word": "சம்பளம்",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "மாதந்தோறும் பெறும் வேலைக் கூலி",
+    "shortClue": "மாத ஊதியம்"
+  },
+  {
+    "word": "விடுப்பு",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "பணியிலிருந்து அனுமதியுடன் எடுக்கும் ஓய்வு நாள்",
+    "shortClue": "அலுவல் ஓய்வு"
+  },
+  {
+    "word": "பதவி",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "நிறுவனத்தில் ஒருவர் வகிக்கும் இடம்",
+    "shortClue": "பொறுப்பு நிலை"
+  },
+  {
+    "word": "ஆய்வாளர்",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "புதிய உண்மைகளைத் தேடி ஆராய்ச்சி செய்பவர்",
+    "shortClue": "தேடல் அறிஞர்"
+  },
+  {
+    "word": "உழைப்பு",
+    "topics": [
+      "professions",
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "உடலாலும் மனத்தாலும் செய்யும் கடின வேலை",
+    "shortClue": "பாடு"
+  },
+  {
+    "word": "நிறுவனம்",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "பலர் பணிபுரியும் வணிக அமைப்பு",
+    "shortClue": "தொழில் அமைப்பு"
+  },
+  {
+    "word": "தொழிற்சாலை",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "இயந்திரங்களால் பொருட்கள் உற்பத்தியாகும் இடம்",
+    "shortClue": "ஆலை"
+  },
+  {
+    "word": "மருத்துவமனை",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "நோயாளிகள் தங்கிச் சிகிச்சை பெறும் இடம்",
+    "shortClue": "சிகிச்சையகம்"
+  },
+  {
+    "word": "வங்கி",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "பணத்தைச் சேமிக்கவும் கடன் பெறவும் உதவும் நிறுவனம்",
+    "shortClue": "பணச் சேமிப்பகம்"
+  },
+  {
+    "word": "அஞ்சலகம்",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "கடிதங்களை அனுப்பும் அரசு நிலையம்",
+    "shortClue": "தபால் நிலையம்"
+  },
+  {
+    "word": "நீதிமன்றம்",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "வழக்குகளை விசாரித்துத் தீர்ப்பு வழங்கும் இடம்",
+    "shortClue": "தீர்ப்பு அவை"
+  },
+  {
+    "word": "சான்றிதழ்",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "தகுதியை உறுதி செய்யும் எழுத்துப் பத்திரம்",
+    "shortClue": "தகுதிப் பத்திரம்"
+  },
+  {
+    "word": "நேர்காணல்",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "வேலைக்கு ஆள் தேர்ந்தெடுக்க நடத்தும் உரையாடல்",
+    "shortClue": "தேர்வு உரையாடல்"
+  },
+  {
+    "word": "கைத்தறி",
+    "topics": [
+      "professions",
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "மின்சாரமின்றி இயக்கும் பாரம்பரிய நெசவுப் பொறி",
+    "shortClue": "நெசவுப் பொறி"
+  },
+  {
+    "word": "ஏர்",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "மாடுகள் இழுக்க வயலை உழும் கருவி",
+    "shortClue": "கலப்பை"
+  },
+  {
+    "word": "அறுவடை",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "விளைந்த பயிரைக் கொய்து சேர்க்கும் பணி",
+    "shortClue": "கதிர் கொய்தல்"
+  },
+  {
+    "word": "நாற்று",
+    "topics": [
+      "professions",
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "வயலில் நடுவதற்காக வளர்த்த இளம் பயிர்",
+    "shortClue": "இளம் பயிர்"
+  },
+  {
+    "word": "களை",
+    "topics": [
+      "professions",
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "பயிருக்கிடையே வளரும் தேவையற்ற செடி",
+    "shortClue": "தேவையற்ற செடி"
+  },
+  {
+    "word": "உரம்",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "பயிர் செழிக்க மண்ணில் இடும் ஊட்டம்",
+    "shortClue": "எரு"
+  },
+  {
+    "word": "கட்டுமரம்",
+    "topics": [
+      "professions",
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "மீனவர் கடலுக்குச் செல்லும் பாரம்பரியத் தெப்பம்",
+    "shortClue": "மீனவர் தெப்பம்"
+  },
+  {
+    "word": "அங்காடி",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "பல பொருட்களும் விற்கும் பெரிய கடை",
+    "shortClue": "வணிக வளாகம்"
+  },
+  {
+    "word": "விளம்பரம்",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "பொருளைப் பலருக்கும் அறிமுகம் செய்யும் அறிவிப்பு",
+    "shortClue": "பரப்புரை"
+  },
+  {
+    "word": "காவடி",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "தோளில் சுமந்து ஆடும் அலங்கார வளைவுத் தண்டு",
+    "shortClue": "தோள் அலங்காரம்"
+  },
+  {
+    "word": "தோல்பாவை",
+    "topics": [
+      "localCulture",
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "திரையில் நிழலுருவம் காட்டும் பொம்மைக் கூத்து",
+    "shortClue": "நிழல் கூத்து"
+  },
+  {
+    "word": "ஒயிலாட்டம்",
+    "topics": [
+      "localCulture",
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "கைக்குட்டை வீசி வரிசையாக நடனமிடும் நாட்டுப்புறக் கலை",
+    "shortClue": "நாட்டுப்புற நடனம்"
+  },
+  {
+    "word": "பட்டாசு",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "தீபாவளியன்று வெடிக்கும் வெடி",
+    "shortClue": "வெடி"
+  },
+  {
+    "word": "மத்தாப்பு",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "கையில் பிடித்தால் பொறி சிதறும் தீபாவளிப் பொருள்",
+    "shortClue": "பொறி வாணம்"
+  },
+  {
+    "word": "வெற்றிலை",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "பாக்குடன் சேர்த்து மெல்லும் பச்சைக் கொடித் தழை",
+    "shortClue": "தாம்பூலத் தழை"
+  },
+  {
+    "word": "தாம்பூலம்",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "விருந்தினருக்குத் தரும் வெற்றிலை பாக்கு மங்கலத் தட்டு",
+    "shortClue": "மங்கலத் தட்டு"
+  },
+  {
+    "word": "திருநீறு",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "நெற்றியில் பூசும் புனிதச் சாம்பல்",
+    "shortClue": "விபூதி"
+  },
+  {
+    "word": "குங்குமம்",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "நெற்றியில் இடும் சிவப்புப் பொடி",
+    "shortClue": "சிவப்புப் பொடி"
+  },
+  {
+    "word": "பொட்டு",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "நெற்றியின் நடுவில் வைக்கும் வட்டக் குறி",
+    "shortClue": "திலகம்"
+  },
+  {
+    "word": "மெட்டி",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "திருமணமான பெண் கால்விரலில் அணியும் வளையம்",
+    "shortClue": "கால்விரல் வளையம்"
+  },
+  {
+    "word": "ஜிமிக்கி",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "காதில் தொங்கும் மணி வடிவ அணிகலன்",
+    "shortClue": "தொங்கும் காதணி"
+  },
+  {
+    "word": "கம்மல்",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "காது மடலில் அணியும் நகை",
+    "shortClue": "தோடு"
+  },
+  {
+    "word": "நகை",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "பொன்னாலும் மணியாலும் செய்த அணிகலன்",
+    "shortClue": "ஆபரணம்"
+  },
+  {
+    "word": "லுங்கி",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ஆண்கள் வீட்டில் இடுப்பில் சுற்றும் வண்ணத் துணி",
+    "shortClue": "கைலி"
+  },
+  {
+    "word": "தலைப்பாகை",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "வெயில் காக்கச் சிரசில் சுற்றிக் கட்டும் துணி",
+    "shortClue": "முண்டாசு"
+  },
+  {
+    "word": "தெம்மாங்கு",
+    "topics": [
+      "localCulture",
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "கிராமப்புற மக்கள் பாடும் இனிய நாட்டுப்புறப் பாட்டு",
+    "shortClue": "நாட்டுப்புறப் பாட்டு"
+  },
+  {
+    "word": "விருந்தோம்பல்",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "வீடு தேடி வருவோரை அன்புடன் உபசரிக்கும் பண்பு",
+    "shortClue": "உபசரிப்பு"
+  },
+  {
+    "word": "ஒடியல்",
+    "topics": [
+      "localCulture",
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "பனங்கிழங்கை உலர்த்தித் தயாரிக்கும் யாழ்ப்பாண உணவு",
+    "shortClue": "யாழ் உணவு"
+  },
+  {
+    "word": "சொதி",
+    "topics": [
+      "localCulture",
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "தேங்காய்ப்பாலில் செய்யும் இலங்கைத் தமிழர் குழம்பு",
+    "shortClue": "பால் குழம்பு"
+  },
+  {
+    "word": "சீடை",
+    "topics": [
+      "localCulture",
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "உருண்டையாகப் பொரித்த மொறுமொறுப்பான பலகாரம்",
+    "shortClue": "உருண்டைப் பலகாரம்"
+  },
+  {
+    "word": "நிச்சயதார்த்தம்",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "திருமணத்துக்கு முன் உறுதி செய்யும் சடங்கு",
+    "shortClue": "மண உறுதி"
+  },
+  {
+    "word": "வளைகாப்பு",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "கருவுற்ற பெண்ணுக்கு நடத்தும் மங்கலச் சடங்கு",
+    "shortClue": "சீமந்தம்"
+  },
+  {
+    "word": "மொய்",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "திருமண வீட்டில் அன்பளிப்பாக எழுதித் தரும் பணம்",
+    "shortClue": "அன்பளிப்பு"
+  },
+  {
+    "word": "பொன்னாடை",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "மரியாதைக்காகத் தோளில் போர்த்தும் துணி",
+    "shortClue": "மரியாதைத் துணி"
+  },
+  {
+    "word": "கோயில்",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "இறைவனை வழிபடும் இடம்",
+    "shortClue": "ஆலயம்"
+  },
+  {
+    "word": "சேரர்",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "வஞ்சியைத் தலைநகராகக் கொண்டு ஆண்ட பண்டைத் தமிழ் வேந்தர்",
+    "shortClue": "வில்கொடி வேந்தர்"
+  },
+  {
+    "word": "பாண்டியர்",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "மதுரையைத் தலைநகராகக் கொண்டு ஆண்ட பண்டைத் தமிழ் வேந்தர்",
+    "shortClue": "மீன்கொடி வேந்தர்"
+  },
+  {
+    "word": "பல்லவர்",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "காஞ்சியை ஆண்டு மாமல்லபுரச் சிற்பங்களை அமைத்த அரச மரபு",
+    "shortClue": "காஞ்சி வேந்தர்"
+  },
+  {
+    "word": "கார்த்திகை",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "தீபம் ஏற்றும் எட்டாம் தமிழ் மாதம்",
+    "shortClue": "தீப மாதம்"
+  },
+  {
+    "word": "ஆடி",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "காவிரிப் பெருக்கு விழா நடக்கும் நான்காம் தமிழ் மாதம்",
+    "shortClue": "நான்காம் மாதம்"
+  },
+  {
+    "word": "மார்கழி",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "அதிகாலைக் கோலமும் இசைவிழாவும் உள்ள ஒன்பதாம் மாதம்",
+    "shortClue": "ஒன்பதாம் மாதம்"
+  },
+  {
+    "word": "வள்ளுவர்",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 1,
+    "kind": "proper",
+    "clue": "திருக்குறளை இயற்றிய புலவர்",
+    "shortClue": "குறள் ஆசான்"
+  },
+  {
+    "word": "கம்பர்",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "இராமாயணத்தைத் தமிழில் பாடிய கவிஞர்",
+    "shortClue": "கவிச்சக்கரவர்த்தி"
+  },
+  {
+    "word": "வைராக்கியம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "எடுத்த முடிவில் சிறிதும் தளராத மனவுறுதி",
+    "shortClue": "தளரா உறுதி"
+  },
+  {
+    "word": "அலட்சியம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "கவனம் செலுத்தாத அசட்டைப் போக்கு",
+    "shortClue": "அசட்டை"
+  },
+  {
+    "word": "சாமர்த்தியம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "சிக்கலான சூழலை எளிதில் சமாளிக்கும் திறமை",
+    "shortClue": "கெட்டிக்காரத்தனம்"
+  },
+  {
+    "word": "பெருந்தன்மை",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "பிறர் பிழையைப் பொருட்படுத்தாத பரந்த மனம்",
+    "shortClue": "பரந்த மனம்"
+  },
+  {
+    "word": "கௌரவம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "சமூகத்தில் ஒருவருக்கு உள்ள மதிப்பும் மானமும்",
+    "shortClue": "மானம்"
+  },
+  {
+    "word": "ஆதங்கம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "மனத்துக்குள் புழுங்கும் ஆற்றாமை",
+    "shortClue": "ஆற்றாமை"
+  },
+  {
+    "word": "நெகிழ்ச்சி",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "அன்பால் உள்ளம் உருகும் நிலை",
+    "shortClue": "உள்ள உருக்கம்"
+  },
+  {
+    "word": "தவிப்பு",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "செய்வதறியாது மனம் துடிக்கும் நிலை",
+    "shortClue": "மனத்துடிப்பு"
+  },
+  {
+    "word": "பிரமிப்பு",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "பெரியதைக் கண்டு திகைத்து நிற்கும் வியப்பு",
+    "shortClue": "திகைப்பு"
+  },
+  {
+    "word": "சம்பிரதாயம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "வழிவழியாகப் பின்பற்றி வரும் முறைமை",
+    "shortClue": "சடங்கு முறை"
+  },
+  {
+    "word": "தருணம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "முக்கியமான ஒரு சிறு காலப் பொழுது",
+    "shortClue": "சமயம்"
+  },
+  {
+    "word": "தசாப்தம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "பத்து ஆண்டுகள் கொண்ட காலப்பகுதி",
+    "shortClue": "பத்தாண்டு"
+  },
+  {
+    "word": "யதார்த்தம்",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "கற்பனை கலவாத உண்மை நிலை",
+    "shortClue": "நடைமுறை உண்மை"
+  },
+  {
+    "word": "கானல்",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "கடும் வெயிலில் நீர் போலத் தோன்றும் மாயக் காட்சி",
+    "shortClue": "மாயத் தோற்றம்"
+  },
+  {
+    "word": "தாழை",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "கடற்கரையில் வளரும் மணமிக்க மடல் தாவரம்",
+    "shortClue": "மணமிகு மடல்"
+  },
+  {
+    "word": "கொன்றை",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "கோடையில் பொன்னிறப் பூக்கள் சரம் சரமாகத் தொங்கும் மரம்",
+    "shortClue": "பொன்மலர் மரம்"
+  },
+  {
+    "word": "புன்னை",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "கடற்கரையில் வளரும் வெண்பூ நிழல் மரம்",
+    "shortClue": "கடற்கரை மரம்"
+  },
+  {
+    "word": "கிளிஞ்சல்",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "கடற்கரை மணலில் கிடக்கும் சிறு சிப்பி ஓடு",
+    "shortClue": "சிப்பி ஓடு"
+  },
+  {
+    "word": "எறும்புதின்னி",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "செதில் போர்த்திய, கரையான் உண்ணும் விலங்கு",
+    "shortClue": "செதில் விலங்கு"
+  },
+  {
+    "word": "தேவாங்கு",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "பெரிய கண்களுடைய இரவுநேர மரவாழ் விலங்கு",
+    "shortClue": "இரவு விலங்கு"
+  },
+  {
+    "word": "கோட்டான்",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "இரவில் அலறும் ஆந்தை இனப் பறவை",
+    "shortClue": "இரவுப் பறவை"
+  },
+  {
+    "word": "கௌதாரி",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "வயல்வெளிகளில் வாழும் புள்ளியுடைய தரைப் பறவை",
+    "shortClue": "தரைப் பறவை"
+  },
+  {
+    "word": "திருக்கை",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "தட்டையான உடலும் நீண்ட வாலும் கொண்ட கடல் மீன்",
+    "shortClue": "தட்டை மீன்"
+  },
+  {
+    "word": "கொள்ளு",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "குதிரைக்குத் தீனியாகும் பருப்பு வகை",
+    "shortClue": "காணம்"
+  },
+  {
+    "word": "சாமை",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "சிறுதானியங்களில் ஒன்றான நுண்மணித் தானியம்",
+    "shortClue": "சிறுதானியம்"
+  },
+  {
+    "word": "பிண்ணாக்கு",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "எண்ணெய் பிழிந்தபின் மிஞ்சும் சக்கை",
+    "shortClue": "எண்ணெய்ச் சக்கை"
+  },
+  {
+    "word": "காயல்",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "கடலோடு இணைந்த கரையோர உவர்நீர்ப் பரப்பு",
+    "shortClue": "கடற்கழி"
+  },
+  {
+    "word": "வாவி",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "இலங்கை வழக்கில் பெரிய குளம் அல்லது ஏரி",
+    "shortClue": "நீர்நிலை"
+  },
+  {
+    "word": "நடுகல்",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "களத்தில் வீழ்ந்த வீரர் நினைவாக நிறுத்திய எழுத்துப் பலகை",
+    "shortClue": "வீரர் நினைவுச்சின்னம்"
+  },
+  {
+    "word": "கருவூலம்",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "அரசின் செல்வம் சேமித்து வைக்கும் இடம்",
+    "shortClue": "பொக்கிஷம்"
+  },
+  {
+    "word": "நொதி",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "உடலில் வேதிவினைகளை விரைவுபடுத்தும் புரதம்",
+    "shortClue": "செரிமானப் புரதம்"
+  },
+  {
+    "word": "சவ்வு",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "உயிரணுவைச் சூழ்ந்துள்ள மெல்லிய படலம்",
+    "shortClue": "மென்படலம்"
+  },
+  {
+    "word": "உந்தம்",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "நிறையையும் திசைவேகத்தையும் பெருக்கிய இயற்பியல் அளவு",
+    "shortClue": "இயக்க அளவு"
+  },
+  {
+    "word": "வர்க்கம்",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ஒரு எண்ணை அதனாலேயே பெருக்கிய விடை",
+    "shortClue": "இருமடி"
+  },
+  {
+    "word": "அச்சு",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "பூமி தன்னைத் தானே சுற்றும் கற்பனைக் கோடு",
+    "shortClue": "சுழல் கோடு"
+  },
+  {
+    "word": "சரணம்",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "கீர்த்தனையில் பல்லவிக்குப் பின் வரும் பகுதி",
+    "shortClue": "பாடல் பகுதி"
+  },
+  {
+    "word": "அகவல்",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ஆசிரியப்பா என்றும் அழைக்கப்படும் யாப்பு வகை",
+    "shortClue": "ஆசிரியப்பா"
+  },
+  {
+    "word": "விருத்தம்",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "கம்பர் பெரிதும் கையாண்ட பா வகை",
+    "shortClue": "பா வகை"
+  },
+  {
+    "word": "உத்திரம்",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "கூரையைத் தாங்கும் குறுக்கு மரச்சட்டம்",
+    "shortClue": "கூரைச் சட்டம்"
+  },
+  {
+    "word": "தாழ்வாரம்",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "வீட்டின் முன் சாய்ந்த கூரையுள்ள பகுதி",
+    "shortClue": "சாய்ப்பு"
+  },
+  {
+    "word": "இடைகழி",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "வாசலிலிருந்து உள்முற்றம் செல்லும் குறுகிய வழி",
+    "shortClue": "நுழைவு வழி"
+  },
+  {
+    "word": "கூஜா",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "குடிநீர் வைக்கும் கழுத்துள்ள சிறு கலன்",
+    "shortClue": "நீர்ச் செம்பு"
+  },
+  {
+    "word": "கடப்பாரை",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "நிலத்தைக் குத்திப் பெயர்க்கும் நீண்ட இரும்புக் கம்பி",
+    "shortClue": "இரும்புக் கம்பி"
+  },
+  {
+    "word": "நிருபர்",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "செய்தித்தாளுக்குச் செய்தி சேகரிப்பவர்",
+    "shortClue": "செய்தியாளர்"
+  },
+  {
+    "word": "பதிப்பாளர்",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "நூல்களை அச்சிட்டு வெளியிடுபவர்",
+    "shortClue": "நூல் வெளியீட்டாளர்"
+  },
+  {
+    "word": "இளவட்டக்கல்",
+    "topics": [
+      "sport",
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "வாலிபர் தம் வலிமையைக் காட்டத் தூக்கும் கனமான உருண்டை",
+    "shortClue": "வலிமைச் சோதனை"
+  }
+]
