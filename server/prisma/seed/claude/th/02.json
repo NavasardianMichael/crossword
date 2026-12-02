@@ -1,0 +1,5007 @@
+[
+  {
+    "word": "ความรัก",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ใจผูกพันลึกซึ้งต่อคนสำคัญ",
+    "shortClue": "ผูกพันลึกซึ้ง"
+  },
+  {
+    "word": "ความกลัว",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ใจหวาดหวั่นเมื่อเจอภัย",
+    "shortClue": "หวาดหวั่น"
+  },
+  {
+    "word": "ความเศร้า",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "อารมณ์หม่นหมองเมื่อพบเรื่องไม่สมหวัง",
+    "shortClue": "หม่นหมอง"
+  },
+  {
+    "word": "ความกล้า",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ใจที่ไม่หวั่นเกรงต่ออันตราย",
+    "shortClue": "ไม่หวั่นเกรง"
+  },
+  {
+    "word": "ความจำ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "พลังสมองที่ระลึกเรื่องที่ผ่านมา",
+    "shortClue": "ระลึกเรื่องเก่า"
+  },
+  {
+    "word": "ความงาม",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ลักษณะที่ทำให้ตาชื่นชมสบายใจ",
+    "shortClue": "ตาชื่นชม"
+  },
+  {
+    "word": "ความเคารพ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ท่าทีนอบน้อมต่อผู้อาวุโส",
+    "shortClue": "นอบน้อม"
+  },
+  {
+    "word": "ความอบอุ่น",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ภาวะสบายใจเมื่ออยู่กับคนใกล้ชิด",
+    "shortClue": "สบายใจ"
+  },
+  {
+    "word": "หัวเราะ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ส่งเสียงขบขันออกมา",
+    "shortClue": "เสียงขบขัน"
+  },
+  {
+    "word": "ร้องไห้",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "มีน้ำตาไหลออกมาเพราะเศร้า",
+    "shortClue": "น้ำตาไหล"
+  },
+  {
+    "word": "กังวล",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ไม่สบายใจกับเรื่องที่ยังมาไม่ถึง",
+    "shortClue": "ไม่สบายใจ"
+  },
+  {
+    "word": "มั่นใจ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "เชื่อแน่ว่าตนทำได้",
+    "shortClue": "เชื่อแน่"
+  },
+  {
+    "word": "เหงา",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "รู้สึกโดดเดี่ยวไร้คนคุย",
+    "shortClue": "โดดเดี่ยว"
+  },
+  {
+    "word": "อายุ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "จำนวนปีนับจากวันเกิด",
+    "shortClue": "นับจากเกิด"
+  },
+  {
+    "word": "วันนี้",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ไม่ใช่เมื่อวานและไม่ใช่พรุ่งนี้",
+    "shortClue": "ไม่ใช่เมื่อวาน"
+  },
+  {
+    "word": "บ่าย",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ช่วงหลังเที่ยงของวัน",
+    "shortClue": "หลังเที่ยง"
+  },
+  {
+    "word": "ศตวรรษ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ช่วงเวลาหนึ่งร้อยปี",
+    "shortClue": "ร้อยปี"
+  },
+  {
+    "word": "ทศวรรษ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ช่วงเวลาสิบปี",
+    "shortClue": "สิบปี"
+  },
+  {
+    "word": "เมื่อกี้",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ไม่นานมานี้เอง",
+    "shortClue": "ไม่นานมานี้"
+  },
+  {
+    "word": "ตลอดไป",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ไม่มีวันจบสิ้น",
+    "shortClue": "ไม่มีวันจบ"
+  },
+  {
+    "word": "เสมอ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ทุกคราวไม่เคยขาด",
+    "shortClue": "ทุกคราว"
+  },
+  {
+    "word": "ทันที",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "โดยไม่ชักช้า",
+    "shortClue": "ไม่ชักช้า"
+  },
+  {
+    "word": "สวยงาม",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ดูแล้วชื่นตาชื่นใจ",
+    "shortClue": "ชื่นตาชื่นใจ"
+  },
+  {
+    "word": "แพง",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ราคาสูงกว่าที่คนทั่วไปจ่ายไหว",
+    "shortClue": "ราคาสูง"
+  },
+  {
+    "word": "ว่างเปล่า",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ไม่มีสิ่งใดอยู่ข้างใน",
+    "shortClue": "ไม่มีอะไร"
+  },
+  {
+    "word": "ยุ่งเหยิง",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ไม่เป็นระเบียบสับสนไปหมด",
+    "shortClue": "สับสนไปหมด"
+  },
+  {
+    "word": "ปีนป่าย",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ใช้มือและเท้าเกาะขึ้นที่สูง",
+    "shortClue": "เกาะขึ้นสูง"
+  },
+  {
+    "word": "หยุดพัก",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "เว้นจากการทำงานชั่วคราว",
+    "shortClue": "เว้นจากงาน"
+  },
+  {
+    "word": "คอยท่า",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "อยู่ตรงนี้จนกว่าอีกฝ่ายจะมา",
+    "shortClue": "รออีกฝ่าย"
+  },
+  {
+    "word": "ซักถาม",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ไล่เรียงสอบข้อสงสัยทีละข้อ",
+    "shortClue": "สอบข้อสงสัย"
+  },
+  {
+    "word": "เล่าเรื่อง",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "บอกเหตุการณ์ให้ผู้อื่นฟังตามลำดับ",
+    "shortClue": "บอกเหตุการณ์"
+  },
+  {
+    "word": "ซื้อขาย",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "แลกสินค้ากับเงินระหว่างผู้ค้ากับลูกค้า",
+    "shortClue": "แลกสินค้ากับเงิน"
+  },
+  {
+    "word": "ยืมคืน",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ขอใช้ชั่วคราวแล้วนำกลับมาให้",
+    "shortClue": "ใช้ชั่วคราว"
+  },
+  {
+    "word": "ค้นหา",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "พยายามหาสิ่งที่หายไป",
+    "shortClue": "หาของหาย"
+  },
+  {
+    "word": "เก็บรักษา",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ดูแลไว้ไม่ให้เสียหาย",
+    "shortClue": "ดูแลไว้"
+  },
+  {
+    "word": "เปลี่ยนแปลง",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ทำให้ต่างไปจากเดิม",
+    "shortClue": "ต่างจากเดิม"
+  },
+  {
+    "word": "ซ่อมแซม",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ทำของเสียให้ใช้ได้อีก",
+    "shortClue": "ทำให้ใช้ได้"
+  },
+  {
+    "word": "ก่อสร้าง",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ประกอบวัสดุขึ้นเป็นอาคาร",
+    "shortClue": "ทำอาคาร"
+  },
+  {
+    "word": "ทำลาย",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ทำให้พังเสียหายหมดสิ้น",
+    "shortClue": "ทำให้พัง"
+  },
+  {
+    "word": "ปกป้อง",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "คอยกันไม่ให้ถูกทำร้าย",
+    "shortClue": "คอยกัน"
+  },
+  {
+    "word": "สัญญา",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "คำมั่นที่ให้ไว้ว่าจะทำ",
+    "shortClue": "คำมั่น"
+  },
+  {
+    "word": "เห็นด้วย",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "มีความเห็นตรงกับผู้อื่น",
+    "shortClue": "ความเห็นตรงกัน"
+  },
+  {
+    "word": "ปฏิเสธ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ไม่ยอมรับข้อเสนอ",
+    "shortClue": "ไม่ยอมรับ"
+  },
+  {
+    "word": "อนุญาต",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ยินยอมให้ทำได้",
+    "shortClue": "ยินยอมให้ทำ"
+  },
+  {
+    "word": "คำสั่ง",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ถ้อยคำที่ผู้ใหญ่ใช้บังคับให้ทำตาม",
+    "shortClue": "ให้ทำตาม"
+  },
+  {
+    "word": "เลือกสรร",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "คัดเฉพาะที่ดีที่สุด",
+    "shortClue": "คัดของดี"
+  },
+  {
+    "word": "ลืมเลือน",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ความทรงจำจางหายไป",
+    "shortClue": "ความจำจาง"
+  },
+  {
+    "word": "คิดถึง",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "นึกถึงคนที่อยู่ห่างไกล",
+    "shortClue": "นึกถึงคนไกล"
+  },
+  {
+    "word": "ห่วงใย",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "เป็นกังวลแทนคนที่เราเอ็นดู",
+    "shortClue": "กังวลแทน"
+  },
+  {
+    "word": "สงสาร",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "รู้สึกเห็นใจคนที่ทุกข์ยาก",
+    "shortClue": "เห็นใจ"
+  },
+  {
+    "word": "ขอบใจ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "คำตอบรับแบบกันเองเมื่อมีผู้ช่วยเหลือ",
+    "shortClue": "คำตอบรับกันเอง"
+  },
+  {
+    "word": "ยอมรับ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ไม่คัดค้านและเห็นว่าจริง",
+    "shortClue": "ไม่คัดค้าน"
+  },
+  {
+    "word": "ผิดหวัง",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ได้ไม่เท่าที่คาดไว้จึงเสียใจ",
+    "shortClue": "ไม่สมหวัง"
+  },
+  {
+    "word": "แปลกใจ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "รู้สึกไม่คาดคิดว่าจะเป็นเช่นนั้น",
+    "shortClue": "ไม่คาดคิด"
+  },
+  {
+    "word": "ประหลาด",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ผิดไปจากที่เคยเห็น",
+    "shortClue": "ผิดธรรมดา"
+  },
+  {
+    "word": "เรียบง่าย",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ไม่มีอะไรซับซ้อนหรือหรูหรา",
+    "shortClue": "ไม่ซับซ้อน"
+  },
+  {
+    "word": "ซับซ้อน",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "มีหลายชั้นเข้าใจยาก",
+    "shortClue": "หลายชั้น"
+  },
+  {
+    "word": "สมบูรณ์",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ครบถ้วนไม่ขาดตกบกพร่อง",
+    "shortClue": "ครบถ้วน"
+  },
+  {
+    "word": "อ่อนโยน",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "นุ่มนวลไม่ก้าวร้าว",
+    "shortClue": "นุ่มนวล"
+  },
+  {
+    "word": "ใจดี",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "มีเมตตา ชอบช่วยเหลือผู้อื่น",
+    "shortClue": "ชอบช่วยคน"
+  },
+  {
+    "word": "ใจเย็น",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ไม่หงุดหงิดง่าย",
+    "shortClue": "ไม่หงุดหงิด"
+  },
+  {
+    "word": "ถ่อมตัว",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ไม่โอ้อวดความเก่ง",
+    "shortClue": "ไม่โอ้อวด"
+  },
+  {
+    "word": "เอื้อเฟื้อ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "แบ่งปันสิ่งของแก่ผู้อื่นด้วยความเต็มใจ",
+    "shortClue": "แบ่งปัน"
+  },
+  {
+    "word": "รอบคอบ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "คิดให้ถี่ถ้วนก่อนลงมือ",
+    "shortClue": "คิดถี่ถ้วน"
+  },
+  {
+    "word": "กระตือรือร้น",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ลุกขึ้นทำเองด้วยความสนใจ",
+    "shortClue": "ลุกขึ้นทำเอง"
+  },
+  {
+    "word": "ตรงต่อเวลา",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "มาถึงทันนัดไม่สาย",
+    "shortClue": "มาไม่สาย"
+  },
+  {
+    "word": "ขี้อาย",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ไม่กล้าพูดต่อหน้าคนแปลกหน้า",
+    "shortClue": "เก้อเขิน"
+  },
+  {
+    "word": "โอ้อวด",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "พูดยกตนเกินจริง",
+    "shortClue": "พูดยกตน"
+  },
+  {
+    "word": "ตื่นนอน",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ลุกจากเตียงในตอนเช้า",
+    "shortClue": "ลุกจากเตียง"
+  },
+  {
+    "word": "เข้านอน",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ไปพักผ่อนบนที่หลับในยามดึก",
+    "shortClue": "ไปพักผ่อน"
+  },
+  {
+    "word": "ลาพักร้อน",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ขอหยุดงานหลายวันเพื่อไปเที่ยว",
+    "shortClue": "หยุดงานไปเที่ยว"
+  },
+  {
+    "word": "ทักทาย",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "พูดกับคนที่พบกันครั้งแรกของวัน",
+    "shortClue": "พูดเมื่อพบกัน"
+  },
+  {
+    "word": "แนะนำตัว",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "บอกชื่อให้คนใหม่รู้จัก",
+    "shortClue": "บอกชื่อตน"
+  },
+  {
+    "word": "เชื้อเชิญ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "บอกให้มาร่วมงานด้วยความยินดี",
+    "shortClue": "ชวนมาร่วมงาน"
+  },
+  {
+    "word": "ส่งเสริม",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ช่วยให้ก้าวหน้ายิ่งขึ้น",
+    "shortClue": "ช่วยก้าวหน้า"
+  },
+  {
+    "word": "ตักเตือน",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "บอกกล่าวให้ระวังตัว",
+    "shortClue": "บอกให้ระวัง"
+  },
+  {
+    "word": "ปลอบใจ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "พูดให้คนที่ทุกข์สบายขึ้น",
+    "shortClue": "พูดให้สบาย"
+  },
+  {
+    "word": "ขอร้อง",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "อ้อนวอนด้วยน้ำเสียงอ่อน",
+    "shortClue": "อ้อนวอน"
+  },
+  {
+    "word": "ตกลง",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ยินยอมตามข้อเสนอ",
+    "shortClue": "ยินยอมตาม"
+  },
+  {
+    "word": "เตรียมพร้อม",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "จัดทุกอย่างให้พร้อมไว้ล่วงหน้า",
+    "shortClue": "จัดไว้ล่วงหน้า"
+  },
+  {
+    "word": "จิตรกรรมฝาผนัง",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "งานเขียนบนกำแพงภายในวัดเล่าเรื่องในอดีต",
+    "shortClue": "เขียนบนกำแพงวัด"
+  },
+  {
+    "word": "ภาพเหมือน",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "งานเขียนแสดงใบหน้าของบุคคลจริง",
+    "shortClue": "ใบหน้าของคนจริง"
+  },
+  {
+    "word": "สีน้ำ",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "สีละลายด้วยของเหลวใสระบายบนกระดาษ",
+    "shortClue": "ระบายบนกระดาษ"
+  },
+  {
+    "word": "กระดาษ",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "แผ่นบางสำหรับเขียนวาดหรือพิมพ์",
+    "shortClue": "แผ่นบางเขียนได้"
+  },
+  {
+    "word": "รูปปั้น",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ชิ้นงานสามมิติที่ปั้นเป็นรูปคนหรือสัตว์",
+    "shortClue": "งานสามมิติ"
+  },
+  {
+    "word": "ทรัมเป็ต",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "เครื่องเป่าทองเหลืองเสียงแหลมสดใส",
+    "shortClue": "เป่าเสียงแหลม"
+  },
+  {
+    "word": "แซกโซโฟน",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "เครื่องเป่าลำโค้งนิยมในดนตรีแจ๊ส",
+    "shortClue": "เป่าลำโค้ง"
+  },
+  {
+    "word": "ซออู้",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "เครื่องสายสีไทยกะโหลกใหญ่เสียงทุ้ม",
+    "shortClue": "สีไทยเสียงทุ้ม"
+  },
+  {
+    "word": "ซอด้วง",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "เครื่องสายสีไทยกระบอกไม้เสียงแหลม",
+    "shortClue": "สีไทยเสียงแหลม"
+  },
+  {
+    "word": "พิณ",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "เครื่องดีดอีสานมีสายเรียงตามคอ",
+    "shortClue": "ดีดสายอีสาน"
+  },
+  {
+    "word": "แคน",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "เครื่องเป่าอีสานทำจากไม้ไผ่หลายลำ",
+    "shortClue": "เป่าอีสานไผ่"
+  },
+  {
+    "word": "เพลงชาติ",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ทำนองประจำประเทศที่ร้องตอนชักธง",
+    "shortClue": "ทำนองตอนชักธง"
+  },
+  {
+    "word": "เพลงกล่อม",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ทำนองเบาๆ ให้เด็กหลับ",
+    "shortClue": "ร้องให้เด็กหลับ"
+  },
+  {
+    "word": "นักร้อง",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ผู้ขับขานบทเพลง",
+    "shortClue": "ขับขานบทเพลง"
+  },
+  {
+    "word": "นักเขียน",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ผู้แต่งหนังสือหรือบทความ",
+    "shortClue": "ผู้แต่งหนังสือ"
+  },
+  {
+    "word": "หนังสือ",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "เล่มรวมกระดาษที่พิมพ์ตัวอักษรไว้อ่าน",
+    "shortClue": "ไว้อ่านเล่มหนา"
+  },
+  {
+    "word": "บทละคร",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ข้อความที่เขียนไว้ให้นักแสดงพูดบนเวที",
+    "shortClue": "ข้อความให้นักแสดง"
+  },
+  {
+    "word": "เรื่องสั้น",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "งานเขียนที่อ่านจบได้ในนั่งเดียว",
+    "shortClue": "อ่านจบในครั้งเดียว"
+  },
+  {
+    "word": "ตัวละคร",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "บุคคลที่ปรากฏในเรื่องแต่ง",
+    "shortClue": "คนในเรื่องแต่ง"
+  },
+  {
+    "word": "ฉากหลัง",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ผืนผ้าหรือภาพที่ตั้งไว้ท้ายเวทีแสดง",
+    "shortClue": "ท้ายเวที"
+  },
+  {
+    "word": "หน้ากาก",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "สิ่งที่นักแสดงสวมปิดบังตัวตน",
+    "shortClue": "สวมปิดตัวตน"
+  },
+  {
+    "word": "ละครหุ่น",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "การแสดงที่ใช้ตุ๊กตาชักด้วยเชือก",
+    "shortClue": "ตุ๊กตาชักเชือก"
+  },
+  {
+    "word": "ภาพโมเสก",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "งานที่ต่อจากกระเบื้องชิ้นเล็กๆ",
+    "shortClue": "ต่อจากชิ้นเล็ก"
+  },
+  {
+    "word": "ภาพล้อ",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "งานวาดที่ขยายจุดเด่นของคนให้ตลก",
+    "shortClue": "วาดขำขัน"
+  },
+  {
+    "word": "ลิ้นชัก",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "กล่องเลื่อนเข้าออกได้ในโต๊ะ",
+    "shortClue": "กล่องเลื่อนได้"
+  },
+  {
+    "word": "ผ้าเช็ดตัว",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ผืนนุ่มดูดความชื้นหลังอาบ",
+    "shortClue": "ดูดความชื้น"
+  },
+  {
+    "word": "ผ้าม่าน",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "แผ่นที่แขวนบังหน้าต่างกันแสง",
+    "shortClue": "แขวนบังแสง"
+  },
+  {
+    "word": "ที่นอน",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "วัสดุนุ่มรองหลังเวลาพักผ่อน",
+    "shortClue": "รองหลังพักผ่อน"
+  },
+  {
+    "word": "โคมไฟ",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ดวงสว่างตั้งข้างเตียงหรือโต๊ะอ่านหนังสือ",
+    "shortClue": "ตั้งข้างเตียง"
+  },
+  {
+    "word": "เทียนไข",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "แท่งไขจุดให้แสงสว่าง",
+    "shortClue": "แท่งไขจุดสว่าง"
+  },
+  {
+    "word": "ไม้ขีดไฟ",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ก้านเล็กๆ ที่ฝนแล้วเกิดเปลว",
+    "shortClue": "ฝนแล้วเกิดเปลว"
+  },
+  {
+    "word": "เตาแก๊ส",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ที่หุงต้มใช้เชื้อเพลิงจากถัง",
+    "shortClue": "หุงต้มจากถัง"
+  },
+  {
+    "word": "จานรอง",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "แผ่นกลมรับใต้ถ้วยกาแฟ",
+    "shortClue": "รับใต้ถ้วยกาแฟ"
+  },
+  {
+    "word": "เขียง",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "แผ่นไม้รองหั่นอาหาร",
+    "shortClue": "ไว้หั่นของ"
+  },
+  {
+    "word": "ถังขยะ",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ภาชนะรวมเศษของที่ทิ้งแล้ว",
+    "shortClue": "รวมของทิ้ง"
+  },
+  {
+    "word": "ลูกบิด",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ส่วนกลมที่หมุนเปิดประตู",
+    "shortClue": "หมุนเปิดประตู"
+  },
+  {
+    "word": "บานเกล็ด",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ซี่ไม้เอียงซ้อนกันที่หน้าต่างให้ลมผ่าน",
+    "shortClue": "ซี่เอียงให้ลมผ่าน"
+  },
+  {
+    "word": "ชานบ้าน",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ลานโล่งหน้าเรือนไทยที่คนนั่งเล่น",
+    "shortClue": "ลานหน้าเรือน"
+  },
+  {
+    "word": "เรือนไทย",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ที่อยู่โบราณใต้ถุนสูงหลังคาจั่ว",
+    "shortClue": "ใต้ถุนสูงหลังคาจั่ว"
+  },
+  {
+    "word": "ผงซักฟอก",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ผงสำหรับทำให้เสื้อผ้าสะอาด",
+    "shortClue": "ผงทำให้เสื้อสะอาด"
+  },
+  {
+    "word": "ถุงมือ",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ของสวมคลุมนิ้วกันเย็นกันสกปรก",
+    "shortClue": "คลุมนิ้ว"
+  },
+  {
+    "word": "ผ้ากันเปื้อน",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ของสวมทับเสื้อตอนทำครัว",
+    "shortClue": "สวมทับเสื้อ"
+  },
+  {
+    "word": "ห้องนั่งเล่น",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ที่ที่ทั้งบ้านมาพักผ่อนดูโทรทัศน์",
+    "shortClue": "ที่พักผ่อนรวม"
+  },
+  {
+    "word": "ห้องนอน",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ที่ตั้งเตียงไว้พักหลับตอนกลางคืน",
+    "shortClue": "ที่ตั้งเตียง"
+  },
+  {
+    "word": "ตู้เสื้อผ้า",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "เฟอร์นิเจอร์บานใหญ่ไว้แขวนของใส่",
+    "shortClue": "บานใหญ่แขวนของ"
+  },
+  {
+    "word": "เครื่องซักผ้า",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ตู้หมุนทำความสะอาดชุดสกปรกแทนมือ",
+    "shortClue": "ตู้หมุนทำสะอาด"
+  },
+  {
+    "word": "เครื่องดูดฝุ่น",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "อุปกรณ์เก็บผงสกปรกด้วยแรงลม",
+    "shortClue": "เก็บผงด้วยลม"
+  },
+  {
+    "word": "ไมโครเวฟ",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ตู้อุ่นอาหารด้วยคลื่นความถี่สูง",
+    "shortClue": "ตู้อุ่นอาหาร"
+  },
+  {
+    "word": "เครื่องปั่น",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ภาชนะมีใบมีดหมุนทำน้ำผลไม้ข้น",
+    "shortClue": "ใบมีดหมุนเร็ว"
+  },
+  {
+    "word": "กาต้มน้ำ",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ภาชนะมีพวยทำให้ของเหลวเดือด",
+    "shortClue": "มีพวยทำเดือด"
+  },
+  {
+    "word": "ตะเกียบ",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ไม้คู่หนึ่งคีบอาหารแบบเอเชียตะวันออก",
+    "shortClue": "ไม้คู่คีบอาหาร"
+  },
+  {
+    "word": "ปลั๊กไฟ",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "หัวต่อเสียบผนังรับกระแส",
+    "shortClue": "เสียบผนังรับกระแส"
+  },
+  {
+    "word": "สวิตช์",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ปุ่มกดเปิดปิดหลอดสว่าง",
+    "shortClue": "ปุ่มเปิดปิด"
+  },
+  {
+    "word": "รองเท้าแตะ",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ของสวมแบบเปิดนิ้วใส่เดินเล่นสบาย",
+    "shortClue": "เปิดนิ้วใส่สบาย"
+  },
+  {
+    "word": "มุ้งลวด",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ตาข่ายเหล็กบางกันยุงที่หน้าต่าง",
+    "shortClue": "กันยุงหน้าต่าง"
+  },
+  {
+    "word": "ราวบันได",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "แนวให้มือจับข้างขั้น",
+    "shortClue": "ให้มือจับข้างขั้น"
+  },
+  {
+    "word": "ใต้ถุน",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ที่ว่างข้างล่างพื้นเรือนยกสูง",
+    "shortClue": "ว่างข้างล่างเรือน"
+  },
+  {
+    "word": "เพดาน",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ผนังด้านบนสุดของห้อง",
+    "shortClue": "ผนังบนสุดของห้อง"
+  },
+  {
+    "word": "เบาะ",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "แผ่นนุ่มวางบนเก้าอี้หรือพื้นให้นั่งสบาย",
+    "shortClue": "แผ่นนุ่มรองนั่ง"
+  },
+  {
+    "word": "ฟูก",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ที่นอนบางพับเก็บได้",
+    "shortClue": "บางพับเก็บได้"
+  },
+  {
+    "word": "มุ้ง",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ผ้าบางกางเหนือเตียงกันแมลง",
+    "shortClue": "กางกันแมลง"
+  },
+  {
+    "word": "ที่ตักผง",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "อุปกรณ์ด้ามยาวสำหรับโกยเศษหลังกวาดพื้น",
+    "shortClue": "โกยเศษฝุ่น"
+  },
+  {
+    "word": "อ่างล้างหน้า",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ที่รองน้ำติดผนังไว้ชำระมือ",
+    "shortClue": "ติดผนังชำระมือ"
+  },
+  {
+    "word": "ก๊อกน้ำ",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ปลายท่อที่บิดเปิดให้ของเหลวไหล",
+    "shortClue": "บิดเปิดให้ไหล"
+  },
+  {
+    "word": "ฝักบัว",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "หัวพรมละอองสำหรับอาบ",
+    "shortClue": "หัวพรมละออง"
+  },
+  {
+    "word": "ช่างตัดผม",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "อาชีพใช้กรรไกรเล็มเส้นบนศีรษะ",
+    "shortClue": "เล็มเส้นบนศีรษะ"
+  },
+  {
+    "word": "ช่างเสริมสวย",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ผู้แต่งทรงและเครื่องประทินโฉมให้ลูกค้า",
+    "shortClue": "แต่งทรงลูกค้า"
+  },
+  {
+    "word": "ช่างไฟฟ้า",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "อาชีพเดินสายและซ่อมกระแสในอาคาร",
+    "shortClue": "เดินสายซ่อมกระแส"
+  },
+  {
+    "word": "ช่างประปา",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "อาชีพต่อท่อให้ของเหลวส่งถึงก๊อก",
+    "shortClue": "ต่อท่อส่งของเหลว"
+  },
+  {
+    "word": "ช่างเย็บผ้า",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "อาชีพใช้จักรตัดเสื้อให้พอดีตัว",
+    "shortClue": "ตัดเสื้อด้วยจักร"
+  },
+  {
+    "word": "ช่างกุญแจ",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "อาชีพไขและทำของที่ปลดล็อกประตู",
+    "shortClue": "ไขปลดล็อก"
+  },
+  {
+    "word": "คนสวน",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ผู้ดูแลต้นไม้และแปลงดอกในบ้าน",
+    "shortClue": "ดูแลต้นไม้"
+  },
+  {
+    "word": "อัยการ",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "เจ้าพนักงานฟ้องคดีแทนรัฐในศาล",
+    "shortClue": "ฟ้องคดีแทนรัฐ"
+  },
+  {
+    "word": "นักการทูต",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ผู้แทนประเทศประจำต่างแดน",
+    "shortClue": "ผู้แทนประเทศ"
+  },
+  {
+    "word": "นักธุรกิจ",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ผู้ลงทุนทำการค้าหวังผลกำไร",
+    "shortClue": "ลงทุนหวังกำไร"
+  },
+  {
+    "word": "นักประดิษฐ์",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ผู้คิดสิ่งใหม่ที่ไม่เคยมี",
+    "shortClue": "คิดสิ่งใหม่"
+  },
+  {
+    "word": "นักโภชนาการ",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ผู้วางแผนอาหารให้ถูกหลักสุขภาพ",
+    "shortClue": "วางแผนอาหาร"
+  },
+  {
+    "word": "นักจิตวิทยา",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ผู้ศึกษาพฤติกรรมและความคิดของคน",
+    "shortClue": "ศึกษาพฤติกรรม"
+  },
+  {
+    "word": "นักดาราศาสตร์",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ผู้ส่องกล้องดูเทหวัตถุบนท้องฟ้า",
+    "shortClue": "ส่องดูบนฟ้า"
+  },
+  {
+    "word": "นักธรณีวิทยา",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ผู้ศึกษาหินและชั้นดินของโลก",
+    "shortClue": "ศึกษาหินดิน"
+  },
+  {
+    "word": "นักชีววิทยา",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ผู้ศึกษาพืชและสัตว์ทุกชนิด",
+    "shortClue": "ศึกษาพืชสัตว์"
+  },
+  {
+    "word": "นักแต่งเพลง",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ผู้เขียนทำนองและเนื้อร้อง",
+    "shortClue": "เขียนทำนอง"
+  },
+  {
+    "word": "นักพากย์",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ผู้ใช้เสียงแทนตัวละครในหนังหรือการแข่งขัน",
+    "shortClue": "ใช้เสียงแทนตัว"
+  },
+  {
+    "word": "อาจารย์",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ผู้สอนในมหาวิทยาลัย",
+    "shortClue": "สอนในมหาวิทยาลัย"
+  },
+  {
+    "word": "สารถี",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ผู้บังคับม้าลากราชยานหรือยานศึกในวรรณคดี",
+    "shortClue": "คนขับยานศึก"
+  },
+  {
+    "word": "ลูกเรือ",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "คนประจำงานบนอากาศยานหรือนาวาใหญ่",
+    "shortClue": "คนประจำพาหนะ"
+  },
+  {
+    "word": "แคชเชียร์",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "พนักงานรับเงินที่เคาน์เตอร์ร้าน",
+    "shortClue": "รับเงินที่ร้าน"
+  },
+  {
+    "word": "แม่ค้า",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ผู้หญิงที่ตั้งร้านขายสินค้า",
+    "shortClue": "หญิงขายของ"
+  },
+  {
+    "word": "กรรมกร",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ผู้ใช้แรงงานหนักรับค่าจ้างรายวัน",
+    "shortClue": "ใช้แรงรายวัน"
+  },
+  {
+    "word": "มัคคุเทศก์",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ผู้นำนักท่องเที่ยวชมสถานที่และอธิบาย",
+    "shortClue": "นำชมสถานที่"
+  },
+  {
+    "word": "ช่างเชื่อม",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "อาชีพต่อโลหะด้วยประกายไฟร้อน",
+    "shortClue": "ต่อโลหะด้วยไฟ"
+  },
+  {
+    "word": "ช่างก่ออิฐ",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "อาชีพเรียงก้อนแดงด้วยปูนจนเป็นผนัง",
+    "shortClue": "เรียงก้อนแดง"
+  },
+  {
+    "word": "ศัลยแพทย์",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "หมอที่ใช้มีดผ่าตัดรักษา",
+    "shortClue": "หมอผ่าตัด"
+  },
+  {
+    "word": "นักออกแบบ",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ผู้วาดแบบให้สิ่งของดูสวยใช้งานดี",
+    "shortClue": "วาดแบบสิ่งของ"
+  },
+  {
+    "word": "นักกฎหมาย",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ผู้รู้เรื่องข้อบังคับของบ้านเมือง",
+    "shortClue": "รู้ข้อบังคับ"
+  },
+  {
+    "word": "แม่บ้าน",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ผู้ดูแลความเรียบร้อยในเรือนชาน",
+    "shortClue": "ดูแลเรือนชาน"
+  },
+  {
+    "word": "ภารโรง",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ผู้ดูแลอาคารเรียนและปัดกวาด",
+    "shortClue": "ดูแลอาคารเรียน"
+  },
+  {
+    "word": "ศาสตราจารย์",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ตำแหน่งวิชาการสูงสุดของผู้สอนมหาวิทยาลัย",
+    "shortClue": "ตำแหน่งวิชาการสูง"
+  },
+  {
+    "word": "วัดพระแก้ว",
+    "topics": [
+      "localCulture",
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "อารามในบริเวณบรมมหาราชวัง ประดิษฐานพุทธปฏิมาหยกสีเขียว",
+    "shortClue": "อารามในวังหลวง"
+  },
+  {
+    "word": "วัดโพธิ์",
+    "topics": [
+      "localCulture",
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "วัดที่มีพระนอนองค์ใหญ่และเป็นแหล่งเรียนนวดไทย",
+    "shortClue": "วัดพระนอน"
+  },
+  {
+    "word": "ดอยสุเทพ",
+    "topics": [
+      "localCulture",
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "ภูเขาใกล้เชียงใหม่ที่มีวัดบนยอด",
+    "shortClue": "ภูเขาเมืองเหนือ"
+  },
+  {
+    "word": "ตักบาตร",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ใส่อาหารในภาชนะของพระตอนเช้า",
+    "shortClue": "ใส่อาหารถวายพระ"
+  },
+  {
+    "word": "รดน้ำดำหัว",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ประเพณีขอพรผู้ใหญ่ในวันปีใหม่ไทย",
+    "shortClue": "ขอพรผู้ใหญ่"
+  },
+  {
+    "word": "ไหว้ครู",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "พิธีที่นักเรียนแสดงความเคารพต่อผู้สอน",
+    "shortClue": "เคารพผู้สอน"
+  },
+  {
+    "word": "บั้งไฟ",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ประเพณีจุดจรวดไม้ไผ่ขอฝนในภาคอีสาน",
+    "shortClue": "จุดขอฝนอีสาน"
+  },
+  {
+    "word": "แห่เทียน",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ขบวนนำแท่งไขประดับถวายวัดก่อนเข้าพรรษา",
+    "shortClue": "ขบวนแท่งไขวัด"
+  },
+  {
+    "word": "บวชนาค",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "พิธีชายหนุ่มเข้าเป็นภิกษุ",
+    "shortClue": "ชายเข้าเป็นพระ"
+  },
+  {
+    "word": "งานวัด",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "เทศกาลคึกคักในลานวัดมีมหรสพและร้านค้า",
+    "shortClue": "ตลาดในลานวัด"
+  },
+  {
+    "word": "มโหรี",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "วงดนตรีไทยผสมเครื่องดีดและสีและตีเบาๆ",
+    "shortClue": "วงดนตรีไทยเก่า"
+  },
+  {
+    "word": "ปี่ไฉน",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "เครื่องเป่าลิ้นคู่ปากบานในวงมวย",
+    "shortClue": "เป่าลิ้นคู่"
+  },
+  {
+    "word": "กลองแขก",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "กลองสองหน้าตีด้วยมือในวงปี่พาทย์และมวยไทย",
+    "shortClue": "กลองสองหน้า"
+  },
+  {
+    "word": "สไบ",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ผ้าพาดไหล่ของผู้หญิงไทย",
+    "shortClue": "พาดไหล่หญิง"
+  },
+  {
+    "word": "โจงกระเบน",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "นุ่งผ้าม้วนชายลอดหว่างขาแบบโบราณ",
+    "shortClue": "นุ่งแบบโบราณ"
+  },
+  {
+    "word": "พวงมาลัย",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ดอกไม้ร้อยเป็นสายคล้องหรือบูชา",
+    "shortClue": "ร้อยดอกไม้"
+  },
+  {
+    "word": "กนก",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ลายไทยแบบเปลวพลิ้วคล้ายเปลวไฟ",
+    "shortClue": "ลายเปลวพลิ้ว"
+  },
+  {
+    "word": "โคมลอย",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "โคมกระดาษใส่ไฟลอยขึ้นฟ้าในเทศกาลทางเหนือ",
+    "shortClue": "ลอยขึ้นฟ้า"
+  },
+  {
+    "word": "ยี่เป็ง",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "ชื่อเรียกเทศกาลวันเพ็ญเดือนสิบสองทางล้านนา",
+    "shortClue": "เทศกาลล้านนา"
+  },
+  {
+    "word": "ตุ๊กตุ๊ก",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "รถเครื่องเสียงดังรับจ้างในเมืองไทย",
+    "shortClue": "รถรับจ้างเสียงดัง"
+  },
+  {
+    "word": "สามล้อ",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "พาหนะรับจ้างสามหน่วยหมุนที่คนถีบ",
+    "shortClue": "รถรับจ้างเล็ก"
+  },
+  {
+    "word": "ขันหมาก",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ขบวนนำของมาสู่ขอเจ้าสาวในงานแต่ง",
+    "shortClue": "ขบวนสู่ขอ"
+  },
+  {
+    "word": "ทำบุญ",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "สร้างกุศลด้วยการให้หรือถวาย",
+    "shortClue": "สร้างกุศล"
+  },
+  {
+    "word": "กฐิน",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ผ้าที่ถวายภิกษุปีละครั้งหลังออกพรรษา",
+    "shortClue": "ถวายหลังออกพรรษา"
+  },
+  {
+    "word": "ศาลพระภูมิ",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ที่สักการะผู้ปกปักบ้านตั้งบนเสาหน้าเรือน",
+    "shortClue": "ที่สักการะหน้าบ้าน"
+  },
+  {
+    "word": "พระเครื่อง",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "วัตถุขนาดเล็กที่คนห้อยคอตามความเชื่อ",
+    "shortClue": "ห้อยคอตามเชื่อ"
+  },
+  {
+    "word": "น้ำมนต์",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ของเหลวที่พระประพรมให้ผู้ได้รับพร",
+    "shortClue": "พระประพรมให้พร"
+  },
+  {
+    "word": "ปลาตะเพียน",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ของเล่นสานจากใบลานแขวนเหนือเปลเด็ก",
+    "shortClue": "แขวนเหนือเปล"
+  },
+  {
+    "word": "ว่าวจุฬา",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ของเล่นลมรูปห้าแฉกที่ผู้ชายไทยนิยมเล่น",
+    "shortClue": "รูปห้าแฉกลอยลม"
+  },
+  {
+    "word": "ฝอยทอง",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "เส้นไข่เหลืองบางโรยน้ำเชื่อมใช้ในงานมงคล",
+    "shortClue": "เส้นไข่เหลือง"
+  },
+  {
+    "word": "ทองหยอด",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ลูกกลมสีเหลืองจากไข่แดงลอยในน้ำเชื่อม",
+    "shortClue": "ลูกกลมไข่แดง"
+  },
+  {
+    "word": "ตะโก้",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ของหวานสองชั้นกะทิขาวบนแป้งใส",
+    "shortClue": "สองชั้นกะทิขาว"
+  },
+  {
+    "word": "ลูกชุบ",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ถั่วปั้นรูปผลไม้จิ๋วชุบวุ้นเงา",
+    "shortClue": "ถั่วปั้นผลไม้จิ๋ว"
+  },
+  {
+    "word": "สาคู",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "เม็ดแป้งกลมเล็กนิ่มในของหวานน้ำกะทิ",
+    "shortClue": "เม็ดแป้งกลมเล็ก"
+  },
+  {
+    "word": "ความหมาย",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "สาระที่ถ้อยคำสื่อถึง",
+    "shortClue": "สาระของถ้อยคำ"
+  },
+  {
+    "word": "เหตุการณ์",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "เรื่องที่เกิดขึ้นในช่วงเวลาหนึ่ง",
+    "shortClue": "เรื่องที่เกิดขึ้น"
+  },
+  {
+    "word": "สถานการณ์",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "สภาพที่เป็นอยู่รอบตัวขณะนั้น",
+    "shortClue": "สภาพรอบตัว"
+  },
+  {
+    "word": "บรรยากาศ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ความรู้สึกโดยรวมของสถานที่",
+    "shortClue": "ความรู้สึกของที่"
+  },
+  {
+    "word": "ทางเลือก",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "หนึ่งในหลายวิธีที่หยิบมาใช้ได้",
+    "shortClue": "หนึ่งในหลายวิธี"
+  },
+  {
+    "word": "ข้อเสนอ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "สิ่งที่ยื่นให้อีกฝ่ายพิจารณา",
+    "shortClue": "ยื่นให้พิจารณา"
+  },
+  {
+    "word": "คุณภาพ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ระดับความดีของสิ่งของ",
+    "shortClue": "ระดับความดี"
+  },
+  {
+    "word": "ประโยชน์",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "สิ่งดีที่ได้รับจากการใช้",
+    "shortClue": "สิ่งดีที่ได้รับ"
+  },
+  {
+    "word": "อุปนิสัย",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ลักษณะเคยชินของแต่ละคน",
+    "shortClue": "ลักษณะเคยชิน"
+  },
+  {
+    "word": "ท่าทาง",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "การวางกิริยาของร่างกาย",
+    "shortClue": "กิริยาร่างกาย"
+  },
+  {
+    "word": "มิตร",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ผู้ที่ไว้ใจกันและคอยช่วย",
+    "shortClue": "ผู้ไว้ใจกัน"
+  },
+  {
+    "word": "คู่แข่ง",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ผู้ที่ต้องเอาชนะกัน",
+    "shortClue": "ผู้ต้องเอาชนะ"
+  },
+  {
+    "word": "ปริมาณ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "จำนวนมากน้อยของสิ่งที่วัดได้",
+    "shortClue": "มากน้อยที่วัดได้"
+  },
+  {
+    "word": "สัดส่วน",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "อัตราเปรียบเทียบหนึ่งกับอีกหนึ่ง",
+    "shortClue": "อัตราเปรียบเทียบ"
+  },
+  {
+    "word": "ลำดับ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "การเรียงก่อนหลัง",
+    "shortClue": "เรียงก่อนหลัง"
+  },
+  {
+    "word": "ระเบียบ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ข้อกำหนดให้ปฏิบัติร่วมกัน",
+    "shortClue": "ข้อกำหนดร่วม"
+  },
+  {
+    "word": "ระยะเวลา",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ช่วงที่นับได้ตั้งแต่ต้นถึงปลาย",
+    "shortClue": "ช่วงต้นถึงปลาย"
+  },
+  {
+    "word": "ทิศทาง",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ด้านที่เล็งไป",
+    "shortClue": "ด้านที่เล็งไป"
+  },
+  {
+    "word": "ขั้นตอน",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ลำดับของการลงมือทีละอย่าง",
+    "shortClue": "ลงมือทีละอย่าง"
+  },
+  {
+    "word": "เจตนา",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ความตั้งใจที่มีอยู่ในใจ",
+    "shortClue": "ตั้งใจในใจ"
+  },
+  {
+    "word": "ขอบเขต",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "เส้นจำกัดว่าถึงไหน",
+    "shortClue": "เส้นจำกัด"
+  },
+  {
+    "word": "เสนาบดี",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ตำแหน่งขุนนางผู้ดูแลกรมใหญ่ในอดีต",
+    "shortClue": "ขุนนางใหญ่"
+  },
+  {
+    "word": "ราชทูต",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ผู้แทนกษัตริย์ไปเจรจาต่างแดน",
+    "shortClue": "ผู้แทนไปต่างแดน"
+  },
+  {
+    "word": "อาณานิคม",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ดินแดนที่ประเทศอื่นเข้าปกครอง",
+    "shortClue": "ดินแดนถูกปกครอง"
+  },
+  {
+    "word": "ยุคกลาง",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ช่วงระหว่างโลกโบราณกับสมัยใหม่ในยุโรป",
+    "shortClue": "ช่วงก่อนสมัยใหม่"
+  },
+  {
+    "word": "ราชสำนัก",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ที่ประทับและบริวารของกษัตริย์",
+    "shortClue": "ที่ประทับกษัตริย์"
+  },
+  {
+    "word": "ราชรถ",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ยานทรงงามของกษัตริย์ในพระพิธี",
+    "shortClue": "ยานทรงในพิธี"
+  },
+  {
+    "word": "ลีลา",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ท่วงทีในการเคลื่อนไหวอย่างงดงาม",
+    "shortClue": "ท่วงทีงดงาม"
+  },
+  {
+    "word": "เนื้อร้อง",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ถ้อยคำที่นักขับขานบทเพลงใช้",
+    "shortClue": "ถ้อยคำของเพลง"
+  },
+  {
+    "word": "กรอบรูป",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ขอบไม้ล้อมผลงานบนผนัง",
+    "shortClue": "ขอบล้อมผลงาน"
+  },
+  {
+    "word": "ศิลปะ",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "งานสร้างสรรค์ที่แสดงความงาม",
+    "shortClue": "งานสร้างสรรค์"
+  },
+  {
+    "word": "ดุริยางค์",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "วงที่รวมเครื่องบรรเลงหลายชนิด",
+    "shortClue": "วงบรรเลงใหญ่"
+  },
+  {
+    "word": "โรงละคร",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "อาคารที่มีเวทีให้แสดง",
+    "shortClue": "อาคารมีเวที"
+  },
+  {
+    "word": "หอศิลป์",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ที่ตั้งแสดงผลงานของจิตรกร",
+    "shortClue": "ที่แสดงผลงาน"
+  },
+  {
+    "word": "เสียงประสาน",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ทำนองหลายระดับที่ร้องพร้อมกัน",
+    "shortClue": "หลายระดับพร้อมกัน"
+  },
+  {
+    "word": "บทพากย์",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "บทกลอนที่ขับประกอบการแสดงสวมหัวโขน",
+    "shortClue": "กลอนประกอบแสดง"
+  },
+  {
+    "word": "ปรากฏการณ์",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "เหตุที่ปรากฏให้เห็นในธรรมชาติ",
+    "shortClue": "เหตุที่เห็นได้"
+  },
+  {
+    "word": "ฟิสิกส์",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "วิชาศึกษาแรงและพลังงาน",
+    "shortClue": "วิชาศึกษาแรง"
+  },
+  {
+    "word": "เคมี",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "วิชาว่าด้วยการผสมและปฏิกิริยาของสาร",
+    "shortClue": "วิชาผสมสาร"
+  },
+  {
+    "word": "แบบจำลอง",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ของที่ย่อส่วนเพื่อศึกษา",
+    "shortClue": "ย่อส่วนศึกษา"
+  },
+  {
+    "word": "แหลม",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ผืนดินยื่นออกไปในทะเล",
+    "shortClue": "ดินยื่นสู่ทะเล"
+  },
+  {
+    "word": "หมู่บ้าน",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ชุมชนเล็กในชนบท",
+    "shortClue": "ชุมชนเล็ก"
+  },
+  {
+    "word": "เมืองหลวง",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ที่ตั้งทำเนียบปกครองของประเทศ",
+    "shortClue": "ที่ทำเนียบประเทศ"
+  },
+  {
+    "word": "ที่ลาดชัน",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "พื้นดินเอียงมาก",
+    "shortClue": "ดินเอียงมาก"
+  },
+  {
+    "word": "ต้นตาล",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ไม้สูงลำเดียวให้น้ำหวานและลูกกินได้",
+    "shortClue": "ไม้สูงน้ำหวาน"
+  },
+  {
+    "word": "ลมหนาว",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "กระแสอากาศเย็นที่พัดมาช่วงปลายปี",
+    "shortClue": "อากาศเย็นปลายปี"
+  },
+  {
+    "word": "หมู่ดาว",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "กลุ่มจุดแสงบนฟ้าที่จินตนาการเป็นรูปร่าง",
+    "shortClue": "จุดแสงเป็นรูป"
+  },
+  {
+    "word": "ป่าละเมาะ",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "พื้นที่ไม้พุ่มเตี้ยๆ ขึ้นห่างๆ ไม่หนาแน่น",
+    "shortClue": "ไม้พุ่มโปร่ง"
+  },
+  {
+    "word": "ป่าดิบ",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ผืนพงไพรชื้นเขียวครึ้มตลอดปี",
+    "shortClue": "พงไพรชื้น"
+  },
+  {
+    "word": "ป่าสน",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ผืนพงไพรบนที่สูงที่มีต้นใบเข็ม",
+    "shortClue": "ไพรใบเข็ม"
+  },
+  {
+    "word": "น้ำท่วม",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "อุทกภัยในคำพูดทั่วไป",
+    "shortClue": "อุทกภัย"
+  },
+  {
+    "word": "ฟ้าร้อง",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "เสียงดังครืนบนท้องนภายามพายุ",
+    "shortClue": "เสียงครืนยามพายุ"
+  },
+  {
+    "word": "ฟ้าผ่า",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ประกายไฟยักษ์พุ่งลงสู่พื้นดิน",
+    "shortClue": "ไฟพุ่งลงดิน"
+  },
+  {
+    "word": "น้ำแข็ง",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ของเหลวที่เย็นจนแข็งตัว",
+    "shortClue": "เย็นจนแข็ง"
+  },
+  {
+    "word": "ธารน้ำแข็ง",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "แผ่นเยือกแข็งขนาดใหญ่ไหลช้าบนภูเขา",
+    "shortClue": "เยือกแข็งไหลช้า"
+  },
+  {
+    "word": "ภูเขาไฟ",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ยอดดอยที่พ่นลาวาออกมา",
+    "shortClue": "พ่นลาวา"
+  },
+  {
+    "word": "ลาวา",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "หินหลอมเหลวที่ไหลจากปล่อง",
+    "shortClue": "หินหลอมเหลว"
+  },
+  {
+    "word": "แผ่นดินไหว",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "พื้นโลกสั่นสะเทือนเป็นระลอก",
+    "shortClue": "พื้นโลกสั่น"
+  },
+  {
+    "word": "สึนามิ",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "คลื่นยักษ์ที่เกิดจากการสั่นใต้ท้องทะเล",
+    "shortClue": "คลื่นยักษ์"
+  },
+  {
+    "word": "หุบเขา",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ที่ลุ่มแคบระหว่างดอยสองลูก",
+    "shortClue": "ลุ่มระหว่างดอย"
+  },
+  {
+    "word": "เนินเขา",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ที่สูงลาดเอียง เตี้ยกว่าภูผา",
+    "shortClue": "ที่สูงลาดเอียง"
+  },
+  {
+    "word": "ที่ลุ่ม",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "บริเวณต่ำกว่ารอบข้าง น้ำมักขัง",
+    "shortClue": "บริเวณต่ำ"
+  },
+  {
+    "word": "ทุ่งนา",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ที่ราบกว้างสีเขียวในหน้าฝน",
+    "shortClue": "ที่ราบสีเขียว"
+  },
+  {
+    "word": "ทุ่งหญ้า",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ที่โล่งกว้างมีพืชเตี้ยปกคลุม",
+    "shortClue": "ที่โล่งกว้าง"
+  },
+  {
+    "word": "หนองน้ำ",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "แอ่งชลตื้นๆ ตามธรรมชาติ",
+    "shortClue": "แอ่งตื้นธรรมชาติ"
+  },
+  {
+    "word": "ลำคลอง",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ทางน้ำที่ขุดเชื่อมระหว่างพื้นที่",
+    "shortClue": "ทางน้ำขุด"
+  },
+  {
+    "word": "น้ำพุ",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ธารที่พุ่งขึ้นจากใต้ดิน",
+    "shortClue": "พุ่งขึ้นจากดิน"
+  },
+  {
+    "word": "บ่อน้ำพุร้อน",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "แหล่งธารใต้ดินที่อุ่นจัดผุดขึ้นมา",
+    "shortClue": "ธารอุ่นใต้ดิน"
+  },
+  {
+    "word": "เกลียวคลื่น",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ลอนน้ำที่ซัดเข้าฝั่งเป็นเกลียว",
+    "shortClue": "ลอนน้ำซัดฝั่ง"
+  },
+  {
+    "word": "น้ำขึ้น",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ระดับทะเลสูงขึ้นตามแรงดึงของดวงจันทร์",
+    "shortClue": "ทะเลสูงขึ้น"
+  },
+  {
+    "word": "ขอบฟ้า",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "เส้นที่ท้องนภาดูเหมือนจรดพื้นดิน",
+    "shortClue": "เส้นจรดนภา"
+  },
+  {
+    "word": "ตะวัน",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ดวงสว่างให้ความร้อนกลางวัน",
+    "shortClue": "ดวงสว่างกลางวัน"
+  },
+  {
+    "word": "พระอาทิตย์ตก",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "เวลาที่ดวงสว่างลับขอบฟ้าทางตะวันตก",
+    "shortClue": "ลับขอบฟ้า"
+  },
+  {
+    "word": "ดาวหาง",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ก้อนน้ำแข็งบนฟ้าที่มีหางยาวสว่าง",
+    "shortClue": "มีหางสว่าง"
+  },
+  {
+    "word": "ทางช้างเผือก",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "แถบดาวพร่างพราวพาดผ่านฟ้ายามราตรี",
+    "shortClue": "แถบดาวพราว"
+  },
+  {
+    "word": "ฝุ่นละออง",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "อนุภาคเล็กจิ๋วลอยอยู่ในอากาศ",
+    "shortClue": "ผงเล็กในอากาศ"
+  },
+  {
+    "word": "ลูกเห็บ",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "เม็ดน้ำแข็งที่ตกลงมาพร้อมฝน",
+    "shortClue": "น้ำแข็งตกจากฟ้า"
+  },
+  {
+    "word": "เกล็ดหิมะ",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ผลึกขาวบางที่ร่วงลงมาในอากาศหนาวจัด",
+    "shortClue": "ผลึกขาวร่วง"
+  },
+  {
+    "word": "ดอกหญ้า",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ช่อเล็กๆ ที่แทงขึ้นกลางทุ่ง",
+    "shortClue": "ช่อเล็กในทุ่ง"
+  },
+  {
+    "word": "ผลัดใบ",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ต้นไม้ทิ้งใบเก่าในหน้าแล้ง",
+    "shortClue": "ทิ้งใบเก่า"
+  },
+  {
+    "word": "ต้นสัก",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ไม้เนื้อแข็งทำเฟอร์นิเจอร์ราคาสูง",
+    "shortClue": "ไม้เนื้อแข็ง"
+  },
+  {
+    "word": "เห็ด",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "พืชไร้ใบที่ขึ้นตามพื้นชื้นหลังฝน",
+    "shortClue": "ขึ้นหลังฝน"
+  },
+  {
+    "word": "ไลเคน",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "สิ่งมีชีวิตสีเขียวเทาเกาะบนก้อนหิน",
+    "shortClue": "เกาะบนก้อนหิน"
+  },
+  {
+    "word": "ตะไคร่น้ำ",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "พืชเขียวลื่นเกาะตามพื้นที่ชื้นแฉะ",
+    "shortClue": "เขียวลื่นเกาะ"
+  },
+  {
+    "word": "จอกแหน",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "พืชใบลอยน้ำเล็กๆ ปกคลุมผิวสระ",
+    "shortClue": "ใบลอยน้ำ"
+  },
+  {
+    "word": "นกเค้าแมว",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "สัตว์ปีกล่าเหยื่อยามค่ำคืน ตากลมโต",
+    "shortClue": "ล่าเหยื่อกลางคืน"
+  },
+  {
+    "word": "นกเงือก",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "สัตว์ปีกปากใหญ่มีโหนกบนปาก ทำรังในโพรงไม้",
+    "shortClue": "ปากใหญ่มีโหนก"
+  },
+  {
+    "word": "นกกระสา",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "สัตว์ปีกขายาวคอยาว ยืนหาปลาริมน้ำ",
+    "shortClue": "ขายาวหาปลา"
+  },
+  {
+    "word": "นกพิราบ",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "สัตว์ปีกที่มักเกาะตามลานเมือง เป็นสัญลักษณ์สันติภาพ",
+    "shortClue": "สัญลักษณ์สันติภาพ"
+  },
+  {
+    "word": "นกนางแอ่น",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "สัตว์ปีกบินเร็ว ทำรังจากน้ำลายบนผนังถ้ำ",
+    "shortClue": "รังจากน้ำลาย"
+  },
+  {
+    "word": "นกกางเขน",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "สัตว์ปีกตัวเล็กขนขาวดำ ร้องเพราะ",
+    "shortClue": "ขนขาวดำ"
+  },
+  {
+    "word": "นกหัวขวาน",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "สัตว์ปีกใช้จะงอยเคาะต้นไม้หาแมลง",
+    "shortClue": "เคาะต้นไม้"
+  },
+  {
+    "word": "นกเพนกวิน",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "สัตว์ปีกบินไม่ได้แต่ว่ายน้ำเก่ง อยู่ในแดนหนาวเย็น",
+    "shortClue": "ว่ายน้ำเก่ง"
+  },
+  {
+    "word": "นกกระจอกเทศ",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "สัตว์ปีกที่ใหญ่ที่สุดในโลก วิ่งเร็วแต่บินไม่ได้",
+    "shortClue": "สัตว์ปีกวิ่งเร็ว"
+  },
+  {
+    "word": "ไก่ฟ้า",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "สัตว์ปีกในป่า ขนสวยสีสด หางยาว",
+    "shortClue": "สัตว์ปีกหางยาว"
+  },
+  {
+    "word": "ไก่งวง",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "สัตว์ปีกตัวใหญ่ที่นิยมเสิร์ฟวันขอบคุณพระเจ้า",
+    "shortClue": "สัตว์ปีกตัวใหญ่"
+  },
+  {
+    "word": "ปลาดุก",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "สัตว์น้ำจืดมีหนวด อยู่ตามหนองบึง นิยมนำไปทอด",
+    "shortClue": "สัตว์น้ำมีหนวด"
+  },
+  {
+    "word": "ปลาช่อน",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "สัตว์น้ำจืดหัวแบน นิยมทำต้มยำ",
+    "shortClue": "สัตว์น้ำหัวแบน"
+  },
+  {
+    "word": "ปลานิล",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "สัตว์น้ำจืดเลี้ยงง่ายที่ในหลวงพระราชทานให้ราษฎร",
+    "shortClue": "สัตว์น้ำเลี้ยงง่าย"
+  },
+  {
+    "word": "ปลาการ์ตูน",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "สัตว์ทะเลตัวสีส้มลายขาว อาศัยในดอกไม้ทะเล",
+    "shortClue": "สีส้มลายขาว"
+  },
+  {
+    "word": "ปลากระเบน",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "สัตว์ทะเลตัวแบน หางยาวคล้ายแส้",
+    "shortClue": "ตัวแบนหางแส้"
+  },
+  {
+    "word": "ปลาวาฬ",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "สัตว์ทะเลยักษ์ที่พ่นน้ำจากกระหม่อม",
+    "shortClue": "พ่นน้ำจากหัว"
+  },
+  {
+    "word": "ปลาไหล",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "สัตว์น้ำรูปร่างยาว ลื่น คล้ายงู",
+    "shortClue": "ยาวลื่นคล้ายงู"
+  },
+  {
+    "word": "ปลาหมอ",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "สัตว์น้ำจืดเกล็ดแข็ง ปีนขึ้นบกได้บ้าง",
+    "shortClue": "ปีนบกได้"
+  },
+  {
+    "word": "ปูม้า",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "สัตว์ทะเลก้ามคู่ว่ายน้ำได้",
+    "shortClue": "ก้ามคู่ว่ายน้ำ"
+  },
+  {
+    "word": "หอยทาก",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "สัตว์เคลื่อนที่ช้าแบกเปลือกเป็นก้นหอย",
+    "shortClue": "แบกเปลือกเดินช้า"
+  },
+  {
+    "word": "หอยนางรม",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "หอยสองฝาที่ให้ไข่มุกและกินดิบกันในร้านหรู",
+    "shortClue": "หอยสองฝา"
+  },
+  {
+    "word": "ตั๊กแตน",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "แมลงขาหลังยาวกระโดดเก่งกินใบพืช",
+    "shortClue": "ขาหลังกระโดด"
+  },
+  {
+    "word": "จักจั่น",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "แมลงส่งเสียงหึ่งดังตอนหน้าร้อน",
+    "shortClue": "แมลงเสียงหึ่ง"
+  },
+  {
+    "word": "หนอนไหม",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ตัวอ่อนที่คายใยทำรังให้เราเก็บเส้นทอผ้า",
+    "shortClue": "คายใยให้ทอผ้า"
+  },
+  {
+    "word": "ตัวต่อ",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "แมลงปีกใสเอวคอดต่อยเจ็บ",
+    "shortClue": "เอวคอดต่อยเจ็บ"
+  },
+  {
+    "word": "แมลงปอ",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "แมลงปีกสองคู่บินว่องไวใกล้ผิวน้ำ",
+    "shortClue": "บินใกล้ผิวน้ำ"
+  },
+  {
+    "word": "ตัวนิ่ม",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "สัตว์เกล็ดแข็งที่ม้วนกายเป็นก้อนกลมเมื่อตกใจ",
+    "shortClue": "ม้วนกายกลม"
+  },
+  {
+    "word": "หมีขั้วโลก",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "สัตว์ใหญ่ขนขาวอาศัยบนน้ำแข็งทางเหนือ",
+    "shortClue": "ขนขาวทางเหนือ"
+  },
+  {
+    "word": "อุรังอุตัง",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ลิงใหญ่แขนยาวขนสีส้มแดง",
+    "shortClue": "ลิงขนสีส้ม"
+  },
+  {
+    "word": "กวาง",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "สัตว์ป่าเขาแตกกิ่งแต่ละปีผลัดใหม่",
+    "shortClue": "เขาแตกกิ่ง"
+  },
+  {
+    "word": "เก้ง",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "สัตว์กีบคู่ขนาดเล็กในป่า ร้องเสียงเห่า",
+    "shortClue": "ร้องเสียงเห่า"
+  },
+  {
+    "word": "กระทิง",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "วัวป่าตัวใหญ่ขาถุงเท้าสีขาว",
+    "shortClue": "วัวป่าขาขาว"
+  },
+  {
+    "word": "ตะพาบ",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "สัตว์เลื้อยคลานกระดองนิ่มอาศัยในแม่น้ำ",
+    "shortClue": "กระดองนิ่ม"
+  },
+  {
+    "word": "แย้",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "สัตว์เลื้อยคลานตัวเล็กวิ่งเร็วบนทราย",
+    "shortClue": "วิ่งเร็วบนทราย"
+  },
+  {
+    "word": "นากน้ำ",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "สัตว์ขนสั้นว่ายเก่ง กินปลาเป็นอาหาร",
+    "shortClue": "ขนสั้นว่ายเก่ง"
+  },
+  {
+    "word": "ข้าวต้ม",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "เมล็ดนุ่มเคี่ยวในน้ำซุปกินตอนเช้า",
+    "shortClue": "เคี่ยวในน้ำซุป"
+  },
+  {
+    "word": "ข้าวผัด",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "อาหารจานเดียวคลุกไข่กับผักในกระทะร้อน",
+    "shortClue": "คลุกไข่ในกระทะ"
+  },
+  {
+    "word": "ข้าวมันไก่",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "เมล็ดหุงกับน้ำซุปเสิร์ฟพร้อมเนื้อสัตว์ปีกต้ม",
+    "shortClue": "หุงกับน้ำซุป"
+  },
+  {
+    "word": "ข้าวเกรียบ",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ขนมกรอบแผ่นบางทอดแล้วฟูพอง",
+    "shortClue": "แผ่นบางกรอบ"
+  },
+  {
+    "word": "ข้าวโพด",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ฝักเหลืองเมล็ดเป็นแถวต้มหรือคั่วได้",
+    "shortClue": "ฝักเมล็ดเป็นแถว"
+  },
+  {
+    "word": "แกงเขียวหวาน",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "น้ำพริกรสเผ็ดหอมกะทิสีเขียวอ่อนกินกับข้าว",
+    "shortClue": "น้ำสีเขียวอ่อน"
+  },
+  {
+    "word": "แกงส้ม",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "น้ำใสรสเปรี้ยวใส่ผักรวมกับปลา",
+    "shortClue": "น้ำใสเปรี้ยว"
+  },
+  {
+    "word": "ต้มข่าไก่",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ซุปกะทิรสเปรี้ยวหอมเหง้าสีเหลือง",
+    "shortClue": "ซุปกะทิหอมเหง้า"
+  },
+  {
+    "word": "ปลาเผา",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "สัตว์น้ำตัวเต็มย่างบนเตาถ่าน",
+    "shortClue": "ย่างบนเตาถ่าน"
+  },
+  {
+    "word": "ไก่ย่าง",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "เนื้อสัตว์ปีกหมักแล้วปิ้งบนไฟ",
+    "shortClue": "ปิ้งบนไฟ"
+  },
+  {
+    "word": "หมูปิ้ง",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "เนื้อชิ้นเล็กเสียบไม้ย่างขายตอนเช้า",
+    "shortClue": "เนื้อเสียบไม้ย่าง"
+  },
+  {
+    "word": "ไข่เจียว",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "อาหารตีทอดเป็นแผ่นฟูกินกับข้าวสวย",
+    "shortClue": "ทอดฟูกับข้าว"
+  },
+  {
+    "word": "ไข่ต้ม",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ของที่แช่น้ำเดือดจนสุกทั้งฟอง",
+    "shortClue": "สุกในน้ำเดือด"
+  },
+  {
+    "word": "ขนมครก",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ของว่างกะทิทอดในเตาเป็นหลุมกลม",
+    "shortClue": "ทอดในหลุมกลม"
+  },
+  {
+    "word": "ขนมเปียกปูน",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ของหวานเหนียวสีดำจากใบเตยและแป้ง",
+    "shortClue": "หวานเหนียวสีดำ"
+  },
+  {
+    "word": "ข้าวเหนียวมะม่วง",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ของหวานผลสุกเหลืองกับเมล็ดมันราดกะทิ",
+    "shortClue": "ผลสุกกับเมล็ดมัน"
+  },
+  {
+    "word": "กล้วยบวชชี",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ผลไม้ต้มในกะทิหวานมัน",
+    "shortClue": "ต้มในกะทิหวาน"
+  },
+  {
+    "word": "เฉาก๊วย",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "เจลสีดำจากพืชกินกับน้ำเชื่อมและน้ำแข็ง",
+    "shortClue": "เจลสีดำเย็น"
+  },
+  {
+    "word": "ทับทิมกรอบ",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "เม็ดแป้งสีแดงเนื้อกรอบในน้ำกะทิเย็น",
+    "shortClue": "เม็ดสีแดงกรอบ"
+  },
+  {
+    "word": "สังขยา",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ครีมไข่หวานหอมกินกับขนมปัง",
+    "shortClue": "ครีมไข่หวาน"
+  },
+  {
+    "word": "ลูกชิ้น",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "เนื้อบดปั้นเป็นก้อนกลมเสียบไม้",
+    "shortClue": "ก้อนกลมเสียบไม้"
+  },
+  {
+    "word": "ขนมจีบ",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "แป้งห่อไส้เนื้อนึ่งในลังถึง",
+    "shortClue": "ห่อไส้นึ่ง"
+  },
+  {
+    "word": "เกี๊ยวซ่า",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "แป้งห่อไส้พับครึ่งทอดหรือนึ่งแบบญี่ปุ่น",
+    "shortClue": "แป้งห่อพับครึ่ง"
+  },
+  {
+    "word": "หมูแดง",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "เนื้อย่างสีแดงฉ่ำหั่นเป็นแผ่นกินกับข้าว",
+    "shortClue": "เนื้อย่างสีแดง"
+  },
+  {
+    "word": "ก๋วยจั๊บ",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "เส้นม้วนเป็นแผ่นสีขาวในน้ำซุปพริกไทย",
+    "shortClue": "เส้นม้วนซุปพริกไทย"
+  },
+  {
+    "word": "ปูอัด",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "เนื้อปลาบดทำให้คล้ายสัตว์ก้ามคู่",
+    "shortClue": "เนื้อปลาบด"
+  },
+  {
+    "word": "แหนม",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "หมูหมักข้ามคืนรสเปรี้ยวกินดิบกับพริก",
+    "shortClue": "หมักรสเปรี้ยว"
+  },
+  {
+    "word": "น้ำมะพร้าว",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ของเหลวใสหวานในผลไม้เปลือกแข็ง",
+    "shortClue": "ของเหลวใสหวาน"
+  },
+  {
+    "word": "น้ำส้มสายชู",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "เครื่องปรุงรสเปรี้ยวหมักจากพืช",
+    "shortClue": "ปรุงรสเปรี้ยว"
+  },
+  {
+    "word": "น้ำจิ้ม",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ซอสข้นไว้ราดกินคู่กับอาหาร",
+    "shortClue": "ซอสข้นไว้ราด"
+  },
+  {
+    "word": "เครื่องแกง",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "พริก ข่า ตะไคร้ โขลกรวมกันไว้ปรุงอาหารเผ็ด",
+    "shortClue": "โขลกรวมกัน"
+  },
+  {
+    "word": "ผักชี",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ใบหอมเขียวโรยหน้าจานอาหาร",
+    "shortClue": "โรยหน้าอาหาร"
+  },
+  {
+    "word": "ใบโหระพา",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "เครื่องหอมสีเขียวใส่ในผัดกะเพรา",
+    "shortClue": "หอมใส่ผัด"
+  },
+  {
+    "word": "หอมแดง",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "หัวเล็กสีม่วงใช้เจียวโรยหน้า",
+    "shortClue": "หัวเล็กสีม่วง"
+  },
+  {
+    "word": "มะเขือเทศ",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ผลกลมสีแดงฉ่ำใส่ในสลัดและซอส",
+    "shortClue": "ผลกลมสีแดง"
+  },
+  {
+    "word": "แตงกวา",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ผักผลยาวสีเขียวกรอบกินสดกับน้ำพริก",
+    "shortClue": "ผักผลยาวกรอบ"
+  },
+  {
+    "word": "ฟักทอง",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ผลสีส้มเนื้อหวานนำไปทำแกงบวด",
+    "shortClue": "ผลสีส้มหวาน"
+  },
+  {
+    "word": "นครราชสีมา",
+    "topics": [
+      "geography",
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "จังหวัดใหญ่ที่สุดของภาคอีสาน มีอนุสาวรีย์ย่าโม",
+    "shortClue": "เมืองย่าโม"
+  },
+  {
+    "word": "อุบลราชธานี",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "จังหวัดอีสานริมแม่น้ำมูลติดชายแดนลาว",
+    "shortClue": "เมืองดอกบัว"
+  },
+  {
+    "word": "ลำปาง",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "จังหวัดภาคเหนือขึ้นชื่อเรื่องรถม้า",
+    "shortClue": "เมืองรถม้า"
+  },
+  {
+    "word": "สุโขทัย",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "จังหวัดที่มีอุทยานประวัติศาสตร์มรดกโลก",
+    "shortClue": "เมืองเก่าเหนือ"
+  },
+  {
+    "word": "กระบี่",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "จังหวัดทะเลอันดามันมีหาดและหน้าผาหินปูน",
+    "shortClue": "เมืองอันดามัน"
+  },
+  {
+    "word": "สุราษฎร์ธานี",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "จังหวัดภาคใต้ที่ไปเกาะสมุยกันทางเรือ",
+    "shortClue": "ไปเกาะสมุย"
+  },
+  {
+    "word": "เมียนมา",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "ประเทศเพื่อนบ้านทางตะวันตกที่มีเมืองหลวงชื่อเนปิดอว์",
+    "shortClue": "เพื่อนบ้านตะวันตก"
+  },
+  {
+    "word": "มาเลเซีย",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "ประเทศเพื่อนบ้านทางใต้ที่มีตึกแฝดสูงที่กัวลาลัมเปอร์",
+    "shortClue": "ตึกแฝดกัวลา"
+  },
+  {
+    "word": "อินโดนีเซีย",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "ประเทศหมู่เกาะใหญ่ที่สุดในโลกมีเกาะชวา",
+    "shortClue": "หมู่เกาะใหญ่"
+  },
+  {
+    "word": "ฟิลิปปินส์",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "ประเทศหมู่เกาะในเอเชียตะวันออกเฉียงใต้มีเมืองหลวงชื่อมะนิลา",
+    "shortClue": "เมืองหลวงมะนิลา"
+  },
+  {
+    "word": "เกาหลี",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "คาบสมุทรทางตะวันออกของเอเชียที่แบ่งเป็นเหนือใต้",
+    "shortClue": "แบ่งเหนือใต้"
+  },
+  {
+    "word": "ออสเตรเลีย",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "ทวีปและประเทศของจิงโจ้",
+    "shortClue": "ถิ่นจิงโจ้"
+  },
+  {
+    "word": "นิวซีแลนด์",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "ประเทศเกาะในซีกโลกใต้ที่มีนกกีวี",
+    "shortClue": "ถิ่นนกกีวี"
+  },
+  {
+    "word": "บราซิล",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "ประเทศใหญ่ที่สุดในอเมริกาใต้มีป่าแอมะซอน",
+    "shortClue": "ป่าแอมะซอน"
+  },
+  {
+    "word": "อิตาลี",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "proper",
+    "clue": "ประเทศยุโรปรูปรองเท้าบู๊ต",
+    "shortClue": "รูปรองเท้าบู๊ต"
+  },
+  {
+    "word": "แอนตาร์กติกา",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "ทวีปน้ำแข็งที่ขั้วโลกใต้",
+    "shortClue": "ทวีปขั้วใต้"
+  },
+  {
+    "word": "แปซิฟิก",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "มหาสมุทรที่ใหญ่ที่สุดในโลก",
+    "shortClue": "มหาสมุทรใหญ่สุด"
+  },
+  {
+    "word": "แอตแลนติก",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "มหาสมุทรที่คั่นระหว่างยุโรปกับอเมริกา",
+    "shortClue": "คั่นยุโรปอเมริกา"
+  },
+  {
+    "word": "อันดามัน",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "ทะเลทางตะวันตกของภาคใต้ประเทศไทย",
+    "shortClue": "ทะเลฝั่งตะวันตก"
+  },
+  {
+    "word": "แม่โขง",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "สายธารนานาชาติยาวที่ไหลผ่านหลายประเทศในเอเชียตะวันออกเฉียงใต้",
+    "shortClue": "สายธารนานาชาติ"
+  },
+  {
+    "word": "สุวรรณภูมิ",
+    "topics": [
+      "geography",
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "ชื่อสนามบินใหญ่และดินแดนทองในตำนาน",
+    "shortClue": "ดินแดนทอง"
+  },
+  {
+    "word": "ที่ราบสูง",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "แผ่นดินยกตัวสูงแต่ผิวหน้าราบเรียบ",
+    "shortClue": "ผิวราบอยู่สูง"
+  },
+  {
+    "word": "เทือกเขา",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ที่สูงหลายลูกเรียงต่อกันเป็นแนวยาว",
+    "shortClue": "เรียงยาว"
+  },
+  {
+    "word": "หมู่เกาะ",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ผืนดินกลางทะเลหลายแห่งอยู่ใกล้กัน",
+    "shortClue": "แผ่นดินกลางทะเล"
+  },
+  {
+    "word": "ปากแม่น้ำ",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ตำแหน่งที่ธารไหลออกสู่ทะเล",
+    "shortClue": "ธารไหลออกสู่ทะเล"
+  },
+  {
+    "word": "ชายแดน",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "แนวเขตระหว่างสองประเทศ",
+    "shortClue": "เขตระหว่างประเทศ"
+  },
+  {
+    "word": "เมืองท่า",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ที่ซึ่งเรือสินค้าเข้าจอดเทียบ",
+    "shortClue": "เรือสินค้าเข้าจอด"
+  },
+  {
+    "word": "เส้นแวง",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "แนวสมมุติที่ลากจากขั้วเหนือถึงขั้วใต้",
+    "shortClue": "ลากเหนือถึงใต้"
+  },
+  {
+    "word": "ลองจิจูด",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ค่าบอกตำแหน่งตามแนวตะวันออกตะวันตก",
+    "shortClue": "ตำแหน่งตะวันออก"
+  },
+  {
+    "word": "พิกัด",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ตัวเลขบอกตำแหน่งบนแผนที่",
+    "shortClue": "บอกตำแหน่ง"
+  },
+  {
+    "word": "เขตร้อน",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "แถบของโลกใกล้เส้นกลางที่อุณหภูมิสูงตลอดปี",
+    "shortClue": "แถบอากาศร้อน"
+  },
+  {
+    "word": "สันเขา",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "แนวยาวบนยอดที่ลาดลงสองข้าง",
+    "shortClue": "แนวบนยอดสูง"
+  },
+  {
+    "word": "ตัวเมือง",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ย่านใจกลางที่คึกคักที่สุด",
+    "shortClue": "ย่านใจกลาง"
+  },
+  {
+    "word": "แหลมทอง",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ชื่อเรียกดินแดนอุษาคเนย์ในอดีต",
+    "shortClue": "ชื่อเก่าอุษาคเนย์"
+  },
+  {
+    "word": "เกาะร้าง",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ผืนดินกลางทะเลที่ไม่มีคนอาศัย",
+    "shortClue": "ไม่มีคนอยู่"
+  },
+  {
+    "word": "ซีกโลก",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ครึ่งหนึ่งของดาวเราแบ่งโดยแนวกลาง",
+    "shortClue": "ครึ่งดาวเรา"
+  },
+  {
+    "word": "กษัตริย์",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ผู้ปกครองสูงสุดของแผ่นดินแบบสืบสายเลือด",
+    "shortClue": "ผู้ปกครองแผ่นดิน"
+  },
+  {
+    "word": "ราชินี",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "พระชายาของผู้ครองบัลลังก์หรือผู้หญิงที่ครองเอง",
+    "shortClue": "พระชายาของกษัตริย์"
+  },
+  {
+    "word": "ราชวงศ์",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ตระกูลที่สืบทอดการปกครองมาหลายรุ่น",
+    "shortClue": "ตระกูลผู้ปกครอง"
+  },
+  {
+    "word": "บัลลังก์",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "เก้าอี้ที่ผู้ครองแผ่นดินประทับ",
+    "shortClue": "เก้าอี้ผู้ครองแผ่นดิน"
+  },
+  {
+    "word": "มงกุฎ",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "เครื่องประดับศีรษะของผู้เป็นใหญ่",
+    "shortClue": "ประดับศีรษะ"
+  },
+  {
+    "word": "เจ้าชาย",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "โอรสของผู้ครองแผ่นดิน",
+    "shortClue": "ลูกชายผู้ครอง"
+  },
+  {
+    "word": "เจ้าหญิง",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ธิดาของผู้ครองแผ่นดิน",
+    "shortClue": "ลูกสาวผู้ครอง"
+  },
+  {
+    "word": "ทหาร",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ผู้ถืออาวุธปกป้องประเทศชาติ",
+    "shortClue": "ปกป้องประเทศ"
+  },
+  {
+    "word": "แม่ทัพ",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ผู้นำกองทหารในสนามรบ",
+    "shortClue": "นำกองทหาร"
+  },
+  {
+    "word": "กองทัพ",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "กำลังรบรวมของประเทศ",
+    "shortClue": "กำลังรบรวม"
+  },
+  {
+    "word": "ป้อมปราการ",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "อาคารแข็งแรงสร้างไว้ป้องกันข้าศึก",
+    "shortClue": "สร้างป้องกันข้าศึก"
+  },
+  {
+    "word": "คูเมือง",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ทางชลขุดล้อมรอบนครโบราณ",
+    "shortClue": "ทางน้ำล้อมนคร"
+  },
+  {
+    "word": "ธงชัย",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ผืนผ้าที่ชูนำกองทัพออกศึก",
+    "shortClue": "ผ้านำทัพ"
+  },
+  {
+    "word": "อาวุธ",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "เครื่องมือสำหรับต่อสู้",
+    "shortClue": "ใช้ต่อสู้"
+  },
+  {
+    "word": "ลูกศร",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ไม้เรียวปลายแหลมที่ยิงออกจากอาวุธโค้งสายตึง",
+    "shortClue": "ปลายแหลมยิงไกล"
+  },
+  {
+    "word": "โบราณวัตถุ",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ของเก่าแก่ที่ขุดพบและมีคุณค่าทางประวัติศาสตร์",
+    "shortClue": "ของเก่าที่ขุดพบ"
+  },
+  {
+    "word": "ศิลาจารึก",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "แผ่นหินที่สลักข้อความเก่าไว้",
+    "shortClue": "หินสลักข้อความ"
+  },
+  {
+    "word": "พระพุทธรูป",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ปฏิมาที่ปั้นหรือหล่อขึ้นแทนองค์ศาสดา",
+    "shortClue": "ปฏิมาองค์ศาสดา"
+  },
+  {
+    "word": "เจดีย์",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "สิ่งก่อสร้างทรงสูงยอดแหลมในวัด",
+    "shortClue": "ยอดแหลมในวัด"
+  },
+  {
+    "word": "พระปรางค์",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "หอสูงทรงฝักข้าวโพดในศาสนสถานโบราณ",
+    "shortClue": "หอสูงโบราณ"
+  },
+  {
+    "word": "วิหาร",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "อาคารสำหรับประดิษฐานรูปเคารพ",
+    "shortClue": "ที่ตั้งรูปเคารพ"
+  },
+  {
+    "word": "โบสถ์",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "อาคารที่ภิกษุใช้ทำพิธีสงฆ์",
+    "shortClue": "ที่ทำพิธีสงฆ์"
+  },
+  {
+    "word": "คัมภีร์",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "หนังสือโบราณที่บันทึกคำสอน",
+    "shortClue": "ตำราโบราณคำสอน"
+  },
+  {
+    "word": "ใบลาน",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ใบไม้ตากแห้งที่ใช้จารตัวอักษรสมัยก่อน",
+    "shortClue": "ใบไม้จารอักษร"
+  },
+  {
+    "word": "เมืองโบราณ",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ชุมชนเก่าแก่ที่เหลือเพียงซากปรักหักพัง",
+    "shortClue": "ซากนครเก่า"
+  },
+  {
+    "word": "เครื่องถ้วย",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ภาชนะดินเผาเคลือบที่ส่งขายไกลในอดีต",
+    "shortClue": "ภาชนะดินเผาเคลือบ"
+  },
+  {
+    "word": "ตราประทับ",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "แท่งสลักลายที่กดลงบนครั่งเป็นเครื่องหมาย",
+    "shortClue": "กดลงบนครั่ง"
+  },
+  {
+    "word": "สนธิสัญญา",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "เอกสารตกลงระหว่างประเทศที่ลงนามร่วมกัน",
+    "shortClue": "ลงนามระหว่างประเทศ"
+  },
+  {
+    "word": "ดาวอังคาร",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ลูกกลมหินสีแดงถัดจากโลกออกไป",
+    "shortClue": "ลูกกลมสีแดง"
+  },
+  {
+    "word": "ดาวศุกร์",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "บริวารตะวันที่สว่างที่สุดยามเช้าและยามเย็น",
+    "shortClue": "สว่างเช้าเย็น"
+  },
+  {
+    "word": "ดาวพฤหัสบดี",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "บริวารที่ใหญ่ที่สุดของตะวัน",
+    "shortClue": "ใหญ่ที่สุดในระบบ"
+  },
+  {
+    "word": "ดาวเสาร์",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "บริวารของตะวันที่มีวงแหวนสวยล้อมรอบ",
+    "shortClue": "มีวงแหวนสวย"
+  },
+  {
+    "word": "ระบบสุริยะ",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ดวงอาทิตย์กับดาวบริวารที่โคจรรอบ",
+    "shortClue": "ตะวันกับบริวาร"
+  },
+  {
+    "word": "โคจร",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "เคลื่อนที่เป็นวงรอบวัตถุขนาดใหญ่กว่า",
+    "shortClue": "วนรอบวัตถุ"
+  },
+  {
+    "word": "ดาวเทียม",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "วัตถุที่ส่งขึ้นไปวนอยู่รอบโลก",
+    "shortClue": "วนรอบโลก"
+  },
+  {
+    "word": "จรวด",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ยานพุ่งขึ้นสู่อวกาศด้วยแรงดันไอ",
+    "shortClue": "พุ่งสู่อวกาศ"
+  },
+  {
+    "word": "ทฤษฎี",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "หลักการที่อธิบายปรากฏการณ์ธรรมชาติ",
+    "shortClue": "หลักอธิบายธรรมชาติ"
+  },
+  {
+    "word": "นักวิทยาศาสตร์",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ผู้ศึกษาธรรมชาติอย่างเป็นระบบ",
+    "shortClue": "ศึกษาธรรมชาติ"
+  },
+  {
+    "word": "สสาร",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "สิ่งที่มีมวลและต้องการที่อยู่",
+    "shortClue": "มีมวลมีที่อยู่"
+  },
+  {
+    "word": "ของแข็ง",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "สถานะที่คงรูปร่างได้ของมันเอง",
+    "shortClue": "คงรูปได้เอง"
+  },
+  {
+    "word": "ของเหลว",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "สถานะที่ไหลได้และเปลี่ยนรูปตามภาชนะ",
+    "shortClue": "ไหลได้"
+  },
+  {
+    "word": "การระเหย",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ของเหลวกลายเป็นไอเมื่อได้รับความร้อน",
+    "shortClue": "กลายเป็นไอ"
+  },
+  {
+    "word": "การควบแน่น",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ไอเปลี่ยนกลับเป็นหยดเมื่อเย็นลง",
+    "shortClue": "ไอกลายเป็นหยด"
+  },
+  {
+    "word": "อนุภาค",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ชิ้นส่วนเล็กจิ๋วของสสาร",
+    "shortClue": "ชิ้นส่วนจิ๋ว"
+  },
+  {
+    "word": "นิวเคลียส",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "แกนกลางที่หนาแน่นของอะตอม",
+    "shortClue": "แกนกลางอะตอม"
+  },
+  {
+    "word": "อิเล็กตรอน",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "อนุภาคประจุลบที่วิ่งรอบแกนกลาง",
+    "shortClue": "ประจุลบ"
+  },
+  {
+    "word": "ไฮโดรเจน",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ธาตุเบาที่สุดในจักรวาล",
+    "shortClue": "ธาตุเบาที่สุด"
+  },
+  {
+    "word": "คาร์บอน",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ธาตุพื้นฐานของสิ่งมีชีวิตและเพชร",
+    "shortClue": "ธาตุของเพชร"
+  },
+  {
+    "word": "เหล็ก",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "โลหะแข็งสีเทาที่เป็นสนิมได้",
+    "shortClue": "เป็นสนิมได้"
+  },
+  {
+    "word": "ทองแดง",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "โลหะสีแดงอมส้มนำไฟฟ้าดี",
+    "shortClue": "โลหะสีส้มแดง"
+  },
+  {
+    "word": "เงิน",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "โลหะสีขาวมันวาวใช้ทำเครื่องประดับ",
+    "shortClue": "โลหะขาวมัน"
+  },
+  {
+    "word": "กรด",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "สารที่มีรสเปรี้ยวและทำให้กระดาษลิตมัสเป็นสีแดง",
+    "shortClue": "รสเปรี้ยวกัดกร่อน"
+  },
+  {
+    "word": "ด่าง",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "สารที่ลื่นมือตรงข้ามกับกรด",
+    "shortClue": "ลื่นมือ"
+  },
+  {
+    "word": "แรงเสียดทาน",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ความฝืดเมื่อสองพื้นผิวไถลทับกัน",
+    "shortClue": "ต้านการลื่นไถล"
+  },
+  {
+    "word": "ความเร่ง",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "อัตราที่ระดับการเคลื่อนไหวเปลี่ยนไป",
+    "shortClue": "อัตราเปลี่ยนการเคลื่อน"
+  },
+  {
+    "word": "เลนส์",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "แก้วโค้งที่หักเหแสงให้ภาพชัด",
+    "shortClue": "แก้วหักเหแสง"
+  },
+  {
+    "word": "กระดูกสันหลัง",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "แกนกระดูกยาวที่ค้ำตัวคนไว้",
+    "shortClue": "แกนค้ำตัว"
+  },
+  {
+    "word": "เส้นเลือด",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ท่อเล็กๆ ที่นำของเหลวสีแดงไปทั่วกาย",
+    "shortClue": "ท่อส่งสีแดง"
+  },
+  {
+    "word": "ไต",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "อวัยวะรูปเมล็ดถั่วกรองของเสียจากเลือด",
+    "shortClue": "กรองของเสีย"
+  },
+  {
+    "word": "ตับอ่อน",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ต่อมในท้องผลิตฮอร์โมนควบคุมน้ำตาล",
+    "shortClue": "ต่อมควบคุมหวาน"
+  },
+  {
+    "word": "ลำไส้",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ท่อยาวคดเคี้ยวในช่องท้องดูดซึมอาหาร",
+    "shortClue": "ท่อดูดซึมอาหาร"
+  },
+  {
+    "word": "ฟุตซอล",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ฟุตบอลในร่มที่เล่นฝั่งละห้าคน",
+    "shortClue": "บอลในร่ม"
+  },
+  {
+    "word": "ลูกขนไก่",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ของกลมถ่วงด้วยขนนกที่ตีข้ามตาข่าย",
+    "shortClue": "ตีข้ามตาข่าย"
+  },
+  {
+    "word": "กองหน้า",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ผู้เล่นปลายสนามที่คอยยิงให้ได้แต้ม",
+    "shortClue": "คอยยิงประตู"
+  },
+  {
+    "word": "กองหลัง",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ผู้เล่นแนวท้ายที่คอยป้องกันทีมตน",
+    "shortClue": "คอยป้องกันทีม"
+  },
+  {
+    "word": "ลูกโทษ",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "การเตะสิทธิ์เมื่อฝ่ายตรงข้ามทำผิดกติกา",
+    "shortClue": "สิทธิ์เมื่อถูกทำผิด"
+  },
+  {
+    "word": "ล้ำหน้า",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ผิดกติกาเมื่อผู้เล่นอยู่เลยแนวป้องกันตอนรับบอล",
+    "shortClue": "ผิดกติกาเลยแนว"
+  },
+  {
+    "word": "ใบเหลือง",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "การเตือนครั้งแรกจากผู้ตัดสิน",
+    "shortClue": "เตือนครั้งแรก"
+  },
+  {
+    "word": "โอลิมปิก",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "มหกรรมกีฬานานาชาติที่จัดทุกสี่ปี",
+    "shortClue": "กีฬาทุกสี่ปี"
+  },
+  {
+    "word": "ยกน้ำหนัก",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ยกแท่งเหล็กเหนือศีรษะ",
+    "shortClue": "ยกแท่งเหล็ก"
+  },
+  {
+    "word": "ไตรกีฬา",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "แข่งว่ายปั่นและวิ่งต่อเนื่องกัน",
+    "shortClue": "ว่ายปั่นวิ่ง"
+  },
+  {
+    "word": "กระโดดสูง",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ข้ามคานที่ถูกยกเพิ่มเรื่อยๆ",
+    "shortClue": "ข้ามคาน"
+  },
+  {
+    "word": "พุ่งแหลน",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ขว้างไม้ปลายแหลมให้ไกลที่สุด",
+    "shortClue": "ขว้างไกล"
+  },
+  {
+    "word": "ทุ่มน้ำหนัก",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ผลักลูกเหล็กออกจากหัวไหล่",
+    "shortClue": "ผลักลูกเหล็ก"
+  },
+  {
+    "word": "กระดานโต้คลื่น",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "แผ่นไม้ที่ยืนบนทะเลเวลาเกลียวซัด",
+    "shortClue": "ยืนบนทะเล"
+  },
+  {
+    "word": "พายเรือ",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ใช้ไม้แบนๆ ขับเคลื่อนยานน้ำ",
+    "shortClue": "ใช้ไม้ขับยานน้ำ"
+  },
+  {
+    "word": "ดำน้ำ",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ลงไปใต้ผิวทะเลพร้อมถังอากาศ",
+    "shortClue": "ลงไปใต้ทะเล"
+  },
+  {
+    "word": "ปีนผา",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ไต่หน้าผาหินด้วยมือและเท้า",
+    "shortClue": "ไต่หน้าผา"
+  },
+  {
+    "word": "ฟันดาบ",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "กีฬาต่อสู้ด้วยอาวุธโลหะปลายแหลม",
+    "shortClue": "สู้ด้วยดาบเบา"
+  },
+  {
+    "word": "หมากล้อม",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "เกมกระดานวางเบี้ยขาวดำยึดพื้นที่",
+    "shortClue": "กระดานขาวดำ"
+  },
+  {
+    "word": "ตาข่าย",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "เส้นด้ายถักเป็นช่องใช้กั้นกลางสนามหรือหลังประตู",
+    "shortClue": "ถักเป็นช่อง"
+  },
+  {
+    "word": "ครึ่งแรก",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ช่วงต้นของการแข่งขันก่อนพัก",
+    "shortClue": "ช่วงต้นเกม"
+  },
+  {
+    "word": "ต่อเวลา",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "เล่นเพิ่มเมื่อสกอร์ยังเท่ากัน",
+    "shortClue": "เล่นเพิ่ม"
+  },
+  {
+    "word": "นักมวย",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ผู้ต่อสู้ด้วยหมัดบนเวที",
+    "shortClue": "สู้ด้วยหมัด"
+  },
+  {
+    "word": "สังเวียน",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ที่ชกต่อยมีเชือกล้อมสี่ด้าน",
+    "shortClue": "เวทีชกต่อย"
+  },
+  {
+    "word": "หมัด",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "มือที่กำแน่นใช้ชกต่อย",
+    "shortClue": "มือกำแน่น"
+  },
+  {
+    "word": "กระโดดน้ำ",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "พุ่งตัวจากแท่นสูงลงสระ",
+    "shortClue": "พุ่งจากแท่นสูง"
+  },
+  {
+    "word": "ฝึกซ้อม",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ทำซ้ำๆ เพื่อให้เก่งขึ้น",
+    "shortClue": "ทำซ้ำให้เก่ง"
+  },
+  {
+    "word": "อุ่นเครื่อง",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "เตรียมร่างกายก่อนลงแข่งจริง",
+    "shortClue": "เตรียมตัวก่อนแข่ง"
+  },
+  {
+    "word": "กรรมการ",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ผู้ตัดสินความถูกผิดในเกมแข่งขัน",
+    "shortClue": "ผู้ชี้ขาด"
+  },
+  {
+    "word": "ขี่ม้า",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "นั่งบนหลังสัตว์กีบเดี่ยวควบไป",
+    "shortClue": "นั่งหลังสัตว์"
+  },
+  {
+    "word": "มวยปล้ำ",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "กีฬาจับล็อกคู่ต่อสู้ให้แพ้",
+    "shortClue": "จับล็อกคู่ต่อสู้"
+  },
+  {
+    "word": "ไม้กอล์ฟ",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ก้านยาวหัวเหล็กตีลูกขาวลงหลุม",
+    "shortClue": "ก้านยาวตีลูก"
+  },
+  {
+    "word": "ซูโม่",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "มวยปล้ำญี่ปุ่นของนักกีฬาร่างใหญ่ ผลักกันออกนอกวงกลม",
+    "shortClue": "มวยปล้ำญี่ปุ่น"
+  }
+]
