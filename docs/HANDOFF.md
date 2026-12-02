@@ -78,8 +78,8 @@ Details in **`docs/WORD_SEEDING_PLAN.md`**: the Claude-written seed, Gemini call
 player's next puzzle would run short (event-driven refill job, 100 requests a day), a 7,000-word cap
 per language with oldest-seen repeats past it, the daily reserve, measured sizes and costs.
 
-**Where we left off (2026-12-02):** every language has its first seed file (`01.json`, 500 words);
-en, ru, hy, de, pt, pl, it, es, fr, nl, ro, sv, cs, el, hu, uk, id, ms, vi, ja, ko, zh, ar, fa, he, hi, th, sw, bn, mr, ta, fil also have `02.json` (32,500 words in all). **Next: `02.json`
-for the other 1 languages**, by traffic. On any machine: `git pull`, run `pnpm --filter crossword-server exec tsx
+**Where we left off (2026-12-02):** every language has two seed files (`01.json`,
+`02.json`, 1,000 words; 33,000 in all). **Next, if more are wanted: `03.json` for languages with traffic**,
+en, ru, hy first. On any machine: `git pull`, run `pnpm --filter crossword-server exec tsx
 prisma/seed-status.ts`, then say "continue the word seeding per docs/WORD_SEEDING_PLAN.md" — section
 "Continuing the seeding" has the writer prompt, the waves, the review and the no-repeat rules.

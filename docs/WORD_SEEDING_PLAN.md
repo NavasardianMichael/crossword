@@ -157,10 +157,10 @@ so they eat never-served words before anything else, and a daily wanting fresh w
 | Done (reviewed: flagged facts checked, a sample read, fixes applied) | en, ru, hy, de, it, pl, pt, es, fr, nl, ro, sv, cs | `01.json`, 500 each — 6,500 |
 | Done on the second machine (reviewed) | el, hu, uk, id, ms, vi, ja, ko, ur | `01.json`, 500 each — 4,500 |
 | Done on the first machine, 2026-11-27 (reviewed) | zh, ar, fa, he, hi, th, sw, mr, ta, bn, fil | `01.json`, 500 each — 5,500 |
-| Second file (reviewed) | en, ru, hy, de, pt, pl, it, es, fr, nl, ro, sv, cs, el, hu, uk, id, ms, vi, ja, ko, zh, ar, fa, he, hi, th, sw, bn, mr, ta, fil | `02.json`, 500 each — 16,000 |
-| **Next: a second file** | the other 1, by traffic | `02.json`, 500 each |
+| Second file (reviewed, finished 2026-12-02) | all 33 | `02.json`, 500 each — 16,500 |
+| **Next: a third file** | languages with traffic, en, ru, hy first (target 2,000–3,000; 1,000 for the rest is reached) | `03.json`, 500 each |
 
-32,500 Claude-written words in all 33 languages. Update this table in the same commit as the seed files.
+33,000 Claude-written words in all 33 languages. Update this table in the same commit as the seed files.
 
 Lessons from the first round, already folded into the brief: proper nouns keep their capital;
 compounds and words that merely share a root may coexist (only forms and close derivatives of one
@@ -171,7 +171,7 @@ were wrong: a misquoted Мойдодыр line and an ambiguous "smallest Wadden 
 six hit the 5-hour usage limit after about seven languages; a stopped writer resumes with
 SendMessage once the limit resets.
 
-Every language has its `01.json`; the next rounds write `02.json`, en, ru, hy first, then by traffic.
+Every language has its `01.json` and `02.json`; the next rounds write `03.json` for languages with traffic, en, ru, hy first.
 `seed-status.ts` is the live truth and supersedes this table; a language whose `claude/` folder is
 missing or empty simply has not started. A file that does not pass `check-seed.ts` (a writer stopped
 mid-file) must be finished or deleted before committing — never commit one half-written.
