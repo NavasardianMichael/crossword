@@ -1,0 +1,5002 @@
+[
+  {
+    "word": "आदत",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "बार बार दोहराने से बना वह काम जो बिना सोचे होने लगे",
+    "shortClue": "पक्की टेव"
+  },
+  {
+    "word": "उलझन",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "जब कोई बात सुलझे नहीं और मन परेशान रहे",
+    "shortClue": "मन की गाँठ"
+  },
+  {
+    "word": "एकता",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "कई लोगों का मिलकर एक मन से रहना",
+    "shortClue": "मिलकर रहना"
+  },
+  {
+    "word": "कसम",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "सच बोलने या वादा निभाने के लिए खाई जाने वाली सौगंध",
+    "shortClue": "पक्का वचन"
+  },
+  {
+    "word": "कमी",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "जितना चाहिए उससे कम होने की हालत",
+    "shortClue": "अभाव"
+  },
+  {
+    "word": "कारण",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "जिस वजह से कोई घटना होती है",
+    "shortClue": "वजह"
+  },
+  {
+    "word": "किनारा",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "किसी चीज़ का आख़िरी छोर या सिरा",
+    "shortClue": "छोर"
+  },
+  {
+    "word": "कीमत",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "किसी वस्तु को पाने के लिए चुकाई जाने वाली रक़म",
+    "shortClue": "दाम"
+  },
+  {
+    "word": "कंजूस",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "जो पैसा खर्च करने में बहुत हिचके",
+    "shortClue": "तंगदिल"
+  },
+  {
+    "word": "खबर",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "अखबार या रेडियो में सुनाई जाने वाली ताज़ा बात",
+    "shortClue": "ताज़ा समाचार"
+  },
+  {
+    "word": "खामोशी",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "जब कोई आवाज़ न हो और सब चुप हों",
+    "shortClue": "गहरा सन्नाटा"
+  },
+  {
+    "word": "खयाल",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "मन में अचानक आने वाली बात या सोच",
+    "shortClue": "मन की सोच"
+  },
+  {
+    "word": "गलती",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "काम करते समय हो जाने वाली चूक",
+    "shortClue": "चूक"
+  },
+  {
+    "word": "गवाह",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "जिसने कोई घटना अपनी आँखों से देखी हो",
+    "shortClue": "चश्मदीद"
+  },
+  {
+    "word": "गर्व",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "अपनी या अपनों की उपलब्धि पर होने वाला सम्मान का भाव",
+    "shortClue": "नाज़"
+  },
+  {
+    "word": "गुण",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "किसी व्यक्ति या वस्तु की अच्छी ख़ासियत",
+    "shortClue": "अच्छी खूबी"
+  },
+  {
+    "word": "घबराहट",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "अचानक डर या चिंता से दिल का तेज़ धड़कना",
+    "shortClue": "बेचैन दिल"
+  },
+  {
+    "word": "चमक",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "सोने या सितारों से निकलने वाली रोशनी की झलक",
+    "shortClue": "दमक"
+  },
+  {
+    "word": "चालाक",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "जो अपना काम होशियारी से निकाल ले",
+    "shortClue": "धूर्त"
+  },
+  {
+    "word": "चुनौती",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ऐसा कठिन काम जो हिम्मत और मेहनत माँगे",
+    "shortClue": "कठिन परीक्षा"
+  },
+  {
+    "word": "जिज्ञासा",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "कुछ नया जानने की तीव्र इच्छा",
+    "shortClue": "जानने की चाह"
+  },
+  {
+    "word": "झगड़ा",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "दो लोगों के बीच ऊँची आवाज़ में होने वाली तकरार",
+    "shortClue": "तकरार"
+  },
+  {
+    "word": "ठंड",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "सर्दियों में शरीर को कँपा देने वाली हवा की हालत",
+    "shortClue": "सर्दी"
+  },
+  {
+    "word": "तकलीफ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "शरीर या मन को होने वाला कष्ट",
+    "shortClue": "कष्ट"
+  },
+  {
+    "word": "तमाशा",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "भीड़ जुटाने वाला अजीब दृश्य या खेल",
+    "shortClue": "नज़ारा"
+  },
+  {
+    "word": "तारीफ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "किसी के अच्छे काम पर कहे गए मीठे शब्द",
+    "shortClue": "सराहना"
+  },
+  {
+    "word": "तैयारी",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "किसी काम से पहले सारी चीज़ें जुटा लेना",
+    "shortClue": "पहले की मेहनत"
+  },
+  {
+    "word": "थोड़ा",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "मात्रा में बहुत कम",
+    "shortClue": "ज़रा सा"
+  },
+  {
+    "word": "दुनिया",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "हम सब जिस धरती और समाज में रहते हैं",
+    "shortClue": "संसार"
+  },
+  {
+    "word": "दूरी",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "दो स्थानों के बीच का फ़ासला",
+    "shortClue": "फ़ासला"
+  },
+  {
+    "word": "धोखा",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "भरोसा करने वाले के साथ किया गया छल",
+    "shortClue": "झूठा छल"
+  },
+  {
+    "word": "नतीजा",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "परीक्षा या कोशिश के बाद आने वाला फल",
+    "shortClue": "अंजाम"
+  },
+  {
+    "word": "नया",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "जो अभी हाल में बना हो, पुराना नहीं",
+    "shortClue": "ताज़ा"
+  },
+  {
+    "word": "निराशा",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "जब आशा टूट जाए तब मन में छाने वाली उदासी",
+    "shortClue": "टूटी आस"
+  },
+  {
+    "word": "नियम",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "सबके लिए बना हुआ तय तरीका या कायदा",
+    "shortClue": "कायदा"
+  },
+  {
+    "word": "पछतावा",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ग़लती करने के बाद मन में होने वाला अफ़सोस",
+    "shortClue": "मन का दंश"
+  },
+  {
+    "word": "परेशानी",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "कोई मुश्किल जिससे चैन छिन जाए",
+    "shortClue": "दिक्कत"
+  },
+  {
+    "word": "पहचान",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "वह निशानी जिससे कोई इंसान या चीज़ दूसरों से अलग जानी जाए",
+    "shortClue": "जान लेना"
+  },
+  {
+    "word": "पसंद",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "जो चीज़ मन को भा जाए",
+    "shortClue": "मन की चाह"
+  },
+  {
+    "word": "प्रतीक्षा",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "किसी के आने या कुछ होने की राह देखना",
+    "shortClue": "इंतज़ार"
+  },
+  {
+    "word": "बहाना",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "काम से बचने के लिए बनाई गई झूठी वजह",
+    "shortClue": "झूठी वजह"
+  },
+  {
+    "word": "बात",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "बोलकर कही गई कोई कथा या विचार",
+    "shortClue": "कथन"
+  },
+  {
+    "word": "बोझ",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "सिर या कंधे पर लदा भारी सामान",
+    "shortClue": "लदा वज़न"
+  },
+  {
+    "word": "भीड़",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "एक जगह जुटे बहुत सारे लोग",
+    "shortClue": "जमघट"
+  },
+  {
+    "word": "भ्रम",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "जो सच नहीं है उसे सच मान लेने की भूल",
+    "shortClue": "गलत धारणा"
+  },
+  {
+    "word": "मदद",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ज़रूरत के समय किसी का हाथ बँटाना",
+    "shortClue": "सहयोग"
+  },
+  {
+    "word": "मज़ाक",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "हँसाने के लिए कही गई हल्की बात",
+    "shortClue": "ठिठोली"
+  },
+  {
+    "word": "मतलब",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "किसी शब्द या बात का अर्थ",
+    "shortClue": "अर्थ"
+  },
+  {
+    "word": "मौन",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "बिना कुछ बोले रहने की अवस्था",
+    "shortClue": "वाणी का विराम"
+  },
+  {
+    "word": "मुस्कान",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "होंठों पर आने वाली हल्की हँसी",
+    "shortClue": "हल्की हँसी"
+  },
+  {
+    "word": "यकीन",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "किसी बात को सच मान लेने का पक्का भाव",
+    "shortClue": "पक्का भरोसा"
+  },
+  {
+    "word": "योजना",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "आगे के काम का पहले से सोचा हुआ ढाँचा",
+    "shortClue": "आगे का खाका"
+  },
+  {
+    "word": "रफ्तार",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "गाड़ी या धावक के चलने की तेज़ी",
+    "shortClue": "तेज़ चाल"
+  },
+  {
+    "word": "लापरवाही",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "काम को ध्यान से न करने की आदत",
+    "shortClue": "बेपरवाही"
+  },
+  {
+    "word": "विश्वास",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "किसी पर आँख मूँदकर टिका हुआ मन",
+    "shortClue": "आस्था"
+  },
+  {
+    "word": "शांति",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "जब शोर और झगड़ा न हो और मन चैन में हो",
+    "shortClue": "चैन"
+  },
+  {
+    "word": "शिकायत",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "किसी की ग़लती के बारे में दूसरों से कहना",
+    "shortClue": "उलाहना"
+  },
+  {
+    "word": "सलाह",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "कोई उलझन हो तो बड़ों से माँगी जाने वाली राय",
+    "shortClue": "राय"
+  },
+  {
+    "word": "सहारा",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "गिरते को थामने वाला आधार",
+    "shortClue": "आसरा"
+  },
+  {
+    "word": "साहस",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ख़तरे के सामने न डरने का गुण",
+    "shortClue": "निडरता"
+  },
+  {
+    "word": "सुख",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "मन और तन को मिलने वाला आराम",
+    "shortClue": "चैन"
+  },
+  {
+    "word": "सुंदर",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "जो देखने में बहुत भला लगे",
+    "shortClue": "खूबसूरत"
+  },
+  {
+    "word": "सुविधा",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "काम आसान कर देने वाली व्यवस्था",
+    "shortClue": "आसानी"
+  },
+  {
+    "word": "स्वभाव",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "किसी इंसान की जन्मजात प्रकृति",
+    "shortClue": "तबीयत"
+  },
+  {
+    "word": "संयम",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "इच्छाओं और क्रोध को रोक रखने की शक्ति",
+    "shortClue": "आत्म-नियंत्रण"
+  },
+  {
+    "word": "संदेह",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "किसी बात के सच होने पर मन में उठी शंका",
+    "shortClue": "मन की शंका"
+  },
+  {
+    "word": "संतोष",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "जो मिला उसी में मन का तृप्त होना",
+    "shortClue": "तृप्ति"
+  },
+  {
+    "word": "सावधानी",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "हानि से बचने के लिए बरता जाने वाला ध्यान",
+    "shortClue": "चौकसी"
+  },
+  {
+    "word": "सीख",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "अनुभव या किसी बड़े से मिला उपदेश",
+    "shortClue": "नसीहत"
+  },
+  {
+    "word": "सेवा",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "निस्वार्थ भाव से दूसरों के लिए किया गया काम",
+    "shortClue": "टहल"
+  },
+  {
+    "word": "हक",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "जो चीज़ क़ानून या रिवाज से किसी को मिलनी चाहिए",
+    "shortClue": "अधिकार"
+  },
+  {
+    "word": "हालत",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "किसी इंसान या चीज़ की मौजूदा दशा",
+    "shortClue": "दशा"
+  },
+  {
+    "word": "हिसाब",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "रुपयों या चीज़ों की गिनती का ब्योरा",
+    "shortClue": "लेखा-जोखा"
+  },
+  {
+    "word": "हुनर",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "हाथ का वह कौशल जो अभ्यास से आता है",
+    "shortClue": "कारीगरी"
+  },
+  {
+    "word": "जरूरत",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "जिसके बिना काम न चले उस चीज़ की माँग",
+    "shortClue": "ज़रूरी माँग"
+  },
+  {
+    "word": "जोश",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "काम शुरू करते समय का तेज़ उत्साह",
+    "shortClue": "उमंग"
+  },
+  {
+    "word": "जिद",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "अपनी बात पर अड़े रहने का हठ",
+    "shortClue": "अड़ियलपन"
+  },
+  {
+    "word": "झटका",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "अचानक लगने वाला तेज़ धक्का",
+    "shortClue": "अचानक धक्का"
+  },
+  {
+    "word": "तनाव",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "चिंता से मन और शरीर में आई खिंचावट",
+    "shortClue": "खिंचाव"
+  },
+  {
+    "word": "तरक्की",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "आगे बढ़ने और ऊँचे पद पर पहुँचने की स्थिति",
+    "shortClue": "उन्नति"
+  },
+  {
+    "word": "दिलचस्पी",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "किसी चीज़ में लगने वाला मन",
+    "shortClue": "रुचि"
+  },
+  {
+    "word": "नमूना",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "पूरी चीज़ का वह छोटा भाग जो उसका रूप दिखाए",
+    "shortClue": "झलकी"
+  },
+  {
+    "word": "निमंत्रण",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "किसी को अपने यहाँ आने का न्योता",
+    "shortClue": "बुलावा"
+  },
+  {
+    "word": "फायदा",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "किसी काम से हाथ आने वाला लाभ",
+    "shortClue": "लाभ"
+  },
+  {
+    "word": "नुकसान",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "किसी काम में हुई हानि",
+    "shortClue": "घाटा"
+  },
+  {
+    "word": "बराबर",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "जो न कम हो न ज़्यादा",
+    "shortClue": "समान"
+  },
+  {
+    "word": "भविष्य",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "आने वाला समय",
+    "shortClue": "आगे का समय"
+  },
+  {
+    "word": "मुलाकात",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "दो लोगों का आमने-सामने मिलना",
+    "shortClue": "भेंट"
+  },
+  {
+    "word": "रुकावट",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "आगे बढ़ने में पड़ने वाली अड़चन",
+    "shortClue": "अड़चन"
+  },
+  {
+    "word": "लक्ष्य",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "जिसे पाने के लिए आदमी कोशिश करता है",
+    "shortClue": "निशाना"
+  },
+  {
+    "word": "वर्तमान",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "जो समय अभी चल रहा है",
+    "shortClue": "आज का क्षण"
+  },
+  {
+    "word": "शक",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "सच या झूठ का पक्का न होने वाला भाव",
+    "shortClue": "संशय"
+  },
+  {
+    "word": "सुझाव",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "किसी समस्या के हल के लिए दी गई राय",
+    "shortClue": "प्रस्ताव"
+  },
+  {
+    "word": "सौदा",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ख़रीदने और बेचने की तय हुई बात",
+    "shortClue": "लेन-देन"
+  },
+  {
+    "word": "हलचल",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "चारों ओर होने वाली अचानक भाग-दौड़",
+    "shortClue": "खलबली"
+  },
+  {
+    "word": "हड़बड़ी",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "जल्दबाज़ी में काम बिगाड़ देने वाली घबराहट",
+    "shortClue": "जल्दबाजी"
+  },
+  {
+    "word": "अकेला",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "जिसके साथ कोई न हो",
+    "shortClue": "तन्हा"
+  },
+  {
+    "word": "अवसर",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "कुछ कर दिखाने का सही समय",
+    "shortClue": "मौक़ा"
+  },
+  {
+    "word": "ईर्ष्या",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "दूसरे की तरक्की देखकर मन में उठने वाली जलन",
+    "shortClue": "डाह"
+  },
+  {
+    "word": "उत्साह",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "किसी काम को करने की भीतर की उमंग",
+    "shortClue": "जोश भरा मन"
+  },
+  {
+    "word": "कठिन",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "जिसे करना आसान न हो",
+    "shortClue": "मुश्किल"
+  },
+  {
+    "word": "कृपा",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "बड़ों की मेहरबानी या दया",
+    "shortClue": "मेहरबानी"
+  },
+  {
+    "word": "गंभीर",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "जो हँसी-मज़ाक से दूर और गहरी सोच वाला हो",
+    "shortClue": "संजीदा"
+  },
+  {
+    "word": "तनहाई",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "जब आसपास कोई साथी न हो उस अकेलेपन की स्थिति",
+    "shortClue": "सूनापन"
+  },
+  {
+    "word": "निश्चय",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "मन में बाँध लिया गया पक्का इरादा",
+    "shortClue": "पक्का फ़ैसला"
+  },
+  {
+    "word": "पहल",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "किसी काम की शुरुआत सबसे आगे बढ़कर करना",
+    "shortClue": "शुरू करना"
+  },
+  {
+    "word": "मित्रता",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "दो दोस्तों के बीच का रिश्ता",
+    "shortClue": "यारी"
+  },
+  {
+    "word": "राहत",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "तकलीफ घटने पर मिलने वाला चैन",
+    "shortClue": "आराम का एहसास"
+  },
+  {
+    "word": "विराम",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "चलते हुए काम या बात का रुक जाना",
+    "shortClue": "ठहराव"
+  },
+  {
+    "word": "शरारत",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "बच्चों की हँसी वाली नटखट हरकत",
+    "shortClue": "नटखट हरकत"
+  },
+  {
+    "word": "सादगी",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "बिना दिखावे के रहने का ढंग",
+    "shortClue": "सीधा-सादापन"
+  },
+  {
+    "word": "सुकून",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "चिंता के बाद मन को मिलने वाला गहरा चैन",
+    "shortClue": "मन की ठंडक"
+  },
+  {
+    "word": "हौसला",
+    "topics": [
+      "general"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "मुश्किल में भी हार न मानने की ताकत",
+    "shortClue": "बढ़ा मनोबल"
+  },
+  {
+    "word": "धुंध",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "सुबह हवा में छाई वह पतली भाप जिसमें दूर का कुछ नहीं दिखता",
+    "shortClue": "हल्का कोहरा"
+  },
+  {
+    "word": "बवंडर",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "धूल उठाकर गोल-गोल घूमती तेज़ हवा",
+    "shortClue": "घूमती आँधी"
+  },
+  {
+    "word": "चक्रवात",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "समुद्र से उठकर तट पर तबाही लाने वाला घूमता तूफ़ान",
+    "shortClue": "समुद्री तूफ़ान"
+  },
+  {
+    "word": "सूखा",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "जब महीनों तक बरसात न हो और खेत फट जाएँ",
+    "shortClue": "पानी का अकाल"
+  },
+  {
+    "word": "बाढ़",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "नदी का पानी किनारे लाँघकर बस्तियों में भर जाना",
+    "shortClue": "जल-प्रलय"
+  },
+  {
+    "word": "ज्वार",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "चाँद के खिंचाव से समुद्र के पानी का ऊपर चढ़ना",
+    "shortClue": "चढ़ता समुद्र"
+  },
+  {
+    "word": "भाटा",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "समुद्र के पानी का तट से पीछे लौट जाना",
+    "shortClue": "उतरता समुद्र"
+  },
+  {
+    "word": "किरण",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "सूरज से धरती तक आती रोशनी की पतली रेखा",
+    "shortClue": "रोशनी की रेखा"
+  },
+  {
+    "word": "पराग",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "फूल के भीतर का वह पीला चूर्ण जिसे मधुमक्खी ले जाती है",
+    "shortClue": "फूल का चूर्ण"
+  },
+  {
+    "word": "तना",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "पेड़ का मोटा भाग जो जड़ से टहनियों तक जाता है",
+    "shortClue": "पेड़ का धड़"
+  },
+  {
+    "word": "शाखा",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "पेड़ के तने से निकली बड़ी डाली",
+    "shortClue": "मोटी डाली"
+  },
+  {
+    "word": "उपवन",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "फूल-फलों के पेड़ों वाला छोटा बाग",
+    "shortClue": "छोटा बाग"
+  },
+  {
+    "word": "दूब",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "हरी बारीक घास जो आँगन में बिछी रहती है",
+    "shortClue": "कोमल घास"
+  },
+  {
+    "word": "काई",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ठहरे पानी या नम दीवार पर जमी हरी परत",
+    "shortClue": "हरी परत"
+  },
+  {
+    "word": "लता",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "सहारा लेकर ऊपर चढ़ने वाली पतली बेल",
+    "shortClue": "चढ़ती बेल"
+  },
+  {
+    "word": "निर्झर",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "पहाड़ से कल-कल गिरती जलधारा",
+    "shortClue": "पहाड़ी धारा"
+  },
+  {
+    "word": "क्षितिज",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "वह रेखा जहाँ धरती और आसमान मिलते दिखते हैं",
+    "shortClue": "आसमान का छोर"
+  },
+  {
+    "word": "गोधूलि",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "शाम का वह समय जब गायें लौटते हुए धूल उड़ाती हैं",
+    "shortClue": "साँझ की बेला"
+  },
+  {
+    "word": "पूर्णिमा",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "महीने की वह रात जब चंद्रमा पूरा गोल दिखता है",
+    "shortClue": "पूरा चाँद"
+  },
+  {
+    "word": "अमावस्या",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "महीने की वह रात जब चंद्रमा बिल्कुल नहीं दिखता",
+    "shortClue": "बिन चाँद रात"
+  },
+  {
+    "word": "टीला",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "रेत या मिट्टी का छोटा ऊँचा ढेर",
+    "shortClue": "मिट्टी का ढेर"
+  },
+  {
+    "word": "कंकड़",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "रास्ते में पड़ा छोटा-सा पत्थर का टुकड़ा",
+    "shortClue": "छोटा पत्थर"
+  },
+  {
+    "word": "बालू",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "नदी किनारे बिछी महीन रेत",
+    "shortClue": "महीन रेत"
+  },
+  {
+    "word": "चंदन",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ख़ुशबूदार लकड़ी वाला पेड़ जिसे घिसकर लेप बनता है",
+    "shortClue": "सुगंधित लकड़ी"
+  },
+  {
+    "word": "देवदार",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "हिमालय की ढलानों पर उगने वाला ऊँचा सदाबहार पेड़",
+    "shortClue": "हिमालयी पेड़"
+  },
+  {
+    "word": "सागौन",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "मज़बूत इमारती लकड़ी देने वाला बड़ा पेड़",
+    "shortClue": "इमारती लकड़ी"
+  },
+  {
+    "word": "शीशम",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "फर्नीचर बनाने के काम आने वाली भूरी भारी लकड़ी का पेड़",
+    "shortClue": "गहरी लकड़ी"
+  },
+  {
+    "word": "बाँस",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "खोखले जोड़ों वाली ऊँची घास जिससे सीढ़ी और टोकरी बनती है",
+    "shortClue": "खोखली लकड़ी"
+  },
+  {
+    "word": "महुआ",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "वह पेड़ जिसके मीठे फूल जंगल में चुने जाते हैं",
+    "shortClue": "मीठे फूल वाला"
+  },
+  {
+    "word": "गुलमोहर",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "गर्मियों में लाल-नारंगी फूलों से लद जाने वाला छायादार पेड़",
+    "shortClue": "लाल फूलों वाला"
+  },
+  {
+    "word": "कीचड़",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "बरसात में रास्ते पर बना गीला गाढ़ा गारा",
+    "shortClue": "गीली मिट्टी"
+  },
+  {
+    "word": "भँवर",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "नदी में पानी का गोल घूमता गड्ढा",
+    "shortClue": "घूमता पानी"
+  },
+  {
+    "word": "कोपल",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "पेड़ पर नई उगी कोमल पत्ती",
+    "shortClue": "नई पत्ती"
+  },
+  {
+    "word": "सूर्योदय",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "सुबह जब सूरज पहली बार क्षितिज पर दिखता है",
+    "shortClue": "भोर की लाली"
+  },
+  {
+    "word": "ओलावृष्टि",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "आसमान से बर्फ़ के गोले बरसने की घटना",
+    "shortClue": "बर्फ़ की बौछार"
+  },
+  {
+    "word": "हिमपात",
+    "topics": [
+      "nature"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ऊँचे पहाड़ों पर रुई जैसी सफ़ेद चीज़ का गिरना",
+    "shortClue": "बर्फ़ गिरना"
+  },
+  {
+    "word": "मृग",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "चौकड़ी भरकर भागने वाला सींगदार जंगली जीव",
+    "shortClue": "चौकड़ी वाला जीव"
+  },
+  {
+    "word": "भेड़िया",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "झुंड में शिकार करने वाला कुत्ते जैसा जंगली जानवर",
+    "shortClue": "जंगली शिकारी"
+  },
+  {
+    "word": "चीता",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "धरती का सबसे तेज़ दौड़ने वाला धब्बेदार बिलाव",
+    "shortClue": "तेज़ धावक"
+  },
+  {
+    "word": "शुतुरमुर्ग",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "उड़ न सकने वाला सबसे बड़ा पक्षी जो बहुत तेज़ भागता है",
+    "shortClue": "न उड़ने वाला"
+  },
+  {
+    "word": "मैना",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "पीली चोंच वाली चिड़िया जो आदमी की बोली दोहरा देती है",
+    "shortClue": "नकल करती चिड़िया"
+  },
+  {
+    "word": "बुलबुल",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "मीठे गीत गाने वाली छोटी चिड़िया",
+    "shortClue": "गाने वाली चिड़िया"
+  },
+  {
+    "word": "हंस",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "लंबी गर्दन वाला सफ़ेद जलपक्षी",
+    "shortClue": "सफ़ेद जलपक्षी"
+  },
+  {
+    "word": "कठफोड़वा",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "पेड़ की छाल पर चोंच ठोककर कीड़े निकालने वाला पक्षी",
+    "shortClue": "ठकठक करता पक्षी"
+  },
+  {
+    "word": "बगुला",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "तालाब किनारे एक टाँग पर खड़ा रहने वाला सफ़ेद पक्षी",
+    "shortClue": "सफ़ेद जलचर"
+  },
+  {
+    "word": "चमगादड़",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "उलटा लटककर सोने वाला रात का उड़ने वाला जीव",
+    "shortClue": "उलटा लटकने वाला"
+  },
+  {
+    "word": "नाग",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "फन फैलाने वाला ज़हरीला साँप",
+    "shortClue": "फनधारी"
+  },
+  {
+    "word": "अजगर",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "शिकार को कसकर निगल जाने वाला विशाल साँप",
+    "shortClue": "विशाल सरीसृप"
+  },
+  {
+    "word": "ऊदबिलाव",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "नदी में तैरकर मछली पकड़ने वाला चिकने बालों का जीव",
+    "shortClue": "नदी का तैराक"
+  },
+  {
+    "word": "भेड़",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "जिसके ऊन से स्वेटर बनते हैं",
+    "shortClue": "ऊन वाला पशु"
+  },
+  {
+    "word": "बैल",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "खेत जोतने और गाड़ी खींचने वाला नर पशु",
+    "shortClue": "हल खींचने वाला"
+  },
+  {
+    "word": "खच्चर",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "घोड़ी और गधे की संतान जो पहाड़ पर बोझ ढोता है",
+    "shortClue": "बोझ ढोने वाला"
+  },
+  {
+    "word": "टट्टू",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "छोटे कद का घोड़ा जिस पर बच्चे सवारी करते हैं",
+    "shortClue": "बौना घोड़ा"
+  },
+  {
+    "word": "ततैया",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "पीली धारियों वाला डंक मारने वाला कीड़ा",
+    "shortClue": "डंक वाला कीट"
+  },
+  {
+    "word": "झींगुर",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "रात में झीं-झीं की आवाज़ करने वाला कीड़ा",
+    "shortClue": "रात का गायक"
+  },
+  {
+    "word": "दीमक",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "लकड़ी और किताबें चट कर जाने वाला सफ़ेद कीड़ा",
+    "shortClue": "लकड़ी का दुश्मन"
+  },
+  {
+    "word": "टिड्डी",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "दल बनाकर फ़सलें चट करने वाला कीट",
+    "shortClue": "फ़सल चरने वाला"
+  },
+  {
+    "word": "पतंगा",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "दीये की लौ पर मँडराने वाला रात का कीट",
+    "shortClue": "लौ का दीवाना"
+  },
+  {
+    "word": "लंगूर",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "काले मुँह और लंबी पूँछ वाला बंदर",
+    "shortClue": "काला बंदर"
+  },
+  {
+    "word": "सियार",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "रात में हुआँ-हुआँ करने वाला जंगली जीव",
+    "shortClue": "हुआँ करने वाला"
+  },
+  {
+    "word": "बाज",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "तेज़ नज़र और नुकीले पंजों वाला शिकारी पक्षी",
+    "shortClue": "तेज़ नज़र पक्षी"
+  },
+  {
+    "word": "तीतर",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "झाड़ियों में रहने वाला धारीदार जंगली पक्षी",
+    "shortClue": "झाड़ी का पक्षी"
+  },
+  {
+    "word": "मुर्गी",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "जो रोज़ अंडे देती है",
+    "shortClue": "अंडे देने वाली"
+  },
+  {
+    "word": "सांड",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "खुला घूमने वाला ताक़तवर बिना बधिया किया बैल",
+    "shortClue": "ताक़तवर बैल"
+  },
+  {
+    "word": "पिल्ला",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "कुत्ते का नन्हा बच्चा",
+    "shortClue": "कुत्ते का बच्चा"
+  },
+  {
+    "word": "मेमना",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "भेड़ का नन्हा बच्चा",
+    "shortClue": "नन्हा पशु"
+  },
+  {
+    "word": "चूजा",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "अंडे से निकला मुर्गी का छोटा बच्चा",
+    "shortClue": "नन्हा परिंदा"
+  },
+  {
+    "word": "घोंसला",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "चिड़िया तिनके जोड़कर जो घर बनाती है",
+    "shortClue": "तिनकों का घर"
+  },
+  {
+    "word": "पंख",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "जिनके सहारे चिड़िया हवा में उड़ती है",
+    "shortClue": "उड़ने के अंग"
+  },
+  {
+    "word": "सींग",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "गाय-भैंस के सिर पर निकले नुकीले हड्डीदार अंग",
+    "shortClue": "नुकीले अंग"
+  },
+  {
+    "word": "पूँछ",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "जानवर के पिछले भाग का लटकता लंबा बालों वाला अंग",
+    "shortClue": "पिछला लटकता अंग"
+  },
+  {
+    "word": "सीप",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "समुद्र का वह खोल जिसके भीतर मोती बनता है",
+    "shortClue": "मोती का घर"
+  },
+  {
+    "word": "केंचुल",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "साँप के शरीर से उतरी पुरानी पतली खाल",
+    "shortClue": "उतरी हुई खाल"
+  },
+  {
+    "word": "जोंक",
+    "topics": [
+      "animals"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ख़ून चूसने वाला पानी का चिपकू कीड़ा",
+    "shortClue": "चिपकू कीड़ा"
+  },
+  {
+    "word": "रबड़ी",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "औटाए हुए गाढ़े दूध की मलाईदार मिठाई",
+    "shortClue": "गाढ़ी मलाई"
+  },
+  {
+    "word": "इमरती",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "उड़द की दाल से बनी चाशनी में डूबी रंगीन कुंडली",
+    "shortClue": "कुंडलीदार मिठाई"
+  },
+  {
+    "word": "मालपुआ",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "आटे-दूध के घोल को तलकर चाशनी में डुबोया गया मीठा पकवान",
+    "shortClue": "चाशनी वाला पुआ"
+  },
+  {
+    "word": "सूजी",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "गेहूँ को दरदरा पीसकर बना दानेदार आटा जिससे हलवा बनता है",
+    "shortClue": "दरदरा आटा"
+  },
+  {
+    "word": "बेसन",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "चने की दाल से पिसा आटा जिससे पकौड़े बनते हैं",
+    "shortClue": "चने का आटा"
+  },
+  {
+    "word": "मैदा",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "गेहूँ का बहुत महीन सफ़ेद आटा",
+    "shortClue": "महीन सफ़ेद आटा"
+  },
+  {
+    "word": "आटा",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "गेहूँ पीसकर बना चूर्ण जिससे रोटी गूँधी जाती है",
+    "shortClue": "पिसा गेहूँ"
+  },
+  {
+    "word": "तेल",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "सरसों या तिल से निकला चिकना तरल जिसमें पूड़ी तली जाती है",
+    "shortClue": "तलने का द्रव"
+  },
+  {
+    "word": "मलाई",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "उबले दूध के ऊपर जमने वाली गाढ़ी परत",
+    "shortClue": "दूध की परत"
+  },
+  {
+    "word": "पुलाव",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "घी और सब्ज़ियों के साथ पकाए गए सुगंधित चावल",
+    "shortClue": "मसालेदार चावल"
+  },
+  {
+    "word": "बिरयानी",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "गोश्त या सब्ज़ी की परतों वाले केसरिया चावल",
+    "shortClue": "परतदार चावल"
+  },
+  {
+    "word": "कढ़ी",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "दही और बेसन से बनी खट्टी पतली तरकारी",
+    "shortClue": "खट्टी तरी"
+  },
+  {
+    "word": "सांभर",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "इडली-डोसे के साथ परोसी जाने वाली इमली वाली दाल",
+    "shortClue": "दक्षिणी दाल"
+  },
+  {
+    "word": "उपमा",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "सूजी को राई-करी पत्ते के साथ भूनकर बनाया नाश्ता",
+    "shortClue": "सूजी का नाश्ता"
+  },
+  {
+    "word": "पापड़",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "दाल के आटे की पतली कुरकुरी गोल रोटी जो तलकर खाई जाती है",
+    "shortClue": "कुरकुरी तली गोली"
+  },
+  {
+    "word": "भुजिया",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "बेसन की बारीक सेवों वाली नमकीन",
+    "shortClue": "बारीक नमकीन"
+  },
+  {
+    "word": "नमकीन",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "चाय के साथ खाई जाने वाली चटपटी सूखी चीज़",
+    "shortClue": "चटपटा चबैना"
+  },
+  {
+    "word": "मठरी",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "मैदे और अजवाइन से बनी कड़क तली टिकिया",
+    "shortClue": "खस्ता टिकिया"
+  },
+  {
+    "word": "तंदूर",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "मिट्टी का वह भट्टा जिसमें नान और कबाब सिकते हैं",
+    "shortClue": "मिट्टी का भट्टा"
+  },
+  {
+    "word": "कुल्चा",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "मैदे से बनी मोटी नरम रोटी जो छोले के साथ मिलती है",
+    "shortClue": "मैदे की रोटी"
+  },
+  {
+    "word": "छोले",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "मसाले में पकाए गए बड़े सफ़ेद चने",
+    "shortClue": "मसालेदार चने"
+  },
+  {
+    "word": "भटूरा",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "मैदे से बनी तली हुई फूली बड़ी रोटी",
+    "shortClue": "फूली तली रोटी"
+  },
+  {
+    "word": "कुल्फी",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "मटके में जमाई गई दूध की ठंडी मलाईदार मिठाई",
+    "shortClue": "जमी मलाई"
+  },
+  {
+    "word": "शरबत",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "चीनी और पानी में बने गर्मी भगाने वाले मीठे पेय",
+    "shortClue": "मीठा ठंडा पेय"
+  },
+  {
+    "word": "जलजीरा",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "जीरे और पुदीने का खट्टा-चटपटा गर्मी का पेय",
+    "shortClue": "जीरे वाला पेय"
+  },
+  {
+    "word": "लौंग",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "कील जैसा सूखा सुगंधित मसाला",
+    "shortClue": "कील-सा मसाला"
+  },
+  {
+    "word": "दालचीनी",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "पेड़ की सूखी छाल से बना मीठी महक वाला मसाला",
+    "shortClue": "छाल का मसाला"
+  },
+  {
+    "word": "जायफल",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "कठोर गुठली जैसा सुगंधित मसाला जिसे घिसकर डालते हैं",
+    "shortClue": "घिसा मसाला"
+  },
+  {
+    "word": "अजवाइन",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "पेट दर्द में काम आने वाला तीखी महक का छोटा दाना",
+    "shortClue": "तीखा दाना"
+  },
+  {
+    "word": "मेथी",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "कड़वे दानों और हरी पत्तियों वाला साग",
+    "shortClue": "कड़वा साग"
+  },
+  {
+    "word": "सरसों",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "जिसके पीले फूलों से खेत भरते और तेल निकलता है",
+    "shortClue": "पीला तेल दाना"
+  },
+  {
+    "word": "अमरूद",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "हरा-पीला फल जिसके भीतर छोटे सख़्त बीज होते हैं",
+    "shortClue": "जामुनी गूदे वाला"
+  },
+  {
+    "word": "लीची",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "लाल खुरदरे छिलके के भीतर सफ़ेद रसीला गूदा वाला फल",
+    "shortClue": "लाल छिलकेदार फल"
+  },
+  {
+    "word": "खजूर",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "रेगिस्तान के पेड़ का मीठा भूरा सूखा फल",
+    "shortClue": "मीठा सूखा फल"
+  },
+  {
+    "word": "काजू",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "टेढ़ी गुठली वाला महँगा सूखा मेवा",
+    "shortClue": "टेढ़ा मेवा"
+  },
+  {
+    "word": "बादाम",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "दिमाग तेज़ करने वाला भूरे छिलके का मेवा",
+    "shortClue": "भिगोया मेवा"
+  },
+  {
+    "word": "किशमिश",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "सुखाए हुए अंगूर का दाना",
+    "shortClue": "सूखा अंगूर"
+  },
+  {
+    "word": "अखरोट",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "दिमाग जैसी गिरी वाला सख़्त खोल का मेवा",
+    "shortClue": "सख़्त खोल मेवा"
+  },
+  {
+    "word": "मूंगफली",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ज़मीन के नीचे फलने वाली गिरी जो सर्दी में भूनी जाती है",
+    "shortClue": "भुनी गिरी"
+  },
+  {
+    "word": "जामुन",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "गहरे बैंगनी रंग का रसीला फल जिससे जीभ रँग जाती है",
+    "shortClue": "रंगने वाला फल"
+  },
+  {
+    "word": "कटहल",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "बाहर से काँटेदार और भीतर रेशेदार गूदे वाला बड़ा फल",
+    "shortClue": "काँटेदार सब्ज़ी"
+  },
+  {
+    "word": "लौकी",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "लंबी हरी बेलदार सब्ज़ी जो बहुत हल्की होती है",
+    "shortClue": "लंबी हरी सब्ज़ी"
+  },
+  {
+    "word": "करेला",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "कड़वी मगर सेहत के लिए अच्छी हरी सब्ज़ी",
+    "shortClue": "कड़वी सब्ज़ी"
+  },
+  {
+    "word": "शलगम",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ज़मीन के भीतर पनपने वाली सफ़ेद-जामुनी गोल जड़",
+    "shortClue": "गोल जड़"
+  },
+  {
+    "word": "चुकंदर",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "गहरे लाल रंग की मीठी जड़ वाली सब्ज़ी",
+    "shortClue": "गहरी लाल जड़"
+  },
+  {
+    "word": "खीरा",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "गर्मी में सलाद के साथ खाई जाने वाली लंबी ठंडी हरी सब्ज़ी",
+    "shortClue": "ठंडा सलाद"
+  },
+  {
+    "word": "पुदीना",
+    "topics": [
+      "food"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "चटनी में डालने वाली महकदार हरी पत्ती",
+    "shortClue": "महकदार पत्ती"
+  },
+  {
+    "word": "टापू",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "चारों ओर पानी से घिरी छोटी ज़मीन",
+    "shortClue": "पानी में ज़मीन"
+  },
+  {
+    "word": "देशांतर",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "नक्शे पर ऊपर से नीचे जाने वाली काल्पनिक रेखा",
+    "shortClue": "खड़ी रेखा"
+  },
+  {
+    "word": "गोलार्ध",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "धरती का आधा गोल भाग",
+    "shortClue": "धरती का आधा"
+  },
+  {
+    "word": "उपसागर",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "समुद्र का वह भाग जो ज़मीन के भीतर घुसा हो",
+    "shortClue": "समुद्र की बाँह"
+  },
+  {
+    "word": "जलडमरूमध्य",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "दो बड़े समुद्रों को जोड़ने वाली पतली जलपट्टी",
+    "shortClue": "संकरा जलमार्ग"
+  },
+  {
+    "word": "प्रायद्वीप",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "तीन ओर पानी और एक ओर ज़मीन से जुड़ा भूभाग",
+    "shortClue": "त्रिभुजी भूभाग"
+  },
+  {
+    "word": "मरुद्यान",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "रेगिस्तान के बीच पानी और पेड़ वाली हरी जगह",
+    "shortClue": "रेत में हरियाली"
+  },
+  {
+    "word": "अंतरीप",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "समुद्र में आगे निकली हुई ज़मीन की नोक",
+    "shortClue": "समुद्र में नोक"
+  },
+  {
+    "word": "शिखर",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "पहाड़ की सबसे ऊँची चोटी",
+    "shortClue": "सबसे ऊँची नोक"
+  },
+  {
+    "word": "ढलान",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ऊँचाई से नीचे की ओर उतरती हुई ज़मीन",
+    "shortClue": "उतरती ज़मीन"
+  },
+  {
+    "word": "कंदरा",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "पहाड़ में बनी बड़ी प्राकृतिक खोह",
+    "shortClue": "पहाड़ी खोह"
+  },
+  {
+    "word": "महानगर",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "बहुत बड़ी आबादी और ऊँची इमारतों वाला शहर",
+    "shortClue": "बड़ा शहर"
+  },
+  {
+    "word": "गाँव",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "खेती करने वालों की छोटी बस्ती",
+    "shortClue": "छोटी बस्ती"
+  },
+  {
+    "word": "कस्बा",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "गाँव से बड़ा और शहर से छोटा बाज़ार वाला इलाका",
+    "shortClue": "छोटा शहर"
+  },
+  {
+    "word": "तहसील",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ज़िले का वह हिस्सा जहाँ लगान और ज़मीन का हिसाब देखा जाता है",
+    "shortClue": "ज़िले का भाग"
+  },
+  {
+    "word": "जिला",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "राज्य का वह हिस्सा जिसे कलेक्टर सँभालता है",
+    "shortClue": "राज्य का हिस्सा"
+  },
+  {
+    "word": "प्रांत",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "देश के भीतर बँटा हुआ बड़ा प्रशासनिक इलाका",
+    "shortClue": "देश का खंड"
+  },
+  {
+    "word": "सरहद",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "दो देशों को अलग करने वाली रेखा",
+    "shortClue": "देश की रेखा"
+  },
+  {
+    "word": "भूमध्यरेखा",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "धरती को उत्तर और दक्षिण दो हिस्सों में बाँटने वाली रेखा",
+    "shortClue": "धरती का कमरबंद"
+  },
+  {
+    "word": "दिशा",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "पूरब-पश्चिम जैसी रास्ता बताने वाली तरफ़",
+    "shortClue": "रुख"
+  },
+  {
+    "word": "पूरब",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "जिधर सूरज उगता है",
+    "shortClue": "सूर्योदय की ओर"
+  },
+  {
+    "word": "तराई",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "हिमालय की तलहटी का नम और घना मैदानी इलाका",
+    "shortClue": "पहाड़ की तलहटी"
+  },
+  {
+    "word": "संगम",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "दो नदियों के मिलने का स्थान",
+    "shortClue": "नदियों का मेल"
+  },
+  {
+    "word": "मुहाना",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "वह जगह जहाँ नदी सागर में जा गिरती है",
+    "shortClue": "नदी का अंत"
+  },
+  {
+    "word": "नहर",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "सिंचाई के लिए खोदी गई चौड़ी जलधारा",
+    "shortClue": "खुदी जलधारा"
+  },
+  {
+    "word": "कुआँ",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ज़मीन में गहरा खोदा गया गोल गड्ढा जिससे पानी निकलता है",
+    "shortClue": "गहरा जलस्रोत"
+  },
+  {
+    "word": "समतल",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "जो ऊबड़-खाबड़ न होकर बराबर फैला हो",
+    "shortClue": "बराबर ज़मीन"
+  },
+  {
+    "word": "तलहटी",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "पहाड़ के सबसे निचले भाग की ज़मीन",
+    "shortClue": "पहाड़ की जड़"
+  },
+  {
+    "word": "पटना",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "proper",
+    "clue": "बिहार की राजधानी जो गंगा किनारे बसी है",
+    "shortClue": "गंगा किनारे शहर"
+  },
+  {
+    "word": "शिमला",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "हिमाचल प्रदेश की पहाड़ी राजधानी",
+    "shortClue": "पहाड़ी राजधानी"
+  },
+  {
+    "word": "श्रीनगर",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "झेलम किनारे बसी कश्मीर की राजधानी",
+    "shortClue": "डल झील शहर"
+  },
+  {
+    "word": "लद्दाख",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "हिमालय में बसा ठंडा रेगिस्तानी ऊँचा इलाका",
+    "shortClue": "ऊँचा ठंडा इलाका"
+  },
+  {
+    "word": "अमृतसर",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "पंजाब का वह शहर जहाँ स्वर्ण मंदिर है",
+    "shortClue": "स्वर्ण मंदिर शहर"
+  },
+  {
+    "word": "हैदराबाद",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "चारमीनार और मोतियों के लिए मशहूर तेलंगाना की राजधानी",
+    "shortClue": "चारमीनार वाला शहर"
+  },
+  {
+    "word": "मैसूर",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "कर्नाटक का शहर जो दशहरा और रेशम के लिए जाना जाता है",
+    "shortClue": "महल वाला शहर"
+  },
+  {
+    "word": "इंदौर",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "मध्य प्रदेश का सबसे बड़ा शहर जो सफ़ाई में अव्वल रहा",
+    "shortClue": "मालवा का शहर"
+  },
+  {
+    "word": "ओडिशा",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "पूरब में बंगाल की खाड़ी पर बसा भारतीय राज्य",
+    "shortClue": "कोणार्क का राज्य"
+  },
+  {
+    "word": "कावेरी",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "दक्षिण भारत की वह नदी जो कर्नाटक और तमिलनाडु से बहती है",
+    "shortClue": "दक्षिण की नदी"
+  },
+  {
+    "word": "सतलुज",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "पंजाब की पाँच नदियों में से एक, जिस पर भाखड़ा बाँध बना है",
+    "shortClue": "पंजाबी नदी"
+  },
+  {
+    "word": "अरावली",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "राजस्थान से दिल्ली तक फैली दुनिया की पुरानी पर्वतमाला",
+    "shortClue": "पुरानी पर्वतमाला"
+  },
+  {
+    "word": "सतपुड़ा",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "मध्य भारत की पर्वतमाला जो नर्मदा और ताप्ती के बीच है",
+    "shortClue": "मध्य भारत पर्वत"
+  },
+  {
+    "word": "जापान",
+    "topics": [
+      "geography"
+    ],
+    "difficulty": 1,
+    "kind": "proper",
+    "clue": "उगते सूरज का देश जिसकी राजधानी टोक्यो है",
+    "shortClue": "उगता सूरज देश"
+  },
+  {
+    "word": "साम्राज्य",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "बहुत सारे राज्यों को जीतकर बना एक विशाल शासन",
+    "shortClue": "विशाल राज्य"
+  },
+  {
+    "word": "राजवंश",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "एक ही कुल के राजाओं की पीढ़ियों का सिलसिला",
+    "shortClue": "राजाओं का कुल"
+  },
+  {
+    "word": "सल्तनत",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "सुल्तान के शासन वाला राज्य",
+    "shortClue": "सुल्तानी राज"
+  },
+  {
+    "word": "शासक",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "राज्य को चलाने वाला राजा या सम्राट",
+    "shortClue": "राज चलाने वाला"
+  },
+  {
+    "word": "सेनापति",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "सेना का प्रमुख जो लड़ाई की अगुवाई करे",
+    "shortClue": "सेना का नायक"
+  },
+  {
+    "word": "योद्धा",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "जो रण में वीरता से लड़ता हो",
+    "shortClue": "वीर लड़ाका"
+  },
+  {
+    "word": "प्राचीर",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "किले के चारों ओर बनी ऊँची मज़बूत दीवार",
+    "shortClue": "किले की दीवार"
+  },
+  {
+    "word": "खाई",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "किले के बाहर खोदा गया गहरा गड्ढा जिसमें पानी भरा रहता",
+    "shortClue": "किले की गहराई"
+  },
+  {
+    "word": "बुर्ज",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "किले की दीवार पर बना गोल पहरे का मीनार",
+    "shortClue": "पहरे की मीनार"
+  },
+  {
+    "word": "मकबरा",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "किसी बादशाह की याद में बनी कब्र की इमारत",
+    "shortClue": "कब्र की इमारत"
+  },
+  {
+    "word": "गुंबद",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "मस्जिद या मकबरे की छत पर बना गोल आधा गोला",
+    "shortClue": "गोल छत"
+  },
+  {
+    "word": "स्तंभ",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "इमारत की छत को थामने वाला ऊँचा खंभा",
+    "shortClue": "ऊँचा खंभा"
+  },
+  {
+    "word": "अभिलेख",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "पत्थर या धातु पर खुदवाया गया पुराना लेख",
+    "shortClue": "खुदा हुआ लेख"
+  },
+  {
+    "word": "पाषाण",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "पत्थर का संस्कृत नाम; इसी से एक प्राचीन युग का नाम पड़ा",
+    "shortClue": "प्राचीन पत्थर"
+  },
+  {
+    "word": "खुदाई",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ज़मीन खोदकर दबी चीज़ें निकालने का काम",
+    "shortClue": "ज़मीन खोदना"
+  },
+  {
+    "word": "कांस्य",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ताँबे और राँगे को मिलाकर बनी पुरानी धातु",
+    "shortClue": "ताँबे वाली मिश्रधातु"
+  },
+  {
+    "word": "संधि",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "दो राज्यों के बीच लिखित समझौता",
+    "shortClue": "शासकों का समझौता"
+  },
+  {
+    "word": "फरमान",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "बादशाह का लिखित आदेश",
+    "shortClue": "शाही हुक्म"
+  },
+  {
+    "word": "जागीर",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "राजा द्वारा किसी सरदार को दी गई ज़मीन",
+    "shortClue": "इनाम की ज़मीन"
+  },
+  {
+    "word": "लगान",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "खेत की उपज पर राजा को दिया जाने वाला कर",
+    "shortClue": "खेती का कर"
+  },
+  {
+    "word": "जमींदार",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "बड़े इलाके की ज़मीन का मालिक जो किसानों से कर वसूलता था",
+    "shortClue": "ज़मीन का मालिक"
+  },
+  {
+    "word": "कारवां",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ऊँटों पर सामान लादकर चलने वाला व्यापारियों का दल",
+    "shortClue": "ऊँटों का क़ाफ़िला"
+  },
+  {
+    "word": "रेशम",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "कीड़े के कोये से बना चमकीला धागा जिसके नाम पर एक प्राचीन मार्ग था",
+    "shortClue": "चमकीला धागा"
+  },
+  {
+    "word": "इतिहासकार",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "बीते समय की घटनाओं को खोजकर लिखने वाला",
+    "shortClue": "अतीत का लेखक"
+  },
+  {
+    "word": "धनुर्धर",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "तीर-कमान चलाने में माहिर वीर",
+    "shortClue": "तीरंदाज़ योद्धा"
+  },
+  {
+    "word": "घुड़सवार",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "घोड़े पर चढ़कर लड़ने वाला सैनिक",
+    "shortClue": "घोड़े का सवार"
+  },
+  {
+    "word": "राजमहल",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "राजा और रानी का भव्य निवास",
+    "shortClue": "शाही निवास"
+  },
+  {
+    "word": "दीवान",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "राजा का मुख्य मंत्री या आमदनी का हिसाब रखने वाला",
+    "shortClue": "प्रधान मंत्री"
+  },
+  {
+    "word": "वजीर",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "बादशाह का सबसे बड़ा सलाहकार",
+    "shortClue": "बादशाह का सलाहकार"
+  },
+  {
+    "word": "मुकुट",
+    "topics": [
+      "history"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "राजा के सिर पर सजा रत्नों वाला शाही ताज",
+    "shortClue": "राजा की टोपी"
+  },
+  {
+    "word": "इलेक्ट्रॉन",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "परमाणु के बाहर घूमने वाला ऋण आवेश का कण",
+    "shortClue": "ऋण आवेशित कण"
+  },
+  {
+    "word": "प्रोटॉन",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "परमाणु के केंद्र में बसा धन आवेश वाला कण",
+    "shortClue": "धन आवेशित कण"
+  },
+  {
+    "word": "न्यूट्रॉन",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "नाभिक का वह कण जिस पर कोई आवेश नहीं होता",
+    "shortClue": "उदासीन कण"
+  },
+  {
+    "word": "क्षार",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "लाल लिटमस को नीला कर देने वाला पदार्थ",
+    "shortClue": "अम्ल का उलटा"
+  },
+  {
+    "word": "लवण",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "अम्ल और क्षार की क्रिया से बना पदार्थ",
+    "shortClue": "अम्ल-क्षार का फल"
+  },
+  {
+    "word": "उत्प्रेरक",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "जो ख़ुद बदले बिना रासायनिक क्रिया की गति बढ़ा दे",
+    "shortClue": "क्रिया तेज़ करे"
+  },
+  {
+    "word": "रसायन",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "पदार्थों और उनके मेल के बदलाव का विज्ञान",
+    "shortClue": "पदार्थ विज्ञान"
+  },
+  {
+    "word": "विलयन",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "चीनी के पानी में घुल जाने से बना एकसार द्रव",
+    "shortClue": "घुला मिश्रण"
+  },
+  {
+    "word": "मिश्रण",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "दो या अधिक चीज़ों का आपस में मिला हुआ रूप",
+    "shortClue": "मिली-जुली चीज़"
+  },
+  {
+    "word": "यौगिक",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "दो या अधिक तत्वों के रासायनिक मेल से बना पदार्थ",
+    "shortClue": "तत्वों का मेल"
+  },
+  {
+    "word": "द्रव",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "जो बहता है मगर उसका आयतन तय रहता है",
+    "shortClue": "बहने वाला पदार्थ"
+  },
+  {
+    "word": "ठोस",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "जिसका आकार और आयतन दोनों नहीं बदलते",
+    "shortClue": "कड़ा पदार्थ"
+  },
+  {
+    "word": "वाष्प",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "पानी के उबलने से उठने वाली गैस",
+    "shortClue": "उबाल की भाप"
+  },
+  {
+    "word": "घनत्व",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "किसी पदार्थ का द्रव्यमान प्रति इकाई आयतन",
+    "shortClue": "सघनता का माप"
+  },
+  {
+    "word": "आयतन",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "किसी वस्तु द्वारा घेरी गई जगह की मात्रा",
+    "shortClue": "घेरी हुई जगह"
+  },
+  {
+    "word": "द्रव्यमान",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "किसी वस्तु में पदार्थ की कुल मात्रा",
+    "shortClue": "पदार्थ की मात्रा"
+  },
+  {
+    "word": "वेग",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "एक निश्चित दिशा में तय की गई चाल",
+    "shortClue": "दिशा वाली चाल"
+  },
+  {
+    "word": "त्वरण",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "समय के साथ वेग में आने वाला बदलाव",
+    "shortClue": "वेग की बढ़त"
+  },
+  {
+    "word": "कोण",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "दो रेखाओं के मिलने से बना झुकाव",
+    "shortClue": "रेखाओं का झुकाव"
+  },
+  {
+    "word": "त्रिज्या",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "वृत्त के केंद्र से उसके किनारे तक की दूरी",
+    "shortClue": "केंद्र से किनारा"
+  },
+  {
+    "word": "व्यास",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "वृत्त के केंद्र से होकर जाने वाली सबसे लंबी सीधी रेखा",
+    "shortClue": "वृत्त के आर-पार"
+  },
+  {
+    "word": "परिधि",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "किसी वृत्त के चारों ओर की लंबाई",
+    "shortClue": "घेरे की लंबाई"
+  },
+  {
+    "word": "क्षेत्रफल",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "किसी सतह द्वारा घेरी गई जगह का माप",
+    "shortClue": "सतह की जगह"
+  },
+  {
+    "word": "समीकरण",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "गणित में दो बराबर राशियों को बराबर के चिह्न से जोड़ने वाली पंक्ति",
+    "shortClue": "बराबर वाला वाक्य"
+  },
+  {
+    "word": "गुणन",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "किसी संख्या को बार बार जोड़ने की तेज़ विधि",
+    "shortClue": "जोड़ की तेज़ी"
+  },
+  {
+    "word": "प्रमेय",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "तर्क से सिद्ध किया जाने वाला गणित का कथन",
+    "shortClue": "सिद्ध कथन"
+  },
+  {
+    "word": "आँकड़ा",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "गिनती से जुटाई गई संख्या वाली जानकारी",
+    "shortClue": "गिनती की जानकारी"
+  },
+  {
+    "word": "औसत",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "कुल योग को गिनती से भाग देने पर मिली संख्या",
+    "shortClue": "मध्यमान"
+  },
+  {
+    "word": "प्रयोग",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "किसी सिद्धांत को परखने के लिए कक्ष में किया गया काम",
+    "shortClue": "आज़माइश"
+  },
+  {
+    "word": "सूक्ष्मदर्शी",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "बहुत छोटी चीज़ें बड़ी करके दिखाने वाला यंत्र",
+    "shortClue": "आवर्धक यंत्र"
+  },
+  {
+    "word": "लेंस",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "काँच का वह टुकड़ा जो रोशनी को मोड़कर चीज़ें बड़ी दिखाता है",
+    "shortClue": "आवर्धक काँच"
+  },
+  {
+    "word": "नक्षत्र",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "आसमान में तारों का वह समूह जिसे कभी चंद्रमा पार करता है",
+    "shortClue": "तारों का समूह"
+  },
+  {
+    "word": "आकाशगंगा",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "अरबों तारों का वह विशाल समूह जिसमें हमारा सूरज है",
+    "shortClue": "तारों की नदी"
+  },
+  {
+    "word": "सौरमंडल",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "सूरज और उसके चारों ओर घूमते ग्रहों का परिवार",
+    "shortClue": "ग्रहों का परिवार"
+  },
+  {
+    "word": "धमनी",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "दिल से ख़ून को शरीर में ले जाने वाली नली",
+    "shortClue": "ख़ून की नली"
+  },
+  {
+    "word": "शिरा",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "शरीर से ख़ून को वापस दिल की ओर लाने वाली नस",
+    "shortClue": "लौटाती नस"
+  },
+  {
+    "word": "विषाणु",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "इतना सूक्ष्म रोगकारी कण कि जीवित कोशिका में ही बढ़ता है",
+    "shortClue": "सूक्ष्म रोगाणु"
+  },
+  {
+    "word": "जीवाणु",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "एक कोशिका का वह सूक्ष्म जीव जो हर जगह मिलता है",
+    "shortClue": "एक कोशिकीय जीव"
+  },
+  {
+    "word": "प्रोटीन",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "माँस, दाल और अंडे से मिलने वाला शरीर-निर्माता पोषक तत्व",
+    "shortClue": "मांसपेशी का भोजन"
+  },
+  {
+    "word": "विटामिन",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "फलों और सब्ज़ियों में मिलने वाला रोग से बचाने वाला पोषक तत्व",
+    "shortClue": "सेहत का तत्व"
+  },
+  {
+    "word": "गुणसूत्र",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "कोशिका के नाभिक में मौजूद वह धागा जिस पर वंश की जानकारी रहती है",
+    "shortClue": "आनुवंशिक धागा"
+  },
+  {
+    "word": "उत्परिवर्तन",
+    "topics": [
+      "science"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "जीन की बनावट में आया अचानक बदलाव",
+    "shortClue": "जीन का बदलाव"
+  },
+  {
+    "word": "हॉकी",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "डंडे से गेंद को गोल में डालने वाला राष्ट्रीय खेल",
+    "shortClue": "डंडे का खेल"
+  },
+  {
+    "word": "फुटबॉल",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "पैर से गेंद को जाल में पहुँचाने वाला ग्यारह-ग्यारह का खेल",
+    "shortClue": "पैरों का खेल"
+  },
+  {
+    "word": "बैडमिंटन",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "जाल के आर-पार चिड़िया जैसे पंखों वाली गेंद उछालने का खेल",
+    "shortClue": "पंख वाला खेल"
+  },
+  {
+    "word": "टेनिस",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "रैकेट से जाली के पार पीली गेंद पहुँचाने का खेल",
+    "shortClue": "रैकेट वाला खेल"
+  },
+  {
+    "word": "रन",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "क्रिकेट में विकेटों के बीच दौड़कर बनाया गया अंक",
+    "shortClue": "बल्लेबाज़ की कमाई"
+  },
+  {
+    "word": "ओवर",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "क्रिकेट में गेंदबाज़ की लगातार छह गेंदें",
+    "shortClue": "छह गेंदें"
+  },
+  {
+    "word": "कैच",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "हवा में गेंद को ज़मीन छूने से पहले थाम लेना",
+    "shortClue": "हवा की पकड़"
+  },
+  {
+    "word": "स्टंप",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "क्रिकेट में तीन खड़ी लकड़ियाँ जिन पर गिल्लियाँ टिकती हैं",
+    "shortClue": "तीन खड़ी लकड़ियाँ"
+  },
+  {
+    "word": "पिच",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "क्रिकेट मैदान के बीच की वह पट्टी जहाँ गेंदबाज़ी होती है",
+    "shortClue": "बीच की पट्टी"
+  },
+  {
+    "word": "दंगल",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "खुले अखाड़े में पहलवानों की भिड़ंत",
+    "shortClue": "पहलवानी मुकाबला"
+  },
+  {
+    "word": "धावक",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "दौड़ में हिस्सा लेने वाला",
+    "shortClue": "दौड़ने वाला"
+  },
+  {
+    "word": "चक्का",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "खिलाड़ी घुमाकर दूर फेंकता है वह भारी गोल तश्तरी",
+    "shortClue": "फेंकने की तश्तरी"
+  },
+  {
+    "word": "मैराथन",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "बयालीस किलोमीटर की लंबी सड़क दौड़",
+    "shortClue": "लंबी सड़क दौड़"
+  },
+  {
+    "word": "रिले",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "चार धावकों के बारी-बारी से डंडा थामकर दौड़ने की प्रतियोगिता",
+    "shortClue": "डंडा बदल दौड़"
+  },
+  {
+    "word": "स्वर्ण",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ओलंपिक में पहले स्थान के पदक की धातु",
+    "shortClue": "विजेता की धातु"
+  },
+  {
+    "word": "ट्रॉफी",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "जीतने वाली टीम को मिलने वाला चमचमाता कप",
+    "shortClue": "जीत का कप"
+  },
+  {
+    "word": "रेफरी",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "फुटबॉल या मुक्केबाज़ी में नियम लागू कराने वाला निर्णायक",
+    "shortClue": "खेल का निर्णायक"
+  },
+  {
+    "word": "अंक",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "खेल में जीत-हार तय करने वाली गिनती",
+    "shortClue": "स्कोर का मान"
+  },
+  {
+    "word": "मुकाबला",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "दो टीमों या खिलाड़ियों के बीच होने वाला खेल",
+    "shortClue": "भिड़ंत"
+  },
+  {
+    "word": "अभ्यास",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "खेल सुधारने के लिए बार बार किया जाने वाला काम",
+    "shortClue": "रियाज़"
+  },
+  {
+    "word": "लूडो",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "पासे और चार रंग की गोटियों वाला घर का खेल",
+    "shortClue": "गोटियों का खेल"
+  },
+  {
+    "word": "पेनल्टी",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "नियम तोड़ने पर विरोधी को मिलने वाला सीधा शॉट",
+    "shortClue": "सज़ा का शॉट"
+  },
+  {
+    "word": "कसरत",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "शरीर को मज़बूत बनाने के लिए की जाने वाली मेहनत",
+    "shortClue": "तन की मेहनत"
+  },
+  {
+    "word": "मुगदर",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "पहलवान जिन्हें घुमाकर बाँहें मज़बूत करते हैं वह लकड़ी का गदा",
+    "shortClue": "पहलवानी का गदा"
+  },
+  {
+    "word": "डंबल",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "हाथ में उठाकर मांसपेशियाँ बनाने वाला वज़न",
+    "shortClue": "हाथ का वज़न"
+  },
+  {
+    "word": "पर्वतारोही",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "ऊँची चोटियों पर चढ़ने वाला साहसी इंसान",
+    "shortClue": "चोटी चढ़ने वाला"
+  },
+  {
+    "word": "पतवार",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "नाव को दिशा देने के लिए पानी में चलाया जाने वाला चप्पू",
+    "shortClue": "नाव का चप्पू"
+  },
+  {
+    "word": "घुड़दौड़",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "घोड़ों के तेज़ भागने की होड़",
+    "shortClue": "घोड़ों की होड़"
+  },
+  {
+    "word": "दर्शक",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "मैदान में बैठकर खेल देखने वाला",
+    "shortClue": "देखने वाला"
+  },
+  {
+    "word": "क्रिकेट",
+    "topics": [
+      "sport"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "बल्ला और गेंद से खेला जाने वाला भारत का सबसे लोकप्रिय खेल",
+    "shortClue": "बल्ले का खेल"
+  },
+  {
+    "word": "लय",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "गाने या नाच में चलने वाली गति की बराबरी",
+    "shortClue": "चाल की धारा"
+  },
+  {
+    "word": "ठुमरी",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "नज़ाकत भरे बोल वाला हल्का शास्त्रीय गायन",
+    "shortClue": "नाज़ुक गायन"
+  },
+  {
+    "word": "ध्रुपद",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "गंभीर स्वर वाली प्राचीन शास्त्रीय गायन शैली",
+    "shortClue": "प्राचीन गायन शैली"
+  },
+  {
+    "word": "कव्वाली",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "तालियों और जोशीले सुरों के साथ गाई जाने वाली सूफ़ी गायकी",
+    "shortClue": "सूफ़ी गायकी"
+  },
+  {
+    "word": "वादक",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "साज़ बजाने वाला कलाकार",
+    "shortClue": "साज़ बजाने वाला"
+  },
+  {
+    "word": "तानपुरा",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "चार तारों का वह साज़ जो गायन में एक सुर थामे रहता है",
+    "shortClue": "सुर थामने वाला"
+  },
+  {
+    "word": "मंजीरा",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "भजन-कीर्तन में हाथ से टकराकर बजने वाली धातु की जोड़ी",
+    "shortClue": "झनकार की जोड़ी"
+  },
+  {
+    "word": "इकतारा",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "एक तार वाला साज़ जिसे बाउल गायक बजाते हैं",
+    "shortClue": "एक तार वाला"
+  },
+  {
+    "word": "नृत्य",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ताल और भाव के साथ शरीर की लयबद्ध गति",
+    "shortClue": "ताल पर थिरकना"
+  },
+  {
+    "word": "मंचन",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "नाटक को स्टेज पर दर्शकों के सामने खेलना",
+    "shortClue": "नाटक प्रस्तुत करना"
+  },
+  {
+    "word": "अभिनय",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "पात्र का रूप धरकर पर्दे या मंच पर भाव दिखाना",
+    "shortClue": "रूप धरना"
+  },
+  {
+    "word": "पात्र",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "कहानी या नाटक में जो किरदार निभाया जाए",
+    "shortClue": "कहानी का किरदार"
+  },
+  {
+    "word": "नायक",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "फ़िल्म या कथा का मुख्य अच्छा किरदार",
+    "shortClue": "कथा का हीरो"
+  },
+  {
+    "word": "कलाकृति",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "चित्रकार या मूर्तिकार की रची हुई कृति",
+    "shortClue": "हाथ की रचना"
+  },
+  {
+    "word": "रेखाचित्र",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "केवल पेंसिल की रेखाओं से बनाई गई तस्वीर",
+    "shortClue": "पेंसिल का चित्र"
+  },
+  {
+    "word": "तूलिका",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "चित्रकार का रंग भरने वाला बारीक बालों का साधन",
+    "shortClue": "चित्रकार की कूँची"
+  },
+  {
+    "word": "कैनवास",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "चित्र बनाने के लिए तानकर रखा गया कपड़ा",
+    "shortClue": "चित्र का कपड़ा"
+  },
+  {
+    "word": "भित्तिचित्र",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "दीवार पर रंगों से उकेरी गई कलाकृति",
+    "shortClue": "दीवार की तस्वीर"
+  },
+  {
+    "word": "लेखक",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "किताबें या लेख लिखने वाला",
+    "shortClue": "रचनाकार"
+  },
+  {
+    "word": "प्रकाशक",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "लिखी हुई किताबों को छापकर बाज़ार में लाने वाला",
+    "shortClue": "किताब छापने वाला"
+  },
+  {
+    "word": "पुस्तकालय",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "जहाँ बहुत सारी किताबें पढ़ने के लिए रखी रहती हैं",
+    "shortClue": "किताबों का घर"
+  },
+  {
+    "word": "ग्रंथ",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "किसी विषय पर लिखी गई बड़ी पुरानी पुस्तक",
+    "shortClue": "बड़ी पुस्तक"
+  },
+  {
+    "word": "महाकाव्य",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "नायक के जीवन पर लिखी लंबी ऊँचे दर्जे की कविता",
+    "shortClue": "लंबी काव्य कथा"
+  },
+  {
+    "word": "चौपाई",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "चार पंक्तियों वाला छंद जिसमें रामचरितमानस लिखी गई",
+    "shortClue": "चार चरणों वाला"
+  },
+  {
+    "word": "गीतकार",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "फ़िल्मों और संगीत के लिए बोल लिखने वाला",
+    "shortClue": "बोल लिखने वाला"
+  },
+  {
+    "word": "धुन",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "सुर और लय से बनी मधुर बंदिश",
+    "shortClue": "मधुर सरगम"
+  },
+  {
+    "word": "बंदिश",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "शास्त्रीय संगीत में सुरों में ढली छोटी रचना",
+    "shortClue": "राग की रचना"
+  },
+  {
+    "word": "कठपुतली",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "धागों से नचाई जाने वाली लकड़ी की गुड़िया",
+    "shortClue": "धागे की गुड़िया"
+  },
+  {
+    "word": "मुखौटा",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "चेहरे पर लगाने वाला पात्र का नकली रूप",
+    "shortClue": "चेहरे का ढक्कन"
+  },
+  {
+    "word": "अलंकार",
+    "topics": [
+      "arts"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "कविता को सजाने वाली शब्दों की कारीगरी",
+    "shortClue": "काव्य का श्रृंगार"
+  },
+  {
+    "word": "पीढ़ा",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "बैठने के लिए रखी छोटी चौकी जैसी लकड़ी",
+    "shortClue": "लकड़ी की चौकी"
+  },
+  {
+    "word": "सोफा",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "बैठक में रखी गद्देदार लंबी आरामदायक कुर्सी",
+    "shortClue": "गद्देदार आसन"
+  },
+  {
+    "word": "मग",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "नहाते समय पानी भरकर डालने वाला हत्थेदार प्लास्टिक का बर्तन",
+    "shortClue": "हत्थे का डिब्बा"
+  },
+  {
+    "word": "नल",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "जिसे घुमाने पर टंकी का पानी बहने लगता है",
+    "shortClue": "पानी की टोंटी"
+  },
+  {
+    "word": "टंकी",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "छत पर रखा पानी जमा करने वाला बड़ा बर्तन",
+    "shortClue": "पानी का भंडार"
+  },
+  {
+    "word": "पोंछा",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "फ़र्श को गीला करके चमकाने का कपड़ा",
+    "shortClue": "फ़र्श का कपड़ा"
+  },
+  {
+    "word": "बर्तन",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "रसोई में खाना पकाने और परोसने के पात्र",
+    "shortClue": "रसोई के पात्र"
+  },
+  {
+    "word": "ढक्कन",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "डिब्बे या पतीले का मुँह बंद करने वाला हिस्सा",
+    "shortClue": "मुँह ढकने वाला"
+  },
+  {
+    "word": "परात",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "आटा गूँधने के काम आने वाला चौड़ा किनारेदार बर्तन",
+    "shortClue": "आटे का थाल"
+  },
+  {
+    "word": "कुकर",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "भाप के दबाव से जल्दी दाल गलाने वाला सीटी वाला बर्तन",
+    "shortClue": "सीटी वाला बर्तन"
+  },
+  {
+    "word": "पतीला",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "दूध या खिचड़ी पकाने का मोटा गहरा बर्तन",
+    "shortClue": "गहरा बर्तन"
+  },
+  {
+    "word": "कलछी",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "दाल या सब्ज़ी परोसने वाला लंबे हत्थे का बड़ा चम्मच",
+    "shortClue": "बड़ा चम्मच"
+  },
+  {
+    "word": "सिलबट्टा",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "मसाला और चटनी पीसने वाले पत्थर की जोड़ी",
+    "shortClue": "पत्थर की चक्की"
+  },
+  {
+    "word": "चक्की",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "घर में अनाज पीसकर आटा बनाने वाला दो पाटों का यंत्र",
+    "shortClue": "आटा पीसने वाली"
+  },
+  {
+    "word": "ओखली",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "जिसमें मूसल से धान कूटा जाता है वह गड्ढेदार पात्र",
+    "shortClue": "कूटने का गड्ढा"
+  },
+  {
+    "word": "अंगीठी",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "कोयले जलाकर खाना बनाने या तापने की लोहे की सिगड़ी",
+    "shortClue": "कोयले की भट्टी"
+  },
+  {
+    "word": "बल्ब",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "बिजली से जलकर कमरे को रोशन करने वाला काँच का गोला",
+    "shortClue": "काँच की रोशनी"
+  },
+  {
+    "word": "कूलर",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "पानी और पंखे से गर्मी में हवा ठंडी करने वाला डिब्बा",
+    "shortClue": "ठंडी हवा वाला"
+  },
+  {
+    "word": "इस्त्री",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "गरम करके कपड़ों की सिलवटें मिटाने वाला उपकरण",
+    "shortClue": "कपड़े की प्रेस"
+  },
+  {
+    "word": "खूँटी",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "दीवार में गड़ी वह कील जिस पर कपड़े टाँगे जाते हैं",
+    "shortClue": "कपड़े की टेक"
+  },
+  {
+    "word": "दराज",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "मेज़ या अलमारी में बाहर खींचकर खुलने वाला खाना",
+    "shortClue": "सरकने वाला खाना"
+  },
+  {
+    "word": "संदूक",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "कपड़े और गहने रखने की ढक्कन वाली बड़ी लोहे की पेटी",
+    "shortClue": "बड़ी पेटी"
+  },
+  {
+    "word": "कुंडी",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "किवाड़ को भीतर से बंद करने वाली छोटी सलाख",
+    "shortClue": "दरवाज़े की सलाख"
+  },
+  {
+    "word": "चौखट",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "दरवाज़े के चारों ओर लगा लकड़ी का ढाँचा",
+    "shortClue": "दरवाज़े की देहरी"
+  },
+  {
+    "word": "छज्जा",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "दीवार से बाहर निकला वह हिस्सा जो धूप-बारिश से बचाता है",
+    "shortClue": "बाहर निकली छत"
+  },
+  {
+    "word": "गद्दा",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "रुई भरकर बनाया गया बिस्तर पर बिछने वाला नरम बिछौना",
+    "shortClue": "नरम बिछौना"
+  },
+  {
+    "word": "दरी",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "ज़मीन पर बिछाई जाने वाली सूती मोटी बुनी चादर",
+    "shortClue": "बिछाने की चटाई"
+  },
+  {
+    "word": "चटाई",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "सरकंडे या खजूर के पत्तों से बुनी ज़मीन की बिछावन",
+    "shortClue": "पत्तों की बिछावन"
+  },
+  {
+    "word": "टोकरी",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "बाँस की पतली खपच्चियों से बुना सामान रखने का बर्तन",
+    "shortClue": "बुना हुआ पात्र"
+  },
+  {
+    "word": "मटका",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "मिट्टी का गोल घड़ा जिसमें गर्मी में पानी ठंडा रहता है",
+    "shortClue": "मिट्टी का घड़ा"
+  },
+  {
+    "word": "सुराही",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "लंबी गर्दन वाला मिट्टी का पानी ठंडा रखने वाला पात्र",
+    "shortClue": "लंबी गर्दन वाली"
+  },
+  {
+    "word": "थैला",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "बाज़ार से सामान लाने के लिए कंधे पर टाँगा जाने वाला कपड़े का बैग",
+    "shortClue": "सामान का झोला"
+  },
+  {
+    "word": "डिब्बा",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "ढक्कन वाला चौकोर या गोल पात्र जिसमें चीज़ें रखी जाती हैं",
+    "shortClue": "ढक्कन वाला पात्र"
+  },
+  {
+    "word": "बोतल",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "पानी भरने का लंबी गर्दन वाला काँच या प्लास्टिक का पात्र",
+    "shortClue": "पानी का पात्र"
+  },
+  {
+    "word": "रस्सी",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "सन या नारियल के रेशे को बटकर बना मोटा धागा",
+    "shortClue": "बटी हुई डोरी"
+  },
+  {
+    "word": "झूला",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "रस्सियों से लटका हुआ वह आसन जिस पर आगे पीछे हिलते हैं",
+    "shortClue": "हिलता आसन"
+  },
+  {
+    "word": "गमला",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "पौधा लगाने के लिए मिट्टी भरा बर्तन",
+    "shortClue": "पौधे का बर्तन"
+  },
+  {
+    "word": "रेडियो",
+    "topics": [
+      "home"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "हवा में तैरती आवाज़ को पकड़कर गाने और समाचार सुनाने वाला डिब्बा",
+    "shortClue": "आवाज़ का डिब्बा"
+  },
+  {
+    "word": "वैद्य",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "आयुर्वेद की जड़ी-बूटियों से इलाज करने वाला",
+    "shortClue": "जड़ी-बूटी इलाज"
+  },
+  {
+    "word": "प्राध्यापक",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "कॉलेज या विश्वविद्यालय में ऊँची कक्षाओं को पढ़ाने वाला",
+    "shortClue": "कॉलेज का गुरु"
+  },
+  {
+    "word": "ग्वाला",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "गायें पालकर दूध बेचने वाला",
+    "shortClue": "दूध बेचने वाला"
+  },
+  {
+    "word": "पंसारी",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "नमक, मसाले और राशन बेचने वाला छोटा दुकानदार",
+    "shortClue": "राशन वाला"
+  },
+  {
+    "word": "मल्लाह",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "नाव चलाकर लोगों को नदी पार कराने वाला",
+    "shortClue": "नाव चलाने वाला"
+  },
+  {
+    "word": "ड्राइवर",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "बस या कार चलाने का काम करने वाला",
+    "shortClue": "गाड़ी चलाने वाला"
+  },
+  {
+    "word": "कारीगर",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "हाथ के हुनर से चीज़ें गढ़ने वाला",
+    "shortClue": "हुनरमंद हाथ"
+  },
+  {
+    "word": "मैकेनिक",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "बिगड़ी गाड़ियों और मशीनों को ठीक करने वाला",
+    "shortClue": "मशीन सुधारने वाला"
+  },
+  {
+    "word": "वास्तुकार",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "इमारत का नक्शा बनाने वाला",
+    "shortClue": "इमारत का डिज़ाइनर"
+  },
+  {
+    "word": "ठेकेदार",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "पैसे लेकर इमारत या सड़क बनवाने का काम सँभालने वाला",
+    "shortClue": "निर्माण का जिम्मा"
+  },
+  {
+    "word": "मुंशी",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "पुराने दफ़्तरों में लिखा-पढ़ी और हिसाब सँभालने वाला",
+    "shortClue": "लिखा-पढ़ी करने वाला"
+  },
+  {
+    "word": "क्लर्क",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "दफ़्तर में फ़ाइलें और कागज़ात सँभालने वाला कर्मचारी",
+    "shortClue": "दफ़्तर का बाबू"
+  },
+  {
+    "word": "अफसर",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "दफ़्तर या विभाग का बड़ा अधिकारी",
+    "shortClue": "बड़ा अधिकारी"
+  },
+  {
+    "word": "चपरासी",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "दफ़्तर में कागज़ पहुँचाने और पानी देने वाला कर्मचारी",
+    "shortClue": "दफ़्तर का सेवक"
+  },
+  {
+    "word": "सचिव",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "मंत्री या संस्था की चिट्ठी-पत्री देखने वाला पदाधिकारी",
+    "shortClue": "संस्था का मंत्री"
+  },
+  {
+    "word": "प्रबंधक",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "संस्था या दुकान का कामकाज चलाने वाला",
+    "shortClue": "संस्था का संचालक"
+  },
+  {
+    "word": "थानेदार",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "थाने का प्रभारी पुलिस अधिकारी",
+    "shortClue": "थाने का मुखिया"
+  },
+  {
+    "word": "दरोगा",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "थाने में इंस्पेक्टर से नीचे का पुलिस अफ़सर",
+    "shortClue": "थाने का अफ़सर"
+  },
+  {
+    "word": "न्यायाधीश",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "अदालत में मुकदमों पर फ़ैसला सुनाने वाला",
+    "shortClue": "फ़ैसला सुनाने वाला"
+  },
+  {
+    "word": "छायाकार",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "कैमरे से तस्वीरें उतारने वाला",
+    "shortClue": "तस्वीर खींचने वाला"
+  },
+  {
+    "word": "शोधकर्ता",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "किसी विषय की गहराई से खोज करने वाला",
+    "shortClue": "खोज करने वाला"
+  },
+  {
+    "word": "परिचारिका",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "अस्पताल में रोगियों की देखभाल करने वाली महिला",
+    "shortClue": "मरीज़ की देखभाल"
+  },
+  {
+    "word": "बावर्ची",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "होटल या हवेली में खाना पकाने वाला",
+    "shortClue": "खाना पकाने वाला"
+  },
+  {
+    "word": "रंगरेज",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "कपड़ों को रंगने का काम करने वाला",
+    "shortClue": "कपड़े रँगने वाला"
+  },
+  {
+    "word": "जुलाहा",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "करघे पर सूत से कपड़ा बुनने वाला",
+    "shortClue": "करघे का कारीगर"
+  },
+  {
+    "word": "फेरीवाला",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "गली-गली घूमकर सामान बेचने वाला",
+    "shortClue": "गली का विक्रेता"
+  },
+  {
+    "word": "कुली",
+    "topics": [
+      "professions"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "स्टेशन पर यात्रियों का सामान सिर पर उठाने वाला",
+    "shortClue": "सामान ढोने वाला"
+  },
+  {
+    "word": "रामलीला",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "दशहरे से पहले मोहल्ले में खेला जाने वाला राम की कथा का नाटक",
+    "shortClue": "दशहरे का नाटक"
+  },
+  {
+    "word": "जन्माष्टमी",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "कृष्ण के जन्म की रात मनाया जाने वाला पर्व",
+    "shortClue": "कृष्ण जन्म पर्व"
+  },
+  {
+    "word": "नवरात्रि",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "नौ रातों तक चलने वाला देवी की पूजा का त्योहार",
+    "shortClue": "नौ रातें"
+  },
+  {
+    "word": "मकरसंक्रांति",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "जनवरी में सूर्य के उत्तरायण होने पर पतंगें उड़ाने और तिल बाँटने का पर्व",
+    "shortClue": "पतंग-तिल पर्व"
+  },
+  {
+    "word": "ईद",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "रमज़ान के बाद सेवइयों और गले मिलने वाला त्योहार",
+    "shortClue": "सेवइयों का त्योहार"
+  },
+  {
+    "word": "सिंदूर",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "सुहागिन औरत की माँग में लगाया जाने वाला लाल चूर्ण",
+    "shortClue": "माँग का लाल"
+  },
+  {
+    "word": "बारात",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "दूल्हे के साथ बाजे-गाजे से दुल्हन के घर जाने वाला जुलूस",
+    "shortClue": "दूल्हे का जुलूस"
+  },
+  {
+    "word": "दूल्हा",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "शादी के दिन सेहरा बाँधकर घोड़ी पर बैठने वाला",
+    "shortClue": "विवाह का नायक"
+  },
+  {
+    "word": "दुल्हन",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "शादी में लाल जोड़ा पहनी हुई नई वधू",
+    "shortClue": "नई वधू"
+  },
+  {
+    "word": "ढोल",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "दोनों ओर थाप देकर बजाया जाने वाला बड़ा लोक वाद्य",
+    "shortClue": "थाप वाला वाद्य"
+  },
+  {
+    "word": "कलश",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "पूजा में जल भरकर आम के पत्तों के साथ रखा जाने वाला लोटा",
+    "shortClue": "पूजा का घड़ा"
+  },
+  {
+    "word": "आरती",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "दीपक घुमाकर देवता की स्तुति गाने की रीति",
+    "shortClue": "दीप की स्तुति"
+  },
+  {
+    "word": "पंचायत",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "गाँव के बड़े-बुज़ुर्गों की झगड़े सुलझाने वाली सभा",
+    "shortClue": "गाँव की सभा"
+  },
+  {
+    "word": "कहावत",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "अनुभव की बात कहने वाला छोटा मशहूर वाक्य",
+    "shortClue": "लोक की सीख"
+  },
+  {
+    "word": "अंताक्षरी",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "गाने के आख़िरी अक्षर से अगला गीत शुरू करने का खेल",
+    "shortClue": "गीतों की होड़"
+  },
+  {
+    "word": "गिद्दा",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "पंजाब की औरतों का ताली बजाकर किया जाने वाला लोकनृत्य",
+    "shortClue": "पंजाबी लोकनृत्य"
+  },
+  {
+    "word": "घूमर",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "राजस्थान का घेरेदार घाघरे वाला लोकनृत्य",
+    "shortClue": "राजस्थानी लोकनृत्य"
+  },
+  {
+    "word": "डांडिया",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "गुजरात का रंगीन डंडों से खेला जाने वाला नृत्य",
+    "shortClue": "डंडों वाला नृत्य"
+  },
+  {
+    "word": "यात्रा",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "तीर्थ या मेले के लिए किया जाने वाला सफ़र",
+    "shortClue": "तीर्थ का सफ़र"
+  },
+  {
+    "word": "कुंभ",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "बारह वर्ष में लगने वाला नदी किनारे का विशाल मेला",
+    "shortClue": "विशाल नदी मेला"
+  },
+  {
+    "word": "चारमीनार",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "हैदराबाद की चार मीनारों वाली मशहूर इमारत",
+    "shortClue": "हैदराबाद की निशानी"
+  },
+  {
+    "word": "खजुराहो",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "मध्य प्रदेश का वह स्थान जहाँ पत्थर पर उकेरे गए प्राचीन मंदिर हैं",
+    "shortClue": "नक्काशीदार मंदिर"
+  },
+  {
+    "word": "कोणार्क",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "ओडिशा का रथ के आकार वाला प्राचीन सूर्य मंदिर",
+    "shortClue": "सूर्य मंदिर"
+  },
+  {
+    "word": "हवामहल",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "जयपुर की पाँच मंज़िला गुलाबी जालीदार इमारत",
+    "shortClue": "गुलाबी जालीदार महल"
+  },
+  {
+    "word": "कुतुबमीनार",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "दिल्ली की लाल बलुआ पत्थर से बनी ऊँची मीनार",
+    "shortClue": "दिल्ली की मीनार"
+  },
+  {
+    "word": "मंडप",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "शादी या पूजा के लिए सजा खंभों वाला छायादार स्थान",
+    "shortClue": "सजा हुआ छायास्थल"
+  },
+  {
+    "word": "पंडाल",
+    "topics": [
+      "localCulture"
+    ],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "त्योहार या सभा के लिए कपड़ों से बना बड़ा अस्थायी तंबू",
+    "shortClue": "त्योहार का तंबू"
+  }
+]
