@@ -79,7 +79,7 @@ player's next puzzle would run short (event-driven refill job, 100 requests a da
 per language with oldest-seen repeats past it, the daily reserve, measured sizes and costs.
 
 **Where we left off (2026-12-02):** every language has its first seed file (`01.json`, 500 words);
-en, ru, hy, de, pt, pl, it, es, fr, nl, ro, sv, cs, el, hu, uk, id, ms, vi, ja, ko, zh, ar, fa, he, hi, th also have `02.json` (30,000 words in all). **Next: `02.json`
-for the other 6 languages**, by traffic. On any machine: `git pull`, run `pnpm --filter crossword-server exec tsx
+en, ru, hy, de, pt, pl, it, es, fr, nl, ro, sv, cs, el, hu, uk, id, ms, vi, ja, ko, zh, ar, fa, he, hi, th, sw also have `02.json` (30,500 words in all). **Next: `02.json`
+for the other 5 languages**, by traffic. On any machine: `git pull`, run `pnpm --filter crossword-server exec tsx
 prisma/seed-status.ts`, then say "continue the word seeding per docs/WORD_SEEDING_PLAN.md" — section
 "Continuing the seeding" has the writer prompt, the waves, the review and the no-repeat rules.
