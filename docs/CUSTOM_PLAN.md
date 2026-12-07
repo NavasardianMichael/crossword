@@ -173,8 +173,8 @@ commit as the code.
 | 1 | Any-script cells (twins) + every-word layout + fuzz tests | **Done 2026-12-07** |
 | 2 | Editor (rows, paste, upload, extras, preview, Shuffle) + local projects + the maker landing | **Done 2026-12-07** |
 | 3 | Print: billing reasons, `POST /custom/print`, PDF with answer key and word bank | **Done 2026-12-07** |
-| 4 | Publish: tables, `POST /custom/publish`, `/[lang]/c/<id>`, board for custom puzzles (help toggle, completion message, device keyboard for other scripts), results (names + times), republish | next |
-| 5 | Accounts: project sync, guest → account handover | — |
+| 4 | Publish: tables, `POST /custom/publish`, `/[lang]/c/<id>`, board for custom puzzles (help toggle, completion message, device keyboard for other scripts), results (names + times), republish | **Done 2026-12-07** |
+| 5 | Accounts: project sync, guest → account handover | next |
 | 6 | Public: checks, gallery, reports, auto-unlist, admin mail, sitemap | — |
 | 7 | SEO: home retitle, use-case pages, JSON-LD, OG images, llms files, guides, navigation | — |
 
@@ -293,10 +293,64 @@ republish ownership).
   the site's language; the sheet reads in the puzzle's direction; the word bank is sorted with
   `Intl.Collator(tag)`; the footer points to the maker.
 
-### Phase 4 — notes for the next session
+### Phase 4 — what was built
 
-- Publishing charges with `chargeForCustom(tx, payer, 'customPublish', versionId)` in the transaction that
-  writes the version; the enum values already exist.
-- When the maker is listed: the credits page (`Credits.*`) and the home FAQ get the custom prices.
-- The board for `/[lang]/c/<id>` needs `displayCellIn` and the any-language typing functions; the PDF of a
-  published puzzle can reuse `sheetOf` in `useCustomPdf.ts` (export it).
+- **Data** (migration `20261207180000_custom_publish`): `CustomPuzzle` (the plan's columns; `data` is the
+  `CustomPuzzleView` minus id, version and dates, solution and completion message included) and
+  `CustomSolve` (`version`, optional `name`, `seconds`, `helped` — the solver revealed letters, added for the
+  creator's list — and `deviceKey`, SHA-256 of the solver's holder; unique per puzzle, version and device).
+  `CustomReport` waits for phase 6. Wire types in the custom twins: `CustomPuzzleView`, `CustomPuzzleWord`,
+  `CustomSolveView`, `CustomResultsView`, `CUSTOM_MAX_SOLVER_NAME_LENGTH` (40), `CUSTOM_MAX_SOLVE_SECONDS`.
+- **API** (`routes/custom.ts` → `services/custom.ts`): `POST /custom/publish` (the layout request plus the
+  extras, `projectId`, and `puzzleId` to republish; 20 an hour per address; extras trimmed, control characters
+  dropped, limits in code points) lays out again (1 s budget) and charges `customPublish` with
+  `<id>:<version>` in the writing transaction; republishing someone else's puzzle is a 403, an unknown one a
+  404, neither charged. `GET /custom/puzzles/:id` (no-cache), `POST /custom/puzzles/:id/start` (a play),
+  `POST /custom/puzzles/:id/solve` (`{ version, seconds, helped, name? }`: the first send keeps the time, a
+  later one only sets the name; an old version's solve answers `recorded: false`), `GET
+  /custom/puzzles/:id/results` (its holder only: counts, then solves, live version first, fastest first, up
+  to 500). Word order in the view is the layout's: **a scanword's clue cells name words by their place in
+  that list** — phase 2's preview and phase 3's `sheetOf` looked words up by their row (`word.id`) instead, so
+  a scanword could print or preview another word's clue in a cell; both are fixed, `sheetOf` moved to
+  `helpers/custom/sheet.ts` and is tested (`tests/unit/customSheet.spec.ts`). Integration: charge and page,
+  republish ownership and version, 402 storing nothing, bad extras, one solve per device and version, the
+  results for the creator only, an old version's solve ignored.
+- **The board is shared.** `store/puzzle/play` holds a `source` (`{ kind: 'pool' | 'custom', puzzle }`) and a
+  `help` mode (`paid`, `free`, `off`); the board reads a `BoardPuzzle` (`helpers/puzzle/model.ts`: the
+  geometry, cells, words and solution, `locale` any tag; a custom puzzle's id is `c:<id>`, so its IndexedDB
+  progress is apart, with its `version`). Typing goes through the `*In` alphabet functions; direction through
+  `puzzleDirection` (`helpers/custom/languages.ts`). Free help applies at once; `off` hides check, reveal and
+  clearing wrong letters; a custom board has no PDF, report or new puzzle, never touches the seen-list or the
+  account's plays, and records its solve with `POST /custom/puzzles/:id/solve`. The three layouts moved from
+  `PuzzleBoard` into `components/puzzle/BoardFrame.tsx`; `usePoolPuzzle()` is the pool puzzle for what only it
+  has (heading, share text, PDF, reports).
+- **Other scripts on touch screens:** the on-screen keyboard of a tag outside the 33 is a **visible** field
+  (not the plan's hidden input: a hidden one cannot be told apart from a broken grid, and some phones will not
+  open a keyboard for it) beside Direction and Erase; it opens the device's keyboard, any input method, and
+  each typed grapheme (`Intl.Segmenter`) goes to the cursor. Backspace on the empty field erases, Enter moves on.
+- **Pages:** `/[lang]/c/<id>` (`components/custom/CustomPuzzlePage.tsx`): server-rendered title,
+  instructions, language, help on/off, the empty grid (`CustomGridPreview empty`), a classic's clue lists, the
+  word bank, Play / Continue / See your solved grid, Share, and a "make your own" box; Play opens
+  `CustomBoard` at the same URL (back returns to the page). Progress of an older version is dropped with "This
+  puzzle was updated…". The solved dialog shows the creator's message and asks for the solver's name, and
+  leads to the maker. `noIndex`; `pageMetadata({ canonicalLocale })` canonicals every prefix to the puzzle's
+  language (or `/en/`) with no hreflang. Offline play of a published puzzle is not offered (the service worker
+  sends only `/p/` to the play shell).
+- **Editor:** a **Publish** button beside Print for an up-to-date grid (`PublishDialog`: help and word bank
+  toggles, the "answers travel with the page" note, the price; republishing says solvers start over);
+  `hooks/useCustomPublish.ts`; the project remembers `published: { id, version, key }` (`publishKey`), so the
+  panel shows the link, **Share** (`ShareDialog` takes a `link`), **Results** (`ResultsDialog`) and "changed
+  since you published". A 403/404 on republish (another device or account published it) forgets the page and
+  says the next publish makes a new one.
+- **Listed:** `/[lang]/custom` is indexed and in `INDEXABLE_ROUTES` / the sitemap (weekly, 0.8) and
+  `llms.txt` (a key fact with the price); the credits page (`Credits.custom*`) and the home FAQ (`faq7`) give
+  the price. The navigation link and the maker's SEO stay with phase 7. The privacy page's "on our server"
+  section names published puzzles and solver names. `Faq.groups` (the /faq page) does not mention the maker
+  yet: phase 7.
+
+### Phase 5 — notes for the next session
+
+- A guest's published puzzles are owned by `guest:<id>`: the handover must move `CustomPuzzle.ownerHolder` to
+  `user:<id>` (and only those of that guest cookie), or the creator loses republish and results on sign-in.
+- Synced projects should carry `published` (the page id and version) so another device of the account can
+  republish and see results.

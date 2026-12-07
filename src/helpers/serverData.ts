@@ -1,5 +1,7 @@
+import { getCustomPuzzleAPI } from '@api/custom/main'
 import { getDailyAPI, getPuzzleAPI, getSamplesAPI } from '@api/puzzles/main'
 import type { DailyView, Sample } from '@api/puzzles/types'
+import type { CustomPuzzleView } from '@constants/custom'
 import type { Locale, PuzzleView, Topic } from '@constants/puzzle'
 
 /**
@@ -28,6 +30,15 @@ export const fetchDaily = async (locale: Locale): Promise<DailyView | null> => {
 export const fetchPuzzle = async (id: string): Promise<PuzzleView | null> => {
   try {
     return await getPuzzleAPI({ id })
+  } catch {
+    return null
+  }
+}
+
+/** A published custom puzzle; `null` for an unknown id or an unreachable API. */
+export const fetchCustomPuzzle = async (id: string): Promise<CustomPuzzleView | null> => {
+  try {
+    return await getCustomPuzzleAPI({ id })
   } catch {
     return null
   }

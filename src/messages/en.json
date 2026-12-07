@@ -97,7 +97,8 @@
     "dailyDescription": "Play a free classic crossword every day, new at 00:00 UTC and the same for everyone. No sign-up. Yesterday's answers are on the same page.",
     "customTitle": "Crossword maker: make a crossword with your own words",
     "customDescription": "Type your words and clues and get a crossword or a scanword with every word in place, in any language. Free to make and edit.",
-    "customEditTitle": "Edit your crossword"
+    "customEditTitle": "Edit your crossword",
+    "customPuzzleDescription": "A {format, select, scanword {scanword} other {crossword}} of {count, plural, one {# word} other {# words}}, made by its creator. Solve it free online, on a phone or a computer."
   },
   "Formats": {
     "classic": {
@@ -250,7 +251,9 @@
     "faq5Answer": "Yes. Every puzzle you open is saved on your device with your progress, so it keeps working without a connection. New puzzles need the internet.",
     "faq6Question": "What if a clue is wrong?",
     "faq6Answer": "Open the ⋯ menu above the grid and choose “Report a clue”. Once three different players report the same clue, it is retired and never appears again.",
-    "faqMore": "See all questions and answers →"
+    "faqMore": "See all questions and answers →",
+    "faq7Question": "Can I make a crossword with my own words?",
+    "faq7Answer": "Yes, in any language: type your words and clues, or paste them, and the maker fits every word into a classic crossword or a scanword. Making and editing are free; printing it as a PDF or publishing it as a page for others to solve costs 5 credits each time, so the free credits cover two a month. No AI writes these puzzles."
   },
   "CrosswordPage": {
     "hero": {
@@ -556,7 +559,8 @@
       "allCorrect": "Everything checked is correct",
       "revealed": "{count, plural, one {# letter revealed} other {# letters revealed}}",
       "solved": "Puzzle solved in {seconds, plural, one {# second} other {# seconds}}!"
-    }
+    },
+    "deviceKeyboard": "Type here with your keyboard"
   },
   "Rules": {
     "title": "How to play",
@@ -751,7 +755,8 @@
         "title": "On our server",
         "paragraphs": [
           "We store the puzzles that are created, so a shared link opens the same grid. When you report a clue we keep the report with a one-way hash of your IP address, only so that one person cannot retire a clue alone. We also count anonymously how puzzles are played (solved, which words were revealed) to tune difficulty.",
-          "To give each device its free credits of the month, the site sets a cookie holding a random identifier. With each puzzle paid with free credits we keep that identifier and a one-way hash of your IP address."
+          "To give each device its free credits of the month, the site sets a cookie holding a random identifier. With each puzzle paid with free credits we keep that identifier and a one-way hash of your IP address.",
+          "When you publish a crossword you made, we store its words, clues, title and other extras so that its link works, with the random identifier of your device (or your account) so that only you can update it and see its results. When you solve a published crossword, we keep your time, whether you revealed letters and, only if you type one, the name you give; its creator sees them. One solve is kept per device, under a one-way hash of the device's identifier."
         ]
       },
       {
@@ -851,7 +856,10 @@
     "shopClosed": "Buying credits isn't available right now. Please check back soon.",
     "checkoutFailed": "We couldn't open the checkout. Please try again.",
     "paddleNote": "Payments are processed by Paddle.com, our reseller and Merchant of Record. Prices include VAT or sales tax where it applies; the final price in your currency is shown at checkout.",
-    "refundsNote": "Refunds are covered in the terms of use."
+    "refundsNote": "Refunds are covered in the terms of use.",
+    "customTitle": "Your own crossword",
+    "customText": "Making and editing your own crossword is free. Each PDF print and each publish costs {count, plural, one {# credit} other {# credits}}, so the free credits cover two a month.",
+    "customLink": "Make a crossword →"
   },
   "Payments": {
     "checkoutTitle": "Checkout",
@@ -1010,7 +1018,14 @@
       "noFit": "These words didn't fit: {words}.",
       "noFitHintClassic": "Try Shuffle, add a word that links them to the others, or remove one.",
       "noFitHintScanword": "Try Shuffle, add a word that links them, or switch to the classic crossword: a scanword needs a clue square in front of every word.",
-      "print": "Print"
+      "print": "Print",
+      "publish": "Publish",
+      "publishAgain": "Publish again",
+      "published": "Published · version {version}",
+      "behind": "Changed since you published. Publish again to update the page: the link stays the same.",
+      "share": "Share",
+      "results": "Results",
+      "open": "Open the page"
     },
     "projects": {
       "title": "Your crosswords",
@@ -1055,6 +1070,55 @@
       "footer": "Make your own crossword: {url}"
     },
     "faq5Question": "What does the maker cost?",
-    "faq5Answer": "Making, editing and building the grid are free. Printing costs 5 credits, so the 11 free credits you get every month cover two prints."
+    "faq5Answer": "Making, editing and building the grid are free. Printing costs 5 credits, so the 11 free credits you get every month cover two prints.",
+    "publish": {
+      "title": "Publish your puzzle",
+      "titleAgain": "Update your published puzzle",
+      "description": "A page anyone with the link can solve, on a phone or a computer. Publish again later and the link stays the same.",
+      "descriptionAgain": "The page at the same link gets your changes. Anyone part-way through starts over.",
+      "helpHint": "Free for solvers. Turned off, there is no check or reveal.",
+      "visible": "The answers and your message travel with the page, as with any online crossword: someone who reads the page's code can find them.",
+      "cost": "Publishing: {count, plural, one {# credit} other {# credits}}",
+      "cancel": "Cancel",
+      "confirm": "Publish",
+      "confirmAgain": "Publish again",
+      "notYours": "This page was published from another device or account, so it can't be updated from here. Publishing now makes a new page with its own link."
+    },
+    "results": {
+      "title": "Results",
+      "started": "Started",
+      "solved": "Solved",
+      "empty": "No one has solved it yet. Share the link!",
+      "earlier": "{count, plural, one {# solve} other {# solves}} of earlier versions",
+      "name": "Name",
+      "time": "Time",
+      "anonymous": "No name",
+      "helped": "with help",
+      "refresh": "Refresh",
+      "loading": "Loading the results…"
+    },
+    "play": {
+      "kind": "{format, select, scanword {Scanword} other {Crossword}} · {count, plural, one {# word} other {# words}}",
+      "language": "in {language}",
+      "start": "Play",
+      "continue": "Continue",
+      "reopen": "See your solved grid",
+      "share": "Share",
+      "helpOn": "Check and reveal are free on this puzzle.",
+      "helpOff": "No check or reveal on this one: just you and the clues.",
+      "updated": "This puzzle was updated since you started, so it starts over.",
+      "back": "Back to the puzzle page",
+      "gridLabel": "The empty grid, {width} by {height} squares",
+      "makeOwnTitle": "Make your own crossword",
+      "makeOwnText": "Your words, your clues, any language. Making it is free; print it or share it in a few minutes.",
+      "makeOwnCta": "Make a crossword",
+      "messageTitle": "A message from the creator",
+      "nameLabel": "Your name for the creator's results (optional)",
+      "namePlaceholder": "Your name",
+      "nameSave": "Add my name",
+      "nameSaved": "Done: the creator will see your name and time.",
+      "shareText": "Can you solve this crossword?",
+      "shareTextTitled": "Can you solve “{title}”?"
+    }
   }
 }

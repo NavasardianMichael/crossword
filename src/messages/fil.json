@@ -97,7 +97,8 @@
     "dailyDescription": "Maglaro ng libreng klasikong krusigrama araw-araw, 00:00 UTC (08:00 sa Pilipinas) at pareho para sa lahat. Walang sign-up. Nasa pahina ang sagot kahapon.",
     "customTitle": "Gumawa ng krusigrama gamit ang sarili mong mga salita",
     "customDescription": "I-type ang mga salita at pahiwatig mo at makakuha ng krusigrama o skanword na nakalagay ang bawat salita, sa anumang wika. Libreng gawin at baguhin.",
-    "customEditTitle": "Baguhin ang krusigrama mo"
+    "customEditTitle": "Baguhin ang krusigrama mo",
+    "customPuzzleDescription": "Isang {format, select, scanword {skanword} other {krusigrama}} na may {count, plural, one {# salita} other {# salita}}, gawa ng lumikha nito. Lutasin nang libre online, sa phone o computer."
   },
   "Formats": {
     "classic": {
@@ -250,7 +251,9 @@
     "faq5Answer": "Oo. Nase-save sa aparato ang bawat palaisipang binubuksan mo, kasama ang progreso, kaya gumagana ito nang walang koneksiyon. Ang mga bago ay kailangan ng internet.",
     "faq6Question": "Paano kung mali ang pahiwatig?",
     "faq6Answer": "Buksan ang menu na ⋯ sa itaas ng parilya at piliin ang “Iulat ang pahiwatig”. Kapag tatlong magkakaibang manlalaro ang nag-ulat ng parehong pahiwatig, aalisin ito at hindi na lilitaw.",
-    "faqMore": "Lahat ng tanong at sagot →"
+    "faqMore": "Lahat ng tanong at sagot →",
+    "faq7Question": "Puwede ba akong gumawa ng krusigrama gamit ang sarili kong mga salita?",
+    "faq7Answer": "Oo, sa anumang wika: i-type o i-paste ang mga salita at pahiwatig mo, at ilalagay ang bawat salita sa isang klasikong krusigrama o skanword. Libre ang paggawa at pag-edit; 5 credit ang bawat pag-print bilang PDF o paglathala bilang pahinang malulutas ng iba, kaya sapat ang mga libreng credit para sa dalawa bawat buwan. Walang AI na sumusulat ng mga palaisipang ito."
   },
   "CrosswordPage": {
     "hero": {
@@ -556,7 +559,8 @@
       "allCorrect": "Tama ang lahat ng nasuri",
       "revealed": "{count, plural, one {# titik ang nabunyag} other {# titik ang nabunyag}}",
       "solved": "Nalutas sa loob ng {seconds, plural, one {# segundo} other {# segundo}}!"
-    }
+    },
+    "deviceKeyboard": "Mag-type dito gamit ang keyboard mo"
   },
   "Rules": {
     "title": "Paano laruin",
@@ -751,7 +755,8 @@
         "title": "Sa aming server",
         "paragraphs": [
           "Iniiimbak namin ang mga ginagawang puzzle upang ang ibinahaging link ay magbukas ng parehong grid. Kapag nag-report ka ng clue, itinatakda namin ang report kasama ang one-way hash ng iyong IP address, upang hindi basta mabura ng isang tao ang clue nang mag-isa. Nagbibilang din kami nang anonymous sa kung paano nilalaro ang mga puzzle (kung na-solve, aling mga salita ang na-reveal) upang i-adjust ang antas ng hirap.",
-          "Upang ibigay sa bawat device ang mga libreng credit nito para sa buwan, ang site ay naglalagay ng cookie na may random identifier. Sa bawat puzzle na binayaran ng libreng credit, itinatago namin ang identifier na iyon at ang one-way hash ng iyong IP address."
+          "Upang ibigay sa bawat device ang mga libreng credit nito para sa buwan, ang site ay naglalagay ng cookie na may random identifier. Sa bawat puzzle na binayaran ng libreng credit, itinatago namin ang identifier na iyon at ang one-way hash ng iyong IP address.",
+          "Kapag ini-publish mo ang puzzle na ginawa mo, itinatago namin ang mga salita, clue, pamagat at iba pang dagdag nito upang gumana ang link nito, kasama ang random identifier ng iyong device (o ang iyong account) upang ikaw lang ang makapag-update nito at makakita ng mga resulta nito. Kapag nilutas mo ang isang na-publish na puzzle, itinatago namin ang iyong oras, kung may ibinunyag kang mga titik at ang pangalang ibibigay mo, kung magta-type ka lang ng isa; nakikita ang mga ito ng gumawa ng puzzle. Isang paglutas lang ang itinatago bawat device, sa ilalim ng one-way hash ng identifier ng device."
         ]
       },
       {
@@ -851,7 +856,10 @@
     "shopClosed": "Hindi pa puwedeng bumili ng credits ngayon. Bumalik ka ulit maya-maya.",
     "checkoutFailed": "Hindi namin nabuksan ang checkout. Subukan muli.",
     "paddleNote": "Ang mga bayad ay pinoproseso ng Paddle.com, ang aming reseller at Merchant of Record. Kasama na sa presyo ang VAT o sales tax kung saan ito naaangkop; ipinapakita sa checkout ang huling presyo sa iyong pera.",
-    "refundsNote": "Nasa mga tuntunin ng paggamit ang tungkol sa refund."
+    "refundsNote": "Nasa mga tuntunin ng paggamit ang tungkol sa refund.",
+    "customTitle": "Sarili mong krusigrama",
+    "customText": "Libre ang paggawa at pag-edit ng sarili mong krusigrama. Ang bawat pag-print ng PDF at bawat paglathala ay {count, plural, one {# credit} other {# credit}}, kaya sapat ang mga libreng credit para sa dalawa bawat buwan.",
+    "customLink": "Gumawa ng krusigrama →"
   },
   "Payments": {
     "checkoutTitle": "Pag-checkout",
@@ -1010,7 +1018,14 @@
       "noFit": "Hindi nagkasya ang mga salitang ito: {words}.",
       "noFitHintClassic": "Subukan ang Haluin, magdagdag ng salitang magdurugtong sa iba, o mag-alis ng isa.",
       "noFitHintScanword": "Subukan ang Haluin, magdagdag ng salitang magdurugtong, o lumipat sa klasikong krusigrama: kailangan ng skanword ng kahon ng pahiwatig sa unahan ng bawat salita.",
-      "print": "I-print"
+      "print": "I-print",
+      "publish": "Ilathala",
+      "publishAgain": "Ilathala muli",
+      "published": "Nailathala · bersyon {version}",
+      "behind": "May binago ka mula nang ilathala mo ito. Ilathala muli para ma-update ang pahina: hindi magbabago ang kawing.",
+      "share": "Ibahagi",
+      "results": "Mga resulta",
+      "open": "Buksan ang pahina"
     },
     "projects": {
       "title": "Mga krusigrama mo",
@@ -1055,6 +1070,55 @@
       "footer": "Gumawa ng sarili mong krusigrama: {url}"
     },
     "faq5Question": "Magkano ang paggawa ng sariling krusigrama?",
-    "faq5Answer": "Libre ang paggawa, pag-edit at pagbuo ng parilya. 5 credit ang bawat pag-print, kaya sapat ang 11 libreng credit mo bawat buwan para sa dalawang pag-print."
+    "faq5Answer": "Libre ang paggawa, pag-edit at pagbuo ng parilya. 5 credit ang bawat pag-print, kaya sapat ang 11 libreng credit mo bawat buwan para sa dalawang pag-print.",
+    "publish": {
+      "title": "Ilathala ang palaisipan mo",
+      "titleAgain": "I-update ang nailathalang palaisipan mo",
+      "description": "Isang pahinang malulutas ng sinumang may kawing, sa phone o computer. Kahit ilathala mo ito muli mamaya, hindi magbabago ang kawing.",
+      "descriptionAgain": "Mapupunta ang mga binago mo sa pahina sa parehong kawing. Magsisimula muli ang sinumang nasa kalagitnaan ng paglutas.",
+      "helpHint": "Libre para sa lulutas. Kapag naka-off, walang pagsuri o pagbunyag.",
+      "visible": "Kasama ng pahina ang mga sagot at ang mensahe mo, gaya ng anumang online na krusigrama: mahahanap ang mga ito ng sinumang magbabasa ng code ng pahina.",
+      "cost": "Paglathala: {count, plural, one {# credit} other {# credit}}",
+      "cancel": "Kanselahin",
+      "confirm": "Ilathala",
+      "confirmAgain": "Ilathala muli",
+      "notYours": "Inilathala ang pahinang ito mula sa ibang device o account, kaya hindi ito maa-update mula rito. Kapag naglathala ka ngayon, gagawa ito ng bagong pahina na may sariling kawing."
+    },
+    "results": {
+      "title": "Mga resulta",
+      "started": "Nagsimula",
+      "solved": "Nakalutas",
+      "empty": "Wala pang nakalutas nito. Ibahagi ang kawing!",
+      "earlier": "{count, plural, one {# paglutas} other {# paglutas}} sa mga naunang bersyon",
+      "name": "Pangalan",
+      "time": "Oras",
+      "anonymous": "Walang pangalan",
+      "helped": "may tulong",
+      "refresh": "I-refresh",
+      "loading": "Nilo-load ang mga resulta…"
+    },
+    "play": {
+      "kind": "{format, select, scanword {Skanword} other {Krusigrama}} · {count, plural, one {# salita} other {# salita}}",
+      "language": "sa {language}",
+      "start": "Laruin",
+      "continue": "Ituloy",
+      "reopen": "Tingnan ang nalutas mong parilya",
+      "share": "Ibahagi",
+      "helpOn": "Libre ang pagsuri at pagbunyag sa palaisipang ito.",
+      "helpOff": "Walang pagsuri o pagbunyag dito: ikaw at ang mga pahiwatig lang.",
+      "updated": "Na-update ang palaisipang ito mula nang magsimula ka, kaya magsisimula ka muli.",
+      "back": "Bumalik sa pahina ng palaisipan",
+      "gridLabel": "Ang blangkong parilya, {width} por {height} na kahon",
+      "makeOwnTitle": "Gumawa ng sarili mong krusigrama",
+      "makeOwnText": "Sarili mong mga salita at pahiwatig, sa anumang wika. Libre ang paggawa; i-print o ibahagi ito sa loob ng ilang minuto.",
+      "makeOwnCta": "Gumawa ng krusigrama",
+      "messageTitle": "Mensahe mula sa gumawa",
+      "nameLabel": "Pangalan mo para sa mga resulta ng gumawa (opsyonal)",
+      "namePlaceholder": "Pangalan mo",
+      "nameSave": "Idagdag ang pangalan ko",
+      "nameSaved": "Tapos na: makikita ng gumawa ang pangalan at oras mo.",
+      "shareText": "Kaya mo bang lutasin ang krusigramang ito?",
+      "shareTextTitled": "Kaya mo bang lutasin ang “{title}”?"
+    }
   }
 }

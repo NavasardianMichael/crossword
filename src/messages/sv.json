@@ -97,7 +97,8 @@
     "dailyDescription": "Lös ett nytt korsord varje dag, gratis, utan konto och samma för alla. Det kommer klockan 00:00 UTC. Gårdagens svar finns på samma sida.",
     "customTitle": "Skapa eget korsord med dina egna ord – gratis",
     "customDescription": "Skriv dina ord och ledtrådar och få ett korsord eller rutkorsord där varje ord får plats, på vilket språk som helst. Gratis att skapa och redigera.",
-    "customEditTitle": "Redigera ditt korsord"
+    "customEditTitle": "Redigera ditt korsord",
+    "customPuzzleDescription": "Ett hemmagjort {format, select, scanword {rutkorsord} other {korsord}} med {count, plural, one {# ord} other {# ord}}. Lös det gratis på nätet, på telefon eller dator."
   },
   "Formats": {
     "classic": {
@@ -250,7 +251,9 @@
     "faq5Answer": "Ja. Varje korsord du öppnar sparas på enheten med ditt läge, så det fungerar utan uppkoppling. Nya korsord behöver internet.",
     "faq6Question": "Om en ledtråd är fel?",
     "faq6Answer": "Öppna menyn ⋯ ovanför rutnätet och välj ”Rapportera en ledtråd”. När tre olika spelare rapporterar samma ledtråd tas den ur bruk.",
-    "faqMore": "Alla frågor och svar →"
+    "faqMore": "Alla frågor och svar →",
+    "faq7Question": "Kan jag göra ett korsord med mina egna ord?",
+    "faq7Answer": "Ja, på vilket språk som helst: skriv eller klistra in dina ord och ledtrådar, så får varje ord plats i ett klassiskt korsord eller ett rutkorsord. Att göra och redigera är gratis; att skriva ut det som PDF eller publicera det som en sida som andra kan lösa kostar 5 krediter varje gång, så gratiskrediterna räcker till två i månaden. Ingen AI skriver de här korsorden."
   },
   "CrosswordPage": {
     "hero": {
@@ -556,7 +559,8 @@
       "allCorrect": "Allt som kontrollerades stämmer",
       "revealed": "{count, plural, one {# bokstav avslöjad} other {# bokstäver avslöjade}}",
       "solved": "Löst på {seconds, plural, one {# sekund} other {# sekunder}}!"
-    }
+    },
+    "deviceKeyboard": "Skriv här med ditt tangentbord"
   },
   "Rules": {
     "title": "Så löser du",
@@ -751,7 +755,8 @@
         "title": "På vår server",
         "paragraphs": [
           "Vi sparar pusslen som skapas så att en delad länk öppnar samma rutnät. När du rapporterar en ledtråd sparar vi rapporten med en envägshash av din IP-adress, enbart för att en enskild person inte ska kunna ta bort en ledtråd på egen hand. Vi räknar också anonymt hur pussel spelas (om de löses och vilka ord som avslöjades) för att finjustera svårighetsgraden.",
-          "För att ge varje enhet dess gratiskrediter för månaden sätter webbplatsen en cookie med en slumpmässig identifierare. Vid varje pussel som betalas med gratiskrediter sparar vi den identifieraren och en envägshash av din IP-adress."
+          "För att ge varje enhet dess gratiskrediter för månaden sätter webbplatsen en cookie med en slumpmässig identifierare. Vid varje pussel som betalas med gratiskrediter sparar vi den identifieraren och en envägshash av din IP-adress.",
+          "När du publicerar ett pussel som du har gjort sparar vi dess ord, ledtrådar, titel och övriga tillägg så att länken fungerar, tillsammans med din enhets slumpmässiga identifierare (eller ditt konto) så att bara du kan uppdatera det och se dess resultat. När du löser ett publicerat pussel sparar vi din tid, om du avslöjade bokstäver och, bara om du skriver ett, det namn du anger; den som skapade pusslet ser dem. En lösning sparas per enhet, under en envägshash av enhetens identifierare."
         ]
       },
       {
@@ -851,7 +856,10 @@
     "shopClosed": "Det går inte att köpa krediter just nu. Titta in igen snart.",
     "checkoutFailed": "Vi kunde inte öppna kassan. Försök igen.",
     "paddleNote": "Betalningarna hanteras av Paddle.com, vår återförsäljare och formella säljare (Merchant of Record). Priserna inkluderar moms eller annan försäljningsskatt där det gäller; slutpriset i din valuta visas i kassan.",
-    "refundsNote": "Återbetalningar regleras i användarvillkoren."
+    "refundsNote": "Återbetalningar regleras i användarvillkoren.",
+    "customTitle": "Ditt eget korsord",
+    "customText": "Det är gratis att göra och redigera ditt eget korsord. Varje PDF-utskrift och varje publicering kostar {count, plural, one {# kredit} other {# krediter}}, så gratiskrediterna räcker till två i månaden.",
+    "customLink": "Gör ett korsord →"
   },
   "Payments": {
     "checkoutTitle": "Kassa",
@@ -1010,7 +1018,14 @@
       "noFit": "De här orden fick inte plats: {words}.",
       "noFitHintClassic": "Prova Blanda, lägg till ett ord som binder ihop dem med de andra, eller ta bort ett.",
       "noFitHintScanword": "Prova Blanda, lägg till ett ord som binder ihop dem, eller byt till klassiskt korsord: ett rutkorsord behöver en ledtrådsruta framför varje ord.",
-      "print": "Skriv ut"
+      "print": "Skriv ut",
+      "publish": "Publicera",
+      "publishAgain": "Publicera igen",
+      "published": "Publicerat · version {version}",
+      "behind": "Ändrat sedan du publicerade. Publicera igen för att uppdatera sidan – länken är densamma.",
+      "share": "Dela",
+      "results": "Resultat",
+      "open": "Öppna sidan"
     },
     "projects": {
       "title": "Dina korsord",
@@ -1055,6 +1070,55 @@
       "footer": "Gör ditt eget korsord: {url}"
     },
     "faq5Question": "Vad kostar korsordsverktyget?",
-    "faq5Answer": "Att göra, redigera och bygga rutnätet är gratis. En utskrift kostar 5 krediter, så de 11 gratiskrediter du får varje månad räcker till två utskrifter."
+    "faq5Answer": "Att göra, redigera och bygga rutnätet är gratis. En utskrift kostar 5 krediter, så de 11 gratiskrediter du får varje månad räcker till två utskrifter.",
+    "publish": {
+      "title": "Publicera ditt korsord",
+      "titleAgain": "Uppdatera ditt publicerade korsord",
+      "description": "En sida där alla med länken kan lösa korsordet, på telefon eller dator. Publicerar du igen senare är länken densamma.",
+      "descriptionAgain": "Sidan på samma länk får dina ändringar. Den som är mitt i korsordet får börja om.",
+      "helpHint": "Gratis för den som löser. Avstängt går det inte att kontrollera eller avslöja.",
+      "visible": "Svaren och ditt meddelande följer med sidan, som i alla korsord på nätet: den som läser sidans kod kan hitta dem.",
+      "cost": "Publicering: {count, plural, one {# kredit} other {# krediter}}",
+      "cancel": "Avbryt",
+      "confirm": "Publicera",
+      "confirmAgain": "Publicera igen",
+      "notYours": "Den här sidan publicerades från en annan enhet eller ett annat konto, så den kan inte uppdateras härifrån. Publicerar du nu skapas en ny sida med en egen länk."
+    },
+    "results": {
+      "title": "Resultat",
+      "started": "Påbörjade",
+      "solved": "Lösta",
+      "empty": "Ingen har löst det än. Dela länken!",
+      "earlier": "{count, plural, one {# person} other {# personer}} löste tidigare versioner",
+      "name": "Namn",
+      "time": "Tid",
+      "anonymous": "Utan namn",
+      "helped": "med hjälp",
+      "refresh": "Uppdatera",
+      "loading": "Hämtar resultaten…"
+    },
+    "play": {
+      "kind": "{format, select, scanword {Rutkorsord} other {Korsord}} · {count, plural, one {# ord} other {# ord}}",
+      "language": "på {language}",
+      "start": "Spela",
+      "continue": "Fortsätt",
+      "reopen": "Se ditt lösta rutnät",
+      "share": "Dela",
+      "helpOn": "Kontrollera och avslöja är gratis i det här korsordet.",
+      "helpOff": "Ingen kontroll och inget avslöjande här: bara du och ledtrådarna.",
+      "updated": "Korsordet har uppdaterats sedan du började, så det börjar om från början.",
+      "back": "Tillbaka till korsordets sida",
+      "gridLabel": "Det tomma rutnätet, {width} gånger {height} rutor",
+      "makeOwnTitle": "Gör ditt eget korsord",
+      "makeOwnText": "Dina ord, dina ledtrådar, vilket språk som helst. Det är gratis att göra; skriv ut eller dela det på några minuter.",
+      "makeOwnCta": "Gör ett korsord",
+      "messageTitle": "Ett meddelande från skaparen",
+      "nameLabel": "Ditt namn i skaparens resultat (valfritt)",
+      "namePlaceholder": "Ditt namn",
+      "nameSave": "Lägg till mitt namn",
+      "nameSaved": "Klart: skaparen ser ditt namn och din tid.",
+      "shareText": "Kan du lösa det här korsordet?",
+      "shareTextTitled": "Kan du lösa ”{title}”?"
+    }
   }
 }

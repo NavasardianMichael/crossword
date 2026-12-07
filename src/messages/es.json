@@ -97,7 +97,8 @@
     "dailyDescription": "Cada día un crucigrama clásico nuevo, gratis, sin registro y el mismo para todos. Sale a las 00:00 UTC. Las respuestas de ayer, en esta misma página.",
     "customTitle": "Crear un crucigrama con tus propias palabras, gratis",
     "customDescription": "Escribe tus palabras y definiciones y obtén un crucigrama o un autodefinido con todas en su sitio, en cualquier idioma. Crearlo y editarlo es gratis.",
-    "customEditTitle": "Editar tu crucigrama"
+    "customEditTitle": "Editar tu crucigrama",
+    "customPuzzleDescription": "Un {format, select, scanword {autodefinido} other {crucigrama}} de {count, plural, one {# palabra} other {# palabras}}, hecho por su autor. Resuélvelo gratis en línea, en el móvil o en el ordenador."
   },
   "Formats": {
     "classic": {
@@ -250,7 +251,9 @@
     "faq5Answer": "Sí. Cada crucigrama que abres se guarda en tu dispositivo con tu avance, así que sigue funcionando sin conexión. Para crear uno nuevo hace falta internet.",
     "faq6Question": "¿Y si una definición está mal?",
     "faq6Answer": "Abre el menú ⋯ sobre la cuadrícula y elige «Informar de una definición». Cuando tres jugadores distintos informan la misma, se retira y no vuelve a aparecer.",
-    "faqMore": "Ver todas las preguntas y respuestas →"
+    "faqMore": "Ver todas las preguntas y respuestas →",
+    "faq7Question": "¿Puedo crear un crucigrama con mis propias palabras?",
+    "faq7Answer": "Sí, en cualquier idioma: escribe o pega tus palabras y definiciones, y el creador coloca cada una en un crucigrama clásico o en un autodefinido. Crearlo y editarlo es gratis; imprimirlo en PDF o publicarlo como página para que otros lo resuelvan cuesta 5 créditos cada vez, así que los créditos gratis alcanzan para dos al mes. Estos crucigramas no los escribe ninguna inteligencia artificial."
   },
   "CrosswordPage": {
     "hero": {
@@ -556,7 +559,8 @@
       "allCorrect": "Todo lo comprobado está bien",
       "revealed": "{count, plural, one {# letra revelada} other {# letras reveladas}}",
       "solved": "¡Crucigrama resuelto en {seconds, plural, one {# segundo} other {# segundos}}!"
-    }
+    },
+    "deviceKeyboard": "Escribe aquí con tu teclado"
   },
   "Rules": {
     "title": "Cómo jugar",
@@ -752,7 +756,8 @@
         "title": "En nuestro servidor",
         "paragraphs": [
           "Guardamos los crucigramas creados para que un enlace compartido abra la misma cuadrícula. Cuando reportas una pista guardamos el reporte con un código único no reversible de tu dirección IP, únicamente para evitar que una sola persona retire una pista por su cuenta. También contamos de forma anónima cómo se juegan los crucigramas (si se resuelven, qué palabras se revelaron) para ajustar la dificultad.",
-          "Para dar a cada dispositivo sus créditos gratis del mes, el sitio usa una cookie con un identificador aleatorio. Con cada crucigrama pagado con créditos gratis guardamos ese identificador y un código no reversible de tu IP."
+          "Para dar a cada dispositivo sus créditos gratis del mes, el sitio usa una cookie con un identificador aleatorio. Con cada crucigrama pagado con créditos gratis guardamos ese identificador y un código no reversible de tu IP.",
+          "Cuando publicas un crucigrama que has hecho, guardamos sus palabras, pistas, título y demás extras para que su enlace funcione, junto con el identificador aleatorio de tu dispositivo (o tu cuenta), para que solo tú puedas actualizarlo y ver sus resultados. Cuando resuelves un crucigrama publicado, guardamos tu tiempo, si revelaste letras y, solo si lo escribes, el nombre que indiques; su creador los ve. Se guarda una resolución por dispositivo, bajo un código no reversible del identificador del dispositivo."
         ]
       },
       {
@@ -852,7 +857,10 @@
     "shopClosed": "La compra de créditos no está disponible en este momento. Vuelve a intentarlo pronto.",
     "checkoutFailed": "No hemos podido abrir la pasarela de pago. Por favor, inténtalo de nuevo.",
     "paddleNote": "Los pagos los procesa Paddle.com, nuestro revendedor y comerciante autorizado. Los precios incluyen IVA o impuestos sobre las ventas según corresponda; el precio final en tu moneda se muestra al pagar.",
-    "refundsNote": "Los reembolsos se explican en los términos de uso."
+    "refundsNote": "Los reembolsos se explican en los términos de uso.",
+    "customTitle": "Tu propio crucigrama",
+    "customText": "Crear y editar tu propio crucigrama es gratis. Cada impresión en PDF o publicación cuesta {count, plural, one {# crédito} other {# créditos}}, así que los créditos gratis alcanzan para dos al mes.",
+    "customLink": "Crear un crucigrama →"
   },
   "Payments": {
     "checkoutTitle": "Pago",
@@ -1011,7 +1019,14 @@
       "noFit": "Estas palabras no cupieron: {words}.",
       "noFitHintClassic": "Prueba con Mezclar, añade una palabra que las conecte con las demás o quita alguna.",
       "noFitHintScanword": "Prueba con Mezclar, añade una palabra que las conecte o pasa al crucigrama clásico: un autodefinido necesita una casilla de definición delante de cada palabra.",
-      "print": "Imprimir"
+      "print": "Imprimir",
+      "publish": "Publicar",
+      "publishAgain": "Volver a publicar",
+      "published": "Publicado · versión {version}",
+      "behind": "Has hecho cambios desde que lo publicaste. Vuelve a publicarlo para actualizar la página: el enlace no cambia.",
+      "share": "Compartir",
+      "results": "Resultados",
+      "open": "Abrir la página"
     },
     "projects": {
       "title": "Tus crucigramas",
@@ -1056,6 +1071,55 @@
       "footer": "Crea tu propio crucigrama: {url}"
     },
     "faq5Question": "¿Cuánto cuesta el creador?",
-    "faq5Answer": "Crear, editar y armar la cuadrícula es gratis. Imprimir cuesta 5 créditos, así que los 11 créditos gratis que recibes cada mes alcanzan para dos impresiones."
+    "faq5Answer": "Crear, editar y armar la cuadrícula es gratis. Imprimir cuesta 5 créditos, así que los 11 créditos gratis que recibes cada mes alcanzan para dos impresiones.",
+    "publish": {
+      "title": "Publica tu crucigrama",
+      "titleAgain": "Actualiza tu crucigrama publicado",
+      "description": "Una página que cualquiera con el enlace puede resolver, en el móvil o en el ordenador. Si vuelves a publicarlo más adelante, el enlace sigue siendo el mismo.",
+      "descriptionAgain": "La página del mismo enlace recibe tus cambios. Quien lo tenga a medias tendrá que empezar de nuevo.",
+      "helpHint": "Gratis para quien lo resuelva. Si lo desactivas, no se podrá comprobar ni revelar.",
+      "visible": "Las respuestas y tu mensaje viajan con la página, como en cualquier crucigrama en línea: quien lea el código de la página puede encontrarlos.",
+      "cost": "Publicación: {count, plural, one {# crédito} other {# créditos}}",
+      "cancel": "Cancelar",
+      "confirm": "Publicar",
+      "confirmAgain": "Volver a publicar",
+      "notYours": "Esta página se publicó desde otro dispositivo u otra cuenta, así que no se puede actualizar desde aquí. Si publicas ahora, se creará una página nueva con su propio enlace."
+    },
+    "results": {
+      "title": "Resultados",
+      "started": "Lo empezaron",
+      "solved": "Lo resolvieron",
+      "empty": "Nadie lo ha resuelto todavía. ¡Comparte el enlace!",
+      "earlier": "{count, plural, one {# persona lo resolvió} other {# personas lo resolvieron}} en versiones anteriores",
+      "name": "Nombre",
+      "time": "Tiempo",
+      "anonymous": "Sin nombre",
+      "helped": "con ayuda",
+      "refresh": "Actualizar",
+      "loading": "Cargando los resultados…"
+    },
+    "play": {
+      "kind": "{format, select, scanword {Autodefinido} other {Crucigrama}} · {count, plural, one {# palabra} other {# palabras}}",
+      "language": "en {language}",
+      "start": "Jugar",
+      "continue": "Continuar",
+      "reopen": "Ver tu cuadrícula resuelta",
+      "share": "Compartir",
+      "helpOn": "En este crucigrama, comprobar y revelar es gratis.",
+      "helpOff": "Aquí no hay comprobar ni revelar: solo tú y las definiciones.",
+      "updated": "Este crucigrama se actualizó después de que empezaras, así que vuelve a empezar desde cero.",
+      "back": "Volver a la página del crucigrama",
+      "gridLabel": "La cuadrícula vacía, de {width} por {height} casillas",
+      "makeOwnTitle": "Crea tu propio crucigrama",
+      "makeOwnText": "Tus palabras, tus definiciones, en cualquier idioma. Crearlo es gratis; imprímelo o compártelo en pocos minutos.",
+      "makeOwnCta": "Crear un crucigrama",
+      "messageTitle": "Un mensaje de quien lo creó",
+      "nameLabel": "Tu nombre para los resultados de quien lo creó (opcional)",
+      "namePlaceholder": "Tu nombre",
+      "nameSave": "Añadir mi nombre",
+      "nameSaved": "Listo: quien lo creó verá tu nombre y tu tiempo.",
+      "shareText": "¿Puedes resolver este crucigrama?",
+      "shareTextTitled": "¿Puedes resolver «{title}»?"
+    }
   }
 }

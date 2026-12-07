@@ -8,6 +8,9 @@ import { CUSTOM_MIN_WORDS, type PuzzleFormat } from '@constants/puzzle'
  */
 export type CustomRow = CustomItem & { id: string }
 
+/** The page this project was last published to: its id, version, and `publishKey` of what was sent. */
+export type CustomPublished = { id: string; version: number; key: string }
+
 export type CustomProject = {
   id: string
   title: string
@@ -26,6 +29,8 @@ export type CustomProject = {
   completionMessage: string
   /** The layout the creator last built; a print or a publish lays out the same grid again. */
   seed: number | null
+  /** Its published page, republished at the same link; absent in projects saved before publishing existed. */
+  published?: CustomPublished | null
   createdAt: number
   updatedAt: number
 }
@@ -54,6 +59,7 @@ export const newProject = (lang: string): CustomProject => {
     helpAllowed: true,
     completionMessage: '',
     seed: null,
+    published: null,
     createdAt: now,
     updatedAt: now,
   }
@@ -71,3 +77,17 @@ export const layoutKey = (project: Pick<CustomProject, 'lang' | 'format' | 'rows
   JSON.stringify([project.lang, project.format, project.rows.filter((row) => !isBlankItem(row)).map((row) => row.answer.trim())])
 
 export const randomSeed = (): number => crypto.getRandomValues(new Uint32Array(1))[0]! >>> 1
+
+/** Everything a published page shows: an edit to any of it means the page is behind the project. */
+export const publishKey = (project: CustomProject): string =>
+  JSON.stringify([
+    project.lang,
+    project.format,
+    project.seed,
+    filledRows(project).map(({ answer, clue }) => [answer.trim(), clue.trim()]),
+    project.title.trim(),
+    project.instructions.trim(),
+    project.wordBank,
+    project.helpAllowed,
+    project.completionMessage.trim(),
+  ])

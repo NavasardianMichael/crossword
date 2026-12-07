@@ -1,11 +1,12 @@
 import { create } from 'zustand'
 import { combine } from 'zustand/middleware'
 import { immer } from 'zustand/middleware/immer'
+import { customSolveAPI } from '@api/custom/main'
 import { helpAPI, sendResultAPI } from '@api/puzzles/main'
 import { appendSelectors } from '@store/appendSelectors'
 import { useBillingStoreBase } from '@store/billing/store'
 import { usePlaysStoreBase } from '@store/puzzle/plays/store'
-import { compositionOpen, foldTyped, mergeTyped, spillTyped } from '@constants/alphabet'
+import { compositionOpenIn, foldTypedIn, mergeTypedIn, spillTyped, tagLocale } from '@constants/alphabet'
 import { STORAGE_KEYS } from '@constants/app'
 import type { HelpAction } from '@constants/puzzle'
 import { trackEvent } from '@helpers/analytics'
@@ -34,15 +35,17 @@ import {
   selectCell,
   toggleDirection,
 } from '@helpers/puzzle/cursor'
-import { buildModel } from '@helpers/puzzle/model'
+import { type BoardPuzzle, buildModel } from '@helpers/puzzle/model'
 import { reportError } from '@helpers/reportError'
 import { readJson, writeJson } from '@helpers/storage'
-import type { PlayActions, PlaySettings, PlayState, Scope } from './types'
+import type { HelpMode, PlayActions, PlaySettings, PlaySource, PlayState, Scope } from './types'
 
 const DEFAULT_SETTINGS: PlaySettings = { skipFilled: true }
 
 const initialState: PlayState = {
   puzzle: null,
+  source: null,
+  help: 'paid',
   model: null,
   status: 'idle',
   entries: [],
@@ -65,6 +68,18 @@ const SAVE_DEBOUNCE_MS = 400
 let saveTimer: ReturnType<typeof setTimeout> | undefined
 let announcementId = 0
 
+/** The board's view of what is played. A custom puzzle's id is `c:<id>`: its saved progress never meets a pool puzzle's. */
+export const boardPuzzleOf = (source: PlaySource): BoardPuzzle =>
+  source.kind === 'pool' ? source.puzzle : { ...source.puzzle, id: `c:${source.puzzle.id}`, locale: source.puzzle.lang }
+
+const helpModeOf = (source: PlaySource): HelpMode => (source.kind === 'pool' ? 'paid' : source.puzzle.helpAllowed ? 'free' : 'off')
+
+/** Korean syllables split when a vowel follows a final consonant; no other script does. */
+const spillIn = (previous: string, key: string, tag: string) => {
+  const locale = tagLocale(tag)
+  return locale ? spillTyped(previous, key, locale) : null
+}
+
 export const elapsedOf = (state: Pick<PlayState, 'elapsedMs' | 'resumedAt'>, now = Date.now()): number =>
   state.elapsedMs + (state.resumedAt ? now - state.resumedAt : 0)
 
@@ -79,6 +94,7 @@ export const usePlayStoreBase = create<PlayState & PlayActions>()(
       const save = () => {
         const state = get()
         if (!state.puzzle) return
+        const custom = state.source?.kind === 'custom' ? state.source.puzzle : null
         void saveProgress({
           puzzleId: state.puzzle.id,
           entries: [...state.entries],
@@ -89,9 +105,11 @@ export const usePlayStoreBase = create<PlayState & PlayActions>()(
           checks: state.checks,
           reveals: state.reveals,
           revealedWordIds: [...state.revealedWordIds],
+          ...(custom ? { version: custom.version } : {}),
           updatedAt: Date.now(),
         })
-        usePlaysStoreBase.getState().schedule()
+        // Custom puzzles are not pool puzzles: they never join the account's seen-list.
+        if (!custom) usePlaysStoreBase.getState().schedule()
       }
 
       const scheduleSave = () => {
@@ -110,11 +128,21 @@ export const usePlayStoreBase = create<PlayState & PlayActions>()(
             draft.resumedAt = null
             draft.announcement = { id: ++announcementId, key: 'solved', values: { seconds: Math.round(elapsedMs / 1000) } }
           })
-          const { puzzle, revealedWordIds, reveals } = get()
-          trackEvent('puzzle_solved', { locale: puzzle!.locale, format: puzzle!.format, seconds: Math.round(elapsedMs / 1000), reveals })
-          sendResultAPI({ puzzleId: puzzle!.id, solved: true, revealedWordIds: [...revealedWordIds] }).catch((error: unknown) =>
-            reportError(error, 'puzzle:result', { silent: true })
-          )
+          const { puzzle, source, revealedWordIds, reveals } = get()
+          const seconds = Math.round(elapsedMs / 1000)
+          if (source?.kind === 'custom') {
+            const { id, version, format } = source.puzzle
+            trackEvent('custom_solved', { format, seconds, reveals })
+            // The time goes on the creator's results now; a name the solver types follows.
+            customSolveAPI({ id, version, seconds, helped: reveals > 0 }).catch((error: unknown) =>
+              reportError(error, 'custom:solve', { silent: true })
+            )
+          } else {
+            trackEvent('puzzle_solved', { locale: puzzle!.locale, format: puzzle!.format, seconds, reveals })
+            sendResultAPI({ puzzleId: puzzle!.id, solved: true, revealedWordIds: [...revealedWordIds] }).catch((error: unknown) =>
+              reportError(error, 'puzzle:result', { silent: true })
+            )
+          }
           clearTimeout(saveTimer)
           save()
           return
@@ -132,11 +160,13 @@ export const usePlayStoreBase = create<PlayState & PlayActions>()(
 
       /**
        * Paid help: the server charges first and `apply` runs only once it answers, and only on
-       * the same puzzle, still being played (the board may have moved on meanwhile).
+       * the same puzzle, still being played (the board may have moved on meanwhile). A custom
+       * puzzle's help is free (applied at once) or off.
        */
       const payFor = async (action: HelpAction, scope: Scope, apply: () => void): Promise<void> => {
-        const { puzzle } = get()
-        if (!puzzle) return
+        const { puzzle, help } = get()
+        if (!puzzle || help === 'off') return
+        if (help === 'free') return apply()
         set((state) => {
           state.helping = { action, scope }
           state.helpError = null
@@ -159,13 +189,16 @@ export const usePlayStoreBase = create<PlayState & PlayActions>()(
       }
 
       return {
-        start: (puzzle, progress) => {
+        start: (source, progress) => {
           clearTimeout(saveTimer)
+          const puzzle = boardPuzzleOf(source)
           const model = buildModel(puzzle)
           const size = puzzle.width * puzzle.height
           const solved = progress?.status === 'solved'
           set((state) => {
             state.puzzle = puzzle
+            state.source = source
+            state.help = helpModeOf(source)
             state.model = model
             state.status = solved ? 'solved' : 'playing'
             state.entries = progress?.entries.length === size ? progress.entries : new Array<string>(size).fill('')
@@ -192,17 +225,17 @@ export const usePlayStoreBase = create<PlayState & PlayActions>()(
           // A follow-up keystroke can finish the previous cell: Armenian ո+ւ, Dutch i+j,
           // a vowel sign, or the next jamo of a Hangul syllable.
           if (lastTyped !== null && entries[lastTyped] && !hasMark(marks, lastTyped, MARK_LOCKED)) {
-            const merged = mergeTyped(entries[lastTyped]!, key, puzzle.locale)
+            const merged = mergeTypedIn(entries[lastTyped]!, key, puzzle.locale)
             if (merged) {
               set((state) => {
                 state.entries[lastTyped] = merged
-                state.lastTyped = compositionOpen(merged, puzzle.locale) ? lastTyped : null
+                state.lastTyped = compositionOpenIn(merged, puzzle.locale) ? lastTyped : null
                 state.marks[lastTyped] = state.marks[lastTyped]! & ~MARK_WRONG
               })
               settle()
               return true
             }
-            const spilled = spillTyped(entries[lastTyped]!, key, puzzle.locale)
+            const spilled = spillIn(entries[lastTyped]!, key, puzzle.locale)
             if (spilled) {
               set((state) => {
                 state.entries[lastTyped] = spilled.stay
@@ -212,7 +245,7 @@ export const usePlayStoreBase = create<PlayState & PlayActions>()(
             }
           }
 
-          const token = foldTyped(key, puzzle.locale)
+          const token = foldTypedIn(key, puzzle.locale)
           if (!token) return false
           const word = activeWord(model, cursor)
           const wasFull = isWordFull(entries, model.wordCells[word]!)
@@ -413,7 +446,7 @@ export const usePlayStoreBase = create<PlayState & PlayActions>()(
           clearTimeout(saveTimer)
           usePlayStoreBase.getState().pause()
           save()
-          void usePlaysStoreBase.getState().sync()
+          if (get().source?.kind !== 'custom') void usePlaysStoreBase.getState().sync()
         },
       }
     })
@@ -421,3 +454,6 @@ export const usePlayStoreBase = create<PlayState & PlayActions>()(
 )
 
 export const usePlayStore = appendSelectors(usePlayStoreBase)
+
+/** The pool puzzle being played, for what only pool puzzles have (topic, difficulty, sharing, reports); null on a custom one. */
+export const usePoolPuzzle = () => usePlayStoreBase((state) => (state.source?.kind === 'pool' ? state.source.puzzle : null))

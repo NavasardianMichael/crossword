@@ -97,7 +97,8 @@
     "dailyDescription": "Mainkan teka-teki silang klasik gratis setiap hari, terbit pukul 00:00 UTC dan sama untuk semua orang. Tanpa daftar. Jawaban kemarin ada di halaman yang sama.",
     "customTitle": "Buat TTS sendiri dari kata-katamu, gratis",
     "customDescription": "Ketik kata dan petunjukmu, lalu dapatkan teka-teki silang atau silang Swedia dengan semua kata terpasang, dalam bahasa apa pun. Gratis dibuat dan diedit.",
-    "customEditTitle": "Edit teka-teki silangmu"
+    "customEditTitle": "Edit teka-teki silangmu",
+    "customPuzzleDescription": "{format, select, scanword {Silang Swedia} other {Teka-teki silang}} berisi {count, plural, other {# kata}}, dibuat sendiri oleh pembuatnya. Selesaikan gratis secara online, di ponsel atau komputer."
   },
   "Formats": {
     "classic": {
@@ -250,7 +251,9 @@
     "faq5Answer": "Bisa. Setiap teka-teki yang kamu buka tersimpan di perangkat beserta kemajuanmu, jadi tetap jalan tanpa sambungan. Teka-teki baru butuh internet.",
     "faq6Question": "Kalau petunjuknya salah?",
     "faq6Answer": "Buka menu ⋯ di atas kisi dan pilih «Laporkan petunjuk». Setelah tiga pemain berbeda melaporkan petunjuk yang sama, petunjuk itu dipensiunkan dan tidak muncul lagi.",
-    "faqMore": "Lihat semua pertanyaan dan jawaban →"
+    "faqMore": "Lihat semua pertanyaan dan jawaban →",
+    "faq7Question": "Bisakah aku membuat teka-teki silang dari kata-kataku sendiri?",
+    "faq7Answer": "Bisa, dalam bahasa apa pun: ketik atau tempel kata dan petunjukmu, lalu pembuat TTS memasang setiap kata ke dalam teka-teki silang klasik atau silang Swedia. Membuat dan mengedit itu gratis; mencetaknya sebagai PDF atau menerbitkannya sebagai halaman untuk diselesaikan orang lain memakai 5 kredit setiap kali, jadi kredit gratis cukup untuk dua kali sebulan. Teka-teki ini tidak ditulis oleh kecerdasan buatan."
   },
   "CrosswordPage": {
     "hero": {
@@ -556,7 +559,8 @@
       "allCorrect": "Semua yang diperiksa sudah benar",
       "revealed": "{count, plural, one {# huruf terbuka} other {# huruf terbuka}}",
       "solved": "Teka-teki selesai dalam {seconds, plural, one {# detik} other {# detik}}!"
-    }
+    },
+    "deviceKeyboard": "Ketik di sini dengan papan ketikmu"
   },
   "Rules": {
     "title": "Cara main",
@@ -752,7 +756,8 @@
         "title": "Di server kami",
         "paragraphs": [
           "Kami menyimpan teka-teki yang dibuat agar tautan yang dibagikan membuka kotak yang sama. Saat kamu melaporkan petunjuk, kami menyimpan laporan tersebut dengan hash satu arah dari alamat IP-mu, hanya agar satu orang tidak dapat menarik petunjuk sendirian. Kami juga menghitung secara anonim bagaimana teka-teki dimainkan (diselesaikan, kata mana yang dibuka) untuk menyesuaikan tingkat kesulitan.",
-          "Untuk memberikan kredit gratis bulanan kepada setiap perangkat, situs menetapkan cookie yang berisi pengidentifikasi acak. Pada setiap teka-teki yang dibayar dengan kredit gratis, kami menyimpan pengidentifikasi tersebut dan hash satu arah dari alamat IP-mu."
+          "Untuk memberikan kredit gratis bulanan kepada setiap perangkat, situs menetapkan cookie yang berisi pengidentifikasi acak. Pada setiap teka-teki yang dibayar dengan kredit gratis, kami menyimpan pengidentifikasi tersebut dan hash satu arah dari alamat IP-mu.",
+          "Saat kamu menerbitkan teka-teki buatanmu, kami menyimpan kata-kata, petunjuk, judul, dan tambahan lainnya agar tautannya berfungsi, beserta pengidentifikasi acak perangkatmu (atau akunmu) agar hanya kamu yang dapat memperbaruinya dan melihat hasilnya. Saat kamu menyelesaikan teka-teki yang diterbitkan, kami menyimpan waktumu, apakah kamu membuka huruf, dan, hanya jika kamu mengetiknya, nama yang kamu berikan; pembuat teka-teki itu dapat melihat semuanya. Satu penyelesaian disimpan per perangkat, dengan hash satu arah dari pengidentifikasi perangkat tersebut."
         ]
       },
       {
@@ -852,7 +857,10 @@
     "shopClosed": "Pembelian kredit sedang tidak tersedia saat ini. Silakan cek lagi nanti.",
     "checkoutFailed": "Kami tidak dapat membuka halaman pembayaran. Silakan coba lagi.",
     "paddleNote": "Pembayaran diproses oleh Paddle.com, pengecer dan Merchant of Record kami. Harga sudah termasuk PPN atau pajak penjualan jika berlaku; harga akhir dalam mata uangmu ditampilkan saat pembayaran.",
-    "refundsNote": "Pengembalian dana diatur dalam ketentuan penggunaan."
+    "refundsNote": "Pengembalian dana diatur dalam ketentuan penggunaan.",
+    "customTitle": "Teka-teki silangmu sendiri",
+    "customText": "Membuat dan mengedit teka-teki silangmu sendiri itu gratis. Setiap cetak PDF dan setiap penerbitan memakai {count, plural, other {#}} kredit, jadi kredit gratis cukup untuk dua kali sebulan.",
+    "customLink": "Buat teka-teki silang →"
   },
   "Payments": {
     "checkoutTitle": "Pembayaran",
@@ -1011,7 +1019,14 @@
       "noFit": "Kata-kata ini tidak muat: {words}.",
       "noFitHintClassic": "Coba Acak, tambah kata yang menghubungkannya dengan kata lain, atau hapus salah satunya.",
       "noFitHintScanword": "Coba Acak, tambah kata penghubung, atau beralih ke teka-teki silang klasik: silang Swedia butuh kotak petunjuk di depan setiap kata.",
-      "print": "Cetak"
+      "print": "Cetak",
+      "publish": "Terbitkan",
+      "publishAgain": "Terbitkan lagi",
+      "published": "Diterbitkan · versi {version}",
+      "behind": "Sudah diubah sejak kamu menerbitkannya. Terbitkan lagi untuk memperbarui halamannya: tautannya tetap sama.",
+      "share": "Bagikan",
+      "results": "Hasil",
+      "open": "Buka halaman"
     },
     "projects": {
       "title": "Teka-teki silangmu",
@@ -1056,6 +1071,55 @@
       "footer": "Buat teka-teki silangmu sendiri: {url}"
     },
     "faq5Question": "Berapa biaya pembuat TTS?",
-    "faq5Answer": "Membuat, mengubah, dan menyusun kisi itu gratis. Mencetak butuh 5 kredit, jadi 11 kredit gratis yang kamu dapat setiap bulan cukup untuk dua kali cetak."
+    "faq5Answer": "Membuat, mengubah, dan menyusun kisi itu gratis. Mencetak butuh 5 kredit, jadi 11 kredit gratis yang kamu dapat setiap bulan cukup untuk dua kali cetak.",
+    "publish": {
+      "title": "Terbitkan teka-tekimu",
+      "titleAgain": "Perbarui teka-teki yang sudah terbit",
+      "description": "Halaman yang bisa diselesaikan siapa pun yang punya tautannya, di ponsel atau komputer. Kalau nanti kamu terbitkan lagi, tautannya tetap sama.",
+      "descriptionAgain": "Halaman di tautan yang sama akan mendapat perubahanmu. Pemain yang sedang di tengah jalan mulai lagi dari awal.",
+      "helpHint": "Gratis bagi pemain. Kalau dimatikan, tidak ada periksa atau buka.",
+      "visible": "Jawaban dan pesanmu ikut bersama halaman, seperti teka-teki silang online mana pun: orang yang membaca kode halaman bisa menemukannya.",
+      "cost": "Biaya terbit: {count, plural, other {#}} kredit",
+      "cancel": "Batal",
+      "confirm": "Terbitkan",
+      "confirmAgain": "Terbitkan lagi",
+      "notYours": "Halaman ini diterbitkan dari perangkat atau akun lain, jadi tidak bisa diperbarui dari sini. Kalau kamu menerbitkan sekarang, akan dibuat halaman baru dengan tautannya sendiri."
+    },
+    "results": {
+      "title": "Hasil",
+      "started": "Dimulai",
+      "solved": "Selesai",
+      "empty": "Belum ada yang menyelesaikannya. Bagikan tautannya!",
+      "earlier": "{count, plural, other {# kali diselesaikan}} di versi sebelumnya",
+      "name": "Nama",
+      "time": "Waktu",
+      "anonymous": "Tanpa nama",
+      "helped": "dengan bantuan",
+      "refresh": "Muat ulang",
+      "loading": "Memuat hasil…"
+    },
+    "play": {
+      "kind": "{format, select, scanword {Silang Swedia} other {Teka-teki silang}} · {count, plural, other {# kata}}",
+      "language": "dalam bahasa {language}",
+      "start": "Main",
+      "continue": "Lanjutkan",
+      "reopen": "Lihat kisimu yang sudah selesai",
+      "share": "Bagikan",
+      "helpOn": "Periksa dan buka gratis di teka-teki ini.",
+      "helpOff": "Tidak ada periksa atau buka di sini: hanya kamu dan petunjuknya.",
+      "updated": "Teka-teki ini diperbarui setelah kamu mulai, jadi dimulai lagi dari awal.",
+      "back": "Kembali ke halaman teka-teki",
+      "gridLabel": "Kisi kosong, {width} kali {height} kotak",
+      "makeOwnTitle": "Buat teka-teki silangmu sendiri",
+      "makeOwnText": "Katamu, petunjukmu, bahasa apa pun. Membuatnya gratis; cetak atau bagikan dalam beberapa menit.",
+      "makeOwnCta": "Buat teka-teki silang",
+      "messageTitle": "Pesan dari pembuatnya",
+      "nameLabel": "Namamu di daftar hasil pembuat (opsional)",
+      "namePlaceholder": "Namamu",
+      "nameSave": "Tambahkan namaku",
+      "nameSaved": "Beres: pembuatnya akan melihat nama dan waktumu.",
+      "shareText": "Bisakah kamu menyelesaikan teka-teki silang ini?",
+      "shareTextTitled": "Bisakah kamu menyelesaikan «{title}»?"
+    }
   }
 }

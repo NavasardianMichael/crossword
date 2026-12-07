@@ -199,3 +199,48 @@ export const CUSTOM_MAX_MESSAGE_LENGTH = 300
 
 /** Layout seeds: any non-negative 31-bit integer, so a shuffle can pick one at random. */
 export const CUSTOM_MAX_SEED = 2 ** 31 - 1
+
+// --- Published puzzles ------------------------------------------------------------------------
+
+/** A solver's name on the results, in code points. */
+export const CUSTOM_MAX_SOLVER_NAME_LENGTH = 40
+
+/** A solve's time is believed up to a week; anything longer is a tab left open. */
+export const CUSTOM_MAX_SOLVE_SECONDS = 7 * 24 * 60 * 60
+
+/** A word of a published puzzle: its place, and the creator's clue. */
+export type CustomPuzzleWord = CustomWordView & { clue: string }
+
+/**
+ * `GET /custom/puzzles/:id`: a published puzzle, everything its page and board need. The solution and
+ * the completion message travel with it, as every puzzle's do (the editor says so).
+ */
+export type CustomPuzzleView = {
+  id: string
+  /** Goes up with every republish; a solver's progress on an older version starts over. */
+  version: number
+  /** A BCP-47 tag: any language. */
+  lang: string
+  format: PuzzleFormat
+  title: string
+  instructions: string
+  width: number
+  height: number
+  cells: CellView[]
+  /** Classic: by number, across first; scanword: in the creator's order. */
+  words: CustomPuzzleWord[]
+  solution: string[]
+  /** The answers are listed under the puzzle. */
+  wordBank: boolean
+  /** Solvers may check and reveal, free. */
+  helpAllowed: boolean
+  completionMessage: string
+  publishedAt: string
+  updatedAt: string
+}
+
+/** One solve on the creator's results. */
+export type CustomSolveView = { name: string | null; seconds: number; helped: boolean; version: number; at: string }
+
+/** `GET /custom/puzzles/:id/results`, for its creator only. */
+export type CustomResultsView = { version: number; playCount: number; solveCount: number; solves: CustomSolveView[] }

@@ -2,8 +2,26 @@ import { axiosInstance } from '@api/axiosInstance'
 import type { APIResponse } from '@interfaces/api'
 import type { CustomItem } from '@constants/custom'
 import { ENDPOINTS } from './endpoints'
-import { processLayoutResponse, processPrintDoneResponse, processPrintResponse } from './processors'
-import type { CustomLayoutAPI, CustomPrintAPI, CustomPrintDoneAPI } from './types'
+import {
+  processCustomPuzzleResponse,
+  processLayoutResponse,
+  processPrintDoneResponse,
+  processPrintResponse,
+  processPublishResponse,
+  processResultsResponse,
+  processSolveResponse,
+  processStartResponse,
+} from './processors'
+import type {
+  CustomLayoutAPI,
+  CustomPrintAPI,
+  CustomPrintDoneAPI,
+  CustomPublishAPI,
+  CustomResultsAPI,
+  CustomSolveAPI,
+  CustomStartAPI,
+  GetCustomPuzzleAPI,
+} from './types'
 
 /** Rows travel without their ids. */
 const itemsOf = (items: CustomItem[]): CustomItem[] => items.map(({ answer, clue }) => ({ answer, clue }))
@@ -29,4 +47,31 @@ export const customPrintAPI: CustomPrintAPI['api'] = async ({ lang, format, seed
 export const customPrintDoneAPI: CustomPrintDoneAPI['api'] = async (receipt) => {
   await axiosInstance.post(ENDPOINTS.printDone(receipt), {})
   return processPrintDoneResponse({ value: null, error: null })
+}
+
+/** Pays for publishing (or republishing, with `puzzleId`) and answers with the page's id and version. */
+export const customPublishAPI: CustomPublishAPI['api'] = async ({ items, ...rest }) => {
+  const { data } = await axiosInstance.post<APIResponse<CustomPublishAPI['response']>>(ENDPOINTS.publish, { ...rest, items: itemsOf(items) })
+  return processPublishResponse(data)
+}
+
+export const getCustomPuzzleAPI: GetCustomPuzzleAPI['api'] = async ({ id }) => {
+  const { data } = await axiosInstance.get<APIResponse<GetCustomPuzzleAPI['response']>>(ENDPOINTS.puzzle(id))
+  return processCustomPuzzleResponse(data)
+}
+
+/** A board of the live version was started here: one more play on the creator's results. */
+export const customStartAPI: CustomStartAPI['api'] = async ({ id }) => {
+  await axiosInstance.post(ENDPOINTS.start(id), {})
+  return processStartResponse({ value: null, error: null })
+}
+
+export const customSolveAPI: CustomSolveAPI['api'] = async ({ id, ...solve }) => {
+  const { data } = await axiosInstance.post<APIResponse<CustomSolveAPI['response']>>(ENDPOINTS.solve(id), solve)
+  return processSolveResponse(data)
+}
+
+export const customResultsAPI: CustomResultsAPI['api'] = async ({ id }) => {
+  const { data } = await axiosInstance.get<APIResponse<CustomResultsAPI['response']>>(ENDPOINTS.results(id))
+  return processResultsResponse(data)
 }

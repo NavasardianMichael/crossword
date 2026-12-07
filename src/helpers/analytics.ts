@@ -24,6 +24,10 @@ export type AnalyticsEvent =
   | 'custom_layout'
   /** A custom puzzle printed (`retry`: paid by a receipt from a failed attempt). */
   | 'custom_print'
+  /** A custom puzzle published (`republish`: a new version of the same page). */
+  | 'custom_published'
+  | 'custom_solved'
+  | 'custom_shared'
 
 export const trackEvent = (event: AnalyticsEvent, params: Record<string, unknown> = {}): void => {
   if (GA_ID) sendGAEvent('event', event, params)

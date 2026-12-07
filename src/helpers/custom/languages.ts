@@ -1,5 +1,6 @@
+import { getDirection } from '@i18n/config'
 import { isLanguageTag } from '@constants/alphabet'
-import { LOCALES } from '@constants/puzzle'
+import { isLocale, LOCALES } from '@constants/puzzle'
 
 /**
  * Languages a custom puzzle may be written in, beyond the site's 33 (`docs/CUSTOM_PLAN.md`).
@@ -27,6 +28,9 @@ type LocaleWithTextInfo = Intl.Locale & {
   getTextInfo?: () => { direction?: string }
   textInfo?: { direction?: string }
 }
+
+/** A puzzle's direction: the 33 locales' own rule, else `textDirection`. */
+export const puzzleDirection = (tag: string): 'ltr' | 'rtl' => (isLocale(tag) ? getDirection(tag) : textDirection(tag))
 
 /** A tag's writing direction: `Intl.Locale#getTextInfo()` where the browser has it, else its likely script. */
 export const textDirection = (tag: string): 'ltr' | 'rtl' => {

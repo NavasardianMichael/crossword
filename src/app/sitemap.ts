@@ -15,12 +15,13 @@ const CHANGE_FREQUENCY: Partial<Record<RouteKey, MetadataRoute.Sitemap[number]['
   crossword: 'weekly',
   scanword: 'weekly',
   topics: 'weekly',
+  custom: 'weekly',
   rules: 'monthly',
   faq: 'monthly',
   about: 'yearly',
 }
 
-const PRIORITY: Partial<Record<RouteKey, number>> = { home: 1, daily: 0.9, crossword: 0.9, scanword: 0.9, topics: 0.7, faq: 0.6 }
+const PRIORITY: Partial<Record<RouteKey, number>> = { home: 1, daily: 0.9, crossword: 0.9, scanword: 0.9, topics: 0.7, custom: 0.8, faq: 0.6 }
 
 /**
  * Every public page (`SITEMAP_ROUTES`) × every locale, each entry carrying the full `hreflang` set (and

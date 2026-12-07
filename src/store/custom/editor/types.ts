@@ -13,7 +13,7 @@ export type CustomPreview = {
 
 export type ProjectSettings = Pick<
   CustomProject,
-  'title' | 'instructions' | 'lang' | 'format' | 'wordBank' | 'answerKey' | 'helpAllowed' | 'completionMessage'
+  'title' | 'instructions' | 'lang' | 'format' | 'wordBank' | 'answerKey' | 'helpAllowed' | 'completionMessage' | 'published'
 >
 
 export type CustomEditorState = StateCommonProps & {

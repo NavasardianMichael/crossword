@@ -11,7 +11,8 @@ import { PRINT_RECEIPT_MS } from '../../server/src/services/custom'
 
 /**
  * The custom maker: the preview (`POST /custom/layout`), stateless and free, in any language; and
- * the paid print (`POST /custom/print`), whose receipt lets a failed PDF be fetched again for free.
+ * the paid print (`POST /custom/print`), whose receipt lets a failed PDF be fetched again for free; and
+ * publishing (`POST /custom/publish`): the page, republishing, solves and the creator's results.
  */
 const app = createApp()
 const ORIGIN = 'http://localhost:7007'
@@ -194,5 +195,135 @@ describe('POST /custom/print', () => {
     expect(await freeSpentBy(`guest:${guestCookieOf(unconnectable).split('=')[1]}`)).toBe(0)
     expect((await print('', '10.1.0.8', { ...PRINT, receipt: 'short' })).status).toBe(400)
     expect((await spend('', '10.1.0.8', 'short')).status).toBe(400)
+  })
+})
+
+const publish = (cookie: string, ip: string, body: object) =>
+  request(app).post('/custom/publish').set('Origin', ORIGIN).set('X-Forwarded-For', ip).set('Cookie', cookie).send(body)
+
+const solve = (cookie: string, ip: string, id: string, body: object) =>
+  request(app).post(`/custom/puzzles/${id}/solve`).set('Origin', ORIGIN).set('X-Forwarded-For', ip).set('Cookie', cookie).send(body)
+
+const results = (cookie: string, id: string) => request(app).get(`/custom/puzzles/${id}/results`).set('Cookie', cookie)
+
+const PUBLISH = {
+  ...PRINT,
+  title: '  Space  words ',
+  instructions: 'Fill in\r\nthe grid.',
+  wordBank: true,
+  helpAllowed: false,
+  completionMessage: 'Well done!',
+  projectId: 'abcdefABCDEF',
+}
+
+describe('POST /custom/publish', () => {
+  it('charges, stores the page the server laid out, and serves it', async () => {
+    const response = await publish('', '10.2.0.1', PUBLISH)
+    expect(response.status).toBe(201)
+    const { id, version, billing } = response.body.value
+    expect(id).toMatch(/^[0-9A-Za-z]{10}$/)
+    expect(version).toBe(1)
+    expect(billing).toMatchObject({ freeCredits: FREE_MONTHLY_CREDITS - CUSTOM_ACTION_CREDITS })
+    const holder = `guest:${guestCookieOf(response).split('=')[1]}`
+    expect(await prisma.freeSpend.findFirst({ where: { holder } })).toMatchObject({ reason: 'customPublish', puzzleId: `${id}:1` })
+
+    const page = await request(app).get(`/custom/puzzles/${id}`)
+    expect(page.status).toBe(200)
+    const preview = (await layout(PRINT)).body.value as CustomLayoutView
+    if (!preview.ok) throw new Error('expected a grid')
+    expect(page.body.value).toMatchObject({
+      id,
+      version: 1,
+      lang: 'en',
+      format: 'classic',
+      title: 'Space words',
+      instructions: 'Fill in\nthe grid.',
+      wordBank: true,
+      helpAllowed: false,
+      completionMessage: 'Well done!',
+      cells: preview.grid.cells,
+      solution: preview.grid.solution,
+    })
+    const words = page.body.value.words as { id: number; clue: string }[]
+    expect(words.map((word) => word.clue)).toEqual(words.map((word) => ITEMS[word.id]!.clue))
+    expect(await prisma.customPuzzle.findUnique({ where: { id } })).toMatchObject({ ownerHolder: holder, projectId: 'abcdefABCDEF' })
+  })
+
+  it('republishes under the same link for its holder only, version up, charged again', async () => {
+    const { user, cookie } = await newUser(20)
+    const first = await publish(cookie, '10.2.0.2', PUBLISH)
+    const { id } = first.body.value
+    const again = await publish(cookie, '10.2.0.2', { ...PUBLISH, puzzleId: id, seed: 9, helpAllowed: true })
+    expect(again.status).toBe(200)
+    expect(again.body.value).toMatchObject({ id, version: 2 })
+    expect(await freeSpentBy(`user:${user.id}`)).toBe(2 * CUSTOM_ACTION_CREDITS)
+    expect((await request(app).get(`/custom/puzzles/${id}`)).body.value).toMatchObject({ version: 2, helpAllowed: true })
+
+    const stranger = await publish('', '10.2.0.3', { ...PUBLISH, puzzleId: id })
+    expect(stranger.status).toBe(403)
+    expect(await freeSpentBy(`guest:${guestCookieOf(stranger).split('=')[1]}`)).toBe(0)
+    expect((await publish(cookie, '10.2.0.2', { ...PUBLISH, puzzleId: 'Nonexist00' })).status).toBe(404)
+    expect((await prisma.customPuzzle.findUniqueOrThrow({ where: { id } })).version).toBe(2)
+  })
+
+  it('refuses what the credits cannot cover, and stores nothing', async () => {
+    const { user, cookie } = await newUser(0)
+    await prisma.freeSpend.create({
+      data: { month: monthOf(), holder: `user:${user.id}`, ipKey: 'ip:test', puzzleId: 'earlier', amount: toTenths(FREE_MONTHLY_CREDITS) },
+    })
+    const before = await prisma.customPuzzle.count()
+    const response = await publish(cookie, '10.2.0.4', PUBLISH)
+    expect(response.status).toBe(402)
+    expect(response.body.error.code).toBe(BILLING_CODE.insufficientCredits)
+    expect(await prisma.customPuzzle.count()).toBe(before)
+  })
+
+  it('refuses bad extras and ids', async () => {
+    expect((await publish('', '10.2.0.5', { ...PUBLISH, title: 'x'.repeat(81) })).status).toBe(400)
+    expect((await publish('', '10.2.0.5', { ...PUBLISH, helpAllowed: 'yes' })).status).toBe(400)
+    expect((await publish('', '10.2.0.5', { ...PUBLISH, puzzleId: '../etc' })).status).toBe(400)
+    expect((await publish('', '10.2.0.5', { ...PUBLISH, projectId: 'short' })).status).toBe(400)
+    expect((await request(app).get('/custom/puzzles/Nonexist00')).status).toBe(404)
+  })
+})
+
+describe('Custom puzzle solves and results', () => {
+  it('keeps one solve per device and version, and shows names, times and counts to the creator only', async () => {
+    const { cookie: owner } = await newUser(20)
+    const { id } = (await publish(owner, '10.3.0.1', PUBLISH)).body.value
+    expect((await request(app).post(`/custom/puzzles/${id}/start`).set('Origin', ORIGIN).send({})).status).toBe(200)
+
+    const first = await solve('', '10.3.0.2', id, { version: 1, seconds: 95, helped: false })
+    expect(first.body.value).toEqual({ recorded: true })
+    const solver = guestCookieOf(first)
+    // The name comes after; the time stays the first one.
+    await solve(solver, '10.3.0.2', id, { version: 1, seconds: 400, helped: true, name: ' Ann ' })
+    await solve('', '10.3.0.3', id, { version: 1, seconds: 60, helped: true, name: 'Bo' })
+
+    const seen = await results(owner, id)
+    expect(seen.status).toBe(200)
+    expect(seen.body.value).toMatchObject({
+      version: 1,
+      playCount: 1,
+      solveCount: 2,
+      solves: [
+        { name: 'Bo', seconds: 60, helped: true, version: 1 },
+        { name: 'Ann', seconds: 95, helped: false, version: 1 },
+      ],
+    })
+    expect((await results(solver, id)).status).toBe(403)
+
+    // After a republish, a solve of the old version is not counted.
+    await publish(owner, '10.3.0.1', { ...PUBLISH, puzzleId: id })
+    expect((await solve(solver, '10.3.0.2', id, { version: 1, seconds: 30, helped: false })).body.value).toEqual({ recorded: false })
+    expect((await results(owner, id)).body.value).toMatchObject({ version: 2, solveCount: 2 })
+  })
+
+  it('refuses a malformed solve', async () => {
+    const { cookie } = await newUser(20)
+    const { id } = (await publish(cookie, '10.3.0.4', PUBLISH)).body.value
+    expect((await solve('', '10.3.0.5', id, { version: 1, seconds: -1, helped: false })).status).toBe(400)
+    expect((await solve('', '10.3.0.5', id, { version: 1, seconds: 10, helped: false, name: 'x'.repeat(41) })).status).toBe(400)
+    expect((await solve('', '10.3.0.5', 'Nonexist00', { version: 1, seconds: 10, helped: false })).status).toBe(404)
   })
 })

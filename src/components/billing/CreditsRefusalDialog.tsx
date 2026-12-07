@@ -25,8 +25,8 @@ type PaymentRefusalDialogProps = {
   onClose: () => void
   /** What the refused thing costs, in credits. */
   price: number
-  /** `help` and `print` share the wording for "this": what the board or the maker was asked to do. */
-  subject: 'puzzle' | 'help' | 'print'
+  /** `help`, `print` and `publish` share the wording for "this": what the board or the maker was asked to do. */
+  subject: 'puzzle' | 'help' | 'print' | 'publish'
 }
 
 /**

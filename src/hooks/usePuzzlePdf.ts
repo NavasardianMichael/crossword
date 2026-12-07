@@ -2,7 +2,7 @@
 
 import { useState } from 'react'
 import { useTranslations } from 'next-intl'
-import { usePlayStore } from '@store/puzzle/play/store'
+import { usePlayStore, usePoolPuzzle } from '@store/puzzle/play/store'
 import { localePath } from '@i18n/pathname'
 import { puzzlePath } from '@constants/routes'
 import { trackEvent } from '@helpers/analytics'
@@ -22,7 +22,7 @@ export const pageSizeFor = (language: string) => (/-(US|CA)$/i.test(language) ? 
  */
 export const usePuzzlePdf = () => {
   const t = useTranslations()
-  const puzzle = usePlayStore.use.puzzle()
+  const puzzle = usePoolPuzzle()
   const entries = usePlayStore.use.entries()
   const [pending, setPending] = useState(false)
   const [error, setError] = useState<unknown>(null)

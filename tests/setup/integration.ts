@@ -30,6 +30,9 @@ const { PrismaClient } = createRequire(path.join(SERVER_DIR, 'package.json'))('@
 }
 
 const TABLES = [
+  'CustomSolve',
+  'CustomPuzzle',
+  'CustomPrint',
   'DailyPuzzle',
   'PuzzlePlay',
   'EntryReport',

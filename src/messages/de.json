@@ -97,7 +97,8 @@
     "dailyDescription": "Jeden Tag ein neues Kreuzworträtsel, kostenlos, ohne Anmeldung und für alle dasselbe. Neu um 00:00 UTC. Die Lösungen von gestern stehen auf derselben Seite.",
     "customTitle": "Kreuzworträtsel selbst erstellen – mit deinen eigenen Wörtern",
     "customDescription": "Gib deine Wörter und Fragen ein und bekomm ein Kreuzworträtsel oder Schwedenrätsel, in dem jedes Wort seinen Platz hat – in jeder Sprache. Erstellen und Bearbeiten kostenlos.",
-    "customEditTitle": "Dein Kreuzworträtsel bearbeiten"
+    "customEditTitle": "Dein Kreuzworträtsel bearbeiten",
+    "customPuzzleDescription": "Ein selbst gemachtes {format, select, scanword {Schwedenrätsel} other {Kreuzworträtsel}} mit {count, plural, one {# Wort} other {# Wörtern}}. Löse es kostenlos online, auf dem Handy oder am Computer."
   },
   "Formats": {
     "classic": {
@@ -250,7 +251,9 @@
     "faq5Answer": "Ja. Jedes Rätsel, das du öffnest, wird mit deinem Fortschritt auf dem Gerät gespeichert und läuft ohne Verbindung weiter. Neue Rätsel brauchen Internet.",
     "faq6Question": "Was, wenn eine Frage falsch ist?",
     "faq6Answer": "Öffne das Menü ⋯ über dem Gitter und wähle «Frage melden». Melden drei verschiedene Spieler dieselbe Frage, wird sie ausgemustert und kommt nicht wieder.",
-    "faqMore": "Alle Fragen und Antworten →"
+    "faqMore": "Alle Fragen und Antworten →",
+    "faq7Question": "Kann ich ein Kreuzworträtsel aus meinen eigenen Wörtern machen?",
+    "faq7Answer": "Ja, in jeder Sprache: Tipp deine Wörter und Fragen ein oder füg sie ein, und der Generator bringt jedes Wort in einem klassischen Kreuzworträtsel oder einem Schwedenrätsel unter. Erstellen und Bearbeiten sind kostenlos; als PDF drucken oder als Seite zum Lösen veröffentlichen kostet jedes Mal 5 Guthabenpunkte – die Gratis-Punkte reichen also für zwei im Monat. Diese Rätsel schreibt keine KI."
   },
   "CrosswordPage": {
     "hero": {
@@ -556,7 +559,8 @@
       "allCorrect": "Alles Geprüfte stimmt",
       "revealed": "{count, plural, one {# Buchstabe aufgedeckt} other {# Buchstaben aufgedeckt}}",
       "solved": "Rätsel gelöst in {seconds, plural, one {# Sekunde} other {# Sekunden}}!"
-    }
+    },
+    "deviceKeyboard": "Hier mit deiner Tastatur tippen"
   },
   "Rules": {
     "title": "Spielanleitung",
@@ -752,7 +756,8 @@
         "title": "Auf unserem Server",
         "paragraphs": [
           "Wir speichern die erstellten Rätsel, damit ein geteilter Link dasselbe Gitter öffnet. Wenn du einen Hinweis meldest, speichern wir die Meldung mit einem Einweg-Hash deiner IP-Adresse, damit nicht eine einzelne Person allein einen Hinweis entfernen kann. Wir zählen außerdem anonym, wie Rätsel gespielt werden (gelöst, welche Wörter enthüllt wurden), um die Schwierigkeit anzupassen.",
-          "Um jedem Gerät seine Gratis-Punkte des Monats zu gewähren, setzt die Website ein Cookie mit einer zufälligen Kennung. Bei jedem Rätsel, das mit Gratis-Punkten bezahlt wird, speichern wir diese Kennung und einen Einweg-Hash deiner IP-Adresse."
+          "Um jedem Gerät seine Gratis-Punkte des Monats zu gewähren, setzt die Website ein Cookie mit einer zufälligen Kennung. Bei jedem Rätsel, das mit Gratis-Punkten bezahlt wird, speichern wir diese Kennung und einen Einweg-Hash deiner IP-Adresse.",
+          "Wenn du ein selbst erstelltes Rätsel veröffentlichst, speichern wir seine Wörter, Hinweise, den Titel und weitere Extras, damit sein Link funktioniert, zusammen mit der zufälligen Kennung deines Geräts (oder deinem Konto), damit nur du es aktualisieren und seine Ergebnisse sehen kannst. Wenn du ein veröffentlichtes Rätsel löst, speichern wir deine Zeit, ob du Buchstaben aufgedeckt hast, und nur wenn du einen eingibst, den Namen, den du angibst; wer das Rätsel erstellt hat, sieht diese Angaben. Pro Gerät wird eine Lösung gespeichert, unter einem Einweg-Hash der Kennung des Geräts."
         ]
       },
       {
@@ -852,7 +857,10 @@
     "shopClosed": "Der Kauf von Guthaben ist derzeit nicht verfügbar. Bitte schau bald wieder vorbei.",
     "checkoutFailed": "Der Kassenbereich konnte nicht geöffnet werden. Bitte versuche es erneut.",
     "paddleNote": "Zahlungen werden von Paddle.com abgewickelt, unserem Händler und Merchant of Record. Die Preise enthalten die MwSt. oder Umsatzsteuer, wo anwendbar; der Endpreis in deiner Währung wird an der Kasse angezeigt.",
-    "refundsNote": "Rückerstattungen sind in den Nutzungsbedingungen geregelt."
+    "refundsNote": "Rückerstattungen sind in den Nutzungsbedingungen geregelt.",
+    "customTitle": "Dein eigenes Kreuzworträtsel",
+    "customText": "Dein eigenes Kreuzworträtsel zu erstellen und zu bearbeiten ist kostenlos. Jeder PDF-Druck und jedes Veröffentlichen kostet {count, plural, one {# Guthabenpunkt} other {# Guthabenpunkte}} – die Gratis-Punkte reichen also für zwei im Monat.",
+    "customLink": "Kreuzworträtsel erstellen →"
   },
   "Payments": {
     "checkoutTitle": "Kasse",
@@ -1011,7 +1019,14 @@
       "noFit": "Diese Wörter haben nicht gepasst: {words}.",
       "noFitHintClassic": "Probier Mischen, füg ein Wort hinzu, das sie mit den anderen verbindet, oder entferne eines.",
       "noFitHintScanword": "Probier Mischen, füg ein verbindendes Wort hinzu oder wechsle zum klassischen Kreuzworträtsel: Ein Schwedenrätsel braucht vor jedem Wort ein Fragefeld.",
-      "print": "Drucken"
+      "print": "Drucken",
+      "publish": "Veröffentlichen",
+      "publishAgain": "Erneut veröffentlichen",
+      "published": "Veröffentlicht · Version {version}",
+      "behind": "Seit dem Veröffentlichen geändert. Veröffentliche erneut, um die Seite zu aktualisieren – der Link bleibt gleich.",
+      "share": "Teilen",
+      "results": "Ergebnisse",
+      "open": "Seite öffnen"
     },
     "projects": {
       "title": "Deine Kreuzworträtsel",
@@ -1056,6 +1071,55 @@
       "footer": "Erstell dein eigenes Kreuzworträtsel: {url}"
     },
     "faq5Question": "Was kostet der Kreuzworträtsel-Generator?",
-    "faq5Answer": "Erstellen, Bearbeiten und das Bauen des Gitters sind kostenlos. Ein Ausdruck kostet 5 Guthabenpunkte – mit den 11 Gratis-Punkten, die du jeden Monat bekommst, kannst du also zweimal drucken."
+    "faq5Answer": "Erstellen, Bearbeiten und das Bauen des Gitters sind kostenlos. Ein Ausdruck kostet 5 Guthabenpunkte – mit den 11 Gratis-Punkten, die du jeden Monat bekommst, kannst du also zweimal drucken.",
+    "publish": {
+      "title": "Dein Rätsel veröffentlichen",
+      "titleAgain": "Dein veröffentlichtes Rätsel aktualisieren",
+      "description": "Eine Seite, auf der alle mit dem Link das Rätsel lösen können, auf dem Handy oder am Computer. Veröffentlichst du später erneut, bleibt der Link gleich.",
+      "descriptionAgain": "Die Seite unter demselben Link bekommt deine Änderungen. Wer gerade mittendrin ist, fängt von vorn an.",
+      "helpHint": "Für die Lösenden kostenlos. Ausgeschaltet gibt es kein Prüfen und kein Aufdecken.",
+      "visible": "Die Antworten und deine Nachricht stecken in der Seite, wie bei jedem Online-Rätsel: Wer den Code der Seite liest, kann sie finden.",
+      "cost": "Veröffentlichen: {count, plural, one {# Guthabenpunkt} other {# Guthabenpunkte}}",
+      "cancel": "Abbrechen",
+      "confirm": "Veröffentlichen",
+      "confirmAgain": "Erneut veröffentlichen",
+      "notYours": "Diese Seite wurde von einem anderen Gerät oder Konto veröffentlicht und lässt sich deshalb nicht von hier aktualisieren. Wenn du jetzt veröffentlichst, entsteht eine neue Seite mit eigenem Link."
+    },
+    "results": {
+      "title": "Ergebnisse",
+      "started": "Angefangen",
+      "solved": "Gelöst",
+      "empty": "Noch hat es niemand gelöst. Teil den Link!",
+      "earlier": "{count, plural, one {# Lösung} other {# Lösungen}} früherer Versionen",
+      "name": "Name",
+      "time": "Zeit",
+      "anonymous": "Ohne Namen",
+      "helped": "mit Hilfe",
+      "refresh": "Aktualisieren",
+      "loading": "Ergebnisse werden geladen…"
+    },
+    "play": {
+      "kind": "{format, select, scanword {Schwedenrätsel} other {Kreuzworträtsel}} · {count, plural, one {# Wort} other {# Wörter}}",
+      "language": "auf {language}",
+      "start": "Spielen",
+      "continue": "Weiterspielen",
+      "reopen": "Dein gelöstes Gitter ansehen",
+      "share": "Teilen",
+      "helpOn": "Prüfen und Aufdecken sind bei diesem Rätsel kostenlos.",
+      "helpOff": "Hier gibt es kein Prüfen und kein Aufdecken: nur du und die Fragen.",
+      "updated": "Das Rätsel wurde geändert, seit du angefangen hast, deshalb beginnt es von vorn.",
+      "back": "Zurück zur Rätselseite",
+      "gridLabel": "Das leere Gitter, {width} mal {height} Felder",
+      "makeOwnTitle": "Erstell dein eigenes Kreuzworträtsel",
+      "makeOwnText": "Deine Wörter, deine Fragen, jede Sprache. Das Erstellen ist kostenlos, und in wenigen Minuten druckst oder teilst du es.",
+      "makeOwnCta": "Kreuzworträtsel erstellen",
+      "messageTitle": "Eine Nachricht von der Person, die das Rätsel erstellt hat",
+      "nameLabel": "Dein Name in der Ergebnisliste des Rätsels (optional)",
+      "namePlaceholder": "Dein Name",
+      "nameSave": "Meinen Namen eintragen",
+      "nameSaved": "Erledigt: Wer das Rätsel erstellt hat, sieht deinen Namen und deine Zeit.",
+      "shareText": "Schaffst du dieses Kreuzworträtsel?",
+      "shareTextTitled": "Schaffst du «{title}»?"
+    }
   }
 }

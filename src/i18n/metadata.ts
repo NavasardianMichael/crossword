@@ -51,6 +51,11 @@ type PageMetadataInput = {
   languages?: Partial<Record<Locale, string>>
   /** An article (a guide): OpenGraph `article` with its dates (ISO, YYYY-MM-DD). */
   article?: { published: string; updated: string }
+  /**
+   * A page in one language only, rendered under every prefix (a published custom puzzle): each
+   * prefix canonicals to this locale's URL, with no `hreflang` set.
+   */
+  canonicalLocale?: Locale
 }
 
 /**
@@ -67,6 +72,7 @@ export const pageMetadata = async ({
   image: ownImage,
   languages,
   article,
+  canonicalLocale,
 }: PageMetadataInput): Promise<Metadata> => {
   const locale = await currentLocale()
   const t = await getTranslations()
@@ -74,15 +80,17 @@ export const pageMetadata = async ({
   return {
     title: absoluteTitle ? { absolute: title } : title,
     description,
-    alternates: await localizedAlternates(path, languages),
+    alternates: canonicalLocale ? { canonical: localePath(canonicalLocale, path) } : await localizedAlternates(path, languages),
     openGraph: {
       ...(article ? { type: 'article', publishedTime: article.published, modifiedTime: article.updated } : { type: 'website' }),
       siteName: t('Common.appName'),
       title,
       description,
-      url: localePath(locale, path),
-      locale: OG_LOCALES[locale],
-      alternateLocale: (languages ? (Object.keys(languages) as Locale[]) : LOCALES).filter((each) => each !== locale).map((each) => OG_LOCALES[each]),
+      url: localePath(canonicalLocale ?? locale, path),
+      locale: OG_LOCALES[canonicalLocale ?? locale],
+      alternateLocale: canonicalLocale
+        ? []
+        : (languages ? (Object.keys(languages) as Locale[]) : LOCALES).filter((each) => each !== locale).map((each) => OG_LOCALES[each]),
       images: [image],
     },
     twitter: { card: 'summary_large_image', title, description, images: [image] },

@@ -97,7 +97,8 @@
     "dailyDescription": "Codziennie nowa krzyżówka, za darmo, bez rejestracji i taka sama dla wszystkich. Nowa o 00:00 UTC. Odpowiedzi do wczorajszej są na tej samej stronie.",
     "customTitle": "Generator krzyżówek: stwórz krzyżówkę z własnych słów",
     "customDescription": "Wpisz swoje słowa i hasła, a dostaniesz krzyżówkę lub krzyżówkę szwedzką, w której zmieści się każde słowo, w dowolnym języku. Tworzenie i edycja za darmo.",
-    "customEditTitle": "Edytuj swoją krzyżówkę"
+    "customEditTitle": "Edytuj swoją krzyżówkę",
+    "customPuzzleDescription": "{format, select, scanword {Krzyżówka szwedzka} other {Krzyżówka}} z {count, plural, one {# słowa} few {# słów} many {# słów} other {# słowa}}, ułożona przez autora. Rozwiąż ją za darmo online, na telefonie lub komputerze."
   },
   "Formats": {
     "classic": {
@@ -250,7 +251,9 @@
     "faq5Answer": "Tak. Każdy otwarty diagram zapisuje się na urządzeniu razem z postępem i działa bez sieci. Nowe diagramy potrzebują internetu.",
     "faq6Question": "Co jeśli hasło jest błędne?",
     "faq6Answer": "Otwórz menu ⋯ nad diagramem i wybierz „Zgłoś hasło”. Gdy trzech różnych graczy zgłosi to samo, zostaje wycofane i już nie wraca.",
-    "faqMore": "Wszystkie pytania i odpowiedzi →"
+    "faqMore": "Wszystkie pytania i odpowiedzi →",
+    "faq7Question": "Czy mogę ułożyć krzyżówkę z własnych słów?",
+    "faq7Answer": "Tak, w dowolnym języku: wpisz lub wklej słowa i hasła, a kreator zmieści każde słowo w klasycznej krzyżówce lub krzyżówce szwedzkiej. Układanie i edycja są darmowe; wydruk do PDF albo publikacja jako strona do rozwiązania przez innych kosztuje za każdym razem 5 kredytów, więc darmowe kredyty wystarczą na dwa razy w miesiącu. Tych krzyżówek nie pisze AI."
   },
   "CrosswordPage": {
     "hero": {
@@ -556,7 +559,8 @@
       "allCorrect": "Wszystko sprawdzone jest poprawne",
       "revealed": "{count, plural, one {odkryto # literę} few {odkryto # litery} many {odkryto # liter} other {odkryto # litery}}",
       "solved": "Diagram rozwiązany w {seconds, plural, one {# sekundę} few {# sekundy} many {# sekund} other {# sekundy}}!"
-    }
+    },
+    "deviceKeyboard": "Pisz tutaj na klawiaturze"
   },
   "Rules": {
     "title": "Jak grać",
@@ -751,7 +755,8 @@
         "title": "Na naszym serwerze",
         "paragraphs": [
           "Przechowujemy utworzone łamigłówki, aby udostępniony link otwierał tę samą siatkę. Gdy zgłaszasz definicję, zachowujemy zgłoszenie z jednokierunkowym hashem Twojego adresu IP, tylko po to, by jedna osoba nie mogła sama wycofać hasła. Liczymy też anonimowo, jak rozgrywane są łamigłówki (rozwiązane, które słowa zostały odkryte), aby dostosować poziom trudności.",
-          "Aby przyznać każdemu urządzeniu darmowe kredyty na dany miesiąc, strona ustawia plik cookie z losowym identyfikatorem. Przy każdej łamigłówce opłaconej darmowymi kredytami zachowujemy ten identyfikator oraz jednokierunkowy hash Twojego adresu IP."
+          "Aby przyznać każdemu urządzeniu darmowe kredyty na dany miesiąc, strona ustawia plik cookie z losowym identyfikatorem. Przy każdej łamigłówce opłaconej darmowymi kredytami zachowujemy ten identyfikator oraz jednokierunkowy hash Twojego adresu IP.",
+          "Gdy publikujesz łamigłówkę, którą utworzyłeś, przechowujemy jej słowa, definicje, tytuł i inne dodatki, aby działał jej link, wraz z losowym identyfikatorem Twojego urządzenia (lub Twoim kontem), aby tylko Ty mógł ją aktualizować i widzieć jej wyniki. Gdy rozwiązujesz opublikowaną łamigłówkę, zachowujemy Twój czas, informację, czy odkrywałeś litery, oraz — tylko jeśli je wpiszesz — podane przez Ciebie imię; widzi je autor łamigłówki. Na każde urządzenie zachowujemy jedno rozwiązanie, pod jednokierunkowym hashem identyfikatora urządzenia."
         ]
       },
       {
@@ -851,7 +856,10 @@
     "shopClosed": "Zakup kredytów jest w tej chwili niedostępny. Spróbuj ponownie wkrótce.",
     "checkoutFailed": "Nie udało się otworzyć kasy. Spróbuj ponownie.",
     "paddleNote": "Płatności są przetwarzane przez Paddle.com, naszego sprzedawcę i Oficjalnego Sprzedawcę (Merchant of Record). Ceny zawierają podatek VAT, jeśli dotyczy; ostateczna cena w Twojej walucie jest widoczna przy kasie.",
-    "refundsNote": "Zwroty zostały opisane w regulaminie."
+    "refundsNote": "Zwroty zostały opisane w regulaminie.",
+    "customTitle": "Własna krzyżówka",
+    "customText": "Układanie i edycja własnej krzyżówki są darmowe. Każdy wydruk PDF i każda publikacja kosztuje {count, plural, one {# kredyt} few {# kredyty} many {# kredytów} other {# kredytu}}, więc darmowe kredyty wystarczą na dwa razy w miesiącu.",
+    "customLink": "Ułóż krzyżówkę →"
   },
   "Payments": {
     "checkoutTitle": "Kasa",
@@ -1010,7 +1018,14 @@
       "noFit": "Te słowa się nie zmieściły: {words}.",
       "noFitHintClassic": "Spróbuj „Przetasuj”, dodaj słowo, które połączy je z resztą, albo usuń jedno.",
       "noFitHintScanword": "Spróbuj „Przetasuj”, dodaj słowo łączące albo przełącz na klasyczną krzyżówkę: w szwedzkiej przed każdym słowem potrzebne jest pole na hasło.",
-      "print": "Drukuj"
+      "print": "Drukuj",
+      "publish": "Opublikuj",
+      "publishAgain": "Opublikuj ponownie",
+      "published": "Opublikowano · wersja {version}",
+      "behind": "Coś się zmieniło od publikacji. Opublikuj ponownie, by zaktualizować stronę: link zostaje ten sam.",
+      "share": "Udostępnij",
+      "results": "Wyniki",
+      "open": "Otwórz stronę"
     },
     "projects": {
       "title": "Twoje krzyżówki",
@@ -1055,6 +1070,55 @@
       "footer": "Ułóż własną krzyżówkę: {url}"
     },
     "faq5Question": "Ile kosztuje kreator?",
-    "faq5Answer": "Układanie, edycja i budowanie diagramu są darmowe. Wydruk kosztuje 5 kredytów, więc 11 darmowych kredytów, które dostajesz co miesiąc, wystarczy na dwa wydruki."
+    "faq5Answer": "Układanie, edycja i budowanie diagramu są darmowe. Wydruk kosztuje 5 kredytów, więc 11 darmowych kredytów, które dostajesz co miesiąc, wystarczy na dwa wydruki.",
+    "publish": {
+      "title": "Opublikuj krzyżówkę",
+      "titleAgain": "Zaktualizuj opublikowaną krzyżówkę",
+      "description": "Strona, na której każdy z linkiem rozwiąże krzyżówkę, na telefonie lub komputerze. Gdy później opublikujesz ją ponownie, link się nie zmieni.",
+      "descriptionAgain": "Strona pod tym samym linkiem dostanie Twoje zmiany. Kto jest w trakcie rozwiązywania, zacznie od nowa.",
+      "helpHint": "Dla rozwiązujących za darmo. Po wyłączeniu nie da się sprawdzać ani odkrywać liter.",
+      "visible": "Odpowiedzi i Twoja wiadomość są zapisane w stronie, jak w każdej krzyżówce online: kto zajrzy do kodu strony, może je znaleźć.",
+      "cost": "Publikacja: {count, plural, one {# kredyt} few {# kredyty} many {# kredytów} other {# kredytu}}",
+      "cancel": "Anuluj",
+      "confirm": "Opublikuj",
+      "confirmAgain": "Opublikuj ponownie",
+      "notYours": "Ta strona została opublikowana z innego urządzenia lub konta, więc nie da się jej stąd zaktualizować. Jeśli opublikujesz teraz, powstanie nowa strona z własnym linkiem."
+    },
+    "results": {
+      "title": "Wyniki",
+      "started": "Rozpoczęte",
+      "solved": "Rozwiązane",
+      "empty": "Nikt jeszcze jej nie rozwiązał. Udostępnij link!",
+      "earlier": "{count, plural, one {# rozwiązanie} few {# rozwiązania} many {# rozwiązań} other {# rozwiązania}} wcześniejszych wersji",
+      "name": "Imię",
+      "time": "Czas",
+      "anonymous": "Bez imienia",
+      "helped": "z pomocą",
+      "refresh": "Odśwież",
+      "loading": "Wczytywanie wyników…"
+    },
+    "play": {
+      "kind": "{format, select, scanword {Krzyżówka szwedzka} other {Krzyżówka}} · {count, plural, one {# słowo} few {# słowa} many {# słów} other {# słowa}}",
+      "language": "Język: {language}",
+      "start": "Graj",
+      "continue": "Kontynuuj",
+      "reopen": "Zobacz rozwiązany diagram",
+      "share": "Udostępnij",
+      "helpOn": "W tej krzyżówce sprawdzanie i odkrywanie liter jest za darmo.",
+      "helpOff": "Tu nie ma sprawdzania ani odkrywania: tylko Ty i hasła.",
+      "updated": "Krzyżówka została zaktualizowana, odkąd ją zaczęto, więc zaczyna się od nowa.",
+      "back": "Wróć do strony krzyżówki",
+      "gridLabel": "Pusty diagram {width} × {height}",
+      "makeOwnTitle": "Ułóż własną krzyżówkę",
+      "makeOwnText": "Twoje słowa, Twoje hasła, dowolny język. Układanie jest darmowe, a wydrukować lub udostępnić krzyżówkę możesz już po kilku minutach.",
+      "makeOwnCta": "Ułóż krzyżówkę",
+      "messageTitle": "Wiadomość od autora",
+      "nameLabel": "Twoje imię do wyników autora (opcjonalnie)",
+      "namePlaceholder": "Twoje imię",
+      "nameSave": "Dodaj moje imię",
+      "nameSaved": "Gotowe: autor zobaczy Twoje imię i czas.",
+      "shareText": "Rozwiążesz tę krzyżówkę?",
+      "shareTextTitled": "Rozwiążesz „{title}”?"
+    }
   }
 }

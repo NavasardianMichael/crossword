@@ -1,4 +1,5 @@
-import { type PuzzleView, WORD_STATES, type WordState } from '@constants/puzzle'
+import { WORD_STATES, type WordState } from '@constants/puzzle'
+import type { BoardPuzzle } from './model'
 
 /**
  * Per-cell marks, as bit flags so a cell can be both revealed and checked. The solution is on
@@ -11,16 +12,16 @@ export const MARK_LOCKED = 4
 
 export const hasMark = (marks: readonly number[], cell: number, mark: number): boolean => ((marks[cell] ?? 0) & mark) !== 0
 
-export const isSolved = (puzzle: PuzzleView, entries: readonly string[]): boolean =>
+export const isSolved = (puzzle: BoardPuzzle, entries: readonly string[]): boolean =>
   puzzle.solution.every((token, cell) => !token || entries[cell] === token)
 
 export const isWordFull = (entries: readonly string[], cells: readonly number[]): boolean => cells.every((cell) => entries[cell])
 
-export const isWordCorrect = (puzzle: PuzzleView, entries: readonly string[], cells: readonly number[]): boolean =>
+export const isWordCorrect = (puzzle: BoardPuzzle, entries: readonly string[], cells: readonly number[]): boolean =>
   cells.every((cell) => entries[cell] === puzzle.solution[cell])
 
 /** Marks the filled cells among `cells`: wrong ones flagged, right ones locked. Returns how many were wrong. */
-export const checkCells = (puzzle: PuzzleView, entries: readonly string[], marks: number[], cells: readonly number[]): number => {
+export const checkCells = (puzzle: BoardPuzzle, entries: readonly string[], marks: number[], cells: readonly number[]): number => {
   let wrong = 0
   for (const cell of cells) {
     if (!entries[cell]) continue
@@ -42,11 +43,11 @@ export const wouldCheck = (entries: readonly string[], marks: readonly number[],
   cells.some((cell) => Boolean(entries[cell]) && !hasMark(marks, cell, MARK_LOCKED) && !hasMark(marks, cell, MARK_WRONG))
 
 /** Whether revealing `cells` would change a letter — a paid reveal that would not is never sent. */
-export const wouldReveal = (puzzle: PuzzleView, entries: readonly string[], cells: readonly number[]): boolean =>
+export const wouldReveal = (puzzle: BoardPuzzle, entries: readonly string[], cells: readonly number[]): boolean =>
   cells.some((cell) => entries[cell] !== puzzle.solution[cell])
 
 /** Fills `cells` with the solution, flagged as revealed and locked. Returns how many changed. */
-export const revealCells = (puzzle: PuzzleView, entries: string[], marks: number[], cells: readonly number[]): number => {
+export const revealCells = (puzzle: BoardPuzzle, entries: string[], marks: number[], cells: readonly number[]): number => {
   let revealed = 0
   for (const cell of cells) {
     if (entries[cell] === puzzle.solution[cell] && hasMark(marks, cell, MARK_LOCKED)) continue
@@ -64,7 +65,7 @@ const STATE_CODE = Object.fromEntries(WORD_STATES.map((state, code) => [state, c
  * open until every letter is right, then solved, helped (some letters revealed) or revealed.
  */
 export const wordStates = (
-  puzzle: PuzzleView,
+  puzzle: BoardPuzzle,
   wordCells: readonly (readonly number[])[],
   entries: readonly string[],
   marks: readonly number[]
@@ -77,5 +78,5 @@ export const wordStates = (
   })
 
 /** Every letter cell, for whole-puzzle checks. */
-export const letterCells = (puzzle: PuzzleView): number[] =>
+export const letterCells = (puzzle: BoardPuzzle): number[] =>
   puzzle.solution.flatMap((token, cell) => (token ? [cell] : []))

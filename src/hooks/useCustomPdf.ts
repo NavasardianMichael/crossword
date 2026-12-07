@@ -6,13 +6,13 @@ import { customPrintAPI, customPrintDoneAPI } from '@api/custom/main'
 import { useBillingStore } from '@store/billing/store'
 import { localePath } from '@i18n/pathname'
 import { displayWordIn } from '@constants/alphabet'
-import type { CustomGrid } from '@constants/custom'
 import type { Locale } from '@constants/puzzle'
 import { ROUTES } from '@constants/routes'
 import { trackEvent } from '@helpers/analytics'
 import { billingRefusal } from '@helpers/billing'
 import { type CustomProject, filledRows } from '@helpers/custom/project'
-import { buildPuzzlePdf, loadPdfFonts, type PdfAppearance, type PdfInput, type PdfLabels, type PdfPuzzle, pdfScripts } from '@helpers/puzzle/pdf'
+import { sheetOf } from '@helpers/custom/sheet'
+import { buildPuzzlePdf, loadPdfFonts, type PdfAppearance, type PdfInput, type PdfLabels, pdfScripts } from '@helpers/puzzle/pdf'
 import { reportError } from '@helpers/reportError'
 import { absoluteUrl } from '@helpers/url'
 import { pageSizeFor } from './usePuzzlePdf'
@@ -25,23 +25,6 @@ const printKey = (project: CustomProject): string =>
   JSON.stringify([project.lang, project.format, project.seed, filledRows(project).map(({ answer, clue }) => [answer.trim(), clue.trim()])])
 
 type HeldReceipt = { id: string; key: string; at: number }
-
-/** The sheet of a custom grid: classic clue lists in number order, scanword clue cells by word id. */
-const sheetOf = (grid: CustomGrid, project: CustomProject, clues: string[]): PdfPuzzle => {
-  const words = grid.words.map((word) => ({ ...word, clue: clues[word.id] ?? '' }))
-  return {
-    locale: project.lang,
-    format: project.format,
-    width: grid.width,
-    height: grid.height,
-    cells: grid.cells,
-    solution: grid.solution,
-    words:
-      project.format === 'classic'
-        ? words.sort((a, b) => (a.number ?? 0) - (b.number ?? 0) || (a.dir === 'across' ? -1 : 1))
-        : words.sort((a, b) => a.id - b.id),
-  }
-}
 
 /**
  * Prints a custom puzzle: pays on the server (which lays the words out again and answers with the

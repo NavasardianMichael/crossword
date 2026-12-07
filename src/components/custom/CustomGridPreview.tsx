@@ -9,7 +9,8 @@ import { ARROW_ICONS, ARROW_POSITION, STICKERS } from '@components/puzzle/gridPa
 /**
  * The creator's view of a custom grid: filled with the answers, numbers and scanword clues in
  * place. Read-only and decorative for assistive tech (the word list is the accessible version).
- * The empty grid is what the PDF and the published page give, so it is never drawn here.
+ * `empty`: the grid as a solver starts it, on a published puzzle's page (the creator's preview never
+ * shows it: the empty grid is what the PDF and the page give).
  */
 type Props = {
   grid: CustomGrid
@@ -18,10 +19,11 @@ type Props = {
   /** The clue of word `id` (its row's current text). */
   clueOf: (id: number) => string
   label: string
+  empty?: boolean
   className?: string
 }
 
-export const CustomGridPreview = ({ grid, format, lang, clueOf, label, className }: Props) => (
+export const CustomGridPreview = ({ grid, format, lang, clueOf, label, empty, className }: Props) => (
   <div
     role='img'
     aria-label={label}
@@ -42,7 +44,7 @@ export const CustomGridPreview = ({ grid, format, lang, clueOf, label, className
               {cell.n !== undefined && (
                 <span className='absolute inset-s-[8%] top-[2%] text-[0.5em] leading-none font-bold text-ink-700'>{cell.n}</span>
               )}
-              {displayCellIn(grid.solution[index]!, lang)}
+              {empty ? null : displayCellIn(grid.solution[index]!, lang)}
             </span>
           )
         }
@@ -53,15 +55,16 @@ export const CustomGridPreview = ({ grid, format, lang, clueOf, label, className
               className='relative flex flex-col overflow-visible rounded-[14%] border-[0.3cqi] border-teal-600/60 bg-teal-100 text-center leading-[1.05] font-bold'
               style={{ fontSize: `calc(100cqi / ${grid.width} * 0.15)` }}
             >
-              {cell.clues.map((id, slot) => {
-                const word = grid.words.find((each) => each.id === id)
+              {/* A clue cell names words by their place in the layout's list; `word.id` is the creator's row. */}
+              {cell.clues.map((place, slot) => {
+                const word = grid.words[place]
                 const Icon = word?.arrow ? ARROW_ICONS[word.arrow] : null
                 return (
                   <span
-                    key={id}
+                    key={place}
                     className={cn('relative flex flex-1 items-center justify-center px-[6%] wrap-break-word hyphens-auto text-ink-900', slot > 0 && 'border-t border-teal-600/40')}
                   >
-                    <span className='line-clamp-3'>{clueOf(id)}</span>
+                    <span className='line-clamp-3'>{word ? clueOf(word.id) : ''}</span>
                     {Icon && word?.arrow && (
                       <Icon
                         aria-hidden

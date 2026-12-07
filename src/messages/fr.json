@@ -97,7 +97,8 @@
     "dailyDescription": "Chaque jour, une nouvelle grille de mots croisés classique, gratuite, sans inscription et identique pour tous. Sortie à 00:00 UTC. Réponses d'hier sur la page.",
     "customTitle": "Créer des mots croisés personnalisés avec vos propres mots",
     "customDescription": "Saisissez vos mots et vos définitions, et obtenez des mots croisés ou des mots fléchés où chaque mot trouve sa place, dans n'importe quelle langue. Création et modification gratuites.",
-    "customEditTitle": "Modifier votre grille"
+    "customEditTitle": "Modifier votre grille",
+    "customPuzzleDescription": "Des {format, select, scanword {mots fléchés} other {mots croisés}} de {count, plural, one {# mot} other {# mots}}, créés par leur auteur. À résoudre gratuitement en ligne, sur téléphone ou sur ordinateur."
   },
   "Formats": {
     "classic": {
@@ -250,7 +251,9 @@
     "faq5Answer": "Oui. Chaque grille que vous ouvrez est enregistrée sur l'appareil avec votre avancement, donc elle continue sans connexion. Une grille nouvelle a besoin d'internet.",
     "faq6Question": "Et si une définition est fausse ?",
     "faq6Answer": "Ouvrez le menu ⋯ au-dessus de la grille et choisissez « Signaler une définition ». Quand trois joueurs différents signalent la même, elle est retirée et ne revient plus.",
-    "faqMore": "Voir toutes les questions et réponses →"
+    "faqMore": "Voir toutes les questions et réponses →",
+    "faq7Question": "Puis-je créer des mots croisés avec mes propres mots ?",
+    "faq7Answer": "Oui, dans n'importe quelle langue : tapez ou collez vos mots et vos définitions, et le créateur place chaque mot dans des mots croisés classiques ou des mots fléchés. Créer et modifier est gratuit ; imprimer la grille en PDF ou la publier en ligne pour que d'autres la résolvent coûte 5 crédits à chaque fois : les crédits gratuits en couvrent donc deux par mois. Aucune intelligence artificielle n'écrit ces grilles."
   },
   "CrosswordPage": {
     "hero": {
@@ -556,7 +559,8 @@
       "allCorrect": "Tout ce qui a été vérifié est juste",
       "revealed": "{count, plural, one {# lettre révélée} other {# lettres révélées}}",
       "solved": "Grille résolue en {seconds, plural, one {# seconde} other {# secondes}} !"
-    }
+    },
+    "deviceKeyboard": "Tapez ici avec votre clavier"
   },
   "Rules": {
     "title": "Comment jouer",
@@ -752,7 +756,8 @@
         "title": "Sur notre serveur",
         "paragraphs": [
           "Nous enregistrons les grilles créées afin qu'un lien partagé affiche toujours la même grille. Lorsque vous signalez une définition, nous conservons le signalement avec un hachage unidirectionnel de votre adresse IP pour éviter qu'une personne ne retire une définition seule. Nous comptons également de façon anonyme la façon dont les grilles sont jouées (résolues, mots révélés) pour ajuster la difficulté.",
-          "Pour attribuer à chaque appareil ses crédits gratuits du mois, le site dépose un cookie contenant un identifiant aléatoire. Pour chaque grille payée avec des crédits gratuits, nous conservons cet identifiant et un hachage unidirectionnel de votre adresse IP."
+          "Pour attribuer à chaque appareil ses crédits gratuits du mois, le site dépose un cookie contenant un identifiant aléatoire. Pour chaque grille payée avec des crédits gratuits, nous conservons cet identifiant et un hachage unidirectionnel de votre adresse IP.",
+          "Lorsque vous publiez une grille que vous avez créée, nous enregistrons ses mots, ses définitions, son titre et ses autres compléments pour que son lien fonctionne, avec l'identifiant aléatoire de votre appareil (ou votre compte), afin que vous seul puissiez la mettre à jour et voir ses résultats. Lorsque vous résolvez une grille publiée, nous conservons votre temps, le fait que vous ayez révélé ou non des lettres et, seulement si vous en saisissez un, le nom que vous indiquez ; son auteur les voit. Une seule résolution est conservée par appareil, sous un hachage unidirectionnel de l'identifiant de l'appareil."
         ]
       },
       {
@@ -852,7 +857,10 @@
     "shopClosed": "L'achat de crédits est indisponible pour le moment. Revenez bientôt !",
     "checkoutFailed": "Impossible d'ouvrir la caisse. Veuillez réessayer.",
     "paddleNote": "Les paiements sont traités par Paddle.com, notre revendeur officiel. Les prix incluent la TVA ou la taxe sur les ventes applicable ; le prix final dans votre devise est affiché au moment du paiement.",
-    "refundsNote": "Les conditions de remboursement sont détaillées dans les conditions d'utilisation."
+    "refundsNote": "Les conditions de remboursement sont détaillées dans les conditions d'utilisation.",
+    "customTitle": "Vos propres mots croisés",
+    "customText": "Créer et modifier vos propres mots croisés est gratuit. Chaque impression PDF ou publication coûte {count, plural, one {# crédit} other {# crédits}} : les crédits gratuits en couvrent donc deux par mois.",
+    "customLink": "Créer une grille →"
   },
   "Payments": {
     "checkoutTitle": "Paiement",
@@ -1011,7 +1019,14 @@
       "noFit": "Ces mots n'ont pas trouvé de place : {words}.",
       "noFitHintClassic": "Essayez Mélanger, ajoutez un mot qui les relie aux autres, ou retirez-en un.",
       "noFitHintScanword": "Essayez Mélanger, ajoutez un mot qui les relie, ou passez aux mots croisés classiques : les mots fléchés demandent une case de définition devant chaque mot.",
-      "print": "Imprimer"
+      "print": "Imprimer",
+      "publish": "Publier",
+      "publishAgain": "Republier",
+      "published": "Publiée · version {version}",
+      "behind": "Modifiée depuis la publication. Republiez pour mettre la page à jour : le lien reste le même.",
+      "share": "Partager",
+      "results": "Résultats",
+      "open": "Ouvrir la page"
     },
     "projects": {
       "title": "Vos grilles",
@@ -1056,6 +1071,55 @@
       "footer": "Créez vos propres mots croisés : {url}"
     },
     "faq5Question": "Combien coûte le créateur ?",
-    "faq5Answer": "Créer, modifier et construire la grille ne coûte rien. L'impression coûte 5 crédits : les 11 crédits gratuits que vous recevez chaque mois suffisent donc pour deux impressions."
+    "faq5Answer": "Créer, modifier et construire la grille ne coûte rien. L'impression coûte 5 crédits : les 11 crédits gratuits que vous recevez chaque mois suffisent donc pour deux impressions.",
+    "publish": {
+      "title": "Publier votre grille",
+      "titleAgain": "Mettre à jour votre grille publiée",
+      "description": "Une page que toute personne ayant le lien peut résoudre, sur téléphone ou sur ordinateur. Si vous republiez plus tard, le lien reste le même.",
+      "descriptionAgain": "La page, au même lien, reçoit vos modifications. Les joueurs en cours de partie recommencent de zéro.",
+      "helpHint": "Gratuit pour les joueurs. Désactivé, ni vérification ni révélation.",
+      "visible": "Les réponses et votre message voyagent avec la page, comme pour toute grille en ligne : quelqu'un qui lit le code de la page peut les trouver.",
+      "cost": "Publication : {count, plural, one {# crédit} other {# crédits}}",
+      "cancel": "Annuler",
+      "confirm": "Publier",
+      "confirmAgain": "Republier",
+      "notYours": "Cette page a été publiée depuis un autre appareil ou un autre compte : impossible de la mettre à jour d'ici. Publier maintenant crée une nouvelle page, avec son propre lien."
+    },
+    "results": {
+      "title": "Résultats",
+      "started": "Parties commencées",
+      "solved": "Grilles résolues",
+      "empty": "Personne ne l'a encore résolue. Partagez le lien !",
+      "earlier": "{count, plural, one {# grille résolue} other {# grilles résolues}} sur des versions précédentes",
+      "name": "Nom",
+      "time": "Temps",
+      "anonymous": "Sans nom",
+      "helped": "avec aide",
+      "refresh": "Actualiser",
+      "loading": "Chargement des résultats…"
+    },
+    "play": {
+      "kind": "{format, select, scanword {Mots fléchés} other {Mots croisés}} · {count, plural, one {# mot} other {# mots}}",
+      "language": "en {language}",
+      "start": "Jouer",
+      "continue": "Reprendre",
+      "reopen": "Voir votre grille résolue",
+      "share": "Partager",
+      "helpOn": "Vérifier et révéler sont gratuits sur cette grille.",
+      "helpOff": "Ni vérification ni révélation sur celle-ci : juste vous et les définitions.",
+      "updated": "Cette grille a été mise à jour depuis que vous l'avez commencée : elle repart de zéro.",
+      "back": "Retour à la page de la grille",
+      "gridLabel": "La grille vide, {width} cases sur {height}",
+      "makeOwnTitle": "Créez vos propres mots croisés",
+      "makeOwnText": "Vos mots, vos définitions, dans n'importe quelle langue. La création est gratuite ; imprimez ou partagez votre grille en quelques minutes.",
+      "makeOwnCta": "Créer une grille",
+      "messageTitle": "Un message de l'auteur de la grille",
+      "nameLabel": "Votre nom pour les résultats de l'auteur (facultatif)",
+      "namePlaceholder": "Votre nom",
+      "nameSave": "Ajouter mon nom",
+      "nameSaved": "C'est fait : l'auteur verra votre nom et votre temps.",
+      "shareText": "Saurez-vous résoudre cette grille ?",
+      "shareTextTitled": "Saurez-vous résoudre « {title} » ?"
+    }
   }
 }

@@ -97,7 +97,8 @@
     "dailyDescription": "În fiecare zi, un nou careu clasic de cuvinte încrucișate, gratuit, fără cont și la fel pentru toți. Apare la 00:00 UTC. Răspunsurile de ieri, aici.",
     "customTitle": "Fă un rebus online din propriile cuvinte",
     "customDescription": "Scrie-ți cuvintele și definițiile și primești cuvinte încrucișate sau un rebus scandinav cu fiecare cuvânt la locul lui, în orice limbă. Îl faci și îl modifici gratuit.",
-    "customEditTitle": "Editează-ți rebusul"
+    "customEditTitle": "Editează-ți rebusul",
+    "customPuzzleDescription": "{format, select, scanword {Un rebus scandinav} other {Un rebus}} cu {count, plural, one {# cuvânt} few {# cuvinte} other {# de cuvinte}}, făcut de autorul lui. Rezolvă-l gratuit online, pe telefon sau pe calculator."
   },
   "Formats": {
     "classic": {
@@ -250,7 +251,9 @@
     "faq5Answer": "Da. Fiecare careu deschis se salvează pe aparat, cu progresul tău, deci merge fără rețea. Careurile noi au nevoie de internet.",
     "faq6Question": "Ce fac dacă o definiție e greșită?",
     "faq6Answer": "Deschide meniul ⋯ de deasupra careului și alege „Raportează definiția”. Când trei jucători diferiți raportează aceeași definiție, ea iese și nu mai apare.",
-    "faqMore": "Toate întrebările și răspunsurile →"
+    "faqMore": "Toate întrebările și răspunsurile →",
+    "faq7Question": "Pot face un rebus cu propriile cuvinte?",
+    "faq7Answer": "Da, în orice limbă: scrie sau lipește cuvintele și definițiile, iar creatorul așază fiecare cuvânt într-un rebus clasic sau într-un rebus scandinav. Crearea și editarea sunt gratuite; tipărirea ca PDF sau publicarea ca pagină pe care s-o rezolve alții costă de fiecare dată 5 credite, așa că creditele gratuite ajung pentru două pe lună. Aceste rebusuri nu sunt scrise de inteligența artificială."
   },
   "CrosswordPage": {
     "hero": {
@@ -556,7 +559,8 @@
       "allCorrect": "Tot ce s-a verificat e corect",
       "revealed": "{count, plural, one {# literă dezvăluită} few {# litere dezvăluite} other {# de litere dezvăluite}}",
       "solved": "Careu rezolvat în {seconds, plural, one {# secundă} few {# secunde} other {# de secunde}}!"
-    }
+    },
+    "deviceKeyboard": "Scrie aici de la tastatură"
   },
   "Rules": {
     "title": "Cum se joacă",
@@ -752,7 +756,8 @@
         "title": "Pe serverul nostru",
         "paragraphs": [
           "Stocăm puzzle-urile create, astfel încât un link distribuit să deschidă aceeași grilă. Când raportezi un indiciu, păstrăm raportul împreună cu un hash unidirecțional al adresei tale IP, doar pentru ca o singură persoană să nu poată retrage un indiciu de una singură. De asemenea, numărăm anonim cum sunt jucate puzzle-urile (rezolvate, ce cuvinte au fost dezvăluite) pentru a ajusta dificultatea.",
-          "Pentru a oferi fiecărui dispozitiv creditele gratuite ale lunii, site-ul setează un cookie care conține un identificator aleatoriu. La fiecare puzzle plătit cu credite gratuite păstrăm acel identificator și un hash unidirecțional al adresei tale IP."
+          "Pentru a oferi fiecărui dispozitiv creditele gratuite ale lunii, site-ul setează un cookie care conține un identificator aleatoriu. La fiecare puzzle plătit cu credite gratuite păstrăm acel identificator și un hash unidirecțional al adresei tale IP.",
+          "Când publici un puzzle făcut de tine, păstrăm cuvintele, indiciile, titlul și celelalte elemente suplimentare ale lui, pentru ca linkul lui să funcționeze, împreună cu identificatorul aleatoriu al dispozitivului tău (sau contul tău), pentru ca doar tu să-l poți actualiza și să-i vezi rezultatele. Când rezolvi un puzzle publicat, păstrăm timpul tău, dacă ai dezvăluit litere și, doar dacă îl scrii, numele pe care îl dai; autorul puzzle-ului le vede. Se păstrează o singură rezolvare per dispozitiv, sub un hash unidirecțional al identificatorului dispozitivului."
         ]
       },
       {
@@ -852,7 +857,10 @@
     "shopClosed": "Cumpărarea de credite nu este disponibilă momentan. Te rugăm să revii curând.",
     "checkoutFailed": "Nu am putut deschide pagina de plată. Te rugăm să încerci din nou.",
     "paddleNote": "Plățile sunt procesate de Paddle.com, revânzătorul nostru și Merchant of Record. Prețurile includ TVA sau taxa pe vânzări unde se aplică; prețul final în moneda ta este afișat la finalizarea comenzii.",
-    "refundsNote": "Rambursările sunt detaliate în termenii de utilizare."
+    "refundsNote": "Rambursările sunt detaliate în termenii de utilizare.",
+    "customTitle": "Rebusul tău",
+    "customText": "Crearea și editarea propriului rebus sunt gratuite. Fiecare tipărire PDF și fiecare publicare costă {count, plural, one {# credit} few {# credite} other {# de credite}}, așa că creditele gratuite ajung pentru două pe lună.",
+    "customLink": "Fă un rebus →"
   },
   "Payments": {
     "checkoutTitle": "Finalizare comandă",
@@ -1011,7 +1019,14 @@
       "noFit": "Cuvintele astea n-au încăput: {words}.",
       "noFitHintClassic": "Încearcă „Amestecă”, adaugă un cuvânt care să le lege de celelalte sau scoate unul.",
       "noFitHintScanword": "Încearcă „Amestecă”, adaugă un cuvânt de legătură sau treci la cuvinte încrucișate clasice: rebusul scandinav are nevoie de o căsuță cu definiție în fața fiecărui cuvânt.",
-      "print": "Tipărește"
+      "print": "Tipărește",
+      "publish": "Publică",
+      "publishAgain": "Publică din nou",
+      "published": "Publicat · versiunea {version}",
+      "behind": "Ai făcut modificări de la publicare. Publică din nou ca să actualizezi pagina: linkul rămâne același.",
+      "share": "Distribuie",
+      "results": "Rezultate",
+      "open": "Deschide pagina"
     },
     "projects": {
       "title": "Rebusurile tale",
@@ -1056,6 +1071,55 @@
       "footer": "Fă-ți propriul rebus: {url}"
     },
     "faq5Question": "Cât costă creatorul?",
-    "faq5Answer": "Crearea, editarea și construirea careului sunt gratuite. O tipărire costă 5 credite, așa că cele 11 credite gratuite pe care le primești în fiecare lună ajung pentru două tipăriri."
+    "faq5Answer": "Crearea, editarea și construirea careului sunt gratuite. O tipărire costă 5 credite, așa că cele 11 credite gratuite pe care le primești în fiecare lună ajung pentru două tipăriri.",
+    "publish": {
+      "title": "Publică rebusul",
+      "titleAgain": "Actualizează rebusul publicat",
+      "description": "O pagină pe care oricine are linkul poate rezolva rebusul, pe telefon sau pe calculator. Dacă îl publici din nou mai târziu, linkul rămâne același.",
+      "descriptionAgain": "Pagina de la același link primește modificările tale. Cine e la jumătatea rezolvării o ia de la capăt.",
+      "helpHint": "Gratuit pentru cei care îl rezolvă. Dacă o oprești, nu mai există verificare sau dezvăluire.",
+      "visible": "Răspunsurile și mesajul tău vin odată cu pagina, ca la orice rebus online: cine citește codul paginii le poate găsi.",
+      "cost": "Publicare: {count, plural, one {# credit} few {# credite} other {# de credite}}",
+      "cancel": "Renunță",
+      "confirm": "Publică",
+      "confirmAgain": "Publică din nou",
+      "notYours": "Pagina a fost publicată de pe alt dispozitiv sau alt cont, așa că nu poate fi actualizată de aici. Dacă publici acum, se creează o pagină nouă, cu propriul link."
+    },
+    "results": {
+      "title": "Rezultate",
+      "started": "Au început",
+      "solved": "Au rezolvat",
+      "empty": "Nimeni nu l-a rezolvat încă. Distribuie linkul!",
+      "earlier": "{count, plural, one {# rezolvare} few {# rezolvări} other {# de rezolvări}} din versiunile anterioare",
+      "name": "Nume",
+      "time": "Timp",
+      "anonymous": "Fără nume",
+      "helped": "cu ajutor",
+      "refresh": "Reîmprospătează",
+      "loading": "Se încarcă rezultatele…"
+    },
+    "play": {
+      "kind": "{format, select, scanword {Rebus scandinav} other {Rebus}} · {count, plural, one {# cuvânt} few {# cuvinte} other {# de cuvinte}}",
+      "language": "în limba {language}",
+      "start": "Joacă",
+      "continue": "Continuă",
+      "reopen": "Vezi careul rezolvat",
+      "share": "Distribuie",
+      "helpOn": "La acest rebus, verificarea și dezvăluirea sunt gratuite.",
+      "helpOff": "Fără verificare sau dezvăluire aici: doar tu și definițiile.",
+      "updated": "Rebusul a fost actualizat de când l-ai început, așa că o iei de la capăt.",
+      "back": "Înapoi la pagina rebusului",
+      "gridLabel": "Careul gol, {width} × {height}",
+      "makeOwnTitle": "Fă-ți propriul rebus",
+      "makeOwnText": "Cuvintele tale, definițiile tale, orice limbă. Îl faci gratuit și în câteva minute îl poți tipări sau distribui.",
+      "makeOwnCta": "Fă un rebus",
+      "messageTitle": "Un mesaj de la autor",
+      "nameLabel": "Numele tău pentru rezultatele autorului (opțional)",
+      "namePlaceholder": "Numele tău",
+      "nameSave": "Adaugă-mi numele",
+      "nameSaved": "Gata: autorul îți va vedea numele și timpul.",
+      "shareText": "Poți rezolva acest rebus?",
+      "shareTextTitled": "Poți rezolva „{title}”?"
+    }
   }
 }

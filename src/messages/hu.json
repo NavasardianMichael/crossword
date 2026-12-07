@@ -97,7 +97,8 @@
     "dailyDescription": "Minden nap új keresztrejtvény, ingyen, regisztráció nélkül, és mindenkinek ugyanaz. 00:00-kor jön (UTC). A tegnapi megfejtések ugyanezen az oldalon vannak.",
     "customTitle": "Keresztrejtvény készítése saját szavakból, online",
     "customDescription": "Írd be a szavaidat és a meghatározásokat, és kapsz egy keresztrejtvényt vagy skandináv rejtvényt, amelyben minden szó a helyére kerül, bármilyen nyelven. Ingyen elkészítheted és szerkesztheted.",
-    "customEditTitle": "Rejtvény szerkesztése"
+    "customEditTitle": "Rejtvény szerkesztése",
+    "customPuzzleDescription": "{count, plural, one {# szavas} other {# szavas}} {format, select, scanword {skandináv rejtvény} other {keresztrejtvény}}, a készítője állította össze. Fejtsd meg ingyen online, telefonon vagy számítógépen."
   },
   "Formats": {
     "classic": {
@@ -250,7 +251,9 @@
     "faq5Answer": "Igen. Minden megnyitott rejtvény az eszközre kerül az állásoddal együtt, tehát kapcsolat nélkül is megy. Új rejtvényhez internet kell.",
     "faq6Question": "Mi van, ha egy meghatározás hibás?",
     "faq6Answer": "Nyisd meg a ⋯ menüt a rács fölött, és válaszd a „Meghatározás jelentése” pontot. Ha három különböző játékos jelenti ugyanazt, kivonjuk, és többé nem jelenik meg.",
-    "faqMore": "Minden kérdés és válasz →"
+    "faqMore": "Minden kérdés és válasz →",
+    "faq7Question": "Készíthetek keresztrejtvényt a saját szavaimból?",
+    "faq7Answer": "Igen, bármilyen nyelven: írd be vagy illeszd be a szavakat és a meghatározásokat, és az eszköz minden szót elhelyez egy klasszikus keresztrejtvényben vagy egy skandináv rejtvényben. A készítés és a szerkesztés ingyenes; a PDF-nyomtatás vagy a közzététel másoknak megfejthető oldalként alkalmanként 5 kredit, így az ingyenes kreditek havonta kettőre elegendők. Ezeket a rejtvényeket nem mesterséges intelligencia írja."
   },
   "CrosswordPage": {
     "hero": {
@@ -556,7 +559,8 @@
       "allCorrect": "Minden ellenőrzött betű helyes",
       "revealed": "{count, plural, one {# betű felfedve} other {# betű felfedve}}",
       "solved": "Kifejtve {seconds, plural, one {# másodperc} other {# másodperc}} alatt!"
-    }
+    },
+    "deviceKeyboard": "Itt gépelj a billentyűzeteddel"
   },
   "Rules": {
     "title": "Hogyan fejts",
@@ -751,7 +755,8 @@
         "title": "A szerverünkön",
         "paragraphs": [
           "Eltároljuk a létrehozott rejtvényeket, hogy a megosztott link ugyanazt a rácsot nyissa meg. Amikor jelentesz egy meghatározást, eltároljuk a jelentést az IP-címed egyirányú kivonatával (hash), kizárólag azért, hogy egy személy ne tudjon egyedül kivonni egy meghatározást. Névtelenül számoljuk a rejtvények teljesítését is a nehézség finomításához.",
-          "Ahhoz, hogy minden eszköz megkaphassa a havi ingyenes kreditjeit, az oldal elhelyez egy véletlenszerű azonosítót tartalmazó sütit. Minden ingyenes kreditekkel fizetett rejtvény esetén elmentjük ezt az azonosítót és az IP-címed egyirányú kivonatát."
+          "Ahhoz, hogy minden eszköz megkaphassa a havi ingyenes kreditjeit, az oldal elhelyez egy véletlenszerű azonosítót tartalmazó sütit. Minden ingyenes kreditekkel fizetett rejtvény esetén elmentjük ezt az azonosítót és az IP-címed egyirányú kivonatát.",
+          "Amikor közzéteszel egy általad készített rejtvényt, eltároljuk a szavait, meghatározásait, címét és egyéb kiegészítőit, hogy a linkje működjön, az eszközöd véletlenszerű azonosítójával (vagy a fiókoddal) együtt, hogy csak te frissíthesd és láthasd az eredményeit. Amikor megfejtesz egy közzétett rejtvényt, megőrizzük az idődet, azt, hogy felfedtél-e betűket, és – csak ha beírsz egyet – a megadott nevedet; ezeket a rejtvény készítője látja. Eszközönként egy megfejtést őrzünk meg, az eszköz azonosítójának egyirányú kivonatához kötve."
         ]
       },
       {
@@ -851,7 +856,10 @@
     "shopClosed": "A kreditvásárlás most nem érhető el. Nézz vissza hamarosan.",
     "checkoutFailed": "Nem sikerült megnyitni a fizetési oldalt. Próbáld újra.",
     "paddleNote": "A fizetéseket a Paddle.com intézi, viszonteladónk és hivatalos eladónk (Merchant of Record). Az árak tartalmazzák az áfát vagy a forgalmi adót, ahol ez alkalmazandó; a végső árat a saját pénznemedben a fizetésnél látod.",
-    "refundsNote": "A visszatérítésről a felhasználási feltételek szólnak."
+    "refundsNote": "A visszatérítésről a felhasználási feltételek szólnak.",
+    "customTitle": "Saját keresztrejtvény",
+    "customText": "A saját keresztrejtvény készítése és szerkesztése ingyenes. Minden PDF-nyomtatás és minden közzététel {count, plural, one {# kredit} other {# kredit}}, így az ingyenes kreditek havonta kettőre elegendők.",
+    "customLink": "Keresztrejtvény készítése →"
   },
   "Payments": {
     "checkoutTitle": "Fizetés",
@@ -1010,7 +1018,14 @@
       "noFit": "Ezek a szavak nem fértek el: {words}.",
       "noFitHintClassic": "Nyomd meg a Keverés gombot, adj hozzá egy szót, amely összeköti őket a többivel, vagy törölj egyet.",
       "noFitHintScanword": "Nyomd meg a Keverés gombot, adj hozzá egy összekötő szót, vagy válts klasszikus keresztrejtvényre: a skandinávban minden szó előtt kell egy meghatározásmező.",
-      "print": "Nyomtatás"
+      "print": "Nyomtatás",
+      "publish": "Közzététel",
+      "publishAgain": "Újbóli közzététel",
+      "published": "Közzétéve · {version}. verzió",
+      "behind": "A közzététel óta változtattál rajta. Tedd közzé újra, hogy frissüljön az oldal: a link ugyanaz marad.",
+      "share": "Megosztás",
+      "results": "Eredmények",
+      "open": "Oldal megnyitása"
     },
     "projects": {
       "title": "A rejtvényeid",
@@ -1055,6 +1070,55 @@
       "footer": "Készíts saját keresztrejtvényt: {url}"
     },
     "faq5Question": "Mennyibe kerül a rejtvénykészítő?",
-    "faq5Answer": "A készítés, a szerkesztés és a rács összeállítása ingyenes. A nyomtatás 5 kredit, így a havonta járó 11 ingyenes kredit két nyomtatásra elég."
+    "faq5Answer": "A készítés, a szerkesztés és a rács összeállítása ingyenes. A nyomtatás 5 kredit, így a havonta járó 11 ingyenes kredit két nyomtatásra elég.",
+    "publish": {
+      "title": "Rejtvény közzététele",
+      "titleAgain": "A közzétett rejtvény frissítése",
+      "description": "Egy oldal, amelyen bárki megfejtheti, akinél ott a link, telefonon vagy számítógépen. Ha később újra közzéteszed, a link ugyanaz marad.",
+      "descriptionAgain": "Az oldal ugyanazon a linken megkapja a változtatásaidat. Aki éppen fejti, elölről kezdi.",
+      "helpHint": "A fejtőknek ingyenes. Ha kikapcsolod, nincs ellenőrzés és felfedés.",
+      "visible": "A megfejtések és az üzeneted az oldallal együtt utaznak, mint bármelyik online rejtvénynél: aki belenéz az oldal kódjába, megtalálhatja őket.",
+      "cost": "Közzététel: {count, plural, one {# kredit} other {# kredit}}",
+      "cancel": "Mégse",
+      "confirm": "Közzététel",
+      "confirmAgain": "Újbóli közzététel",
+      "notYours": "Ezt az oldalt másik eszközről vagy fiókból tették közzé, ezért innen nem frissíthető. Ha most közzéteszed, új oldal készül, saját linkkel."
+    },
+    "results": {
+      "title": "Eredmények",
+      "started": "Elkezdték",
+      "solved": "Megfejtették",
+      "empty": "Még senki sem fejtette meg. Oszd meg a linket!",
+      "earlier": "{count, plural, one {# megfejtés} other {# megfejtés}} a korábbi változatokból",
+      "name": "Név",
+      "time": "Idő",
+      "anonymous": "Név nélkül",
+      "helped": "segítséggel",
+      "refresh": "Frissítés",
+      "loading": "Eredmények betöltése…"
+    },
+    "play": {
+      "kind": "{format, select, scanword {Skandináv rejtvény} other {Keresztrejtvény}} · {count, plural, one {# szó} other {# szó}}",
+      "language": "{language} nyelven",
+      "start": "Kezdés",
+      "continue": "Folytatás",
+      "reopen": "A megfejtett rács megtekintése",
+      "share": "Megosztás",
+      "helpOn": "Ebben a rejtvényben az ellenőrzés és a felfedés ingyenes.",
+      "helpOff": "Itt nincs ellenőrzés és felfedés: csak te és a meghatározások.",
+      "updated": "A rejtvény megváltozott, mióta elkezdted, ezért elölről indul.",
+      "back": "Vissza a rejtvény oldalára",
+      "gridLabel": "Az üres rács, {width} × {height} négyzet",
+      "makeOwnTitle": "Készíts saját keresztrejtvényt",
+      "makeOwnText": "A te szavaid, a te meghatározásaid, bármilyen nyelven. Az elkészítése ingyenes, és pár perc múlva kinyomtathatod vagy megoszthatod.",
+      "makeOwnCta": "Keresztrejtvény készítése",
+      "messageTitle": "Üzenet a készítőtől",
+      "nameLabel": "A neved a készítő eredménylistájához (nem kötelező)",
+      "namePlaceholder": "A neved",
+      "nameSave": "Hozzáadom a nevem",
+      "nameSaved": "Kész: a készítő látni fogja a nevedet és az idődet.",
+      "shareText": "Meg tudod fejteni ezt a keresztrejtvényt?",
+      "shareTextTitled": "Meg tudod fejteni ezt: „{title}”?"
+    }
   }
 }

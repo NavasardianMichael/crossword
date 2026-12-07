@@ -97,7 +97,8 @@
     "dailyDescription": "Todo dia um novo jogo de palavras cruzadas clássico, grátis, sem cadastro e igual para todos. Sai às 00:00 UTC. As respostas de ontem ficam na mesma página.",
     "customTitle": "Criar palavras cruzadas personalizadas com suas palavras, grátis",
     "customDescription": "Digite suas palavras e dicas e receba palavras cruzadas ou um autodefinido com todas elas encaixadas, em qualquer idioma. Criar e editar é grátis.",
-    "customEditTitle": "Editar suas palavras cruzadas"
+    "customEditTitle": "Editar suas palavras cruzadas",
+    "customPuzzleDescription": "Uma grade de {format, select, scanword {autodefinido} other {palavras cruzadas}} com {count, plural, one {# palavra} other {# palavras}}, montada por quem a criou. Resolva grátis online, no celular ou no computador."
   },
   "Formats": {
     "classic": {
@@ -250,7 +251,9 @@
     "faq5Answer": "Sim. Cada grade que você abre fica salva no aparelho, com o seu progresso, e continua funcionando sem conexão. Para criar uma nova, precisa de internet.",
     "faq6Question": "E se uma dica estiver errada?",
     "faq6Answer": "Abra o menu ⋯ acima da grade e escolha «Informar uma dica». Quando três jogadores diferentes informam a mesma, ela sai de circulação e não volta.",
-    "faqMore": "Ver todas as perguntas e respostas →"
+    "faqMore": "Ver todas as perguntas e respostas →",
+    "faq7Question": "Posso criar palavras cruzadas com as minhas próprias palavras?",
+    "faq7Answer": "Sim, em qualquer idioma: digite ou cole suas palavras e dicas, e o criador encaixa todas elas numa grade de palavras cruzadas clássica ou num autodefinido. Criar e editar é grátis; imprimir em PDF ou publicar como página para outras pessoas resolverem custa 5 créditos cada vez, então os créditos grátis dão para duas por mês. Nenhuma inteligência artificial escreve esses jogos."
   },
   "CrosswordPage": {
     "hero": {
@@ -556,7 +559,8 @@
       "allCorrect": "Tudo o que foi conferido está certo",
       "revealed": "{count, plural, one {# letra revelada} other {# letras reveladas}}",
       "solved": "Grade resolvida em {seconds, plural, one {# segundo} other {# segundos}}!"
-    }
+    },
+    "deviceKeyboard": "Digite aqui com o seu teclado"
   },
   "Rules": {
     "title": "Como jogar",
@@ -752,7 +756,8 @@
         "title": "No nosso servidor",
         "paragraphs": [
           "Armazenamos os jogos criados para que um link compartilhado abra a mesma grade. Quando você reporta uma dica, guardamos o relato com um hash anônimo do seu IP, apenas para evitar que uma única pessoa desative uma dica sozinha. Também contamos de forma anônima como os jogos são jogados para ajustar a dificuldade.",
-          "Para dar a cada dispositivo os créditos grátis do mês, o site define um cookie com um identificador aleatório. A cada jogo pago com créditos grátis, guardamos esse identificador e um hash unidirecional do seu endereço IP."
+          "Para dar a cada dispositivo os créditos grátis do mês, o site define um cookie com um identificador aleatório. A cada jogo pago com créditos grátis, guardamos esse identificador e um hash unidirecional do seu endereço IP.",
+          "Quando você publica um jogo que criou, guardamos as palavras, as dicas, o título e os demais extras dele para que o link funcione, junto com o identificador aleatório do seu dispositivo (ou a sua conta), para que só você possa atualizá-lo e ver os resultados dele. Quando você resolve um jogo publicado, guardamos o seu tempo, se você revelou letras e, só se você digitar um, o nome que informar; quem criou o jogo vê esses dados. Guardamos uma resolução por dispositivo, sob um hash unidirecional do identificador do dispositivo."
         ]
       },
       {
@@ -852,7 +857,10 @@
     "shopClosed": "A compra de créditos não está disponível no momento. Tente novamente em breve.",
     "checkoutFailed": "Não foi possível abrir a tela de pagamento. Tente novamente.",
     "paddleNote": "Os pagamentos são processados pela Paddle.com, nossa revendedora e Comerciante de Registro. Os preços incluem impostos onde aplicável; o valor final na sua moeda é exibido na finalização da compra.",
-    "refundsNote": "Os reembolsos estão detalhados nos termos de uso."
+    "refundsNote": "Os reembolsos estão detalhados nos termos de uso.",
+    "customTitle": "Suas próprias palavras cruzadas",
+    "customText": "Criar e editar suas próprias palavras cruzadas é grátis. Cada impressão em PDF ou publicação custa {count, plural, one {# crédito} other {# créditos}}, então os créditos grátis dão para duas por mês.",
+    "customLink": "Criar palavras cruzadas →"
   },
   "Payments": {
     "checkoutTitle": "Pagamento",
@@ -1011,7 +1019,14 @@
       "noFit": "Estas palavras não couberam: {words}.",
       "noFitHintClassic": "Tente Embaralhar, adicione uma palavra que as ligue às outras ou remova alguma.",
       "noFitHintScanword": "Tente Embaralhar, adicione uma palavra que as ligue ou mude para as palavras cruzadas clássicas: o autodefinido precisa de uma casa de dica antes de cada palavra.",
-      "print": "Imprimir"
+      "print": "Imprimir",
+      "publish": "Publicar",
+      "publishAgain": "Publicar de novo",
+      "published": "Publicado · versão {version}",
+      "behind": "Você mudou algo desde a publicação. Publique de novo para atualizar a página: o link continua o mesmo.",
+      "share": "Compartilhar",
+      "results": "Resultados",
+      "open": "Abrir a página"
     },
     "projects": {
       "title": "Suas grades",
@@ -1056,6 +1071,55 @@
       "footer": "Crie suas próprias palavras cruzadas: {url}"
     },
     "faq5Question": "Quanto custa o criador?",
-    "faq5Answer": "Criar, editar e montar a grade é grátis. Imprimir custa 5 créditos, então os 11 créditos grátis que você ganha todo mês dão para duas impressões."
+    "faq5Answer": "Criar, editar e montar a grade é grátis. Imprimir custa 5 créditos, então os 11 créditos grátis que você ganha todo mês dão para duas impressões.",
+    "publish": {
+      "title": "Publique sua grade",
+      "titleAgain": "Atualize sua grade publicada",
+      "description": "Uma página que qualquer pessoa com o link pode resolver, no celular ou no computador. Se você publicar de novo depois, o link continua o mesmo.",
+      "descriptionAgain": "A página no mesmo link recebe suas mudanças. Quem estiver no meio do jogo começa do zero.",
+      "helpHint": "Grátis para quem joga. Desligado, não dá para conferir nem revelar.",
+      "visible": "As respostas e a sua mensagem vão junto com a página, como em qualquer jogo de palavras cruzadas online: quem ler o código da página consegue encontrá-las.",
+      "cost": "Publicação: {count, plural, one {# crédito} other {# créditos}}",
+      "cancel": "Cancelar",
+      "confirm": "Publicar",
+      "confirmAgain": "Publicar de novo",
+      "notYours": "Esta página foi publicada de outro aparelho ou conta, então não dá para atualizá-la daqui. Publicar agora cria uma página nova, com um link próprio."
+    },
+    "results": {
+      "title": "Resultados",
+      "started": "Começaram",
+      "solved": "Resolveram",
+      "empty": "Ninguém resolveu ainda. Compartilhe o link!",
+      "earlier": "{count, plural, one {# pessoa resolveu} other {# pessoas resolveram}} versões anteriores",
+      "name": "Nome",
+      "time": "Tempo",
+      "anonymous": "Sem nome",
+      "helped": "com ajuda",
+      "refresh": "Atualizar",
+      "loading": "Carregando os resultados…"
+    },
+    "play": {
+      "kind": "{format, select, scanword {Autodefinido} other {Palavras cruzadas}} · {count, plural, one {# palavra} other {# palavras}}",
+      "language": "em {language}",
+      "start": "Jogar",
+      "continue": "Continuar",
+      "reopen": "Ver sua grade resolvida",
+      "share": "Compartilhar",
+      "helpOn": "Nesta grade, conferir e revelar é grátis.",
+      "helpOff": "Nesta não tem conferir nem revelar: só você e as dicas.",
+      "updated": "Esta grade foi atualizada depois que você começou, então ela recomeça do zero.",
+      "back": "Voltar para a página do jogo",
+      "gridLabel": "A grade vazia, com {width} por {height} casas",
+      "makeOwnTitle": "Crie suas próprias palavras cruzadas",
+      "makeOwnText": "Suas palavras, suas dicas, qualquer idioma. Criar é grátis; imprima ou compartilhe em poucos minutos.",
+      "makeOwnCta": "Criar palavras cruzadas",
+      "messageTitle": "Uma mensagem de quem criou",
+      "nameLabel": "Seu nome para os resultados de quem criou (opcional)",
+      "namePlaceholder": "Seu nome",
+      "nameSave": "Adicionar meu nome",
+      "nameSaved": "Pronto: quem criou vai ver seu nome e seu tempo.",
+      "shareText": "Você consegue resolver estas palavras cruzadas?",
+      "shareTextTitled": "Você consegue resolver «{title}»?"
+    }
   }
 }

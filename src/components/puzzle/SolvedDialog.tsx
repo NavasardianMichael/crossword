@@ -13,10 +13,22 @@ import { formatDuration } from './Timer'
 /**
  * The finish: confetti in the crayon colours (skipped under reduced motion), the time, how
  * much help it took, and the way to the next puzzle — with what that one costs beside it.
+ *
+ * A custom puzzle passes `action` instead of `onNewPuzzle` (its own way on), `children` (the
+ * creator's message, the solver's name) and `timeOnly` when its creator turned help off.
  */
-type SolvedDialogProps = { open: boolean; onClose: () => void; onNewPuzzle: () => void; pending: boolean; cost?: ReactNode }
+type SolvedDialogProps = {
+  open: boolean
+  onClose: () => void
+  onNewPuzzle?: () => void
+  pending?: boolean
+  cost?: ReactNode
+  action?: ReactNode
+  timeOnly?: boolean
+  children?: ReactNode
+}
 
-export const SolvedDialog = ({ open, onClose, onNewPuzzle, pending, cost }: SolvedDialogProps) => {
+export const SolvedDialog = ({ open, onClose, onNewPuzzle, pending, cost, action, timeOnly, children }: SolvedDialogProps) => {
   const t = useTranslations('Play.solved')
   const elapsedMs = usePlayStore.use.elapsedMs()
   const checks = usePlayStore.use.checks()
@@ -32,8 +44,12 @@ export const SolvedDialog = ({ open, onClose, onNewPuzzle, pending, cost }: Solv
 
   const stats = [
     { label: t('time'), value: formatDuration(elapsedMs) },
-    { label: t('checks'), value: String(checks) },
-    { label: t('reveals'), value: String(reveals) },
+    ...(timeOnly
+      ? []
+      : [
+          { label: t('checks'), value: String(checks) },
+          { label: t('reveals'), value: String(reveals) },
+        ]),
   ]
 
   return (
@@ -51,13 +67,17 @@ export const SolvedDialog = ({ open, onClose, onNewPuzzle, pending, cost }: Solv
           <Button variant='ghost' size='sm' onClick={onClose}>
             {t('admire')}
           </Button>
-          <Button variant='primary' size='sm' onClick={onNewPuzzle} loading={pending} icon={<Plus aria-hidden className='size-5' />}>
-            {t('next')}
-          </Button>
+          {onNewPuzzle ? (
+            <Button variant='primary' size='sm' onClick={onNewPuzzle} loading={pending} icon={<Plus aria-hidden className='size-5' />}>
+              {t('next')}
+            </Button>
+          ) : (
+            action
+          )}
         </>
       }
     >
-      <dl className='grid grid-cols-3 gap-3'>
+      <dl className={timeOnly ? 'grid grid-cols-1 gap-3' : 'grid grid-cols-3 gap-3'}>
         {stats.map(({ label, value }) => (
           <div key={label} className='rounded-control border-2 border-line-subtle bg-white p-3 text-center'>
             <dt className='text-caption font-bold text-ink-700 uppercase'>{label}</dt>
@@ -66,6 +86,7 @@ export const SolvedDialog = ({ open, onClose, onNewPuzzle, pending, cost }: Solv
         ))}
       </dl>
       {cost ? <div className='mt-4'>{cost}</div> : null}
+      {children ? <div className='mt-4 flex flex-col gap-4'>{children}</div> : null}
     </Dialog>
   )
 }

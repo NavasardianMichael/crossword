@@ -97,7 +97,8 @@
     "dailyDescription": "Main teka silang kata klasik percuma setiap hari, terbit 00:00 UTC (08:00 waktu Malaysia) dan sama untuk semua. Tanpa daftar. Jawapan semalam di laman ini.",
     "customTitle": "Pembuat teka silang kata: cipta teka dengan perkataan anda sendiri",
     "customDescription": "Taip perkataan dan petunjuk anda, dan dapatkan teka silang kata atau teka petak dengan setiap perkataan di tempatnya, dalam apa-apa bahasa. Percuma untuk dicipta dan disunting.",
-    "customEditTitle": "Sunting teka silang kata anda"
+    "customEditTitle": "Sunting teka silang kata anda",
+    "customPuzzleDescription": "{format, select, scanword {Teka petak} other {Teka silang kata}} dengan {count, plural, other {# perkataan}}, dicipta sendiri oleh penciptanya. Selesaikan secara percuma dalam talian, pada telefon atau komputer."
   },
   "Formats": {
     "classic": {
@@ -250,7 +251,9 @@
     "faq5Answer": "Ya. Setiap teka yang anda buka disimpan pada peranti bersama kemajuan anda, jadi ia terus berfungsi tanpa sambungan. Teka baharu memerlukan internet.",
     "faq6Question": "Bagaimana jika petunjuk salah?",
     "faq6Answer": "Buka menu ⋯ di atas kekisi dan pilih “Laporkan petunjuk”. Apabila tiga pemain berbeza melaporkan petunjuk yang sama, ia ditamatkan dan tidak muncul lagi.",
-    "faqMore": "Lihat semua soalan dan jawapan →"
+    "faqMore": "Lihat semua soalan dan jawapan →",
+    "faq7Question": "Bolehkah saya mencipta teka silang kata dengan perkataan saya sendiri?",
+    "faq7Answer": "Boleh, dalam apa-apa bahasa: taip atau tampal perkataan dan petunjuk anda, dan setiap perkataan akan dimuatkan ke dalam teka silang kata klasik atau teka petak. Membuat dan mengedit adalah percuma; mencetaknya sebagai PDF atau menerbitkannya sebagai halaman untuk diselesaikan orang lain memerlukan 5 kredit setiap kali, jadi kredit percuma cukup untuk dua kali sebulan. Tiada AI yang menulis teka-teka ini."
   },
   "CrosswordPage": {
     "hero": {
@@ -556,7 +559,8 @@
       "allCorrect": "Semua yang disemak adalah betul",
       "revealed": "{count, plural, other {# huruf didedahkan}}",
       "solved": "Teka selesai dalam {seconds, plural, other {# saat}}!"
-    }
+    },
+    "deviceKeyboard": "Taip di sini dengan papan kekunci anda"
   },
   "Rules": {
     "title": "Cara main",
@@ -751,7 +755,8 @@
         "title": "Pada pelayan kami",
         "paragraphs": [
           "Kami menyimpan teka-teki yang dicipta supaya pautan yang dikongsi membuka kisi yang sama. Apabila anda melaporkan petunjuk, kami menyimpan laporan tersebut dengan hash satu arah alamat IP anda, bertujuan supaya seorang individu tidak boleh memadamkan petunjuk secara bersendirian. Kami juga mengira secara tanpa nama bagaimana teka-teki dimainkan (diselesaikan, perkataan yang didedahkan) untuk melaras kesukaran.",
-          "Untuk memberikan setiap peranti kredit percuma bulanannya, tapak ini menetapkan kuki yang mengandungi pengenalpasti rawak. Bagi setiap teka-teki yang dibayar dengan kredit percuma, kami menyimpan pengenalpasti tersebut dan hash satu arah alamat IP anda."
+          "Untuk memberikan setiap peranti kredit percuma bulanannya, tapak ini menetapkan kuki yang mengandungi pengenalpasti rawak. Bagi setiap teka-teki yang dibayar dengan kredit percuma, kami menyimpan pengenalpasti tersebut dan hash satu arah alamat IP anda.",
+          "Apabila anda menerbitkan teka-teki yang anda cipta, kami menyimpan perkataan, petunjuk, tajuk dan tambahan lain teka-teki itu supaya pautannya berfungsi, bersama pengenalpasti rawak peranti anda (atau akaun anda) supaya hanya anda yang boleh mengemas kini teka-teki itu dan melihat keputusannya. Apabila anda menyelesaikan teka-teki yang diterbitkan, kami menyimpan masa anda, sama ada anda mendedahkan huruf dan, hanya jika anda menaipnya, nama yang anda berikan; penciptanya dapat melihat semua itu. Satu penyelesaian disimpan bagi setiap peranti, di bawah hash satu arah pengenalpasti peranti tersebut."
         ]
       },
       {
@@ -851,7 +856,10 @@
     "shopClosed": "Pembelian kredit tidak tersedia buat masa ini. Sila kembali sebentar lagi.",
     "checkoutFailed": "Kami tidak dapat membuka halaman pembayaran. Sila cuba lagi.",
     "paddleNote": "Pembayaran diproses oleh Paddle.com, penjual semula dan Merchant of Record kami. Harga termasuk VAT atau cukai jualan jika berkenaan; harga akhir dalam mata wang anda ditunjukkan semasa pembayaran.",
-    "refundsNote": "Bayaran balik diterangkan dalam terma penggunaan."
+    "refundsNote": "Bayaran balik diterangkan dalam terma penggunaan.",
+    "customTitle": "Teka silang kata anda sendiri",
+    "customText": "Membuat dan mengedit teka silang kata anda sendiri adalah percuma. Setiap cetakan PDF dan setiap penerbitan memerlukan {count, plural, other {# kredit}}, jadi kredit percuma cukup untuk dua kali sebulan.",
+    "customLink": "Cipta teka silang kata →"
   },
   "Payments": {
     "checkoutTitle": "Pembayaran",
@@ -1010,7 +1018,14 @@
       "noFit": "Perkataan ini tidak muat: {words}.",
       "noFitHintClassic": "Cuba Susun semula, tambah perkataan yang menghubungkannya dengan yang lain, atau buang satu.",
       "noFitHintScanword": "Cuba Susun semula, tambah perkataan yang menghubungkannya, atau tukar kepada teka silang kata klasik: teka petak memerlukan petak petunjuk di hadapan setiap perkataan.",
-      "print": "Cetak"
+      "print": "Cetak",
+      "publish": "Terbitkan",
+      "publishAgain": "Terbitkan semula",
+      "published": "Diterbitkan · versi {version}",
+      "behind": "Ada perubahan sejak anda menerbitkannya. Terbitkan semula untuk mengemas kini halaman: pautannya kekal sama.",
+      "share": "Kongsi",
+      "results": "Keputusan",
+      "open": "Buka halaman"
     },
     "projects": {
       "title": "Teka silang kata anda",
@@ -1055,6 +1070,55 @@
       "footer": "Cipta teka silang kata anda sendiri: {url}"
     },
     "faq5Question": "Berapakah kos membuat teka silang kata sendiri?",
-    "faq5Answer": "Membuat, mengedit dan membina kekisi adalah percuma. Setiap cetakan memerlukan 5 kredit, jadi 11 kredit percuma yang anda terima setiap bulan cukup untuk dua cetakan."
+    "faq5Answer": "Membuat, mengedit dan membina kekisi adalah percuma. Setiap cetakan memerlukan 5 kredit, jadi 11 kredit percuma yang anda terima setiap bulan cukup untuk dua cetakan.",
+    "publish": {
+      "title": "Terbitkan teka anda",
+      "titleAgain": "Kemas kini teka yang telah diterbitkan",
+      "description": "Halaman yang boleh diselesaikan oleh sesiapa yang ada pautannya, pada telefon atau komputer. Terbitkan semula kemudian dan pautannya kekal sama.",
+      "descriptionAgain": "Halaman pada pautan yang sama akan menerima perubahan anda. Sesiapa yang sedang separuh jalan perlu bermula semula.",
+      "helpHint": "Percuma untuk pemain. Jika dimatikan, tiada semak atau dedah.",
+      "visible": "Jawapan dan mesej anda dihantar bersama halaman, sama seperti mana-mana teka silang kata dalam talian: sesiapa yang membaca kod halaman boleh menemuinya.",
+      "cost": "Kos penerbitan: {count, plural, other {# kredit}}",
+      "cancel": "Batal",
+      "confirm": "Terbitkan",
+      "confirmAgain": "Terbitkan semula",
+      "notYours": "Halaman ini diterbitkan dari peranti atau akaun lain, jadi ia tidak boleh dikemas kini dari sini. Menerbitkan sekarang akan mencipta halaman baharu dengan pautannya sendiri."
+    },
+    "results": {
+      "title": "Keputusan",
+      "started": "Bermula",
+      "solved": "Selesai",
+      "empty": "Belum ada yang menyelesaikannya. Kongsi pautannya!",
+      "earlier": "{count, plural, other {# penyelesaian}} bagi versi terdahulu",
+      "name": "Nama",
+      "time": "Masa",
+      "anonymous": "Tanpa nama",
+      "helped": "dengan bantuan",
+      "refresh": "Muat semula",
+      "loading": "Memuatkan keputusan…"
+    },
+    "play": {
+      "kind": "{format, select, scanword {Teka petak} other {Teka silang kata}} · {count, plural, other {# perkataan}}",
+      "language": "dalam bahasa {language}",
+      "start": "Main",
+      "continue": "Sambung",
+      "reopen": "Lihat kekisi yang anda selesaikan",
+      "share": "Kongsi",
+      "helpOn": "Semak dan dedah adalah percuma untuk teka ini.",
+      "helpOff": "Tiada semak atau dedah untuk teka ini: hanya anda dan petunjuknya.",
+      "updated": "Teka ini telah dikemas kini sejak anda mula, jadi ia bermula semula.",
+      "back": "Kembali ke halaman teka",
+      "gridLabel": "Kekisi kosong, {width} kali {height} petak",
+      "makeOwnTitle": "Cipta teka silang kata anda sendiri",
+      "makeOwnText": "Perkataan anda, petunjuk anda, apa-apa bahasa. Membuatnya percuma; cetak atau kongsi dalam beberapa minit.",
+      "makeOwnCta": "Cipta teka silang kata",
+      "messageTitle": "Mesej daripada pencipta",
+      "nameLabel": "Nama anda untuk keputusan pencipta (pilihan)",
+      "namePlaceholder": "Nama anda",
+      "nameSave": "Tambah nama saya",
+      "nameSaved": "Siap: pencipta akan melihat nama dan masa anda.",
+      "shareText": "Boleh selesaikan teka silang kata ini?",
+      "shareTextTitled": "Boleh selesaikan “{title}”?"
+    }
   }
 }

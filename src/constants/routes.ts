@@ -8,10 +8,7 @@ export const ROUTES = {
   crossword: '/crossword',
   scanword: '/scanword',
   topics: '/topics',
-  /**
-   * The custom maker (`docs/CUSTOM_PLAN.md`): noindex, out of the sitemap and the navigation until
-   * creators can publish (phase 4); then it joins `INDEXABLE_ROUTES`.
-   */
+  /** The custom maker (`docs/CUSTOM_PLAN.md`): indexed and in the sitemap; the navigation link comes with phase 7. */
   custom: '/custom',
   /** One project, `?id=` read from `window.location`. Never indexed. */
   customEdit: '/custom/edit',
@@ -45,6 +42,7 @@ export const INDEXABLE_ROUTES: readonly RouteKey[] = [
   'crossword',
   'scanword',
   'topics',
+  'custom',
   'rules',
   'faq',
   'credits',
@@ -92,3 +90,8 @@ export const PUZZLE_ROUTE_PREFIX = '/p'
 export const puzzlePath = (id: string): string => `${PUZZLE_ROUTE_PREFIX}/${id}`
 
 export const customEditPath = (id: string): string => `${ROUTES.customEdit}?id=${encodeURIComponent(id)}`
+
+/** A published custom puzzle (`docs/CUSTOM_PLAN.md`): one canonical URL, under its language's prefix or `/en/`. */
+export const CUSTOM_PUZZLE_ROUTE_PREFIX = '/c'
+
+export const customPuzzlePath = (id: string): string => `${CUSTOM_PUZZLE_ROUTE_PREFIX}/${id}`

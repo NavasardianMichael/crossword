@@ -1,22 +1,28 @@
 'use client'
 
 import { useState } from 'react'
-import { Hammer, Printer, Shuffle } from 'lucide-react'
+import { BarChart3, ExternalLink, Globe, Hammer, Printer, Share2, Shuffle } from 'lucide-react'
 import { useLocale, useTranslations } from 'next-intl'
 import { useCustomEditorStore } from '@store/custom/editor/store'
 import type { CustomPreview } from '@store/custom/editor/types'
 import { CUSTOM_MIN_WORDS } from '@constants/puzzle'
 import { cn } from '@helpers/cn'
-import { type CustomProject, layoutKey } from '@helpers/custom/project'
+import { type CustomProject, layoutKey, publishKey } from '@helpers/custom/project'
+import { customPuzzleUrl } from '@helpers/custom/published'
+import { ShareDialog } from '@components/puzzle/ShareDialog'
 import { Button } from '@components/ui/Button'
 import { ErrorAlert } from '@components/ui/ErrorAlert'
 import { CustomGridPreview } from './CustomGridPreview'
 import { PrintDialog } from './PrintDialog'
+import { PublishDialog } from './PublishDialog'
+import { ResultsDialog } from './ResultsDialog'
 
 /**
  * The grid, built when the creator asks ("Build the grid", then "Shuffle" for another arrangement):
  * free, from the server's layout. An edit to the words greys the last grid until it is built again;
- * a clue edit shows at once (clues do not move a grid). An up-to-date grid can be printed (paid).
+ * a clue edit shows at once (clues do not move a grid). An up-to-date grid can be printed and
+ * published (both paid). Once published: the link, the results, and a note when the project has
+ * changed since (publishing again updates the same page).
  */
 type Props = {
   project: CustomProject
@@ -30,11 +36,18 @@ type Props = {
 
 export const PreviewPanel = ({ project, ready, unconnectable, leftOut }: Props) => {
   const t = useTranslations('Custom.preview')
+  const play = useTranslations('Custom.play')
   const preview = useCustomEditorStore.use.preview()
   const isPending = useCustomEditorStore.use.isPending()
   const error = useCustomEditorStore.use.error()
   const build = useCustomEditorStore.use.build()
   const [printing, setPrinting] = useState(false)
+  const [publishing, setPublishing] = useState(false)
+  const [sharing, setSharing] = useState(false)
+  const [showResults, setShowResults] = useState(false)
+  const published = project.published ?? null
+  const pageUrl = published ? customPuzzleUrl(published.id, project.lang) : null
+  const behind = published !== null && published.key !== publishKey(project)
 
   const stale = preview !== null && preview.key !== layoutKey(project)
   const grid = preview?.result.ok ? preview.result.grid : null
@@ -69,7 +82,33 @@ export const PreviewPanel = ({ project, ready, unconnectable, leftOut }: Props) 
             {t('print')}
           </Button>
         )}
+        {grid && !stale && (
+          <Button variant='primary' onClick={() => setPublishing(true)} disabled={!canBuild} icon={<Globe aria-hidden className='size-5' />}>
+            {published ? t('publishAgain') : t('publish')}
+          </Button>
+        )}
       </div>
+
+      {published && pageUrl ? (
+        <div className='flex flex-col gap-3 rounded-panel border-2 border-teal-600 bg-teal-100/60 p-4'>
+          <p className='font-display font-bold text-ink-900'>{t('published', { version: published.version })}</p>
+          <a href={pageUrl} target='_blank' rel='noopener' className='break-all text-body-sm font-semibold text-teal-700 underline-offset-4 hover:underline'>
+            {pageUrl}
+          </a>
+          {behind ? <p className='text-body-sm font-semibold text-sun-700'>{t('behind')}</p> : null}
+          <div className='flex flex-wrap gap-2'>
+            <Button variant='outline' size='sm' onClick={() => setSharing(true)} icon={<Share2 aria-hidden className='size-4' />}>
+              {t('share')}
+            </Button>
+            <Button variant='outline' size='sm' onClick={() => setShowResults(true)} icon={<BarChart3 aria-hidden className='size-4' />}>
+              {t('results')}
+            </Button>
+            <Button variant='ghost' size='sm' onClick={() => window.open(pageUrl, '_blank', 'noopener')} icon={<ExternalLink aria-hidden className='size-4' />}>
+              {t('open')}
+            </Button>
+          </div>
+        </div>
+      ) : null}
 
       <div aria-live='polite' className='flex flex-col gap-3'>
         {!ready && <p className='text-body-sm text-ink-700'>{project.rows.some((row) => row.answer.trim()) ? t('notReady') : t('empty', { min: CUSTOM_MIN_WORDS })}</p>}
@@ -96,6 +135,17 @@ export const PreviewPanel = ({ project, ready, unconnectable, leftOut }: Props) 
         </figure>
       )}
       <PrintDialog open={printing} onClose={() => setPrinting(false)} project={project} />
+      <PublishDialog open={publishing} onClose={() => setPublishing(false)} project={project} onPublished={() => setSharing(true)} />
+      {published && pageUrl ? (
+        <>
+          <ShareDialog
+            open={sharing}
+            onClose={() => setSharing(false)}
+            link={{ url: pageUrl, text: project.title.trim() ? play('shareTextTitled', { title: project.title.trim() }) : play('shareText') }}
+          />
+          <ResultsDialog open={showResults} onClose={() => setShowResults(false)} puzzleId={published.id} />
+        </>
+      ) : null}
     </section>
   )
 }

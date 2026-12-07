@@ -5,8 +5,8 @@
   locale-free constants in `constants/routes.ts`.
 - **Metadata:** every page's `generateMetadata` goes through `pageMetadata()` (self-canonical,
   hreflang for all locales + `x-default`, site name and the language's `/og/<locale>.png` preview —
-  a page's `openGraph` replaces the layout's; a shared puzzle gets its own `/og/p/<id>.png`). Personal pages (`/p/[id]`, `/play`, `/history`) pass
-  `noIndex`; `/play` is also disallowed in `robots.ts`, but `/history` (linked from the navigation)
+  a page's `openGraph` replaces the layout's; a shared puzzle gets its own `/og/p/<id>.png`). Personal pages (`/p/[id]`, `/c/[id]`, `/play`, `/history`) pass
+  `noIndex` (a published custom puzzle `/c/[id]` also passes `canonicalLocale`: one language, one canonical URL); `/play` is also disallowed in `robots.ts`, but `/history` (linked from the navigation)
   and `/p/` are not, so crawlers see their `noindex` and link-preview bots can read a shared puzzle. A preview never shows a clue or an answer.
 - **Structured data:** builders in `linkedDataSchema/`; `ContentPage` emits its own (HowTo,
   AboutPage or WebPage + breadcrumb). Bump `CONTENT_UPDATED_AT` (`constants/legal.ts`) with the
@@ -23,8 +23,9 @@
   tested); `store/puzzle/play` sequences them, keeps the clock and saves progress to IndexedDB
   (debounced, flushed on hide/pagehide). An unfinished game with letters in it asks before
   the page is left (`hooks/useLeaveGuard.ts`: `beforeunload`, a confirm on in-app links and Back, and
-  `confirmLeave()` before any router call — New puzzle, the language switch). Typing goes through `foldTyped` / `mergeTyped` from
-  `constants/alphabet.ts` — Armenian `ո` then `ւ` completes `ու` in the cell `ո` went into.
+  `confirmLeave()` before any router call — New puzzle, the language switch). Typing goes through `foldTypedIn` / `mergeTypedIn` from
+  `constants/alphabet.ts` — Armenian `ո` then `ւ` completes `ու` in the cell `ո` went into. The store plays a pool puzzle or a
+  published custom one (`source`, any language tag); a custom puzzle's help is free or off, and it never touches the seen-list.
 - **Accessibility:** the grid is an ARIA grid with one tab stop (roving tabindex), labelled
   cells, a polite live region for checks/reveals/solve, `aria-describedby` to the active clue.
   State is never colour alone (strike-through for wrong, corner flag for revealed). Targets are

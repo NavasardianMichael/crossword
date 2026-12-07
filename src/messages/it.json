@@ -97,7 +97,8 @@
     "dailyDescription": "Ogni giorno un nuovo cruciverba classico, gratis, senza registrazione e uguale per tutti. Esce alle 00:00 UTC. Le soluzioni di ieri sono nella stessa pagina.",
     "customTitle": "Crea un cruciverba personalizzato con le tue parole, gratis",
     "customDescription": "Scrivi le tue parole e le definizioni e ottieni un cruciverba o uno schema svedese con ogni parola al suo posto, in qualsiasi lingua. Crearlo e modificarlo è gratis.",
-    "customEditTitle": "Modifica il tuo cruciverba"
+    "customEditTitle": "Modifica il tuo cruciverba",
+    "customPuzzleDescription": "Un {format, select, scanword {schema svedese} other {cruciverba}} di {count, plural, one {# parola} other {# parole}}, creato dal suo autore. Risolvilo gratis online, dal telefono o dal computer."
   },
   "Formats": {
     "classic": {
@@ -250,7 +251,9 @@
     "faq5Answer": "Sì. Ogni schema che apri viene salvato sul dispositivo con i tuoi progressi, e continua a funzionare senza connessione. Per gli schemi nuovi serve internet.",
     "faq6Question": "E se una definizione è sbagliata?",
     "faq6Answer": "Apri il menu ⋯ sopra la griglia e scegli «Segnala una definizione». Quando tre giocatori diversi segnalano la stessa, viene ritirata e non compare più.",
-    "faqMore": "Tutte le domande e le risposte →"
+    "faqMore": "Tutte le domande e le risposte →",
+    "faq7Question": "Posso creare un cruciverba con le mie parole?",
+    "faq7Answer": "Sì, in qualsiasi lingua: scrivi o incolla le tue parole e definizioni, e ognuna trova posto in un cruciverba classico o in uno schema svedese. Creare e modificare è gratis; stamparlo in PDF o pubblicarlo come pagina da far risolvere ad altri costa 5 crediti ogni volta, quindi i crediti gratuiti ne coprono due al mese. Questi schemi non li scrive nessuna IA."
   },
   "CrosswordPage": {
     "hero": {
@@ -556,7 +559,8 @@
       "allCorrect": "Tutto ciò che hai controllato è giusto",
       "revealed": "{count, plural, one {# lettera rivelata} other {# lettere rivelate}}",
       "solved": "Schema risolto in {seconds, plural, one {# secondo} other {# secondi}}!"
-    }
+    },
+    "deviceKeyboard": "Scrivi qui con la tua tastiera"
   },
   "Rules": {
     "title": "Come si gioca",
@@ -751,7 +755,8 @@
         "title": "Sul nostro server",
         "paragraphs": [
           "Memorizziamo i puzzle creati, in modo che un link condiviso apra la stessa griglia. Quando segnali una definizione, conserviamo la segnalazione con un hash unidirezionale del tuo indirizzo IP, solo per evitare che una singola persona elimini una definizione da sola. Contiamo anche in modo anonimo come vengono giocati i puzzle (risolti, quali parole sono state svelate) per calibrare la difficoltà.",
-          "Per offrire a ciascun dispositivo i suoi crediti gratuiti del mese, il sito imposta un cookie contenente un identificatore casuale. Per ogni puzzle pagato con crediti gratuiti, conserviamo tale identificatore e un hash unidirezionale del tuo indirizzo IP."
+          "Per offrire a ciascun dispositivo i suoi crediti gratuiti del mese, il sito imposta un cookie contenente un identificatore casuale. Per ogni puzzle pagato con crediti gratuiti, conserviamo tale identificatore e un hash unidirezionale del tuo indirizzo IP.",
+          "Quando pubblichi un puzzle che hai creato, conserviamo parole, definizioni, titolo e gli altri extra perché il suo link funzioni, insieme all'identificatore casuale del tuo dispositivo (o al tuo account), così che solo tu possa aggiornarlo e vederne i risultati. Quando risolvi un puzzle pubblicato, conserviamo il tuo tempo, se hai rivelato lettere e, solo se lo scrivi, il nome che indichi; chi ha creato il puzzle li vede. Conserviamo una sola soluzione per dispositivo, associata a un hash unidirezionale dell'identificatore del dispositivo."
         ]
       },
       {
@@ -851,7 +856,10 @@
     "shopClosed": "L'acquisto di crediti non è al momento disponibile. Riprova a breve.",
     "checkoutFailed": "Impossibile aprire la pagina di pagamento. Riprova.",
     "paddleNote": "I pagamenti sono gestiti da Paddle.com, il nostro rivenditore e Merchant of Record. I prezzi includono l'IVA o le tasse sulle vendite ove applicabili; il prezzo finale nella tua valuta è mostrato al momento del pagamento.",
-    "refundsNote": "I rimborsi sono regolati nei termini di utilizzo."
+    "refundsNote": "I rimborsi sono regolati nei termini di utilizzo.",
+    "customTitle": "Il tuo cruciverba",
+    "customText": "Creare e modificare il tuo cruciverba è gratis. Ogni stampa in PDF e ogni pubblicazione costa {count, plural, one {# credito} other {# crediti}}, quindi i crediti gratuiti ne coprono due al mese.",
+    "customLink": "Crea un cruciverba →"
   },
   "Payments": {
     "checkoutTitle": "Cassa",
@@ -1010,7 +1018,14 @@
       "noFit": "Queste parole non sono entrate: {words}.",
       "noFitHintClassic": "Prova Mescola, aggiungi una parola che le colleghi alle altre o togline una.",
       "noFitHintScanword": "Prova Mescola, aggiungi una parola che le colleghi o passa al cruciverba classico: lo schema svedese ha bisogno di una casella con la definizione davanti a ogni parola.",
-      "print": "Stampa"
+      "print": "Stampa",
+      "publish": "Pubblica",
+      "publishAgain": "Pubblica di nuovo",
+      "published": "Pubblicato · versione {version}",
+      "behind": "Modificato dopo la pubblicazione. Pubblica di nuovo per aggiornare la pagina: il link resta lo stesso.",
+      "share": "Condividi",
+      "results": "Risultati",
+      "open": "Apri la pagina"
     },
     "projects": {
       "title": "I tuoi cruciverba",
@@ -1055,6 +1070,55 @@
       "footer": "Crea il tuo cruciverba: {url}"
     },
     "faq5Question": "Quanto costa il creatore di cruciverba?",
-    "faq5Answer": "Creare, modificare e costruire la griglia è gratis. La stampa costa 5 crediti, quindi gli 11 crediti gratuiti che ricevi ogni mese bastano per due stampe."
+    "faq5Answer": "Creare, modificare e costruire la griglia è gratis. La stampa costa 5 crediti, quindi gli 11 crediti gratuiti che ricevi ogni mese bastano per due stampe.",
+    "publish": {
+      "title": "Pubblica il tuo cruciverba",
+      "titleAgain": "Aggiorna il cruciverba pubblicato",
+      "description": "Una pagina che chiunque abbia il link può risolvere, dal telefono o dal computer. Se pubblichi di nuovo più avanti, il link resta lo stesso.",
+      "descriptionAgain": "La pagina allo stesso link riceve le tue modifiche. Chi è a metà ricomincia da capo.",
+      "helpHint": "Gratis per chi gioca. Se lo disattivi, niente controlli né aiuti.",
+      "visible": "Le risposte e il tuo messaggio viaggiano con la pagina, come in qualsiasi cruciverba online: chi legge il codice della pagina può trovarli.",
+      "cost": "Costo di pubblicazione: {count, plural, one {# credito} other {# crediti}}",
+      "cancel": "Annulla",
+      "confirm": "Pubblica",
+      "confirmAgain": "Pubblica di nuovo",
+      "notYours": "Questa pagina è stata pubblicata da un altro dispositivo o account, quindi non si può aggiornare da qui. Pubblicando ora crei una nuova pagina con un link tutto suo."
+    },
+    "results": {
+      "title": "Risultati",
+      "started": "Iniziati",
+      "solved": "Risolti",
+      "empty": "Nessuno l'ha ancora risolto. Condividi il link!",
+      "earlier": "{count, plural, one {# persona l'ha risolto} other {# persone l'hanno risolto}} nelle versioni precedenti",
+      "name": "Nome",
+      "time": "Tempo",
+      "anonymous": "Senza nome",
+      "helped": "con aiuto",
+      "refresh": "Aggiorna",
+      "loading": "Caricamento dei risultati…"
+    },
+    "play": {
+      "kind": "{format, select, scanword {Schema svedese} other {Cruciverba}} · {count, plural, one {# parola} other {# parole}}",
+      "language": "lingua: {language}",
+      "start": "Gioca",
+      "continue": "Continua",
+      "reopen": "Vedi la tua griglia risolta",
+      "share": "Condividi",
+      "helpOn": "Su questo schema controllare e rivelare è gratis.",
+      "helpOff": "Niente controlli né aiuti qui: solo tu e le definizioni.",
+      "updated": "Lo schema è stato aggiornato da quando hai iniziato, quindi si ricomincia da capo.",
+      "back": "Torna alla pagina dello schema",
+      "gridLabel": "La griglia vuota, {width} per {height} caselle",
+      "makeOwnTitle": "Crea il tuo cruciverba",
+      "makeOwnText": "Le tue parole, le tue definizioni, in qualsiasi lingua. Crearlo è gratis; stampalo o condividilo in pochi minuti.",
+      "makeOwnCta": "Crea un cruciverba",
+      "messageTitle": "Un messaggio dall'autore",
+      "nameLabel": "Il tuo nome nei risultati dell'autore (facoltativo)",
+      "namePlaceholder": "Il tuo nome",
+      "nameSave": "Aggiungi il mio nome",
+      "nameSaved": "Fatto: l'autore vedrà il tuo nome e il tuo tempo.",
+      "shareText": "Riesci a risolvere questo cruciverba?",
+      "shareTextTitled": "Riesci a risolvere «{title}»?"
+    }
   }
 }

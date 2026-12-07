@@ -192,6 +192,62 @@ model CustomPrint {
 
   @@index([holder, createdAt])
 }
+/// A published custom puzzle (`docs/CUSTOM_PLAN.md`): the page `/[lang]/c/<id>`. Not a `Puzzle`: its
+/// words are the creator's, never pool entries. Republishing keeps the id and bumps `version`; solvers
+/// part-way through an older version start over.
+model CustomPuzzle {
+  /// 10 base62 characters, like `Puzzle.id`.
+  id            String       @id
+  /// The device project it was published from (`helpers/custom/project.ts`), so the editor finds it again.
+  projectId     String?
+  /// `user:<id>` or `guest:<id>`, as in `FreeSpend`: only this holder may republish or read the results.
+  ownerHolder   String
+  version       Int          @default(1)
+  /// The puzzle's language, a BCP-47 tag (any language, not only the 33).
+  lang          String
+  format        PuzzleFormat
+  /// `LAYOUT_VERSION` of the engine that laid it out.
+  layoutVersion Int
+  /// The `CustomPuzzleView` minus id, version and dates, solution included: it travels with the page.
+  data          Json
+  helpAllowed   Boolean
+  /// Phase 6: a signed-in creator's opt-in to the gallery; indexed once it passes the checks.
+  isPublic      Boolean      @default(false)
+  indexedAt     DateTime?
+  unlistedAt    DateTime?
+  reportCount   Int          @default(0)
+  /// Boards started (a device's first start of a version) and solves recorded, over every version.
+  playCount     Int          @default(0)
+  solveCount    Int          @default(0)
+  publishedAt   DateTime     @default(now())
+  updatedAt     DateTime     @updatedAt
+
+  solves CustomSolve[]
+
+  @@index([ownerHolder, updatedAt])
+  @@index([projectId])
+}
+
+/// A solve of a published custom puzzle: one per device per version. The name is optional and typed by
+/// the solver; the creator sees names, times and counts.
+model CustomSolve {
+  id        String       @id @default(uuid())
+  puzzleId  String
+  puzzle    CustomPuzzle @relation(fields: [puzzleId], references: [id], onDelete: Cascade)
+  version   Int
+  /// Up to 40 characters; null when the solver gave none.
+  name      String?
+  seconds   Int
+  /// The solver revealed letters on the way.
+  helped    Boolean      @default(false)
+  /// SHA-256 of the solver's holder (account or guest device): one solve per device per version.
+  deviceKey String
+  createdAt DateTime     @default(now())
+
+  @@unique([puzzleId, version, deviceKey])
+  @@index([puzzleId, createdAt])
+}
+
 
 enum PuzzleFormat {
   classic

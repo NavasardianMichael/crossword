@@ -24,7 +24,7 @@ Credits, no subscription. Setup steps: [PADDLE_SETUP.md](PADDLE_SETUP.md).
   hour. A puzzle paid wholly with bought credits never passes through it.
 - Free play (inline generation for a puzzle paid wholly with free credits, and the refill job) may spend 70%
   of the daily Gemini budget (`config.gemini.freeShare`); the rest is kept for puzzles that spend bought credits.
-- Opening a stored puzzle (shared link, history, the daily) is always free. **Building** one, **help on the board** (check, reveal, clear wrong letters) and **printing a custom puzzle** are charged.
+- Opening a stored puzzle (shared link, history, the daily) is always free. **Building** one, **help on the board** (check, reveal, clear wrong letters) and **printing or publishing a custom puzzle** are charged. Help on a published custom puzzle is free (or off, as its creator chose).
 
 ## Price of a puzzle (credits)
 
@@ -62,8 +62,8 @@ since help costs no Gemini call.
 ## Price of a custom puzzle (credits)
 
 The custom maker (`docs/CUSTOM_PLAN.md`): making, editing and building the grid (`POST /custom/layout`)
-are free. `CUSTOM_ACTION_CREDITS` (5) in the puzzle twins is the price of a **print** and, from phase 4, of
-publishing a version — so the monthly free credits cover two.
+are free. `CUSTOM_ACTION_CREDITS` (5) in the puzzle twins is the price of a **print** and of **publishing a
+version** — so the monthly free credits cover two. The credits page and the home FAQ say so.
 
 - `POST /custom/print` lays the words out again on the server and charges in the transaction that writes
   its receipt (`CustomPrint`): free credits first, then bought ones, the same refusals as a puzzle
@@ -73,6 +73,10 @@ publishing a version — so the monthly free credits cover two.
 - The PDF is built on the device. A receipt pays again for **the same words, clues, language, format and
   seed** for 10 minutes, until the device reports the PDF made (`POST /custom/print/:receipt/done`): a PDF
   that failed after the charge is retried for free. Anything else is a new print.
+- `POST /custom/publish` lays the words out again and charges in the transaction that writes the page
+  (`CustomPuzzle`) or, republishing, bumps its version — every publish pays, even with nothing changed.
+  `FreeSpend.puzzleId` / `CreditEntry.puzzleId` hold `<puzzle id>:<version>`. Only the holder who published
+  it may republish (403 otherwise, charging nothing). Solving a published puzzle, and its help, are free.
 
 ## Credit packs (one-time, credits never expire)
 
@@ -115,11 +119,12 @@ The real price is the Paddle price (`PADDLE_PRICE_ID_*`). Paddle localizes the c
 
 | Table | One row per | Notes |
 |---|---|---|
-| `CreditEntry` | balance change | append-only, in tenths: `delta`, `balanceAfter`, `reason` (`purchase`/`generation`/`check`/`reveal`/`clearWrong`/`customPrint`/`customPublish`/`refund`), `puzzleId` (a print's receipt for `customPrint`), `paymentId`, `adjustmentId` |
+| `CreditEntry` | balance change | append-only, in tenths: `delta`, `balanceAfter`, `reason` (`purchase`/`generation`/`check`/`reveal`/`clearWrong`/`customPrint`/`customPublish`/`refund`), `puzzleId` (a print's receipt for `customPrint`, `<id>:<version>` for `customPublish`), `paymentId`, `adjustmentId` |
 | `Payment` | Paddle transaction (`txn_…`) | `pending` at checkout → `completed`/`failed`/`refunded`; customer `total`, `tax`, Paddle `fee`, our `earnings` (cents, `currency`), `payoutEarnings` (payout currency), `paymentMethod`, `refundedCredits` |
 | `PaymentEvent` | Paddle webhook | raw payload, `processedAt`; redeliveries are handled once |
 | `FreeSpend` | puzzle, help or custom print that took free credits | `month`, `holder` (`user:<id>`/`guest:<id>`), `ipKey`, `amount` in tenths (a holder's month adds up to at most 110), `reason` (`generation`/`check`/`reveal`/`clearWrong`/`customPrint`/`customPublish`) |
 | `CustomPrint` | paid print of a custom puzzle (its receipt) | `holder`, `contentKey` (SHA-256 of what was paid for), `lang`, `format`, `words`, `usedAt` (the PDF was made) |
+| `CustomPuzzle` | published custom puzzle (`/[lang]/c/<id>`) | `ownerHolder` (who may republish and read results), `version` (one charge each), `data` (the page, solution included), `playCount`, `solveCount` |
 
 ```sql
 -- Revenue per month, in the payout currency

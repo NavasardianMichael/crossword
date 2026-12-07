@@ -1,5 +1,5 @@
-import type { Direction, PuzzleView } from '@constants/puzzle'
-import { isLetterCell, type PuzzleModel } from './model'
+import type { Direction } from '@constants/puzzle'
+import { type BoardPuzzle, isLetterCell, type PuzzleModel } from './model'
 
 /**
  * Where typing goes: a letter cell and a direction. Pure functions of the puzzle, so the
@@ -24,18 +24,18 @@ export const activeWord = (model: PuzzleModel, cursor: Cursor): number => {
 export const normalize = (model: PuzzleModel, cursor: Cursor): Cursor =>
   wordIn(model, cursor.cell, cursor.dir) >= 0 ? cursor : { ...cursor, dir: other(cursor.dir) }
 
-export const startOfWord = (puzzle: PuzzleView, model: PuzzleModel, word: number): Cursor => ({
+export const startOfWord = (puzzle: BoardPuzzle, model: PuzzleModel, word: number): Cursor => ({
   cell: model.wordCells[word]![0]!,
   dir: puzzle.words[word]!.dir,
 })
 
 /** The first empty cell of a word, or its first cell when it is full. */
-export const firstEmptyOfWord = (puzzle: PuzzleView, model: PuzzleModel, entries: readonly string[], word: number): Cursor => {
+export const firstEmptyOfWord = (puzzle: BoardPuzzle, model: PuzzleModel, entries: readonly string[], word: number): Cursor => {
   const cells = model.wordCells[word]!
   return { cell: cells.find((cell) => !entries[cell]) ?? cells[0]!, dir: puzzle.words[word]!.dir }
 }
 
-export const initialCursor = (puzzle: PuzzleView, model: PuzzleModel): Cursor => startOfWord(puzzle, model, 0)
+export const initialCursor = (puzzle: BoardPuzzle, model: PuzzleModel): Cursor => startOfWord(puzzle, model, 0)
 
 /** A tap on a cell: the same cell again flips direction (where it can); a new one keeps it if possible. */
 export const selectCell = (model: PuzzleModel, cursor: Cursor, cell: number): Cursor => {
@@ -54,7 +54,7 @@ export const toggleDirection = (model: PuzzleModel, cursor: Cursor): Cursor => s
  * the cursor stays put.
  */
 export const afterType = (
-  puzzle: PuzzleView,
+  puzzle: BoardPuzzle,
   model: PuzzleModel,
   entries: readonly string[],
   cursor: Cursor,
@@ -71,14 +71,14 @@ export const afterType = (
 }
 
 /** Backspace on an empty cell: one cell back within the word, staying at its start. */
-export const previousInWord = (puzzle: PuzzleView, model: PuzzleModel, cursor: Cursor): Cursor => {
+export const previousInWord = (puzzle: BoardPuzzle, model: PuzzleModel, cursor: Cursor): Cursor => {
   const word = activeWord(model, cursor)
   const cells = model.wordCells[word]!
   const index = cells.indexOf(cursor.cell)
   return index > 0 ? { cell: cells[index - 1]!, dir: puzzle.words[word]!.dir } : cursor
 }
 
-export const edgeOfWord = (puzzle: PuzzleView, model: PuzzleModel, cursor: Cursor, end: boolean): Cursor => {
+export const edgeOfWord = (puzzle: BoardPuzzle, model: PuzzleModel, cursor: Cursor, end: boolean): Cursor => {
   const word = activeWord(model, cursor)
   const cells = model.wordCells[word]!
   return { cell: end ? cells[cells.length - 1]! : cells[0]!, dir: puzzle.words[word]!.dir }
@@ -89,7 +89,7 @@ export const edgeOfWord = (puzzle: PuzzleView, model: PuzzleModel, cursor: Curso
  * word that way), as in most crossword apps; otherwise it moves to the next letter cell in
  * that direction, jumping over blocks and clue cells.
  */
-export const moveCursor = (puzzle: PuzzleView, model: PuzzleModel, cursor: Cursor, key: ArrowKey): Cursor => {
+export const moveCursor = (puzzle: BoardPuzzle, model: PuzzleModel, cursor: Cursor, key: ArrowKey): Cursor => {
   const dir: Direction = key === 'left' || key === 'right' ? 'across' : 'down'
   if (dir !== cursor.dir && wordIn(model, cursor.cell, dir) >= 0) return { ...cursor, dir }
 
@@ -110,7 +110,7 @@ export const moveCursor = (puzzle: PuzzleView, model: PuzzleModel, cursor: Curso
  * empty cell. `unfinishedOnly` skips words already full; with none left it stays.
  */
 export const nextWord = (
-  puzzle: PuzzleView,
+  puzzle: BoardPuzzle,
   model: PuzzleModel,
   entries: readonly string[],
   cursor: Cursor,

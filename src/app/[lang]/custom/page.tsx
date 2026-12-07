@@ -10,14 +10,14 @@ import { Section } from '@components/ui/layout/Section'
 
 /**
  * The custom crossword maker's landing page: the editor right under the headline, the creator's
- * projects, how it works and the FAQ. `noIndex` and off the sitemap and navigation until creators
- * can print and publish (`docs/CUSTOM_PLAN.md`, phase 4); phase 7 gives it its full SEO.
+ * projects, how it works and the FAQ. Indexed and in the sitemap since creators can print and publish
+ * (`docs/CUSTOM_PLAN.md`, phase 4); the navigation link and its full SEO come with phase 7.
  */
 const STEP_COUNT = 4
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations('Seo')
-  return pageMetadata({ path: ROUTES.custom, title: t('customTitle'), description: t('customDescription'), noIndex: true })
+  return pageMetadata({ path: ROUTES.custom, title: t('customTitle'), description: t('customDescription') })
 }
 
 export default async function CustomPage() {

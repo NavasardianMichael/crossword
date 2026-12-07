@@ -46,9 +46,12 @@ import { Timer } from './Timer'
  *
  * `fullscreen`: the toggle into and out of `FocusBoard` (a button, or an item of the compact
  * menu); while it is active only the actions show, without the clock.
+ *
+ * A published custom puzzle (`help` free or off): help carries no price, or is not offered at
+ * all; there is no new puzzle, PDF or clue report.
  */
 type ToolbarProps = {
-  compact?: { onNewPuzzle: () => void; onShare: () => void; onShowClues?: () => void; creating: boolean }
+  compact?: { onNewPuzzle?: () => void; onShare: () => void; onShowClues?: () => void; creating?: boolean }
   fullscreen?: { active: boolean; onToggle: () => void }
   className?: string
 }
@@ -62,6 +65,8 @@ export const Toolbar = ({ compact, fullscreen, className }: ToolbarProps) => {
   const tAll = useTranslations()
   const format = useFormatter()
   const puzzle = usePlayStore.use.puzzle()
+  const pool = usePlayStore((state) => state.source?.kind === 'pool')
+  const help = usePlayStore.use.help()
   const status = usePlayStore.use.status()
   const settings = usePlayStore.use.settings()
   const check = usePlayStore.use.check()
@@ -89,17 +94,22 @@ export const Toolbar = ({ compact, fullscreen, className }: ToolbarProps) => {
   const busy = Boolean(helping)
   const close = () => setOverlay('none')
 
-  /** A menu label with its price after it: the number, then the coin. */
-  const priced = (text: string, credits: number) => (
-    <span className='flex items-center justify-between gap-4'>
-      <span>{text}</span>
-      <span className='flex items-center gap-1 text-caption font-bold text-ink-500'>
-        <span aria-hidden className='tabular-nums'>{format.number(credits)}</span>
-        <Coins aria-hidden className='size-3.5 shrink-0 text-coral-600' />
-        <span className='sr-only'>{tAll('Billing.credits', { count: credits })}</span>
+  /** A menu label with its price after it: the number, then the coin. Free help has none. */
+  const priced = (text: string, credits: number) =>
+    help !== 'paid' ? (
+      text
+    ) : (
+      <span className='flex items-center justify-between gap-4'>
+        <span>{text}</span>
+        <span className='flex items-center gap-1 text-caption font-bold text-ink-500'>
+          <span aria-hidden className='tabular-nums'>
+            {format.number(credits)}
+          </span>
+          <Coins aria-hidden className='size-3.5 shrink-0 text-coral-600' />
+          <span className='sr-only'>{tAll('Billing.credits', { count: credits })}</span>
+        </span>
       </span>
-    </span>
-  )
+    )
 
   // Keyed `check:word`, `reveal:puzzle`…: the compact menu holds both sets at once.
   const scopeItems = (action: Exclude<HelpAction, 'clearWrong'>) =>
@@ -108,26 +118,57 @@ export const Toolbar = ({ compact, fullscreen, className }: ToolbarProps) => {
       label: priced(t(`${action}.${scope}`), helpCredits(action, scope)),
     }))
 
+  const helps = help !== 'off'
   const moreItems: MenuProps['items'] = [
-    {
-      key: 'clearWrong',
-      label: priced(t('clearWrong'), CLEAR_WRONG_CREDITS),
-      icon: <Eraser aria-hidden className={icon} />,
-      disabled: !playing || busy,
-    },
+    ...(helps
+      ? [
+          {
+            key: 'clearWrong',
+            label: priced(t('clearWrong'), CLEAR_WRONG_CREDITS),
+            icon: <Eraser aria-hidden className={icon} />,
+            disabled: !playing || busy,
+          },
+        ]
+      : []),
     { key: 'settings', label: t('settings.label'), icon: <Settings2 aria-hidden className={icon} /> },
-    { key: 'pdf', label: t('pdf.open'), icon: <FileDown aria-hidden className={icon} /> },
-    { key: 'report', label: t('report.open'), icon: <Flag aria-hidden className={icon} /> },
+    ...(pool
+      ? [
+          { key: 'pdf', label: t('pdf.open'), icon: <FileDown aria-hidden className={icon} /> },
+          { key: 'report', label: t('report.open'), icon: <Flag aria-hidden className={icon} /> },
+        ]
+      : []),
   ]
   const compactItems: MenuProps['items'] = [
-    { key: 'newPuzzle', label: t('newPuzzle'), icon: <Plus aria-hidden className={icon} /> },
+    ...(compact?.onNewPuzzle
+      ? [{ key: 'newPuzzle', label: t('newPuzzle'), icon: <Plus aria-hidden className={icon} /> }]
+      : []),
     { key: 'share', label: t('share'), icon: <Share2 aria-hidden className={icon} /> },
-    ...(compact?.onShowClues ? [{ key: 'clues', label: t('allClues'), icon: <ListOrdered aria-hidden className={icon} /> }] : []),
-    ...(fullscreen ? [{ key: 'fullscreen', label: t('fullscreen.enter'), icon: <Maximize aria-hidden className={icon} /> }] : []),
+    ...(compact?.onShowClues
+      ? [{ key: 'clues', label: t('allClues'), icon: <ListOrdered aria-hidden className={icon} /> }]
+      : []),
+    ...(fullscreen
+      ? [{ key: 'fullscreen', label: t('fullscreen.enter'), icon: <Maximize aria-hidden className={icon} /> }]
+      : []),
     { type: 'divider' },
-    { key: 'check', label: t('check.label'), icon: <CheckCheck aria-hidden className={icon} />, disabled: !playing || busy, children: scopeItems('check') },
-    { key: 'reveal', label: t('reveal.label'), icon: <Eye aria-hidden className={icon} />, disabled: !playing || busy, children: scopeItems('reveal') },
-    { type: 'divider' },
+    ...(helps
+      ? [
+          {
+            key: 'check',
+            label: t('check.label'),
+            icon: <CheckCheck aria-hidden className={icon} />,
+            disabled: !playing || busy,
+            children: scopeItems('check'),
+          },
+          {
+            key: 'reveal',
+            label: t('reveal.label'),
+            icon: <Eye aria-hidden className={icon} />,
+            disabled: !playing || busy,
+            children: scopeItems('reveal'),
+          },
+          { type: 'divider' as const },
+        ]
+      : []),
     ...moreItems,
   ]
 
@@ -140,7 +181,7 @@ export const Toolbar = ({ compact, fullscreen, className }: ToolbarProps) => {
     } else if (action === 'clearWrong') void clearWrong()
     else if (action === 'clues') compact?.onShowClues?.()
     else if (action === 'share') compact?.onShare()
-    else if (action === 'newPuzzle') compact?.onNewPuzzle()
+    else if (action === 'newPuzzle') compact?.onNewPuzzle?.()
     else if (action === 'fullscreen') fullscreen?.onToggle()
     else setOverlay(action as Overlay)
   }
@@ -173,30 +214,42 @@ export const Toolbar = ({ compact, fullscreen, className }: ToolbarProps) => {
     </Dropdown>
   ) : (
     <>
-      <Dropdown disabled={!playing || busy} trigger={['click']} menu={{ items: scopeItems('check'), onClick: onMenu }}>
-        <Button
-          variant='secondary'
-          size='sm'
-          className={tool}
-          aria-label={t('check.label')}
-          loading={helping?.action === 'check'}
-          icon={<CheckCheck aria-hidden className='size-5' />}
-        >
-          <span className={label}>{t('check.label')}</span>
-        </Button>
-      </Dropdown>
-      <Dropdown disabled={!playing || busy} trigger={['click']} menu={{ items: scopeItems('reveal'), onClick: onMenu }}>
-        <Button
-          variant='sun'
-          size='sm'
-          className={tool}
-          aria-label={t('reveal.label')}
-          loading={helping?.action === 'reveal'}
-          icon={<Eye aria-hidden className='size-5' />}
-        >
-          <span className={label}>{t('reveal.label')}</span>
-        </Button>
-      </Dropdown>
+      {helps ? (
+        <>
+          <Dropdown
+            disabled={!playing || busy}
+            trigger={['click']}
+            menu={{ items: scopeItems('check'), onClick: onMenu }}
+          >
+            <Button
+              variant='secondary'
+              size='sm'
+              className={tool}
+              aria-label={t('check.label')}
+              loading={helping?.action === 'check'}
+              icon={<CheckCheck aria-hidden className='size-5' />}
+            >
+              <span className={label}>{t('check.label')}</span>
+            </Button>
+          </Dropdown>
+          <Dropdown
+            disabled={!playing || busy}
+            trigger={['click']}
+            menu={{ items: scopeItems('reveal'), onClick: onMenu }}
+          >
+            <Button
+              variant='sun'
+              size='sm'
+              className={tool}
+              aria-label={t('reveal.label')}
+              loading={helping?.action === 'reveal'}
+              icon={<Eye aria-hidden className='size-5' />}
+            >
+              <span className={label}>{t('reveal.label')}</span>
+            </Button>
+          </Dropdown>
+        </>
+      ) : null}
       <Dropdown trigger={['click']} placement='bottomRight' menu={{ items: moreItems, onClick: onMenu }}>
         <Button
           variant='outline'
@@ -215,7 +268,13 @@ export const Toolbar = ({ compact, fullscreen, className }: ToolbarProps) => {
           aria-label={t(fullscreen.active ? 'fullscreen.exit' : 'fullscreen.enter')}
           aria-pressed={fullscreen.active}
           onClick={fullscreen.onToggle}
-          icon={fullscreen.active ? <Minimize aria-hidden className='size-5' /> : <Maximize aria-hidden className='size-5' />}
+          icon={
+            fullscreen.active ? (
+              <Minimize aria-hidden className='size-5' />
+            ) : (
+              <Maximize aria-hidden className='size-5' />
+            )
+          }
         />
       ) : null}
     </>
@@ -249,9 +308,11 @@ export const Toolbar = ({ compact, fullscreen, className }: ToolbarProps) => {
           </>
         }
       >
-        <p className='rounded-control border-2 border-line-subtle bg-sun-100 p-3 text-center text-body-sm font-bold'>
-          {tAll('Billing.helpCost', { count: REVEAL_CREDITS.puzzle })}
-        </p>
+        {help === 'paid' ? (
+          <p className='rounded-control border-2 border-line-subtle bg-sun-100 p-3 text-center text-body-sm font-bold'>
+            {tAll('Billing.helpCost', { count: REVEAL_CREDITS.puzzle })}
+          </p>
+        ) : null}
       </Dialog>
       <PaymentRefusalDialog error={helpError?.error} onClose={dismissHelpError} price={refusedPrice} subject='help' />
       <Dialog open={overlay === 'settings'} onClose={close} title={t('settings.label')} variant='sheet'>
@@ -264,8 +325,12 @@ export const Toolbar = ({ compact, fullscreen, className }: ToolbarProps) => {
           />
         </div>
       </Dialog>
-      <PdfDialog open={overlay === 'pdf'} onClose={close} />
-      <ReportDialog open={overlay === 'report'} onClose={close} />
+      {pool ? (
+        <>
+          <PdfDialog open={overlay === 'pdf'} onClose={close} />
+          <ReportDialog open={overlay === 'report'} onClose={close} />
+        </>
+      ) : null}
     </div>
   )
 }

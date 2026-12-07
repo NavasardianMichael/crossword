@@ -27,6 +27,8 @@ export type Progress = {
   checks: number
   reveals: number
   revealedWordIds: number[]
+  /** A custom puzzle's version: progress on an older one starts over. */
+  version?: number
   updatedAt: number
 }
 

@@ -1,8 +1,17 @@
 import { createHash, randomBytes } from 'node:crypto'
 import { type BillingStatus, billingStatus, chargeForCustom, holderOf } from './billing.js'
 import { config } from '../config.js'
-import { checkCustomItems, type CustomGrid, type CustomItem, type CustomLayoutView, isCustomListReady } from '../lib/custom.js'
+import {
+  checkCustomItems,
+  type CustomGrid,
+  type CustomItem,
+  type CustomLayoutView,
+  type CustomPuzzleView,
+  type CustomResultsView,
+  isCustomListReady,
+} from '../lib/custom.js'
 import { layoutCustom } from '../lib/layout/custom.js'
+import { LAYOUT_VERSION } from '../lib/layout/index.js'
 import type { Payer } from '../lib/payer.js'
 import { prisma } from '../lib/prisma.js'
 import type { PuzzleFormat } from '../lib/puzzle.js'
@@ -60,10 +69,10 @@ export const previewCustomLayout = (request: CustomLayoutRequest): CustomLayoutV
 export const PRINT_RECEIPT_MS = 10 * 60 * 1000
 
 /**
- * A print is paid, so it may wait for its layout longer than a preview: the same seed then always
- * reaches the grid the preview showed (attempts run in a fixed order).
+ * A print or a publish is paid, so it may wait for its layout longer than a preview: the same seed
+ * then always reaches the grid the preview showed (attempts run in a fixed order).
  */
-const PRINT_BUDGET_MS = 1000
+const PAID_BUDGET_MS = 1000
 
 const RECEIPT_PATTERN = /^[A-Za-z0-9_-]{22}$/
 
@@ -91,7 +100,7 @@ export type CustomPrintView = {
  * receipt. With a receipt still good for these exact words, it answers again without charging.
  */
 export const printCustom = async (payer: Payer, request: CustomLayoutRequest, receipt?: string): Promise<CustomPrintView> => {
-  const result = layOut(request, PRINT_BUDGET_MS)
+  const result = layOut(request, PAID_BUDGET_MS)
   // The device prints only a grid it has; words that did not fit are a stale or forged request.
   if (!result.ok) throw invalidList()
   const grid = toGrid(result.layout)
@@ -119,4 +128,171 @@ export const printCustom = async (payer: Payer, request: CustomLayoutRequest, re
 /** The device made the PDF: the receipt is spent. Only its holder can spend it; anything else is a no-op. */
 export const spendPrintReceipt = async (payer: Payer, receipt: string): Promise<void> => {
   await prisma.customPrint.updateMany({ where: { id: receipt, holder: holderOf(payer), usedAt: null }, data: { usedAt: new Date() } })
+}
+
+// --- Publish ----------------------------------------------------------------------------------
+
+const PUZZLE_ID_ALPHABET = '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz'
+const newCustomPuzzleId = (): string =>
+  [...randomBytes(10)].map((byte) => PUZZLE_ID_ALPHABET[byte % PUZZLE_ID_ALPHABET.length]).join('')
+
+export type CustomPublishRequest = CustomLayoutRequest & {
+  /** Republishing: the puzzle to update (its creator only). */
+  puzzleId?: string
+  /** The device project it comes from. */
+  projectId?: string
+  title: string
+  instructions: string
+  wordBank: boolean
+  helpAllowed: boolean
+  completionMessage: string
+}
+
+export type CustomPublishView = {
+  id: string
+  version: number
+  /** The balance after the charge; null while billing is off. */
+  billing: BillingStatus | null
+}
+
+type StoredView = Omit<CustomPuzzleView, 'id' | 'version' | 'publishedAt' | 'updatedAt'>
+
+const notFound = () => new HttpError(404, 'Puzzle not found', 404)
+const notOwner = () => new HttpError(403, 'Not your puzzle', 403)
+
+/**
+ * POST /custom/publish: the server lays the words out again (never trusting a grid from the
+ * device) and writes the page, charging `CUSTOM_ACTION_CREDITS` in the same transaction. With a
+ * `puzzleId` it republishes: same link, the version goes up, and only the holder who published it
+ * may (a guest's puzzles move to the account with phase 5).
+ */
+export const publishCustom = async (payer: Payer, request: CustomPublishRequest): Promise<CustomPublishView> => {
+  const result = layOut(request, PAID_BUDGET_MS)
+  if (!result.ok) throw invalidList()
+  const grid = toGrid(result.layout)
+  const holder = holderOf(payer)
+  const data: StoredView = {
+    lang: request.lang,
+    format: request.format,
+    title: request.title,
+    instructions: request.instructions,
+    width: grid.width,
+    height: grid.height,
+    cells: grid.cells,
+    words: grid.words.map((word) => ({ ...word, clue: request.items[word.id]!.clue.trim() })),
+    solution: grid.solution,
+    wordBank: request.wordBank,
+    helpAllowed: request.helpAllowed,
+    completionMessage: request.completionMessage,
+  }
+  const columns = {
+    lang: request.lang,
+    format: request.format,
+    layoutVersion: LAYOUT_VERSION,
+    data,
+    helpAllowed: request.helpAllowed,
+    ...(request.projectId ? { projectId: request.projectId } : {}),
+  }
+  const billing = async () => (config.billing.enabled ? billingStatus(payer) : null)
+
+  if (request.puzzleId) {
+    const id = request.puzzleId
+    const existing = await prisma.customPuzzle.findUnique({ where: { id }, select: { ownerHolder: true } })
+    if (!existing) throw notFound()
+    if (existing.ownerHolder !== holder) throw notOwner()
+    const { version } = await prisma.$transaction(async (tx) => {
+      const updated = await tx.customPuzzle.update({ where: { id }, data: { ...columns, version: { increment: 1 } }, select: { version: true } })
+      if (config.billing.enabled) await chargeForCustom(tx, payer, 'customPublish', `${id}:${updated.version}`)
+      return updated
+    })
+    return { id, version, billing: await billing() }
+  }
+
+  const id = newCustomPuzzleId()
+  await prisma.$transaction(async (tx) => {
+    await tx.customPuzzle.create({ data: { id, ownerHolder: holder, ...columns } })
+    if (config.billing.enabled) await chargeForCustom(tx, payer, 'customPublish', `${id}:1`)
+  })
+  return { id, version: 1, billing: await billing() }
+}
+
+/** A published puzzle as its page shows it, or null. */
+export const getCustomPuzzle = async (id: string): Promise<CustomPuzzleView | null> => {
+  const puzzle = await prisma.customPuzzle.findUnique({ where: { id }, select: { data: true, version: true, publishedAt: true, updatedAt: true } })
+  if (!puzzle) return null
+  return {
+    id,
+    version: puzzle.version,
+    ...(puzzle.data as StoredView),
+    publishedAt: puzzle.publishedAt.toISOString(),
+    updatedAt: puzzle.updatedAt.toISOString(),
+  }
+}
+
+/** A device started the board of this version: one more play. False when there is no such puzzle. */
+export const startCustomPuzzle = async (id: string): Promise<boolean> => {
+  const { count } = await prisma.customPuzzle.updateMany({ where: { id }, data: { playCount: { increment: 1 } } })
+  return count > 0
+}
+
+/** The solver's device, as the results count it: an account, or a guest device's cookie. */
+const deviceKeyOf = (payer: Payer): string => createHash('sha256').update(holderOf(payer)).digest('hex')
+
+export type CustomSolveRequest = { version: number; seconds: number; helped: boolean; name: string | null }
+
+/**
+ * A solve, one per device per version: the first one keeps its time; sent again (the solver typed a
+ * name), it only changes the name. A solve of a version that is no longer live is ignored
+ * (`recorded: false`): the solver's board has started over by then.
+ */
+export const recordCustomSolve = async (payer: Payer, id: string, solve: CustomSolveRequest): Promise<{ recorded: boolean }> => {
+  const puzzle = await prisma.customPuzzle.findUnique({ where: { id }, select: { version: true } })
+  if (!puzzle) throw notFound()
+  if (puzzle.version !== solve.version) return { recorded: false }
+  const deviceKey = deviceKeyOf(payer)
+  const key = { puzzleId_version_deviceKey: { puzzleId: id, version: solve.version, deviceKey } }
+
+  const existing = await prisma.customSolve.findUnique({ where: key, select: { id: true } })
+  if (existing) {
+    if (solve.name !== null) await prisma.customSolve.update({ where: key, data: { name: solve.name } })
+    return { recorded: true }
+  }
+  try {
+    await prisma.$transaction([
+      prisma.customSolve.create({
+        data: { puzzleId: id, version: solve.version, deviceKey, seconds: solve.seconds, helped: solve.helped, name: solve.name },
+      }),
+      prisma.customPuzzle.update({ where: { id }, data: { solveCount: { increment: 1 } } }),
+    ])
+  } catch (error) {
+    // Two sends at once from one device: the other one counted it.
+    if ((error as { code?: string }).code !== 'P2002') throw error
+    if (solve.name !== null) await prisma.customSolve.update({ where: key, data: { name: solve.name } })
+  }
+  return { recorded: true }
+}
+
+/** The most solves the results list; the counts cover every one. */
+const RESULTS_LIMIT = 500
+
+/** The creator's results: counts, then every solve (names and times), the live version's first. */
+export const customResults = async (payer: Payer, id: string): Promise<CustomResultsView> => {
+  const puzzle = await prisma.customPuzzle.findUnique({
+    where: { id },
+    select: { ownerHolder: true, version: true, playCount: true, solveCount: true },
+  })
+  if (!puzzle) throw notFound()
+  if (puzzle.ownerHolder !== holderOf(payer)) throw notOwner()
+  const solves = await prisma.customSolve.findMany({
+    where: { puzzleId: id },
+    orderBy: [{ version: 'desc' }, { seconds: 'asc' }],
+    take: RESULTS_LIMIT,
+    select: { name: true, seconds: true, helped: true, version: true, createdAt: true },
+  })
+  return {
+    version: puzzle.version,
+    playCount: puzzle.playCount,
+    solveCount: puzzle.solveCount,
+    solves: solves.map(({ createdAt, ...solve }) => ({ ...solve, at: createdAt.toISOString() })),
+  }
 }

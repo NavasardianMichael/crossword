@@ -1,7 +1,8 @@
 import { type KeyboardEvent, useCallback } from 'react'
 import { usePlayStoreBase } from '@store/puzzle/play/store'
-import { getDirection } from '@i18n/config'
+import { tagLocale } from '@constants/alphabet'
 import { KEY_CODE_LETTERS } from '@constants/keyboards'
+import { puzzleDirection } from '@helpers/custom/languages'
 import type { ArrowKey } from '@helpers/puzzle/cursor'
 
 const ARROWS: Record<string, ArrowKey> = { ArrowUp: 'up', ArrowDown: 'down', ArrowLeft: 'left', ArrowRight: 'right' }
@@ -30,7 +31,7 @@ export const usePuzzleKeys = () =>
       const locale = play.puzzle?.locale
       // In a right-to-left grid the columns are mirrored, so the arrow keys follow the screen.
       const visual =
-        locale && getDirection(locale) === 'rtl' && (arrow === 'left' || arrow === 'right')
+        locale && puzzleDirection(locale) === 'rtl' && (arrow === 'left' || arrow === 'right')
           ? arrow === 'left'
             ? 'right'
             : 'left'
@@ -43,7 +44,8 @@ export const usePuzzleKeys = () =>
     else if (event.key === 'Home') play.jumpToEdge(false)
     else if (event.key === 'End') play.jumpToEdge(true)
     else if ([...event.key].length === 1) {
-      const locale = play.puzzle?.locale
+      const tag = play.puzzle?.locale
+      const locale = tag ? tagLocale(tag) : null
       const byPosition = locale ? KEY_CODE_LETTERS[locale]?.[event.code] : undefined
       handled = play.type(event.key) || (byPosition !== undefined && play.type(byPosition))
     } else handled = false

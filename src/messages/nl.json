@@ -97,7 +97,8 @@
     "dailyDescription": "Elke dag een nieuwe klassieke kruiswoordpuzzel, gratis, zonder account, voor iedereen dezelfde. Nieuw om 00:00 UTC. Antwoorden van gisteren op dezelfde pagina.",
     "customTitle": "Zelf een kruiswoordpuzzel maken met je eigen woorden",
     "customDescription": "Typ je woorden en hints en krijg een kruiswoordpuzzel of Zweedse puzzel waarin elk woord een plek heeft, in elke taal. Gratis maken en aanpassen.",
-    "customEditTitle": "Je kruiswoordpuzzel aanpassen"
+    "customEditTitle": "Je kruiswoordpuzzel aanpassen",
+    "customPuzzleDescription": "Een zelfgemaakte {format, select, scanword {Zweedse puzzel} other {kruiswoordpuzzel}} met {count, plural, one {# woord} other {# woorden}}. Los hem gratis online op, op je telefoon of computer."
   },
   "Formats": {
     "classic": {
@@ -250,7 +251,9 @@
     "faq5Answer": "Ja. Elke puzzel die je opent, wordt met je voortgang op het apparaat bewaard, dus hij werkt zonder verbinding. Nieuwe puzzels hebben internet nodig.",
     "faq6Question": "Wat als een hint fout is?",
     "faq6Answer": "Open het menu ⋯ boven het raster en kies “Meld een hint”. Als drie verschillende spelers dezelfde hint melden, gaat hij met pensioen en komt hij niet terug.",
-    "faqMore": "Alle vragen en antwoorden →"
+    "faqMore": "Alle vragen en antwoorden →",
+    "faq7Question": "Kan ik een kruiswoordpuzzel maken met mijn eigen woorden?",
+    "faq7Answer": "Ja, in elke taal: typ of plak je woorden en hints, en elk woord krijgt een plek in een klassieke kruiswoordpuzzel of een Zweedse puzzel. Maken en bewerken is gratis; afdrukken als pdf of publiceren als pagina die anderen kunnen oplossen kost elke keer 5 credits, dus de gratis credits zijn genoeg voor twee per maand. Deze puzzels worden niet door AI geschreven."
   },
   "CrosswordPage": {
     "hero": {
@@ -556,7 +559,8 @@
       "allCorrect": "Alles wat gecontroleerd is, klopt",
       "revealed": "{count, plural, one {# letter vrijgegeven} other {# letters vrijgegeven}}",
       "solved": "Puzzel opgelost in {seconds, plural, one {# seconde} other {# seconden}}!"
-    }
+    },
+    "deviceKeyboard": "Typ hier met je toetsenbord"
   },
   "Rules": {
     "title": "Spelregels",
@@ -752,7 +756,8 @@
         "title": "Op onze server",
         "paragraphs": [
           "We slaan de puzzels op die worden gemaakt, zodat een gedeelde link hetzelfde raster opent. Wanneer je een omschrijving meldt, bewaren we het rapport met een eenrichtingshash van je IP-adres, alleen om te voorkomen dat één persoon een omschrijving alleen kan intrekken. We tellen ook anoniem hoe puzzels worden gespeeld (opgelost, welke woorden zijn onthuld) om de moeilijkheidsgraad af te stemmen.",
-          "Om elk apparaat zijn gratis credits van de maand te geven, plaatst de site een cookie met een willekeurige ID. Bij elke puzzel die met gratis credits is betaald, bewaren we die ID en een eenrichtingshash van je IP-adres."
+          "Om elk apparaat zijn gratis credits van de maand te geven, plaatst de site een cookie met een willekeurige ID. Bij elke puzzel die met gratis credits is betaald, bewaren we die ID en een eenrichtingshash van je IP-adres.",
+          "Als je een puzzel publiceert die je zelf hebt gemaakt, bewaren we de woorden, omschrijvingen, titel en andere extra's ervan zodat de link werkt, samen met de willekeurige ID van je apparaat (of je account), zodat alleen jij hem kunt bijwerken en de resultaten ervan kunt zien. Als je een gepubliceerde puzzel oplost, bewaren we je tijd, of je letters hebt vrijgegeven en, alleen als je er een invult, de naam die je opgeeft; de maker van de puzzel ziet die. Per apparaat wordt één oplossing bewaard, onder een eenrichtingshash van de ID van het apparaat."
         ]
       },
       {
@@ -852,7 +857,10 @@
     "shopClosed": "Credits kopen is op dit moment niet beschikbaar. Kom binnenkort terug.",
     "checkoutFailed": "We konden het afrekenen niet openen. Probeer het opnieuw.",
     "paddleNote": "Betalingen worden verwerkt door Paddle.com, onze reseller en Merchant of Record. Prijzen zijn inclusief btw of omzetbelasting waar van toepassing; de definitieve prijs in je valuta wordt getoond bij het afrekenen.",
-    "refundsNote": "Terugbetalingen worden behandeld in de gebruiksvoorwaarden."
+    "refundsNote": "Terugbetalingen worden behandeld in de gebruiksvoorwaarden.",
+    "customTitle": "Je eigen kruiswoordpuzzel",
+    "customText": "Je eigen kruiswoordpuzzel maken en bewerken is gratis. Elke pdf-afdruk en elke publicatie kost {count, plural, one {# credit} other {# credits}}, dus de gratis credits zijn genoeg voor twee per maand.",
+    "customLink": "Maak een kruiswoordpuzzel →"
   },
   "Payments": {
     "checkoutTitle": "Afrekenen",
@@ -1011,7 +1019,14 @@
       "noFit": "Deze woorden pasten niet: {words}.",
       "noFitHintClassic": "Probeer Husselen, voeg een woord toe dat ze met de rest verbindt, of haal er een weg.",
       "noFitHintScanword": "Probeer Husselen, voeg een woord toe dat ze verbindt, of kies de klassieke kruiswoordpuzzel: een Zweedse puzzel heeft voor elk woord een hintvakje nodig.",
-      "print": "Afdrukken"
+      "print": "Afdrukken",
+      "publish": "Publiceren",
+      "publishAgain": "Opnieuw publiceren",
+      "published": "Gepubliceerd · versie {version}",
+      "behind": "Gewijzigd sinds je publiceerde. Publiceer opnieuw om de pagina bij te werken: de link blijft hetzelfde.",
+      "share": "Delen",
+      "results": "Resultaten",
+      "open": "Pagina openen"
     },
     "projects": {
       "title": "Je kruiswoordpuzzels",
@@ -1056,6 +1071,55 @@
       "footer": "Maak je eigen kruiswoordpuzzel: {url}"
     },
     "faq5Question": "Wat kost de puzzelmaker?",
-    "faq5Answer": "Maken, bewerken en het raster bouwen zijn gratis. Afdrukken kost 5 credits, dus met de 11 gratis credits die je elke maand krijgt, kun je twee keer afdrukken."
+    "faq5Answer": "Maken, bewerken en het raster bouwen zijn gratis. Afdrukken kost 5 credits, dus met de 11 gratis credits die je elke maand krijgt, kun je twee keer afdrukken.",
+    "publish": {
+      "title": "Je puzzel publiceren",
+      "titleAgain": "Je gepubliceerde puzzel bijwerken",
+      "description": "Een pagina waarop iedereen met de link de puzzel kan oplossen, op een telefoon of computer. Publiceer je later opnieuw, dan blijft de link hetzelfde.",
+      "descriptionAgain": "De pagina achter dezelfde link krijgt je wijzigingen. Wie halverwege is, begint opnieuw.",
+      "helpHint": "Gratis voor puzzelaars. Staat het uit, dan is er geen controleren of tonen.",
+      "visible": "De antwoorden en je bericht zitten in de pagina, zoals bij elke online puzzel: wie de code van de pagina leest, kan ze vinden.",
+      "cost": "Publiceren: {count, plural, one {# credit} other {# credits}}",
+      "cancel": "Annuleren",
+      "confirm": "Publiceren",
+      "confirmAgain": "Opnieuw publiceren",
+      "notYours": "Deze pagina is vanaf een ander apparaat of account gepubliceerd en kan hier dus niet worden bijgewerkt. Publiceer je nu, dan komt er een nieuwe pagina met een eigen link."
+    },
+    "results": {
+      "title": "Resultaten",
+      "started": "Begonnen",
+      "solved": "Opgelost",
+      "empty": "Nog niemand heeft hem opgelost. Deel de link!",
+      "earlier": "{count, plural, one {# keer opgelost} other {# keer opgelost}} in eerdere versies",
+      "name": "Naam",
+      "time": "Tijd",
+      "anonymous": "Geen naam",
+      "helped": "met hulp",
+      "refresh": "Vernieuwen",
+      "loading": "Resultaten laden…"
+    },
+    "play": {
+      "kind": "{format, select, scanword {Zweedse puzzel} other {Kruiswoordpuzzel}} · {count, plural, one {# woord} other {# woorden}}",
+      "language": "in het {language}",
+      "start": "Spelen",
+      "continue": "Verder",
+      "reopen": "Bekijk je opgeloste raster",
+      "share": "Delen",
+      "helpOn": "Controleren en tonen zijn gratis bij deze puzzel.",
+      "helpOff": "Geen controleren of tonen bij deze: alleen jij en de hints.",
+      "updated": "Deze puzzel is bijgewerkt sinds je begon, dus je begint opnieuw.",
+      "back": "Terug naar de puzzelpagina",
+      "gridLabel": "Het lege raster, {width} bij {height} vakjes",
+      "makeOwnTitle": "Maak je eigen kruiswoordpuzzel",
+      "makeOwnText": "Jouw woorden, jouw hints, elke taal. Maken is gratis; druk hem af of deel hem binnen een paar minuten.",
+      "makeOwnCta": "Maak een kruiswoordpuzzel",
+      "messageTitle": "Een bericht van de maker",
+      "nameLabel": "Je naam voor de resultaten van de maker (optioneel)",
+      "namePlaceholder": "Je naam",
+      "nameSave": "Mijn naam toevoegen",
+      "nameSaved": "Klaar: de maker ziet je naam en tijd.",
+      "shareText": "Kun jij deze kruiswoordpuzzel oplossen?",
+      "shareTextTitled": "Kun jij “{title}” oplossen?"
+    }
   }
 }

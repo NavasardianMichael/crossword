@@ -97,7 +97,8 @@
     "dailyDescription": "Cheza chemshabongo ya kawaida bila malipo kila siku, saa 00:00 UTC (saa 3:00 asubuhi EAT), sawa kwa kila mtu. Bila usajili. Majibu ya jana yapo ukurasani.",
     "customTitle": "Tunga chemshabongo kwa maneno yako mwenyewe",
     "customDescription": "Andika maneno na vidokezo vyako upate chemshabongo au skanwodi yenye kila neno mahali pake, kwa lugha yoyote. Bure kutunga na kuhariri.",
-    "customEditTitle": "Hariri chemshabongo yako"
+    "customEditTitle": "Hariri chemshabongo yako",
+    "customPuzzleDescription": "{format, select, scanword {Skanwodi} other {Chemshabongo}} yenye {count, plural, one {neno #} other {maneno #}}, iliyotungwa na mtunzi wake. Itatue bure mtandaoni, kwenye simu au kompyuta."
   },
   "Formats": {
     "classic": {
@@ -250,7 +251,9 @@
     "faq5Answer": "Ndiyo. Kila mchezo unaofungua huhifadhiwa kwenye kifaa pamoja na maendeleo yako, hivyo unaendelea bila muunganisho. Michezo mipya inahitaji intaneti.",
     "faq6Question": "Je, kidokezo kikiwa kibaya?",
     "faq6Answer": "Fungua menyu ya ⋯ juu ya gridi na uchague “Ripoti kidokezo”. Wachezaji watatu tofauti wakiripoti kidokezo kile kile, kinaondolewa wala hakionekani tena.",
-    "faqMore": "Tazama maswali na majibu yote →"
+    "faqMore": "Tazama maswali na majibu yote →",
+    "faq7Question": "Je, naweza kutunga chemshabongo kwa maneno yangu mwenyewe?",
+    "faq7Answer": "Ndiyo, kwa lugha yoyote: andika au bandika maneno na vidokezo vyako, na kila neno litapangwa kwenye chemshabongo ya kawaida au skanwodi. Kutunga na kuhariri ni bure; kuichapisha kama PDF au kuiweka mtandaoni kama ukurasa wa wengine kutatua kunagharimu mikopo 5 kila mara, kwa hiyo mikopo ya bure inatosha mara mbili kwa mwezi. Hakuna AI inayoandika mafumbo haya."
   },
   "CrosswordPage": {
     "hero": {
@@ -556,7 +559,8 @@
       "allCorrect": "Vyote vilivyokaguliwa ni sahihi",
       "revealed": "{count, plural, one {herufi # imefichuliwa} other {herufi # zimefichuliwa}}",
       "solved": "Mchezo umetatuliwa kwa {seconds, plural, one {sekunde #} other {sekunde #}}!"
-    }
+    },
+    "deviceKeyboard": "Andika hapa kwa kibodi yako"
   },
   "Rules": {
     "title": "Jinsi ya kucheza",
@@ -751,7 +755,8 @@
         "title": "Kwenye seva wetu",
         "paragraphs": [
           "Tunahifadhi mafumbo yaliyotengenezwa, ili kiungo kilichoshirikiwa kifungue fremu ile ile. Unaporipoti maelezo tunahifadhi ripoti hiyo pamoja na alama isiyoweza kubadilishwa ya anwani yako ya IP, ili tu mtu mmoja asiweze kuondoa maelezo peke yake. Pia tunahesabu bila jina jinsi mafumbo yanavyochezwa (yaliyotatuliwa, ni maneno gani yalifichuliwa) ili kurekebisha kiwango cha ugumu.",
-          "Ili kukipa kila kifaa mikopo yake ya bure ya mwezi, tovuti inaweka kuki yenye kitambulisho cha nasibu. Kwa kila fumbo linalolipiwa kwa mikopo ya bure tunahifadhi kitambulisho hicho na alama isiyoweza kubadilishwa ya anwani yako ya IP."
+          "Ili kukipa kila kifaa mikopo yake ya bure ya mwezi, tovuti inaweka kuki yenye kitambulisho cha nasibu. Kwa kila fumbo linalolipiwa kwa mikopo ya bure tunahifadhi kitambulisho hicho na alama isiyoweza kubadilishwa ya anwani yako ya IP.",
+          "Unapochapisha fumbo ulilotengeneza, tunahifadhi maneno yake, maelezo, kichwa na nyongeza nyingine ili kiungo chake kifanye kazi, pamoja na kitambulisho cha nasibu cha kifaa chako (au akaunti yako) ili wewe tu uweze kulisasisha na kuona matokeo yake. Unapotatua fumbo lililochapishwa, tunahifadhi muda wako, kama ulifichua herufi na, ikiwa tu utaliandika, jina unalotoa; aliyetengeneza fumbo huona taarifa hizo. Utatuzi mmoja huhifadhiwa kwa kila kifaa, chini ya alama isiyoweza kubadilishwa ya kitambulisho cha kifaa."
         ]
       },
       {
@@ -851,7 +856,10 @@
     "shopClosed": "Kununua mikopo hakupatikani kwa sasa. Tafadhali rudi baadaye kidogo.",
     "checkoutFailed": "Hatukuweza kufungua ukurasa wa malipo. Tafadhali jaribu tena.",
     "paddleNote": "Malipo yanashughulikiwa na Paddle.com, muuzaji wetu na muuzaji rasmi wa kisheria (Merchant of Record). Bei zinajumuisha VAT au kodi ya mauzo inapohitajika; bei ya mwisho katika sarafu yako inaonyeshwa wakati wa kulipa.",
-    "refundsNote": "Urejeshaji wa fedha umeelezwa katika masharti ya matumizi."
+    "refundsNote": "Urejeshaji wa fedha umeelezwa katika masharti ya matumizi.",
+    "customTitle": "Chemshabongo yako mwenyewe",
+    "customText": "Kutunga na kuhariri chemshabongo yako mwenyewe ni bure. Kila uchapishaji wa PDF na kila uwekaji mtandaoni unagharimu {count, plural, one {mkopo #} other {mikopo #}}, kwa hiyo mikopo ya bure inatosha mara mbili kwa mwezi.",
+    "customLink": "Tunga chemshabongo →"
   },
   "Payments": {
     "checkoutTitle": "Malipo",
@@ -1010,7 +1018,14 @@
       "noFit": "Maneno haya hayakutoshea: {words}.",
       "noFitHintClassic": "Jaribu Changanya, ongeza neno la kuyaunganisha na mengine, au ondoa moja.",
       "noFitHintScanword": "Jaribu Changanya, ongeza neno la kuyaunganisha, au badili kwenda chemshabongo ya kawaida: skanwodi inahitaji kisanduku cha kidokezo mbele ya kila neno.",
-      "print": "Chapisha"
+      "print": "Chapisha",
+      "publish": "Weka mtandaoni",
+      "publishAgain": "Weka mtandaoni tena",
+      "published": "Iko mtandaoni · toleo {version}",
+      "behind": "Kuna mabadiliko tangu ulipoiweka mtandaoni. Iweke tena ili kusasisha ukurasa: kiungo kinabaki kile kile.",
+      "share": "Shiriki",
+      "results": "Matokeo",
+      "open": "Fungua ukurasa"
     },
     "projects": {
       "title": "Chemshabongo zako",
@@ -1055,6 +1070,55 @@
       "footer": "Tunga chemshabongo yako mwenyewe: {url}"
     },
     "faq5Question": "Kutunga chemshabongo kunagharimu kiasi gani?",
-    "faq5Answer": "Kutunga, kuhariri na kujenga gridi ni bure. Kuchapisha kunagharimu mikopo 5, kwa hiyo mikopo 11 ya bure unayopata kila mwezi inatosha kuchapisha mara mbili."
+    "faq5Answer": "Kutunga, kuhariri na kujenga gridi ni bure. Kuchapisha kunagharimu mikopo 5, kwa hiyo mikopo 11 ya bure unayopata kila mwezi inatosha kuchapisha mara mbili.",
+    "publish": {
+      "title": "Weka chemshabongo yako mtandaoni",
+      "titleAgain": "Sasisha chemshabongo uliyoweka mtandaoni",
+      "description": "Ukurasa ambao yeyote mwenye kiungo anaweza kuutatua, kwenye simu au kompyuta. Ukiiweka tena baadaye, kiungo kinabaki kile kile.",
+      "descriptionAgain": "Ukurasa ulio kwenye kiungo kile kile unapata mabadiliko yako. Aliyekuwa katikati ya kutatua ataanza upya.",
+      "helpHint": "Bure kwa wanaotatua. Ukizima, hakuna kukagua wala kufichua.",
+      "visible": "Majibu na ujumbe wako vinaenda pamoja na ukurasa, kama ilivyo kwa chemshabongo yoyote ya mtandaoni: anayesoma msimbo wa ukurasa anaweza kuyapata.",
+      "cost": "Gharama ya kuweka mtandaoni: {count, plural, one {mkopo #} other {mikopo #}}",
+      "cancel": "Ghairi",
+      "confirm": "Weka mtandaoni",
+      "confirmAgain": "Weka tena",
+      "notYours": "Ukurasa huu uliwekwa mtandaoni kutoka kifaa au akaunti nyingine, kwa hiyo hauwezi kusasishwa kutoka hapa. Ukiweka sasa, utapata ukurasa mpya wenye kiungo chake."
+    },
+    "results": {
+      "title": "Matokeo",
+      "started": "Walioanza",
+      "solved": "Waliotatua",
+      "empty": "Hakuna aliyeitatua bado. Shiriki kiungo!",
+      "earlier": "{count, plural, one {Mtu # alitatua} other {Watu # walitatua}} matoleo ya awali",
+      "name": "Jina",
+      "time": "Muda",
+      "anonymous": "Bila jina",
+      "helped": "kwa msaada",
+      "refresh": "Onyesha upya",
+      "loading": "Inapakia matokeo…"
+    },
+    "play": {
+      "kind": "{format, select, scanword {Skanwodi} other {Chemshabongo}} · {count, plural, one {neno #} other {maneno #}}",
+      "language": "kwa {language}",
+      "start": "Cheza",
+      "continue": "Endelea",
+      "reopen": "Tazama gridi uliyotatua",
+      "share": "Shiriki",
+      "helpOn": "Kukagua na kufichua ni bure kwenye chemshabongo hii.",
+      "helpOff": "Hakuna kukagua wala kufichua hapa: ni wewe na vidokezo tu.",
+      "updated": "Chemshabongo hii imesasishwa tangu ulipoanza, kwa hiyo inaanza upya.",
+      "back": "Rudi kwenye ukurasa wa chemshabongo",
+      "gridLabel": "Gridi tupu, visanduku {width} kwa {height}",
+      "makeOwnTitle": "Tunga chemshabongo yako mwenyewe",
+      "makeOwnText": "Maneno yako, vidokezo vyako, lugha yoyote. Kutunga ni bure; ichapishe au ishiriki ndani ya dakika chache.",
+      "makeOwnCta": "Tunga chemshabongo",
+      "messageTitle": "Ujumbe kutoka kwa mtunzi",
+      "nameLabel": "Jina lako kwa matokeo ya mtunzi (si lazima)",
+      "namePlaceholder": "Jina lako",
+      "nameSave": "Ongeza jina langu",
+      "nameSaved": "Tayari: mtunzi ataona jina lako na muda wako.",
+      "shareText": "Je, unaweza kutatua chemshabongo hii?",
+      "shareTextTitled": "Je, unaweza kutatua “{title}”?"
+    }
   }
 }

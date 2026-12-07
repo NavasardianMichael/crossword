@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState, useSyncExternalStore } from 'react'
 import { Check, Copy, Mail, Share2 } from 'lucide-react'
 import { useLocale, useTranslations } from 'next-intl'
-import { usePlayStore } from '@store/puzzle/play/store'
+import { usePoolPuzzle } from '@store/puzzle/play/store'
 import { toast } from '@store/toast/store'
 import type { Locale } from '@i18n/config'
 import { localePath } from '@i18n/pathname'
@@ -20,8 +20,10 @@ import { Dialog } from '@components/ui/Dialog'
  * Sending the puzzle to a friend: the link to copy, the apps people actually message in (in
  * the order the language's speakers use them), and the system share sheet where the browser
  * has one. A friend who opens the link gets the very same grid and clues.
+ *
+ * `link`: what to send instead of the pool puzzle being played (a published custom puzzle's page).
  */
-type ShareDialogProps = { open: boolean; onClose: () => void }
+type ShareDialogProps = { open: boolean; onClose: () => void; link?: { url: string; text: string } }
 
 const COPIED_MS = 2000
 
@@ -32,12 +34,12 @@ const noop = () => () => undefined
 const tile =
   'flex min-h-11 flex-col items-center justify-center gap-1.5 rounded-control border-2 border-line-strong bg-white px-2 py-3 text-caption font-bold text-ink-900 transition-colors hover:border-ink-300 hover:bg-cream-50 focus-visible:border-ink-900'
 
-export const ShareDialog = ({ open, onClose }: ShareDialogProps) => {
+export const ShareDialog = ({ open, onClose, link }: ShareDialogProps) => {
   const t = useTranslations('Play')
   const topics = useTranslations('Topics')
   // The apps follow the reader's language; the link follows the puzzle's.
   const uiLocale = useLocale() as Locale
-  const puzzle = usePlayStore.use.puzzle()
+  const puzzle = usePoolPuzzle()
   const canShareNatively = useSyncExternalStore(noop, hasShareSheet, () => false)
   const [copied, setCopied] = useState(false)
   const linkRef = useRef<HTMLInputElement>(null)
@@ -48,16 +50,19 @@ export const ShareDialog = ({ open, onClose }: ShareDialogProps) => {
     return () => window.clearTimeout(timer)
   }, [copied])
 
-  if (!puzzle) return null
+  if (!puzzle && !link) return null
 
-  const url = absoluteUrl(localePath(puzzle.locale, puzzlePath(puzzle.id)))
+  const url = link?.url ?? absoluteUrl(localePath(puzzle!.locale, puzzlePath(puzzle!.id)))
   const text =
-    puzzle.topic === 'any'
-      ? t('shareDialog.textAny', { format: puzzle.format })
-      : t('shareDialog.text', { format: puzzle.format, topic: topics(`${puzzle.topic}.name`) })
+    link?.text ??
+    (puzzle!.topic === 'any'
+      ? t('shareDialog.textAny', { format: puzzle!.format })
+      : t('shareDialog.text', { format: puzzle!.format, topic: topics(`${puzzle!.topic}.name`) }))
   const payload = { url, text, title: t('shareTitle') }
   const track = (method: ShareTarget | 'copy' | 'native') =>
-    trackEvent('puzzle_shared', { locale: puzzle.locale, format: puzzle.format, topic: puzzle.topic, method })
+    puzzle && !link
+      ? trackEvent('puzzle_shared', { locale: puzzle.locale, format: puzzle.format, topic: puzzle.topic, method })
+      : trackEvent('custom_shared', { method })
 
   const copy = async () => {
     try {

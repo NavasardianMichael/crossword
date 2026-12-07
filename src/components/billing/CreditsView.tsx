@@ -11,6 +11,7 @@ import { RETURN_TO_QUERY } from '@constants/auth'
 import {
   CREDIT_PACKS,
   type CreditPackId,
+  CUSTOM_ACTION_CREDITS,
   DIFFICULTIES,
   type Difficulty,
   FREE_MONTHLY_CREDITS,
@@ -227,6 +228,14 @@ export const CreditsView = () => {
             </li>
           ))}
         </ul>
+
+        <h3 className='mt-3 font-display text-body font-bold sm:text-h3'>{t('customTitle')}</h3>
+        <p className='text-ink-700'>
+          {t('customText', { count: CUSTOM_ACTION_CREDITS })}{' '}
+          <AppLink href={ROUTES.custom} className='font-bold text-teal-700 underline-offset-4 hover:text-coral-700 hover:underline'>
+            {t('customLink')}
+          </AppLink>
+        </p>
       </Card>
 
       <section aria-labelledby='packs-title' className='flex flex-col gap-4'>

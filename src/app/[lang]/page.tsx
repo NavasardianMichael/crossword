@@ -57,7 +57,7 @@ export default async function HomePage() {
       </Section>
 
       <Section id='faq' title={t('faqTitle')} align='center'>
-        <FaqSection namespace='Home' count={6} />
+        <FaqSection namespace='Home' count={7} />
         <p className='mt-6 text-center'>
           <AppLink
             href={ROUTES.faq}

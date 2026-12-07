@@ -4,13 +4,12 @@ import { type CSSProperties, type KeyboardEvent, memo, useEffect, useRef } from 
 import { useTranslations } from 'next-intl'
 import { usePlayStore, usePlayStoreBase } from '@store/puzzle/play/store'
 import { usePuzzleKeys } from '@hooks/usePuzzleKeys'
-import { getDirection } from '@i18n/config'
-import { displayCell } from '@constants/alphabet'
-import type { PuzzleView } from '@constants/puzzle'
+import { displayCellIn } from '@constants/alphabet'
 import { cn } from '@helpers/cn'
+import { puzzleDirection } from '@helpers/custom/languages'
 import { hasMark, MARK_LOCKED, MARK_REVEALED, MARK_WRONG } from '@helpers/puzzle/check'
 import { activeWord } from '@helpers/puzzle/cursor'
-import type { PuzzleModel } from '@helpers/puzzle/model'
+import type { BoardPuzzle, PuzzleModel } from '@helpers/puzzle/model'
 import { cellPosition } from '@helpers/puzzle/model'
 import { ARROW_ICONS, ARROW_POSITION, STICKERS } from './gridParts'
 
@@ -73,7 +72,7 @@ export const Grid = ({ className, focusOnOpen = false }: GridProps) => {
       aria-describedby='active-clue'
       lang={puzzle.locale}
       // The puzzle's own direction, as the arrow keys use (`usePuzzleKeys`); the zoom frame around it is LTR.
-      dir={getDirection(puzzle.locale)}
+      dir={puzzleDirection(puzzle.locale)}
       className={cn('@container mx-auto w-full select-none', className)}
       style={{ '--cols': puzzle.width, aspectRatio: `${puzzle.width} / ${puzzle.height}` } as CSSProperties}
     >
@@ -175,7 +174,7 @@ export const Grid = ({ className, focusOnOpen = false }: GridProps) => {
 }
 
 type LetterCellProps = {
-  puzzle: PuzzleView
+  puzzle: BoardPuzzle
   model: PuzzleModel
   cell: number
   col: number
@@ -216,7 +215,7 @@ const LetterCell = memo(function LetterCell({
     .map((id) => wordLabel(t, puzzle, id, model.wordCells[id]!.indexOf(cell) + 1))
     .join('; ')
   const state = [wrong && t('cell.wrong'), revealed && t('cell.revealed')].filter(Boolean).join(', ')
-  const letter = entry ? displayCell(entry, puzzle.locale) : t('cell.empty')
+  const letter = entry ? displayCellIn(entry, puzzle.locale) : t('cell.empty')
   const label = [t('cell.position', { row, col: column }), words, letter, state].filter(Boolean).join('. ')
 
   return (
@@ -262,7 +261,7 @@ const LetterCell = memo(function LetterCell({
           className={cn('leading-none', waveIndex >= 0 ? 'animate-wave' : 'animate-pop')}
           style={waveIndex >= 0 ? { animationDelay: `${waveIndex * 45}ms` } : undefined}
         >
-          {displayCell(entry, puzzle.locale)}
+          {displayCellIn(entry, puzzle.locale)}
         </span>
       )}
     </div>
@@ -272,7 +271,7 @@ const LetterCell = memo(function LetterCell({
 type Translate = ReturnType<typeof useTranslations<'Play'>>
 
 /** "12 across, letter 2 of 7" for a classic word; "across, letter 2 of 7" for a scanword one. */
-export const wordLabel = (t: Translate, puzzle: PuzzleView, wordId: number, letter?: number): string => {
+export const wordLabel = (t: Translate, puzzle: BoardPuzzle, wordId: number, letter?: number): string => {
   const word = puzzle.words[wordId]!
   const name = word.number !== undefined ? t('wordNumbered', { number: word.number, dir: word.dir }) : t('wordDirection', { dir: word.dir })
   return letter === undefined
