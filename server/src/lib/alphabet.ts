@@ -1,4 +1,4 @@
-import type { Locale } from './puzzle.js'
+import { isLocale, type Locale } from './puzzle.js'
 
 /**
  * What a letter is in each language's grid. Every word is stored, measured, laid out and
@@ -391,7 +391,7 @@ const foldWord = (word: string, locale: Locale): string => {
 
 const segmenters = new Map<string, Intl.Segmenter>()
 
-const graphemesOf = (word: string, locale: Locale): string[] => {
+const graphemesOf = (word: string, locale: string): string[] => {
   let segmenter = segmenters.get(locale)
   if (!segmenter) {
     segmenter = new Intl.Segmenter(locale, { granularity: 'grapheme' })
@@ -531,3 +531,83 @@ export const spillTyped = (previous: string, key: string, locale: Locale): { sta
 /** Whether another keystroke may still change this cell (a matra, a virama, a following jamo). */
 export const compositionOpen = (token: string, locale: Locale): boolean =>
   GRAPHEME_LOCALES.has(locale) || (locale === 'ko' && (isJamo(token) || decomposeHangul(token) !== null))
+
+/**
+ * A custom puzzle's language (`docs/CUSTOM_PLAN.md`) is any BCP-47 tag. A tag whose language is
+ * one of the 33 locales follows that locale's exact rules (`pt-BR` → `pt`). Any other tag is split
+ * into grapheme cells by `Intl.Segmenter` and keeps every mark — its rules are unknown here, and a
+ * tone or a diacritic may be a letter of its own — dropping only invisibles.
+ */
+export const isLanguageTag = (tag: string): boolean => {
+  try {
+    return Intl.getCanonicalLocales(tag).length === 1
+  } catch {
+    return false
+  }
+}
+
+/** The locale whose rules a tag's words follow, or `null` for the generic grapheme rules. */
+export const tagLocale = (tag: string): Locale | null => {
+  const { language } = new Intl.Locale(tag)
+  return isLocale(language) ? language : null
+}
+
+const INVISIBLE = /[\u00AD\u200B-\u200D\u2060\uFEFF]/g
+/** Capitals a grid should not print: Georgian Mtavruli is for titles, Cherokee's capitals are its everyday letters. */
+const CASELESS = /[\p{Script=Georgian}\p{Script=Cherokee}]/u
+
+const lowerIn = (word: string, tag: string): string =>
+  /\p{Script=Cherokee}/u.test(word) ? word : word.toLocaleLowerCase(tag)
+
+const isGenericCell = (cell: string): boolean => /\p{L}/u.test(cell) && /^[\p{L}\p{M}]+$/u.test(cell)
+
+/** `toCells` for any language tag. */
+export const toCellsIn = (word: string, tag: string): string[] => {
+  const locale = tagLocale(tag)
+  return locale ? toCells(word, locale) : graphemesOf(word, tag)
+}
+
+/** `normalizeWord` for any language tag: one word of letters (and their marks), or `null`. */
+export const normalizeWordIn = (raw: string, tag: string): string | null => {
+  const locale = tagLocale(tag)
+  if (locale) return normalizeWord(raw, locale)
+  const word = lowerIn(raw.normalize('NFC').trim().replace(INVISIBLE, ''), tag)
+  if (!word || !/^[\p{L}\p{M}]+$/u.test(word)) return null
+  return graphemesOf(word, tag).every(isGenericCell) ? word : null
+}
+
+export const cellCountIn = (word: string, tag: string): number => toCellsIn(word, tag).length
+
+/** `displayCell` for any language tag: Turkish `i` prints `İ`, Georgian stays as written. */
+export const displayCellIn = (token: string, tag: string): string => {
+  const locale = tagLocale(tag)
+  if (locale) return displayCell(token, locale)
+  return CASELESS.test(token) ? token : token.toLocaleUpperCase(tag)
+}
+
+export const displayWordIn = (word: string, tag: string): string =>
+  toCellsIn(word, tag)
+    .map((cell) => displayCellIn(cell, tag))
+    .join('')
+
+/** `foldTyped` for any language tag. */
+export const foldTypedIn = (key: string, tag: string): string | null => {
+  const locale = tagLocale(tag)
+  if (locale) return foldTyped(key, locale)
+  const cells = graphemesOf(lowerIn(key.normalize('NFC').replace(INVISIBLE, ''), tag), tag)
+  return cells.length === 1 && isGenericCell(cells[0]!) ? cells[0]! : null
+}
+
+/** `mergeTyped` for any language tag: a mark typed after its letter joins that letter's cell. */
+export const mergeTypedIn = (previous: string, key: string, tag: string): string | null => {
+  const locale = tagLocale(tag)
+  if (locale) return mergeTyped(previous, key, locale)
+  const cells = graphemesOf((previous + lowerIn(key.replace(INVISIBLE, ''), tag)).normalize('NFC'), tag)
+  return cells.length === 1 && cells[0] !== previous && isGenericCell(cells[0]!) ? cells[0]! : null
+}
+
+/** `compositionOpen` for any language tag: in a script whose rules are unknown, a mark may always follow. */
+export const compositionOpenIn = (token: string, tag: string): boolean => {
+  const locale = tagLocale(tag)
+  return locale ? compositionOpen(token, locale) : true
+}

@@ -1,12 +1,21 @@
 import { describe, expect, it } from 'vitest'
 import {
   cellCount,
+  cellCountIn,
+  compositionOpenIn,
   displayCell,
   displayWord,
+  displayWordIn,
   foldTyped,
+  foldTypedIn,
+  isLanguageTag,
   mergeTyped,
+  mergeTypedIn,
   normalizeWord,
+  normalizeWordIn,
+  tagLocale,
   toCells,
+  toCellsIn,
 } from '../../server/src/lib/alphabet.js'
 
 describe('normalizeWord', () => {
@@ -79,5 +88,49 @@ describe('typing', () => {
     expect(mergeTyped('ա', 'ւ', 'hy')).toBeNull()
     expect(mergeTyped('ու', 'ւ', 'hy')).toBeNull()
     expect(mergeTyped('е', 'е', 'ru')).toBeNull()
+  })
+})
+
+describe('any language tag (custom puzzles)', () => {
+  it('accepts BCP-47 tags and maps the 33 locales to their rules', () => {
+    for (const tag of ['tr', 'pt-BR', 'ka', 'sr-Latn', 'yo']) expect(isLanguageTag(tag)).toBe(true)
+    for (const tag of ['', 'not a tag!', 'en_US_x']) expect(isLanguageTag(tag)).toBe(false)
+    expect(tagLocale('pt-BR')).toBe('pt')
+    expect(tagLocale('en-GB')).toBe('en')
+    expect(tagLocale('tr')).toBeNull()
+  })
+
+  it('uses a locale’s exact rules when the tag names one', () => {
+    expect(normalizeWordIn('Ёлка', 'ru-RU')).toBe('елка')
+    expect(toCellsIn('ուղու', 'hy-AM')).toEqual(['ու', 'ղ', 'ու'])
+    expect(normalizeWordIn('café', 'en-GB')).toBeNull()
+  })
+
+  it('lowercases and prints capitals the language’s own way', () => {
+    expect(normalizeWordIn('Istanbul', 'tr')).toBe('ıstanbul')
+    expect(displayWordIn('istanbul', 'tr')).toBe('İSTANBUL')
+    expect(normalizeWordIn('სახლი', 'ka')).toBe('სახლი')
+    expect(displayWordIn('სახლი', 'ka')).toBe('სახლი')
+    expect(normalizeWordIn('ᏣᎳᎩ', 'chr')).toBe('ᏣᎳᎩ')
+  })
+
+  it('keeps marks in their letter’s cell and drops only invisibles', () => {
+    expect(normalizeWordIn('Ọ̀run', 'yo')).toBe('ọ̀run'.normalize('NFC'))
+    expect(cellCountIn('ọ̀run', 'yo')).toBe(4)
+    expect(normalizeWordIn('pa­rau​la', 'ca')).toBe('paraula')
+  })
+
+  it('rejects anything that is not one word of letters', () => {
+    for (const word of ['ice cream', 'well-being', "o'clock", 'b52', 'col·legi', '', '́a']) expect(normalizeWordIn(word, 'tr')).toBeNull()
+  })
+
+  it('types one grapheme per cell and lets a mark join its letter', () => {
+    expect(foldTypedIn('I', 'tr')).toBe('ı')
+    expect(foldTypedIn('1', 'tr')).toBeNull()
+    expect(foldTypedIn('ab', 'tr')).toBeNull()
+    expect(mergeTypedIn('o', '̀', 'yo')).toBe('ò')
+    expect(mergeTypedIn('o', 'b', 'yo')).toBeNull()
+    expect(compositionOpenIn('a', 'yo')).toBe(true)
+    expect(compositionOpenIn('a', 'en')).toBe(false)
   })
 })

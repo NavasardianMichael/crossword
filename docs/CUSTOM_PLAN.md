@@ -1,0 +1,221 @@
+# The custom crossword maker
+
+Anyone types their own words and clues, in any language, and gets a classic crossword or a scanword:
+to print, or to share as a page others solve. **One URL per language: `/[lang]/custom`.** Written
+for the Claude session that implements it. **Decided 2026-12-07** in an interview with the owner;
+built phase by phase — see **Status** below for what is done and what comes next.
+
+Why: the home page ranks for "AI crossword generator", but most people searching "crossword
+generator / maker" want to make one from *their own* words (class, family, a gift). This feature
+earns that keyword and gives the maker its own pages in every language.
+
+## Decisions
+
+| | |
+|---|---|
+| Input | **Words + the creator's own clues only.** No AI anywhere in this feature: no Gemini, no pool. |
+| Audience | **Everyone.** Teachers, parents, gifts and events, language learners get their own pages, but no copy may read as "only for X". |
+| Formats | **Classic and scanword.** Scanword clues must fit a cell (`MAX_SHORT_CLUE_LENGTH`, 24). |
+| Languages | **Any script.** The 33 locales keep their exact cell rules; any other language splits into grapheme cells (`Intl.Segmenter`) and is typed with the device keyboard. |
+| Fitting | **Every word is placed.** The grid grows until all fit. A word that shares no letter with any other is flagged before layout ("add a word that crosses it"). |
+| Size | **Auto-sized to the words.** 5–50 words, each 2–20 cells. No size picker. |
+| Answers | **One word, letters only.** Spaces, hyphens, apostrophes and digits are rejected by the form, not stripped. |
+| Projects | **Free to create and edit, without limit.** Guests keep projects in the browser; signed-in creators' projects sync to the account. |
+| Price | **5 credits for each PDF download and each publish**, every time, even with nothing changed (`CUSTOM_ACTION_CREDITS = 5` in the puzzle twins). The 11 free monthly credits cover two, so the SEO copy says "free". |
+| Guests | Pay from the device's free credits like any spend. When those don't cover 5, they get `signInRequired` (buying needs an account), as today. |
+| Republish | **Same link, updated.** Version goes up; solvers part-way through start over with a "This puzzle was updated" notice. |
+| Solver help | **The creator decides** at publish: check/reveal on or off. When on, help is **free** to solvers. |
+| Extras | Title + instructions, answer key page (PDF), optional word bank (PDF and page), completion message (shown when solved). |
+| Results | **Names + times.** A solver may type a name at the end; the creator sees names, times and counts. |
+| Indexing | **Unlisted (noindex) by default.** Signed-in creators can tick **Public**: the page joins the gallery and is indexed once it passes automatic checks. |
+| URL | `/[lang]/custom` (the owner's choice over `/crossword-maker`: the path carries little ranking weight). |
+| Keywords | **The maker owns "crossword maker / generator / make your own crossword"**; the home page is retitled to free AI crosswords and scanwords and links to the maker. |
+| Entry | Row editor, paste a list, CSV/Excel upload. |
+
+## Kept apart from the pool (easy to get wrong)
+
+Custom words are **not `Entry` rows** and never touch the pool, the seen-lists, `PuzzlePlay`,
+`PoolDemand` or the daily reserve. A custom puzzle is **not a `Puzzle` row** either: `Puzzle.entryIds`
+and the byte-per-word play states assume pool entries. New tables, new routes, same board component.
+
+## Pages
+
+| Path | What | Index |
+|---|---|---|
+| `/[lang]/custom` | Landing + the maker: the editor above the fold, then how-to, examples, FAQ. Server-rendered copy; the editor is a client island. Lists the creator's projects. | yes, × 33 |
+| `/[lang]/custom/teachers`, `/kids`, `/gifts`, `/learners` | Use-case pages: the same maker preset (e.g. answer key and word bank on for teachers, completion message for gifts), their own copy and a sample puzzle. English slugs, like topic slugs. | yes, × 33 |
+| `/[lang]/custom/gallery` | Public puzzles that passed the checks, newest first, filtered to that page's language (plus an "other languages" section). | yes, × 33 |
+| `/[lang]/custom/edit` | The editor for one project (`?id=`, read from `window.location`, no `useSearchParams`). | noindex |
+| `/[lang]/c/<id>` | A published puzzle: title, instructions, empty grid, clue lists, word bank if on, "Play". The board opens full screen as for the daily. | noindex unless public and checked |
+
+A published puzzle has **one canonical URL**: under its own language's prefix when that is one of
+the 33, otherwise under `/en/`. The other 32 prefixes render the same page with a canonical link to it
+and no hreflang set (it exists in one language only).
+
+## The editor
+
+- **Puzzle language** picker, separate from the UI language, defaulting to it: the 33 first, then a
+  searchable list of languages named with `Intl.DisplayNames` in the UI language. Stored as a
+  BCP-47 tag. Text direction comes from `Intl.Locale#getTextInfo()` with a fallback list for RTL
+  scripts (the 33's RTL set plus e.g. `ku-Arab`, `ps`, `yi`, `sd`, `ug`, `dv`).
+- **Format**: classic or scanword. Switching to scanword flags every clue over 24 characters.
+- **Rows**: word + clue, with live checks: letters only (`\p{L}\p{M}` after normalization), 2–20
+  cells (counted with the cell rules, never `.length`), duplicates, empty clue, a clue that contains
+  its answer (warning only), scanword clue length, classic clue up to 120 characters.
+- **Paste**: one pair per line, separated by tab (Excel, Google Sheets), ` - `, ` – `, ` — ` or `:`.
+  A preview shows parsed rows and rejected lines before they are added.
+- **Upload**: `.csv` and `.xlsx`, first two columns, header row detected. Parsed in the browser
+  (pick a small, maintained xlsx reader; check its licence and bundle size).
+- **Extras**: title, instructions, word bank on/off, completion message, help on/off (applies at
+  publish), all editable for free.
+- **Preview**: the grid is shown **filled with the answers** (the creator's view) with a Shuffle
+  button for another layout (free). There is no free empty-grid view, and print CSS hides the
+  editor: the empty grid is what the PDF and the published page sell.
+- Projects autosave (IndexedDB via `helpers/offline/db.ts`; to the account when signed in).
+
+## Cells in any language
+
+- The 33 locales: `toCells` / `normalizeWord` / `displayCell` as they are.
+- Any other tag: NFC, strip invisibles and stress marks only (never NFD + drop marks), lowercase with
+  `toLocaleLowerCase(tag)`, split with `Intl.Segmenter(tag, { granularity: 'grapheme' })`, print with
+  `toLocaleUpperCase(tag)` (Turkish `i` → `İ` comes for free). Add these as tag-taking variants in
+  **both alphabet twins**.
+- Board input for other tags: no on-screen keyboard; focus a hidden input so the device keyboard
+  (and IMEs) type, and match each typed grapheme against the cell.
+
+## Layout
+
+Same engine (`server/src/lib/layout/`), new option `placeAll` (`layout/custom.ts`):
+1. Before layout, flag words that share no cell with any other word, and stop.
+2. Start from an estimated box (total cells and the longest word), try N seeds; if a seed places
+   every word, keep the most compact result. Otherwise grow the box a step and repeat, up to a cap
+   (classic about 30×30; scanword keeps its portrait ratio). Report "can't fit these words" only
+   past the cap.
+3. Classic crops to what was placed (as today). Scanword fills empty cells with stickers (as today).
+4. Deterministic from `(words, format, seed, LAYOUT_VERSION)`: the browser gets layouts from a
+   stateless, rate-limited `POST /custom/layout` (free). Publishing sends the words and seed, and the
+   server **re-runs and re-validates** the layout itself, never trusting a client grid.
+5. Fuzz `placeAll` and growth in `tests/unit/layout/` next to the existing fuzzing, including 2-cell
+   words, grapheme scripts and 50-word lists.
+
+## Money
+
+- New `CreditReason` and `SpendReason` values `customPrint`, `customPublish`. Every charge is a
+  `CreditEntry` in the same transaction as the change, in tenths, free credits first, guest per-IP
+  limits as for generation (`docs/BILLING.md`).
+- **Print**: `POST /custom/print` charges 5 and returns a receipt. The browser renders the PDF
+  (`helpers/puzzle/pdf.ts`, with the answer key page and word bank). A receipt allows **one**
+  successful download within 10 minutes, so a failed render can retry without paying twice.
+- **Publish / republish**: `POST /custom/publish` charges 5 in the transaction that writes the new
+  version.
+- Help on custom pages never charges (no `/puzzles/:id/help`); when the creator turned it off, the
+  toolbar hides check and reveal.
+- Document both in `docs/BILLING.md`; the credits page and FAQ say "making and editing is free; two
+  prints or shares a month are free; more with credits".
+
+## Data
+
+```text
+CustomProject   id, userId?, title, instructions, lang (BCP-47), format, items Json [{answer, display, clue}],
+                wordBank, helpAllowed, completionMessage, seed, createdAt, updatedAt
+                (accounts only; guests keep the same shape in IndexedDB and upload it on sign-in)
+CustomPuzzle    id (10 base62, like Puzzle), projectId?, ownerHolder (user:<id> | guest:<id>),
+                version, lang, format, layoutVersion, data Json (view: grid, clues, title, extras),
+                solution, helpAllowed, isPublic, indexedAt?, unlistedAt?, reportCount,
+                playCount, solveCount, publishedAt, updatedAt
+CustomSolve     id, puzzleId, version, name (≤ 40, optional), seconds, deviceKey (hashed), createdAt
+CustomReport    id, puzzleId, reason (REPORT_REASONS), note, ipHash, createdAt
+```
+
+Ownership for republish: `ownerHolder` must match the request's holder; a guest's puzzle moves to the
+account when they sign in. One `CustomSolve` per device per version.
+
+## Public, gallery, moderation
+
+- Only **signed-in** creators can tick Public.
+- Indexed (`indexedAt` set, in the sitemap and gallery) when: 10+ words, 3+ solves from different
+  devices, no open reports, verified email.
+- Every custom page has a Report button. Two reports, or one `offensive`, **unlists automatically**
+  (noindex, out of the gallery, the link keeps working) and emails the admin (the existing mailer).
+- The completion message and solution reach the solver's device, as every puzzle's do: say so in the
+  editor ("visible to anyone who looks at the page's code"), not a secret.
+
+## SEO / GEO
+
+- **Retitle the home page** in all 33: free AI crosswords and scanwords in the language, no
+  "generator". The maker's title and H1 target "make your own crossword, free" with the
+  language's real search phrases, written natively (e.g. ru «Создать кроссворд онлайн бесплатно —
+  со своими словами», es «Crear crucigrama gratis con tus palabras»), not translated.
+- The header gets a "Create" link in every language; the home hero links to the maker.
+- JSON-LD: `WebApplication` (offer price 0) + `HowTo` + `FAQPage` + `BreadcrumbList` on the maker and
+  use-case pages; `ItemList` on the gallery; `CreativeWork` on an indexed public puzzle. Through
+  `src/linkedDataSchema/`.
+- Link preview images (`og/`): one for the maker; one per published puzzle (its title over the empty
+  grid, never answers).
+- Sitemap: the maker, four use-case pages and the gallery × 33 with hreflang; indexed public puzzles
+  once each at their canonical URL (newest N if it grows large).
+- `llms.txt` / `llms-full.txt`: what the maker does, its price in plain words, the any-language support.
+- Guides (`src/content/guides/`, the 15 guide languages): "How to make a crossword", "A crossword for
+  a birthday or a gift", "Vocabulary crosswords for class", "Making a crossword in any language".
+- Copy: all strings in `en.json`, written natively for all 33 and applied with
+  `pnpm i18n:sync --from=<file>`. The privacy page gains the solver names and custom puzzles.
+
+## Status
+
+Work through the phases in order; a new session starts at the first one not marked done, reads
+this whole file first, and marks its phase done here (with "What was built" notes) in the same
+commit as the code.
+
+| # | Phase | Status |
+|---|---|---|
+| 1 | Any-script cells (twins) + every-word layout + fuzz tests | **Done 2026-12-07** |
+| 2 | Editor (rows, paste, upload, extras, preview, Shuffle) + local projects + the maker landing | next |
+| 3 | Print: billing reasons, `POST /custom/print`, PDF with answer key and word bank | — |
+| 4 | Publish: tables, `POST /custom/publish`, `/[lang]/c/<id>`, board for custom puzzles (help toggle, completion message, device keyboard for other scripts), results (names + times), republish | — |
+| 5 | Accounts: project sync, guest → account handover | — |
+| 6 | Public: checks, gallery, reports, auto-unlist, admin mail, sitemap | — |
+| 7 | SEO: home retitle, use-case pages, JSON-LD, OG images, llms files, guides, navigation | — |
+
+Each phase ends with `pnpm verify` and screenshots (`node scripts/shot.mjs`); billing phases add
+integration tests (charge, insufficient credits, guest `signInRequired`, print receipt retry,
+republish ownership).
+
+### Phase 1 — what was built
+
+- **Limits** in the puzzle twins: `CUSTOM_MIN_WORDS` 5, `CUSTOM_MAX_WORDS` 50,
+  `CUSTOM_MIN_WORD_LENGTH` 2, `CUSTOM_MAX_WORD_LENGTH` 20, `CUSTOM_MAX_CLUE_LENGTH` 120.
+  `CUSTOM_ACTION_CREDITS` is left for phase 3, with the billing reasons.
+- **Cells in any language**, in both alphabet twins: `isLanguageTag`, `tagLocale` (a tag of one of
+  the 33 → that locale's exact rules), and tag-taking variants `normalizeWordIn`, `toCellsIn`,
+  `cellCountIn`, `displayCellIn`, `displayWordIn`, `foldTypedIn`, `mergeTypedIn`,
+  `compositionOpenIn`. Other tags: grapheme cells, every mark kept, invisibles dropped,
+  `toLocaleLowerCase/UpperCase(tag)` (Turkish `I` → `ı`, `i` → `İ`); Georgian and Cherokee are never
+  case-mapped for display (Cherokee not lowercased either). Callers validate the tag with
+  `isLanguageTag` first: an invalid tag throws. Tests: `tests/unit/alphabet.spec.ts`.
+- **Layout** (`server/src/lib/layout/custom.ts`): `layoutCustom(format, cells[], { seed })` returns
+  `{ ok: true, layout }`, `{ ok: false, reason: 'unconnectable', words }` (outside the largest group of
+  words sharing letters, checked before any layout) or `{ ok: false, reason: 'noFit', words }` (the
+  words the fullest attempt in the largest box left out). Boxes grow from an estimate to
+  `CUSTOM_MAX_BOX` (classic 32×32, cropped; scanword 26×34, portrait), 40 attempts each. Engine
+  option `placeAll`: keeps same-stem words and alternates best-first attempts with
+  most-constrained-first ones (the word with the fewest legal spots goes next). The scanword seed
+  falls back to a short word when a list has none of 4+ (pool lists always do, so pool layouts are
+  unchanged and `LAYOUT_VERSION` stays 1).
+- **Measured** (200 random English lists of 5–50 words): classic 2 and scanword 4 cannot be built
+  (e.g. `stone, jar, dragon, pine, yak`: `jar` and `yak` can only meet at their one `a`, and every way
+  lays two words flush); median 12 ms, p95 about 40 ms, max about 60 ms. More attempts did not help.
+  The editor must therefore show `noFit` words with a hint: add a word that links them, or try
+  classic (a scanword needs a clue cell before every answer, so it fails more often).
+- Tests: `tests/unit/layout/custom.spec.ts` (fuzz, stems, 2-cell words, Georgian, reproducibility,
+  unbuildable and unconnectable lists); grid invariants shared in `tests/unit/layout/invariants.ts`.
+
+### Phase 2 — notes for the next session
+
+- The layout runs on the server (`lib/layout` is server-only): add the stateless, rate-limited
+  `POST /custom/layout` route (words as typed + language tag + format + seed → normalized words,
+  cell counts, per-row errors, and the layout or the `unconnectable`/`noFit` words). Validate rows
+  there with `normalizeWordIn` and the `CUSTOM_*` limits; the editor runs the same checks live with
+  the web alphabet twin.
+- Layout runs on the event loop: pass a `deadline` (about 300 ms) so one request cannot stall the API.
+- Projects for guests live in IndexedDB (`helpers/offline/db.ts`: add a store, bump its version).
+- All copy goes through `en.json` + `pnpm i18n:sync --from=<file>` for the 33 catalogues.

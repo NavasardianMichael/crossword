@@ -36,6 +36,12 @@ export type LayoutOptions = {
   maxAttempts: number
   /** Epoch ms after which no new attempt starts (production budget). The first one always runs. */
   deadline?: number
+  /**
+   * Every candidate must be placed (a custom puzzle: its creator chose every word). Words of one
+   * stem stay together, and each step places the word with the fewest legal spots, so the
+   * hard-to-cross ones are not left until no spot remains.
+   */
+  placeAll?: boolean
 }
 
 /** Unused candidates looked at per step: enough for choice, bounded for time. */
@@ -59,12 +65,27 @@ const pick = (top: Move[], random: Random): Move => {
   return top[0]!
 }
 
+type WordMoves = { count: number; top: Move[] }
+
+/** The best moves of the word with the fewest legal spots; a tie goes to the better best move. */
+const mostConstrained = (moves: ReadonlyMap<number, WordMoves>): Move[] => {
+  let chosen: WordMoves | null = null
+  for (const entry of moves.values()) {
+    if (!chosen || entry.count < chosen.count || (entry.count === chosen.count && entry.top[0]!.score > chosen.top[0]!.score)) {
+      chosen = entry
+    }
+  }
+  return chosen?.top ?? []
+}
+
 const attempt = (
   words: readonly LayoutWord[],
   siblings: readonly number[][],
   spec: GridSpec,
   strategy: Strategy,
-  random: Random
+  random: Random,
+  /** Each step places the word with the fewest legal spots (`placeAll` alternates it with plain best-first). */
+  constrainedFirst: boolean
 ): Grid | null => {
   const grid = new Grid(spec.width, spec.height)
   const order = weightedOrder(
@@ -83,6 +104,7 @@ const attempt = (
 
   while (grid.placements.length < spec.maxWords) {
     const top: Move[] = []
+    const byWord = constrainedFirst ? new Map<number, WordMoves>() : null
     let scanned = 0
 
     for (const index of order) {
@@ -104,13 +126,23 @@ const attempt = (
           const crossings = grid.check(cells, row, col, dir)
           if (!crossings) continue
           const evaluated = strategy.evaluate(grid, word, row, col, dir, crossings, random)
-          if (evaluated) keepTop(top, { word: index, row, col, dir, ...evaluated })
+          if (!evaluated) continue
+          const move: Move = { word: index, row, col, dir, ...evaluated }
+          if (!byWord) {
+            keepTop(top, move)
+            continue
+          }
+          let entry = byWord.get(index)
+          if (!entry) byWord.set(index, (entry = { count: 0, top: [] }))
+          entry.count++
+          keepTop(entry.top, move)
         }
       }
     }
 
-    if (!top.length) break
-    const move = pick(top, random)
+    const choice = byWord ? mostConstrained(byWord) : top
+    if (!choice.length) break
+    const move = pick(choice, random)
     grid.place(move.word, words[move.word]!.cells, move.row, move.col, move.dir, move.clue)
     markUsed(move.word)
   }
@@ -122,13 +154,13 @@ export const runLayout = (
   words: readonly LayoutWord[],
   spec: GridSpec,
   strategy: Strategy,
-  { seed, maxAttempts, deadline = Infinity }: LayoutOptions
+  { seed, maxAttempts, deadline = Infinity, placeAll = false }: LayoutOptions
 ): Grid | null => {
-  const siblings = stemSiblings(words)
+  const siblings = placeAll ? words.map(() => []) : stemSiblings(words)
   let best: { grid: Grid; score: number } | null = null
 
   for (let i = 0; i < maxAttempts && (i === 0 || Date.now() < deadline); i++) {
-    const grid = attempt(words, siblings, spec, strategy, createRandom(seed + i * 7919))
+    const grid = attempt(words, siblings, spec, strategy, createRandom(seed + i * 7919), placeAll && i % 2 === 1)
     if (!grid) continue
     const score = strategy.score(grid, words)
     if (!best || score > best.score) best = { grid, score }

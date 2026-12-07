@@ -54,10 +54,13 @@ export const scanwordStrategy: Strategy = {
   seed: (grid, words, order, random) => {
     const across = random() < 0.5
     const room = (across ? grid.width : grid.height) - 1
-    const first = order.find((index) => {
-      const length = words[index]!.cells.length
-      return length >= 4 && length <= room
-    })
+    const fits = (min: number) =>
+      order.find((index) => {
+        const length = words[index]!.cells.length
+        return length >= min && length <= room
+      })
+    // A custom list may hold only short words; pool candidates always have one of 4+.
+    const first = fits(4) ?? fits(1)
     if (first === undefined) return -1
 
     const dir: Direction = across ? 'across' : 'down'

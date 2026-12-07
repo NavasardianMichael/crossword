@@ -43,6 +43,7 @@ gh workflow run deploy.yml    # redeploy web + API with no code change (a change
 | Native prompt material: style guides, examples, subtopics | `server/src/lib/content/{en,ru,hy}.ts` |
 | Seed words (non-AI base, integration data) | hand-written `server/prisma/seed/entries.<locale>.json` (all 33) · Claude-written `seed/claude/<locale>/*.json` (`docs/WORD_SEEDING_BRIEF.md`) · reader `prisma/seedFiles.ts` · loader `prisma/seed.ts` · checker `prisma/check-seed.ts` (balance too; `tests/unit/seed.spec.ts`) |
 | The daily crossword | `docs/DAILY_PLAN.md` · `server/src/services/daily.ts` · job `jobs/dailyBuild.ts` · route `routes/daily.ts` · web `src/app/[lang]/daily/` + `src/components/daily/` |
+| The custom maker (own words, any language) — **in progress, phase by phase** | `docs/CUSTOM_PLAN.md` (decisions + **Status**: start at the first phase not done) · layout `server/src/lib/layout/custom.ts` · any-language cells: the `*In` functions in the alphabet twins |
 | Generation: prompt, validation, judge pass | `server/src/services/entryGen.ts`, `entryValidation.ts` |
 | The pool: upsert, diversity seeding, drawing, reports | `server/src/services/entryPool.ts` · refill job `server/src/jobs/poolRefill.ts` |
 | Building + storing a puzzle, fallback ladder | `server/src/services/puzzleBuilder.ts` · routes `server/src/routes/puzzles.ts` |

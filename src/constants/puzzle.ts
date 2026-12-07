@@ -139,6 +139,17 @@ export const MAX_SYNCED_PLAYS = 50
 export const MAX_CLUE_LENGTH = 90
 export const MAX_SHORT_CLUE_LENGTH = 24
 
+/**
+ * The custom maker (`docs/CUSTOM_PLAN.md`): the creator's own words and clues, in any language.
+ * Every word is placed, so the grid is sized to the list and these bounds keep it solvable.
+ */
+export const CUSTOM_MIN_WORDS = 5
+export const CUSTOM_MAX_WORDS = 50
+export const CUSTOM_MIN_WORD_LENGTH = 2
+export const CUSTOM_MAX_WORD_LENGTH = 20
+/** A classic custom clue; a scanword's must still fit a cell (`MAX_SHORT_CLUE_LENGTH`). */
+export const CUSTOM_MAX_CLUE_LENGTH = 120
+
 export const REPORT_REASONS = ['wrongClue', 'notAWord', 'offensive', 'typo', 'other'] as const
 export type ReportReason = (typeof REPORT_REASONS)[number]
 
