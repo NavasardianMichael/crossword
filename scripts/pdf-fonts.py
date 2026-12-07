@@ -5,13 +5,23 @@ Regular and Bold instances of Google's Noto Sans fonts (SIL Open Font License), 
 its script so a PDF downloads only what it draws.
 
     pip install fonttools brotli
-    python scripts/pdf-fonts.py <folder with the Google Fonts variable TTFs>
+    python scripts/pdf-fonts.py <folder with the Google Fonts variable TTFs> [script ...]
+
+With script names (`georgian tc`), only those are cut, so a new script does not re-cut the others.
 
 The sources are the variable fonts in github.com/google/fonts (ofl/notosans*/): NotoSans (for
 Greek), NotoSansArabic (Arabic, Persian, Urdu), NotoSansHebrew, NotoSansDevanagari (Hindi,
 Marathi), NotoSansBengali, NotoSansTamil, NotoSansThai, NotoSansSC, NotoSansJP and NotoSansKR,
 saved under their family name (`NotoSansArabic.ttf`). Writes `public/fonts/pdf/noto-sans-<script>-
-{regular,bold}.ttf`. Every OpenType layout feature is kept: Arabic joining and Indic conjuncts
+{regular,bold}.ttf` (`noto-serif-` for Tibetan, which has no sans cut).
+
+The custom maker prints puzzles in languages beyond the site's 33 (docs/CUSTOM_PLAN.md), so there
+are cuts for their scripts too, fetched only by a sheet with text in them: Georgian, Ethiopic,
+Gujarati, Gurmukhi, Kannada, Malayalam, Oriya, Telugu, Sinhala, Myanmar, Khmer, Lao, Tibetan
+(NotoSerifTibetan), Thaana, Ol Chiki, Meetei Mayek, Cherokee, Canadian Aboriginal syllabics,
+Tifinagh (one static weight) and Traditional Chinese (NotoSansTC, the Big5 characters); and
+`extended` (NotoSans): the Latin, IPA and Cyrillic letters Nunito lacks (Azerbaijani ə, Hausa ɓ,
+Kazakh қ…). Every OpenType layout feature is kept: Arabic joining and Indic conjuncts
 are shaped from them when the PDF is built.
 
 Chinese, Japanese and Korean fonts hold tens of thousands of glyphs, so each keeps the
@@ -54,6 +64,8 @@ def legacy_charset(codec: str, lead: range, trail: range) -> list[int]:
 
 
 EUC = range(0xA1, 0xFF)
+# The Devanagari danda and double danda: the full stop of most Indic scripts.
+DANDA = [0x0964, 0x0965]
 CJK_PUNCTUATION = block(0x3000, 0x303F) + block(0xFF00, 0xFFEF)
 
 SCRIPTS = {
@@ -68,12 +80,37 @@ SCRIPTS = {
     'sc': ('NotoSansSC', legacy_charset('gb2312', EUC, EUC) + CJK_PUNCTUATION),
     'jp': ('NotoSansJP', legacy_charset('euc_jp', EUC, EUC) + block(0x3040, 0x30FF) + CJK_PUNCTUATION),
     'kr': ('NotoSansKR', block(0xAC00, 0xD7A3) + block(0x1100, 0x11FF) + block(0x3130, 0x318F) + CJK_PUNCTUATION),
+    # The custom maker's languages beyond the 33.
+    'extended': ('NotoSans', block(0x00A0, 0x036F) + block(0x0400, 0x052F) + block(0x1C80, 0x1C8F) + block(0x1D00, 0x1EFF)
+                 + block(0x2C60, 0x2C7F) + block(0x2DE0, 0x2DFF) + block(0xA640, 0xA69F) + block(0xA720, 0xA7FF) + block(0xAB30, 0xAB6F)),
+    'georgian': ('NotoSansGeorgian', block(0x10A0, 0x10FF) + block(0x1C90, 0x1CBF) + block(0x2D00, 0x2D2F)),
+    'ethiopic': ('NotoSansEthiopic', block(0x1200, 0x139F) + block(0x2D80, 0x2DDF) + block(0xAB00, 0xAB2F) + block(0x1E7E0, 0x1E7FF)),
+    'gujarati': ('NotoSansGujarati', block(0x0A80, 0x0AFF) + DANDA),
+    'gurmukhi': ('NotoSansGurmukhi', block(0x0A00, 0x0A7F) + DANDA),
+    'kannada': ('NotoSansKannada', block(0x0C80, 0x0CFF) + DANDA),
+    'malayalam': ('NotoSansMalayalam', block(0x0D00, 0x0D7F) + DANDA),
+    'oriya': ('NotoSansOriya', block(0x0B00, 0x0B7F) + DANDA),
+    'telugu': ('NotoSansTelugu', block(0x0C00, 0x0C7F) + DANDA),
+    'sinhala': ('NotoSansSinhala', block(0x0D80, 0x0DFF) + block(0x111E0, 0x111FF) + DANDA),
+    'myanmar': ('NotoSansMyanmar', block(0x1000, 0x109F) + block(0xA9E0, 0xA9FF) + block(0xAA60, 0xAA7F)),
+    'khmer': ('NotoSansKhmer', block(0x1780, 0x17FF) + block(0x19E0, 0x19FF)),
+    'lao': ('NotoSansLao', block(0x0E80, 0x0EFF)),
+    'tibetan': ('NotoSerifTibetan', block(0x0F00, 0x0FFF)),
+    'thaana': ('NotoSansThaana', block(0x0780, 0x07BF) + block(0x060C, 0x060C) + block(0x061B, 0x061F)),
+    'olchiki': ('NotoSansOlChiki', block(0x1C50, 0x1C7F)),
+    'meetei': ('NotoSansMeeteiMayek', block(0xAAE0, 0xAAFF) + block(0xABC0, 0xABFF)),
+    'cherokee': ('NotoSansCherokee', block(0x13A0, 0x13FF) + block(0xAB70, 0xABBF)),
+    'canadian': ('NotoSansCanadianAboriginal', block(0x1400, 0x167F) + block(0x18B0, 0x18FF) + block(0x11AB0, 0x11ABF)),
+    'tifinagh': ('NotoSansTifinagh', block(0x2D30, 0x2D7F)),
+    'tc': ('NotoSansTC', legacy_charset('big5', range(0xA1, 0xFA), [*range(0x40, 0x7F), *range(0xA1, 0xFF)]) + block(0x3100, 0x312F) + CJK_PUNCTUATION),
 }
 
 WEIGHTS = {'regular': 400, 'bold': 700}
 # Several megabytes a weight: one medium weight serves every face of the sheet.
-CJK = {'sc', 'jp', 'kr'}
+CJK = {'sc', 'jp', 'kr', 'tc'}
 CJK_WEIGHTS = {'medium': 500}
+# Static fonts with one weight: one regular cut serves every face.
+STATIC_WEIGHTS = {'regular': 400}
 
 
 def cut(source: Path, unicodes: list[int], weight: int, target: Path) -> None:
@@ -125,14 +162,24 @@ def map_every_glyph(font: TTFont) -> None:
 
 
 def main() -> None:
-    if len(sys.argv) != 2:
+    if len(sys.argv) < 2:
         sys.exit(__doc__)
     sources = Path(sys.argv[1])
+    only = set(sys.argv[2:])
+    unknown = only - SCRIPTS.keys()
+    if unknown:
+        sys.exit(f'Unknown scripts: {", ".join(sorted(unknown))}')
     OUT.mkdir(parents=True, exist_ok=True)
     for script, (family, unicodes) in SCRIPTS.items():
-        for name, weight in (CJK_WEIGHTS if script in CJK else WEIGHTS).items():
-            target = OUT / f'noto-sans-{script}-{name}.ttf'
-            cut(sources / f'{family}.ttf', unicodes, weight, target)
+        if only and script not in only:
+            continue
+        source = sources / f'{family}.ttf'
+        variable = 'fvar' in TTFont(source)
+        weights = CJK_WEIGHTS if script in CJK else WEIGHTS if variable else STATIC_WEIGHTS
+        style = 'serif' if family.startswith('NotoSerif') else 'sans'
+        for name, weight in weights.items():
+            target = OUT / f'noto-{style}-{script}-{name}.ttf'
+            cut(source, unicodes, weight, target)
             print(f'{target.name}: {target.stat().st_size // 1024} KB')
 
 

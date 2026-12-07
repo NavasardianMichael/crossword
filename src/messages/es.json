@@ -1010,7 +1010,8 @@
       "label": "Tu crucigrama con las respuestas puestas",
       "noFit": "Estas palabras no cupieron: {words}.",
       "noFitHintClassic": "Prueba con Mezclar, añade una palabra que las conecte con las demás o quita alguna.",
-      "noFitHintScanword": "Prueba con Mezclar, añade una palabra que las conecte o pasa al crucigrama clásico: un autodefinido necesita una casilla de definición delante de cada palabra."
+      "noFitHintScanword": "Prueba con Mezclar, añade una palabra que las conecte o pasa al crucigrama clásico: un autodefinido necesita una casilla de definición delante de cada palabra.",
+      "print": "Imprimir"
     },
     "projects": {
       "title": "Tus crucigramas",
@@ -1045,6 +1046,16 @@
     "faq3Question": "¿Dónde se guardan mis crucigramas?",
     "faq3Answer": "En este navegador, en este dispositivo, mientras escribes. Si borras los datos del navegador, se eliminan, y no aparecen en otros navegadores.",
     "faq4Question": "¿Puede una respuesta llevar un espacio o un guion?",
-    "faq4Answer": "No: cada respuesta es una sola palabra hecha de letras, porque cada casilla lleva una letra. Junta la expresión en una sola palabra (BUENOSAIRES) o elige una palabra suelta."
+    "faq4Answer": "No: cada respuesta es una sola palabra hecha de letras, porque cada casilla lleva una letra. Junta la expresión en una sola palabra (BUENOSAIRES) o elige una palabra suelta.",
+    "print": {
+      "title": "Imprime tu crucigrama",
+      "description": "Un PDF para imprimir o enviar, que se abre en una pestaña nueva. Crear y editar sigue siendo gratis.",
+      "cost": "Impresión: {count, plural, one {# crédito} other {# créditos}}",
+      "retryFree": "Ya está pagada: tu última impresión no llegó a terminarse, así que esta no te cuesta nada.",
+      "unsupported": "Estas letras todavía no se pueden imprimir: {letters}. Aun así, puedes seguir creando y editando el crucigrama.",
+      "footer": "Crea tu propio crucigrama: {url}"
+    },
+    "faq5Question": "¿Cuánto cuesta el creador?",
+    "faq5Answer": "Crear, editar y armar la cuadrícula es gratis. Imprimir cuesta 5 créditos, así que los 11 créditos gratis que recibes cada mes alcanzan para dos impresiones."
   }
 }

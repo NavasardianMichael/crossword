@@ -1010,7 +1010,8 @@
       "label": "Rebusul tău cu răspunsurile completate",
       "noFit": "Cuvintele astea n-au încăput: {words}.",
       "noFitHintClassic": "Încearcă „Amestecă”, adaugă un cuvânt care să le lege de celelalte sau scoate unul.",
-      "noFitHintScanword": "Încearcă „Amestecă”, adaugă un cuvânt de legătură sau treci la cuvinte încrucișate clasice: rebusul scandinav are nevoie de o căsuță cu definiție în fața fiecărui cuvânt."
+      "noFitHintScanword": "Încearcă „Amestecă”, adaugă un cuvânt de legătură sau treci la cuvinte încrucișate clasice: rebusul scandinav are nevoie de o căsuță cu definiție în fața fiecărui cuvânt.",
+      "print": "Tipărește"
     },
     "projects": {
       "title": "Rebusurile tale",
@@ -1045,6 +1046,16 @@
     "faq3Question": "Unde se salvează rebusurile mele?",
     "faq3Answer": "În acest browser, pe acest aparat, pe măsură ce scrii. Dacă ștergi datele browserului, dispar, iar în alt browser nu apar.",
     "faq4Question": "Poate un răspuns să aibă spațiu sau cratimă?",
-    "faq4Answer": "Nu: fiecare răspuns e un singur cuvânt din litere, pentru că fiecare căsuță ține o literă. Lipește expresia într-un singur cuvânt (CALEFERATĂ) sau alege în locul ei un singur cuvânt."
+    "faq4Answer": "Nu: fiecare răspuns e un singur cuvânt din litere, pentru că fiecare căsuță ține o literă. Lipește expresia într-un singur cuvânt (CALEFERATĂ) sau alege în locul ei un singur cuvânt.",
+    "print": {
+      "title": "Tipărește rebusul",
+      "description": "Un PDF de tipărit sau de trimis, deschis într-o filă nouă. Crearea și editarea rămân gratuite.",
+      "cost": "Tipărire: {count, plural, one {# credit} few {# credite} other {# de credite}}",
+      "retryFree": "Deja plătit: ultima tipărire nu s-a încheiat, așa că aceasta e gratuită.",
+      "unsupported": "Literele acestea nu pot fi tipărite încă: {letters}. Poți în continuare să creezi și să editezi rebusul.",
+      "footer": "Fă-ți propriul rebus: {url}"
+    },
+    "faq5Question": "Cât costă creatorul?",
+    "faq5Answer": "Crearea, editarea și construirea careului sunt gratuite. O tipărire costă 5 credite, așa că cele 11 credite gratuite pe care le primești în fiecare lună ajung pentru două tipăriri."
   }
 }

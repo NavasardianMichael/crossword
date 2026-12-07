@@ -172,8 +172,8 @@ commit as the code.
 |---|---|---|
 | 1 | Any-script cells (twins) + every-word layout + fuzz tests | **Done 2026-12-07** |
 | 2 | Editor (rows, paste, upload, extras, preview, Shuffle) + local projects + the maker landing | **Done 2026-12-07** |
-| 3 | Print: billing reasons, `POST /custom/print`, PDF with answer key and word bank | next |
-| 4 | Publish: tables, `POST /custom/publish`, `/[lang]/c/<id>`, board for custom puzzles (help toggle, completion message, device keyboard for other scripts), results (names + times), republish | — |
+| 3 | Print: billing reasons, `POST /custom/print`, PDF with answer key and word bank | **Done 2026-12-07** |
+| 4 | Publish: tables, `POST /custom/publish`, `/[lang]/c/<id>`, board for custom puzzles (help toggle, completion message, device keyboard for other scripts), results (names + times), republish | next |
 | 5 | Accounts: project sync, guest → account handover | — |
 | 6 | Public: checks, gallery, reports, auto-unlist, admin mail, sitemap | — |
 | 7 | SEO: home retitle, use-case pages, JSON-LD, OG images, llms files, guides, navigation | — |
@@ -252,12 +252,51 @@ republish ownership).
   Copy is never machine-translated any more: `pnpm i18n:sync` lost its Gemini mode (owner's
   decision, 2026-12-07) and only applies text written per language.
 
-### Phase 3 — notes for the next session
+### Phase 3 — what was built
 
-- Add `CUSTOM_ACTION_CREDITS = 5` to the puzzle twins and the `customPrint` / `customPublish` reasons
-  (`docs/BILLING.md`); `POST /custom/print` re-validates with `checkCustomItems` + `layoutCustom` from
-  the project's `seed`, exactly as the preview did, and returns the grid with the receipt.
-- The PDF (`helpers/puzzle/pdf.ts`) takes a `PuzzleView`; custom grids are `CustomGrid` + the rows'
-  clues, and cells of other languages need `displayCellIn` and fonts for scripts outside the 33
-  (Georgian, Amharic…: check `scripts/pdf-fonts.py` coverage, fall back gracefully).
-- The Print button goes in `PreviewPanel` next to Shuffle, enabled only for an up-to-date grid.
+- **Decided with the owner (2026-12-07):** a PDF in a script outside the 33 **loads that script's font on
+  demand** rather than refusing to print. The fonts are self-hosted in `public/fonts/pdf/` (no third-party
+  request; the service worker caches a font once fetched), each fetched only by a sheet with text in it.
+- **Money:** `CUSTOM_ACTION_CREDITS` (5) in the puzzle twins; `CreditReason` / `SpendReason` gained
+  `customPrint` and `customPublish` (migration `20261207120000_custom_print`); `services/billing.ts ›
+  chargeForCustom(tx, payer, action, id)` (free credits first, never the hourly brake, which counts only
+  generation). `docs/BILLING.md` has the section. The credits page and FAQ line ("making and editing is
+  free…") waits for phase 4, when the maker is listed; the maker's own FAQ has it (`Custom.faq5`).
+- **`POST /custom/print`** (`routes/custom.ts` → `services/custom.ts › printCustom`): the layout request
+  plus an optional `receipt`; re-runs the checks and the layout (a 1 s budget, so the same seed reaches the
+  preview's grid) and charges in the transaction that writes `CustomPrint` (holder, SHA-256 of language,
+  format, seed, answers and clues, words, `usedAt`). A receipt held by the same holder for the same content,
+  younger than 10 minutes and not spent, answers again without charging; `POST /custom/print/:receipt/done`
+  spends it. 30 prints an hour per address. Integration: guest charge, free retry, other words or another
+  device pay again, spent and expired receipts, bought credits with a ledger row, 402 without a receipt,
+  400s (`tests/integration/custom.spec.ts`).
+- **PDF** (`helpers/puzzle/pdf.ts`): takes a `PdfPuzzle` (a `PuzzleView`, or a custom grid whose `locale`
+  is any BCP-47 tag), optional `instructions` (under the header), a `wordBank` (a framed list after the
+  clues; on a page of its own when it does not fit; a scanword's grid shrinks to leave it room), and a
+  header that wraps a long title. `labels.playOnline` became `labels.footer`. Direction comes from
+  `textDirection` for tags outside the 33.
+- **Fonts on demand** (`pdfText.ts`, `scripts/pdf-fonts.py`, which now cuts only the scripts named on its
+  command line): 21 new cuts — Georgian, Ethiopic, Gujarati, Gurmukhi, Kannada, Malayalam, Oriya, Telugu,
+  Sinhala, Myanmar, Khmer, Lao, Tibetan (Noto Serif: there is no sans), Thaana, Ol Chiki, Meetei Mayek,
+  Cherokee, Canadian syllabics, Tifinagh (one static weight), Traditional Chinese (Big5, 5 MB, picked by the
+  tag's script: `zh-TW`, `yue`) and `extended` (Noto Sans: the Latin, IPA and Cyrillic letters Nunito
+  lacks — Lingala ɔ ɛ, Hausa ƙ; the list of what Nunito has is checked against the font in a test).
+  `unprintable(texts)` names letters of any other script (Mongolian, Syriac…): the dialog says so and does
+  not charge. fontkit crashes on some Gurmukhi and Malayalam mark anchors, so the new scripts shape without
+  GPOS positioning (pdf-lib never draws those offsets anyway). Tests: one sheet per script, the Han font by
+  tag, a right-to-left custom sheet with instructions and a word bank (`tests/unit/pdf.spec.ts`).
+- **Web:** `api/custom` (`customPrintAPI`, `customPrintDoneAPI`), `hooks/useCustomPdf.ts` (opens the tab
+  inside the click, pays, builds, spends the receipt; keeps a failed attempt's receipt for 9 minutes),
+  `components/custom/PrintDialog.tsx` (look, answer key and word bank — the project's own toggles — the
+  price against the balance, "already paid" for a retry, the unprintable note), a **Print** button beside
+  Shuffle for an up-to-date grid. A 402 opens `PaymentRefusalDialog` (`subject: 'print'`). PDF labels are in
+  the site's language; the sheet reads in the puzzle's direction; the word bank is sorted with
+  `Intl.Collator(tag)`; the footer points to the maker.
+
+### Phase 4 — notes for the next session
+
+- Publishing charges with `chargeForCustom(tx, payer, 'customPublish', versionId)` in the transaction that
+  writes the version; the enum values already exist.
+- When the maker is listed: the credits page (`Credits.*`) and the home FAQ get the custom prices.
+- The board for `/[lang]/c/<id>` needs `displayCellIn` and the any-language typing functions; the PDF of a
+  published puzzle can reuse `sheetOf` in `useCustomPdf.ts` (export it).

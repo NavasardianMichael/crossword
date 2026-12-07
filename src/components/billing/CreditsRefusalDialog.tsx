@@ -25,12 +25,13 @@ type PaymentRefusalDialogProps = {
   onClose: () => void
   /** What the refused thing costs, in credits. */
   price: number
-  subject: 'puzzle' | 'help'
+  /** `help` and `print` share the wording for "this": what the board or the maker was asked to do. */
+  subject: 'puzzle' | 'help' | 'print'
 }
 
 /**
- * Something the credits could not pay for (HTTP 402) — a new puzzle, or help on the board (a check,
- * a reveal, clearing wrong letters): what it costs
+ * Something the credits could not pay for (HTTP 402) — a new puzzle, help on the board (a check,
+ * a reveal, clearing wrong letters) or a custom puzzle's print: what it costs
  * against what the player has, and the way on — sign in (a guest) or buy credits (an account),
  * with the credit packs one tap away for both.
  */
@@ -46,7 +47,7 @@ export const PaymentRefusalDialog = ({ error, onClose, price, subject }: Payment
   if (open && refusal !== shown) setShown(refusal)
 
   const guest = shown === 'signInRequired'
-  const help = subject === 'help'
+  const help = subject !== 'puzzle'
   const text = guest
     ? t(help ? 'refusedHelpSignIn' : 'refusedSignIn', { count: FREE_MONTHLY_CREDITS })
     : t(help ? 'refusedHelpCredits' : 'refusedCredits')

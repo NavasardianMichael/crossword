@@ -1009,7 +1009,8 @@
       "label": "Vaše křížovka s vyplněnými odpověďmi",
       "noFit": "Tato slova se nevešla: {words}.",
       "noFitHintClassic": "Zkuste „Zamíchat“, přidejte slovo, které je propojí s ostatními, nebo jedno odeberte.",
-      "noFitHintScanword": "Zkuste „Zamíchat“, přidejte propojovací slovo, nebo přepněte na klasickou křížovku: skandinávka potřebuje před každým slovem políčko s legendou."
+      "noFitHintScanword": "Zkuste „Zamíchat“, přidejte propojovací slovo, nebo přepněte na klasickou křížovku: skandinávka potřebuje před každým slovem políčko s legendou.",
+      "print": "Vytisknout"
     },
     "projects": {
       "title": "Vaše křížovky",
@@ -1044,6 +1045,16 @@
     "faq3Question": "Kde se moje křížovky ukládají?",
     "faq3Answer": "V tomto prohlížeči, v tomto zařízení, průběžně při psaní. Smazáním dat prohlížeče zmizí a v jiném prohlížeči se neukážou.",
     "faq4Question": "Může mít odpověď mezeru nebo spojovník?",
-    "faq4Answer": "Ne: každá odpověď je jedno slovo z písmen, protože v každém políčku je jedno písmeno. Spojte sousloví do jednoho slova (NOVÝROK), nebo místo něj vyberte jedno slovo."
+    "faq4Answer": "Ne: každá odpověď je jedno slovo z písmen, protože v každém políčku je jedno písmeno. Spojte sousloví do jednoho slova (NOVÝROK), nebo místo něj vyberte jedno slovo.",
+    "print": {
+      "title": "Vytisknout křížovku",
+      "description": "PDF k tisku nebo k odeslání se otevře na nové kartě. Tvorba a úpravy zůstávají zdarma.",
+      "cost": "Tisk: {count, plural, one {# kredit} few {# kredity} many {# kreditu} other {# kreditů}}",
+      "retryFree": "Už zaplaceno: minulý tisk se nedokončil, takže tento je zdarma.",
+      "unsupported": "Tato písmena zatím nejde vytisknout: {letters}. Křížovku můžete dál tvořit a upravovat.",
+      "footer": "Vytvořte si vlastní křížovku: {url}"
+    },
+    "faq5Question": "Kolik tvůrce křížovek stojí?",
+    "faq5Answer": "Tvorba, úpravy i sestavení mřížky jsou zdarma. Tisk stojí 5 kreditů, takže 11 kreditů zdarma, které každý měsíc dostáváte, vystačí na dva tisky."
   }
 }

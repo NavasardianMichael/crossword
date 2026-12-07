@@ -24,7 +24,7 @@ Credits, no subscription. Setup steps: [PADDLE_SETUP.md](PADDLE_SETUP.md).
   hour. A puzzle paid wholly with bought credits never passes through it.
 - Free play (inline generation for a puzzle paid wholly with free credits, and the refill job) may spend 70%
   of the daily Gemini budget (`config.gemini.freeShare`); the rest is kept for puzzles that spend bought credits.
-- Opening a stored puzzle (shared link, history, the daily) is always free. **Building** one and **help on the board** (check, reveal, clear wrong letters) are charged.
+- Opening a stored puzzle (shared link, history, the daily) is always free. **Building** one, **help on the board** (check, reveal, clear wrong letters) and **printing a custom puzzle** are charged.
 
 ## Price of a puzzle (credits)
 
@@ -58,6 +58,21 @@ tell nothing is never sent: a reveal that would change no letter, a check of let
 it would be a free letter check. A puzzle ends by itself once every letter is right — no check needed.
 Free credits spent on help do not count toward the hourly brake on free puzzles (`FreeSpend.reason`),
 since help costs no Gemini call.
+
+## Price of a custom puzzle (credits)
+
+The custom maker (`docs/CUSTOM_PLAN.md`): making, editing and building the grid (`POST /custom/layout`)
+are free. `CUSTOM_ACTION_CREDITS` (5) in the puzzle twins is the price of a **print** and, from phase 4, of
+publishing a version — so the monthly free credits cover two.
+
+- `POST /custom/print` lays the words out again on the server and charges in the transaction that writes
+  its receipt (`CustomPrint`): free credits first, then bought ones, the same refusals as a puzzle
+  (`signInRequired`, `insufficientCredits`; a guest's per-address cap applies). It never passes the hourly
+  brake on free puzzles: a print costs no Gemini call. `FreeSpend.puzzleId` / `CreditEntry.puzzleId` hold
+  the receipt id.
+- The PDF is built on the device. A receipt pays again for **the same words, clues, language, format and
+  seed** for 10 minutes, until the device reports the PDF made (`POST /custom/print/:receipt/done`): a PDF
+  that failed after the charge is retried for free. Anything else is a new print.
 
 ## Credit packs (one-time, credits never expire)
 
@@ -100,10 +115,11 @@ The real price is the Paddle price (`PADDLE_PRICE_ID_*`). Paddle localizes the c
 
 | Table | One row per | Notes |
 |---|---|---|
-| `CreditEntry` | balance change | append-only, in tenths: `delta`, `balanceAfter`, `reason` (`purchase`/`generation`/`check`/`reveal`/`clearWrong`/`refund`), `puzzleId`, `paymentId`, `adjustmentId` |
+| `CreditEntry` | balance change | append-only, in tenths: `delta`, `balanceAfter`, `reason` (`purchase`/`generation`/`check`/`reveal`/`clearWrong`/`customPrint`/`customPublish`/`refund`), `puzzleId` (a print's receipt for `customPrint`), `paymentId`, `adjustmentId` |
 | `Payment` | Paddle transaction (`txn_…`) | `pending` at checkout → `completed`/`failed`/`refunded`; customer `total`, `tax`, Paddle `fee`, our `earnings` (cents, `currency`), `payoutEarnings` (payout currency), `paymentMethod`, `refundedCredits` |
 | `PaymentEvent` | Paddle webhook | raw payload, `processedAt`; redeliveries are handled once |
-| `FreeSpend` | puzzle or help that took free credits | `month`, `holder` (`user:<id>`/`guest:<id>`), `ipKey`, `amount` in tenths (a holder's month adds up to at most 110), `reason` (`generation`/`check`/`reveal`/`clearWrong`) |
+| `FreeSpend` | puzzle, help or custom print that took free credits | `month`, `holder` (`user:<id>`/`guest:<id>`), `ipKey`, `amount` in tenths (a holder's month adds up to at most 110), `reason` (`generation`/`check`/`reveal`/`clearWrong`/`customPrint`/`customPublish`) |
+| `CustomPrint` | paid print of a custom puzzle (its receipt) | `holder`, `contentKey` (SHA-256 of what was paid for), `lang`, `format`, `words`, `usedAt` (the PDF was made) |
 
 ```sql
 -- Revenue per month, in the payout currency

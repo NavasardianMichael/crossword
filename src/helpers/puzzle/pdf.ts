@@ -1,9 +1,10 @@
 import type { PDFFont, PDFPage } from 'pdf-lib'
 import { getDirection } from '@i18n/config'
-import { displayCell } from '@constants/alphabet'
-import type { Arrow, Direction, Locale, PuzzleView } from '@constants/puzzle'
+import { displayCellIn } from '@constants/alphabet'
+import { type Arrow, type Direction, isLocale, type PuzzleView, type WordView } from '@constants/puzzle'
+import { textDirection } from '@helpers/custom/languages'
 import { CORAL, INK, LAVENDER, MINT, PRINT, SKY, SUN, TEAL } from '@styles/tokens'
-import { fontRuns, type PdfScript, type RunFace, scriptsIn, visualRuns } from './pdfText'
+import { fontRuns, PDF_SCRIPTS, type PdfScript, type RunFace, scriptsIn, visualRuns } from './pdfText'
 
 /**
  * The puzzle as a real, vector PDF, built in the browser — so it works offline, costs the
@@ -15,23 +16,38 @@ import { fontRuns, type PdfScript, type RunFace, scriptsIn, visualRuns } from '.
  */
 export type PdfLabels = {
   title: string
-  /** Topic · difficulty. */
+  /** Topic · difficulty; may be empty. */
   subtitle: string
   brand: string
   across: string
   down: string
   answers: string
-  /** "Play it online: <url>", already filled in. */
-  playOnline: string
+  /** The line at the foot of every page ("Play it online: <url>"), already filled in. */
+  footer: string
+  /** The word bank's heading, when there is one. */
+  wordBank?: string
 }
 
 /** `default` is today's light-purple grid; `colorful` the on-screen crayons; `mono` true black and white. */
 export const PDF_APPEARANCES = ['default', 'colorful', 'mono'] as const
 export type PdfAppearance = (typeof PDF_APPEARANCES)[number]
 
+/**
+ * What a sheet draws: a stored puzzle (`PuzzleView`), or a custom one in any language — `locale`
+ * is then any BCP-47 tag, and the words carry the creator's clues.
+ */
+export type PdfPuzzle = Pick<PuzzleView, 'format' | 'width' | 'height' | 'cells' | 'solution'> & {
+  locale: string
+  words: Pick<WordView, 'dir' | 'length' | 'clue' | 'number' | 'arrow'>[]
+}
+
 export type PdfInput = {
-  puzzle: PuzzleView
+  puzzle: PdfPuzzle
   labels: PdfLabels
+  /** The creator's note to solvers, under the title. */
+  instructions?: string
+  /** Every answer, listed under the puzzle in the order given. */
+  wordBank?: string[]
   /** Letters to print in the grid (the player's), per cell. */
   letters?: string[]
   /** An answer key on a page of its own. */
@@ -55,12 +71,13 @@ const sticker = (stamp: number) => STICKERS[Math.abs(stamp) % STICKERS.length]!
 
 /**
  * Static TrueType instances (OFL), in `public/fonts/pdf/`: Rubik and Nunito for Latin and
- * Cyrillic, and a Noto Sans cut per other script (`scripts/pdf-fonts.py`). Chinese, Japanese and
- * Korean are megabytes each, so they come in one weight that serves every face.
+ * Cyrillic, and a Noto cut per other script (`scripts/pdf-fonts.py`) — the custom maker's
+ * languages beyond the 33 included, each fetched only by a sheet with text in it. Chinese,
+ * Japanese and Korean are megabytes each, so they come in one weight that serves every face.
  */
 const BASE_FONT_FILES = { display: 'rubik-bold', body: 'nunito-regular', bodyBold: 'nunito-bold' } as const
 
-const SCRIPT_FONT_FILES: Record<PdfScript, { regular: string; bold: string }> = {
+export const PDF_SCRIPT_FONT_FILES: Record<PdfScript, { regular: string; bold: string }> = {
   armenian: { regular: 'noto-sans-armenian-regular', bold: 'noto-sans-armenian-bold' },
   greek: { regular: 'noto-sans-greek-regular', bold: 'noto-sans-greek-bold' },
   arabic: { regular: 'noto-sans-arabic-regular', bold: 'noto-sans-arabic-bold' },
@@ -72,22 +89,52 @@ const SCRIPT_FONT_FILES: Record<PdfScript, { regular: string; bold: string }> = 
   sc: { regular: 'noto-sans-sc-medium', bold: 'noto-sans-sc-medium' },
   jp: { regular: 'noto-sans-jp-medium', bold: 'noto-sans-jp-medium' },
   kr: { regular: 'noto-sans-kr-medium', bold: 'noto-sans-kr-medium' },
+  extended: { regular: 'noto-sans-extended-regular', bold: 'noto-sans-extended-bold' },
+  georgian: { regular: 'noto-sans-georgian-regular', bold: 'noto-sans-georgian-bold' },
+  ethiopic: { regular: 'noto-sans-ethiopic-regular', bold: 'noto-sans-ethiopic-bold' },
+  gujarati: { regular: 'noto-sans-gujarati-regular', bold: 'noto-sans-gujarati-bold' },
+  gurmukhi: { regular: 'noto-sans-gurmukhi-regular', bold: 'noto-sans-gurmukhi-bold' },
+  kannada: { regular: 'noto-sans-kannada-regular', bold: 'noto-sans-kannada-bold' },
+  malayalam: { regular: 'noto-sans-malayalam-regular', bold: 'noto-sans-malayalam-bold' },
+  oriya: { regular: 'noto-sans-oriya-regular', bold: 'noto-sans-oriya-bold' },
+  telugu: { regular: 'noto-sans-telugu-regular', bold: 'noto-sans-telugu-bold' },
+  sinhala: { regular: 'noto-sans-sinhala-regular', bold: 'noto-sans-sinhala-bold' },
+  myanmar: { regular: 'noto-sans-myanmar-regular', bold: 'noto-sans-myanmar-bold' },
+  khmer: { regular: 'noto-sans-khmer-regular', bold: 'noto-sans-khmer-bold' },
+  lao: { regular: 'noto-sans-lao-regular', bold: 'noto-sans-lao-bold' },
+  tibetan: { regular: 'noto-serif-tibetan-regular', bold: 'noto-serif-tibetan-bold' },
+  thaana: { regular: 'noto-sans-thaana-regular', bold: 'noto-sans-thaana-bold' },
+  olchiki: { regular: 'noto-sans-olchiki-regular', bold: 'noto-sans-olchiki-bold' },
+  meetei: { regular: 'noto-sans-meetei-regular', bold: 'noto-sans-meetei-bold' },
+  cherokee: { regular: 'noto-sans-cherokee-regular', bold: 'noto-sans-cherokee-bold' },
+  canadian: { regular: 'noto-sans-canadian-regular', bold: 'noto-sans-canadian-bold' },
+  tifinagh: { regular: 'noto-sans-tifinagh-regular', bold: 'noto-sans-tifinagh-regular' },
+  tc: { regular: 'noto-sans-tc-medium', bold: 'noto-sans-tc-medium' },
 }
 
 export const pdfFontUrl = (name: string): string => `/fonts/pdf/${name}.ttf`
 
 /** Every font file a sheet may load, by name (`public/fonts/pdf/<name>.ttf`). */
 export const PDF_FONT_NAMES: readonly string[] = [
-  ...new Set([...Object.values(BASE_FONT_FILES), ...Object.values(SCRIPT_FONT_FILES).flatMap(({ regular, bold }) => [regular, bold])]),
+  ...new Set([...Object.values(BASE_FONT_FILES), ...Object.values(PDF_SCRIPT_FONT_FILES).flatMap(({ regular, bold }) => [regular, bold])]),
 ]
 
 export type PdfFonts = Partial<Record<keyof typeof BASE_FONT_FILES, ArrayBuffer>> & {
   scripts?: Partial<Record<PdfScript, { regular: ArrayBuffer; bold: ArrayBuffer }>>
 }
 
+/** Every text a sheet draws. */
+export const pdfTexts = (input: Pick<PdfInput, 'puzzle' | 'labels' | 'instructions' | 'wordBank'>): string[] => [
+  ...Object.values(input.labels).filter((label): label is string => typeof label === 'string'),
+  ...input.puzzle.words.map((word) => word.clue),
+  ...input.puzzle.solution.map((token) => displayCellIn(token, input.puzzle.locale)),
+  ...(input.instructions ? [input.instructions] : []),
+  ...(input.wordBank ?? []),
+]
+
 /** The script fonts a sheet needs: its words', clues' and labels'. */
-export const pdfScripts = (input: Pick<PdfInput, 'puzzle' | 'labels'>): PdfScript[] =>
-  scriptsIn([...Object.values(input.labels), ...input.puzzle.words.map((word) => word.clue), ...input.puzzle.solution], input.puzzle.locale)
+export const pdfScripts = (input: Pick<PdfInput, 'puzzle' | 'labels' | 'instructions' | 'wordBank'>): PdfScript[] =>
+  scriptsIn(pdfTexts(input), input.puzzle.locale)
 
 /** Fetches the faces a PDF needs: the base three, and a script's pair only when some text is in it. */
 export const loadPdfFonts = async (scripts: readonly PdfScript[]): Promise<PdfFonts> => {
@@ -101,7 +148,7 @@ export const loadPdfFonts = async (scripts: readonly PdfScript[]): Promise<PdfFo
   )
   const pairs = await Promise.all(
     scripts.map(async (script) => {
-      const { regular, bold } = SCRIPT_FONT_FILES[script]
+      const { regular, bold } = PDF_SCRIPT_FONT_FILES[script]
       const regularBytes = await fetchFont(regular)
       return [script, { regular: regularBytes, bold: bold === regular ? regularBytes : await fetchFont(bold) }] as const
     })
@@ -122,12 +169,14 @@ type Face = RunFace<SheetFont>
 
 type Colour = ReturnType<typeof import('pdf-lib').rgb>
 
-/** Written without spaces between words: they wrap between words (`Intl.Segmenter`), with no hyphen. */
-const UNSPACED = new Set<Locale>(['zh', 'ja', 'th'])
+/** Languages written without spaces between words: they wrap between words (`Intl.Segmenter`), with no hyphen. */
+const UNSPACED_LANGUAGES = new Set(['zh', 'yue', 'ja', 'th', 'lo', 'km', 'my'])
 
-/** The units a line may break between: words, or for Chinese, Japanese and Thai the segmenter's words. */
-export const wordsOf = (text: string, locale: Locale = 'en'): string[] =>
-  UNSPACED.has(locale)
+const isUnspaced = (tag: string): boolean => UNSPACED_LANGUAGES.has(tag.split('-')[0]!.toLowerCase())
+
+/** The units a line may break between: words, or for Chinese, Japanese, Thai… the segmenter's words. */
+export const wordsOf = (text: string, locale: string = 'en'): string[] =>
+  isUnspaced(locale)
     ? [...new Intl.Segmenter(locale, { granularity: 'word' }).segment(text)].map(({ segment }) => segment)
     : text.split(/\s+/).filter(Boolean)
 
@@ -135,8 +184,8 @@ export const wordsOf = (text: string, locale: Locale = 'en'): string[] =>
  * Word wrap. A word wider than the line breaks between letters — whole graphemes, so a mark never
  * leaves its letter — with a hyphen where the language uses one (a PDF has no hyphenation dictionary).
  */
-export const wrapText = (text: string, measure: (line: string) => number, maxWidth: number, locale: Locale = 'en'): string[] => {
-  const unspaced = UNSPACED.has(locale)
+export const wrapText = (text: string, measure: (line: string) => number, maxWidth: number, locale: string = 'en'): string[] => {
+  const unspaced = isUnspaced(locale)
   const hyphen = unspaced ? '' : '-'
   const graphemes = (value: string) => [...new Intl.Segmenter(locale, { granularity: 'grapheme' }).segment(value)].map(({ segment }) => segment)
   const lines: string[] = []
@@ -185,7 +234,7 @@ export const buildPuzzlePdf = async (input: PdfInput, fonts: PdfFonts): Promise<
   const appearance = input.appearance ?? 'default'
   // Arabic, Persian, Urdu and Hebrew sheets mirror, as the board does: the grid, the arrows, the
   // clue columns and the header all read from the right.
-  const rtl = getDirection(puzzle.locale) === 'rtl'
+  const rtl = (isLocale(puzzle.locale) ? getDirection(puzzle.locale) : textDirection(puzzle.locale)) === 'rtl'
 
   const pdf = await PDFDocument.create()
   pdf.registerFontkit(fontkit)
@@ -195,7 +244,13 @@ export const buildPuzzlePdf = async (input: PdfInput, fonts: PdfFonts): Promise<
   const LIGATURES_OFF = { liga: false, clig: false, dlig: false }
   // pdf-lib draws no GPOS offsets, and Noto Sans Arabic's `ccmp` splits letters into a dotless
   // body plus dots placed by offset (final ي would lose its dots); without it the letters stay whole.
-  const FEATURES: Partial<Record<PdfScript, Record<string, boolean>>> = { arabic: { ...LIGATURES_OFF, ccmp: false } }
+  // The same unused offsets crash fontkit on some cuts (Gurmukhi and Malayalam marks: an anchor
+  // with no coordinates), so the custom maker's scripts beyond the 33 shape without them.
+  const POSITIONING_OFF = { ...LIGATURES_OFF, abvm: false, blwm: false, mark: false, mkmk: false, dist: false }
+  const FEATURES: Partial<Record<PdfScript, Record<string, boolean>>> = {
+    arabic: { ...LIGATURES_OFF, ccmp: false },
+    ...Object.fromEntries(PDF_SCRIPTS.slice(PDF_SCRIPTS.indexOf('extended')).map((script) => [script, POSITIONING_OFF])),
+  }
   const embedded = new Map<ArrayBuffer, Promise<SheetFont>>()
   const embed = (bytes: ArrayBuffer | undefined, script?: PdfScript): Promise<SheetFont> | undefined => {
     if (!bytes) return undefined
@@ -275,15 +330,67 @@ export const buildPuzzlePdf = async (input: PdfInput, fonts: PdfFonts): Promise<
       color: style.fill,
     })
 
+  /** The title and subtitle on one line beside the brand; a title too long for that wraps, the subtitle under it. */
   const header = () => {
     const titleSize = 16
+    const subtitleSize = 10
     const baseline = MARGIN + titleSize
-    textFrom(labels.title, MARGIN, baseline, titleSize, faces.display)
-    textFrom(labels.subtitle, MARGIN + widthOf(labels.title, faces.display, titleSize) + 3 * MM, baseline, 10, faces.body)
-    textFrom(labels.brand, pageWidth - MARGIN - widthOf(labels.brand, faces.display, 10), baseline, 10, faces.display)
-    const rule = baseline + 2 * MM
+    const brandWidth = widthOf(labels.brand, faces.display, 10)
+    textFrom(labels.brand, pageWidth - MARGIN - brandWidth, baseline, 10, faces.display)
+    const room = contentWidth - brandWidth - 6 * MM
+    const titleWidth = widthOf(labels.title, faces.display, titleSize)
+    let last = baseline
+    if (titleWidth + 3 * MM + widthOf(labels.subtitle, faces.body, subtitleSize) <= room) {
+      textFrom(labels.title, MARGIN, baseline, titleSize, faces.display)
+      textFrom(labels.subtitle, MARGIN + titleWidth + 3 * MM, baseline, subtitleSize, faces.body)
+    } else {
+      const lines = wrapText(labels.title, (line) => widthOf(line, faces.display, titleSize), room, puzzle.locale)
+      lines.forEach((line, row) => textFrom(line, MARGIN, baseline + row * titleSize * 1.2, titleSize, faces.display))
+      last = baseline + (lines.length - 1) * titleSize * 1.2
+      if (labels.subtitle) {
+        last += subtitleSize * 1.6
+        textFrom(labels.subtitle, MARGIN, last, subtitleSize, faces.body)
+      }
+    }
+    const rule = last + 2 * MM
     rect(MARGIN, rule, contentWidth, 1.1, { fill: ruleColor })
-    return rule + 5 * MM
+    let top = rule + 5 * MM
+    if (input.instructions?.trim()) {
+      const size = 10
+      const lineHeight = size * 1.4
+      const paragraphs = input.instructions.trim().split(/\n+/)
+      for (const paragraph of paragraphs) {
+        for (const line of wrapText(paragraph, (value) => widthOf(value, faces.body, size), contentWidth, puzzle.locale)) {
+          textFrom(line, MARGIN, top + size, size, faces.body)
+          top += lineHeight
+        }
+      }
+      top += 3 * MM
+    }
+    return top
+  }
+
+  /** The word bank: a heading, then every answer on wrapped lines, measured before it is drawn. */
+  const bankSize = 10
+  const bankLineHeight = bankSize * 1.5
+  const bankHeadingSize = 11
+  const bankLines = input.wordBank?.length
+    ? wrapText(input.wordBank.join('\u2003'), (line) => widthOf(line, faces.bold, bankSize), contentWidth - 8 * MM, puzzle.locale)
+    : []
+  const bankHeight = bankLines.length ? bankHeadingSize + 3 * MM + bankLines.length * bankLineHeight + 6 * MM : 0
+  const wordBank = (top: number) => {
+    if (!bankLines.length) return top
+    let y = top
+    if (y + bankHeight > bottom) {
+      page = pdf.addPage([pageWidth, pageHeight])
+      y = MARGIN
+    }
+    rect(MARGIN, y, contentWidth, bankHeight, { stroke: ruleColor, line: 0.9 })
+    textFrom(labels.wordBank ?? '', MARGIN + 4 * MM, y + 3 * MM + bankHeadingSize, bankHeadingSize, faces.display)
+    bankLines.forEach((line, row) =>
+      textFrom(line, MARGIN + 4 * MM, y + 3 * MM + bankHeadingSize + 3 * MM + bankSize + row * bankLineHeight, bankSize, faces.bold)
+    )
+    return y + bankHeight
   }
 
   const arrow = (kind: Arrow, x: number, y: number, width: number, height: number, cell: number) => {
@@ -382,7 +489,7 @@ export const buildPuzzlePdf = async (input: PdfInput, fonts: PdfFonts): Promise<
         }
         const token = letters?.[index]
         if (token) {
-          const letter = displayCell(token, puzzle.locale)
+          const letter = displayCellIn(token, puzzle.locale)
           const size = cell * 0.5
           text(letter, x + (cell - widthOf(letter, faces.display, size)) / 2, y + cell / 2 + size * 0.36, size, faces.display)
         }
@@ -484,12 +591,14 @@ export const buildPuzzlePdf = async (input: PdfInput, fonts: PdfFonts): Promise<
   // ── the sheet ──
   const top = header()
   const ratio = puzzle.width / puzzle.height
+  const bankRoom = bankHeight ? bankHeight + 5 * MM : 0
   const width =
     puzzle.format === 'scanword'
-      ? Math.min(contentWidth, (bottom - top) * ratio)
+      ? Math.min(contentWidth, Math.max(bottom - top - bankRoom, 60 * MM) * ratio)
       : Math.min(contentWidth, 125 * MM, 150 * MM * ratio)
   const gridBottom = grid(top, width, input.letters, false)
-  if (puzzle.format === 'classic') clueLists(gridBottom + 5 * MM)
+  const cluesBottom = puzzle.format === 'classic' ? clueLists(gridBottom + 5 * MM) : gridBottom
+  wordBank(cluesBottom + 5 * MM)
 
   if (input.answers) {
     page = pdf.addPage([pageWidth, pageHeight])
@@ -498,13 +607,13 @@ export const buildPuzzlePdf = async (input: PdfInput, fonts: PdfFonts): Promise<
   }
 
   // The same corner on every sheet, including a clue page and the answer key.
-  const playX = pageWidth - MARGIN - widthOf(labels.playOnline, faces.body, playSize)
+  const footerX = pageWidth - MARGIN - widthOf(labels.footer, faces.body, playSize)
   for (const sheet of pdf.getPages()) {
     page = sheet
-    textFrom(labels.playOnline, playX, playBaseline, playSize, faces.body, muted)
+    textFrom(labels.footer, footerX, playBaseline, playSize, faces.body, muted)
   }
 
-  pdf.setTitle(`${labels.title} — ${labels.subtitle}`, { showInWindowTitleBar: true })
+  pdf.setTitle(labels.subtitle ? `${labels.title} — ${labels.subtitle}` : labels.title, { showInWindowTitleBar: true })
   pdf.setLanguage(puzzle.locale)
   pdf.setCreator(labels.brand)
   pdf.setProducer(labels.brand)

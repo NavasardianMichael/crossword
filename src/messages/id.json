@@ -1010,7 +1010,8 @@
       "label": "Teka-teki silangmu dengan jawaban terisi",
       "noFit": "Kata-kata ini tidak muat: {words}.",
       "noFitHintClassic": "Coba Acak, tambah kata yang menghubungkannya dengan kata lain, atau hapus salah satunya.",
-      "noFitHintScanword": "Coba Acak, tambah kata penghubung, atau beralih ke teka-teki silang klasik: silang Swedia butuh kotak petunjuk di depan setiap kata."
+      "noFitHintScanword": "Coba Acak, tambah kata penghubung, atau beralih ke teka-teki silang klasik: silang Swedia butuh kotak petunjuk di depan setiap kata.",
+      "print": "Cetak"
     },
     "projects": {
       "title": "Teka-teki silangmu",
@@ -1045,6 +1046,16 @@
     "faq3Question": "Di mana teka-teki silangku disimpan?",
     "faq3Answer": "Di peramban ini, di perangkat ini, langsung saat kamu mengetik. Menghapus data peramban akan ikut menghapusnya, dan teka-teki itu tidak muncul di peramban lain.",
     "faq4Question": "Bolehkah jawaban berisi spasi atau tanda hubung?",
-    "faq4Answer": "Tidak: setiap jawaban adalah satu kata yang terdiri dari huruf, karena setiap kotak berisi satu huruf. Gabungkan frasa menjadi satu kata (RUMAHSAKIT) atau pilih satu kata saja."
+    "faq4Answer": "Tidak: setiap jawaban adalah satu kata yang terdiri dari huruf, karena setiap kotak berisi satu huruf. Gabungkan frasa menjadi satu kata (RUMAHSAKIT) atau pilih satu kata saja.",
+    "print": {
+      "title": "Cetak teka-tekimu",
+      "description": "PDF untuk dicetak atau dikirim, terbuka di tab baru. Membuat dan mengubah tetap gratis.",
+      "cost": "Biaya cetak: {count, plural, other {#}} kredit",
+      "retryFree": "Sudah dibayar: cetakan terakhirmu tidak selesai, jadi yang ini gratis.",
+      "unsupported": "Huruf-huruf ini belum bisa dicetak: {letters}. Kamu tetap bisa membuat dan mengubah teka-tekinya.",
+      "footer": "Buat teka-teki silangmu sendiri: {url}"
+    },
+    "faq5Question": "Berapa biaya pembuat TTS?",
+    "faq5Answer": "Membuat, mengubah, dan menyusun kisi itu gratis. Mencetak butuh 5 kredit, jadi 11 kredit gratis yang kamu dapat setiap bulan cukup untuk dua kali cetak."
   }
 }

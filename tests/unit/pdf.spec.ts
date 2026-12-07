@@ -1,3 +1,4 @@
+import fontkit from '@pdf-lib/fontkit'
 import { readFileSync } from 'node:fs'
 import { existsSync } from 'node:fs'
 import path from 'node:path'
@@ -5,15 +6,22 @@ import { inflateSync } from 'node:zlib'
 import { PDFArray, PDFDocument, PDFName, PDFRawStream } from 'pdf-lib'
 import { describe, expect, it } from 'vitest'
 import type { PuzzleView } from '@constants/puzzle'
-import { buildPuzzlePdf, PDF_FONT_NAMES, type PdfFonts, type PdfLabels, pdfScripts, wrapText } from '@helpers/puzzle/pdf'
-import { PDF_SCRIPTS, type PdfScript } from '@helpers/puzzle/pdfText'
+import {
+  buildPuzzlePdf,
+  PDF_FONT_NAMES,
+  PDF_SCRIPT_FONT_FILES,
+  type PdfFonts,
+  type PdfLabels,
+  type PdfPuzzle,
+  pdfScripts,
+  wrapText,
+} from '@helpers/puzzle/pdf'
+import { PDF_SCRIPTS, type PdfScript, scriptOf, unprintable } from '@helpers/puzzle/pdfText'
 
 const font = (name: string) => {
   const bytes = readFileSync(path.resolve('public/fonts/pdf', `${name}.ttf`))
   return bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.byteLength)
 }
-
-const CJK = new Set<PdfScript>(['sc', 'jp', 'kr'])
 
 /** The base three, and the pairs of the scripts asked for. */
 const fontsFor = (scripts: readonly PdfScript[]): PdfFonts => ({
@@ -22,11 +30,8 @@ const fontsFor = (scripts: readonly PdfScript[]): PdfFonts => ({
   bodyBold: font('nunito-bold'),
   scripts: Object.fromEntries(
     scripts.map((script) => {
-      if (CJK.has(script)) {
-        const medium = font(`noto-sans-${script}-medium`)
-        return [script, { regular: medium, bold: medium }]
-      }
-      return [script, { regular: font(`noto-sans-${script}-regular`), bold: font(`noto-sans-${script}-bold`) }]
+      const { regular, bold } = PDF_SCRIPT_FONT_FILES[script]
+      return [script, { regular: font(regular), bold: font(bold) }]
     })
   ),
 })
@@ -40,7 +45,7 @@ const LABELS: PdfLabels = {
   across: 'Across',
   down: 'Down',
   answers: 'Answers',
-  playOnline: 'Play it online: https://example.com/en/p/abcdefghij',
+  footer: 'Play it online: https://example.com/en/p/abcdefghij',
 }
 
 /** C A T / O · · / W · · */
@@ -135,8 +140,8 @@ describe('puzzle PDF', () => {
     for (const name of PDF_FONT_NAMES) expect(existsSync(path.resolve('public/fonts/pdf', `${name}.ttf`)), name).toBe(true)
   })
 
-  /** A 3×3 crossword in a language: CAT across and COW down, in its own words. */
-  const crosswordIn = (locale: PuzzleView['locale'], across: [string, string, string], down: [string, string], clues: [string, string]): PuzzleView => ({
+  /** A 3×3 crossword in a language (any tag): CAT across and COW down, in its own words. */
+  const crosswordIn = (locale: string, across: [string, string, string], down: [string, string], clues: [string, string]): PdfPuzzle => ({
     ...classic,
     locale,
     words: [
@@ -146,7 +151,7 @@ describe('puzzle PDF', () => {
     solution: [...across, down[0], '', '', down[1], '', ''],
   })
 
-  const SHEETS: [string, PuzzleView, Partial<PdfLabels>][] = [
+  const SHEETS: [string, PdfPuzzle, Partial<PdfLabels>][] = [
     ['Arabic', crosswordIn('ar', ['ق', 'ط', 'ة'], ['ل', 'ب'], ['حيوان أليف يموء (3)', 'حيوان يعطي الحليب 12']), { title: 'كلمات متقاطعة', across: 'أفقي', down: 'عمودي' }],
     ['Persian', crosswordIn('fa', ['گ', 'ر', 'ب'], ['ا', 'و'], ['حیوان خانگی', 'جانور شیرده']), { title: 'جدول کلمات' }],
     ['Hebrew', crosswordIn('he', ['ח', 'ת', 'ו'], ['ל', 'ה'], ['חיית מחמד מגרגרת', 'נותנת חלב']), { title: 'תשבץ' }],
@@ -161,6 +166,28 @@ describe('puzzle PDF', () => {
     ['Japanese', crosswordIn('ja', ['ね', 'こ', 'や'], ['う', 'し'], ['ニャーと鳴く動物', '牛乳を出す動物']), { title: 'クロスワード' }],
     ['Korean', crosswordIn('ko', ['고', '양', '이'], ['소', '야'], ['야옹 하고 우는 동물', '우유를 주는 동물']), { title: '십자말풀이' }],
     ['Vietnamese', crosswordIn('vi', ['m', 'è', 'o'], ['ư', 'ơ'], ['Con vật kêu meo meo', 'Con vật cho sữa']), { title: 'Ô chữ' }],
+    // The custom maker's languages beyond the 33, one per script cut.
+    ['Lingala', crosswordIn('ln', ['n', 'g', 'ɔ'], ['m', 'b'], ['Nyama oyo epesaka mabɛ́lɛ́', 'Nyama ya ndáko']), { title: 'Mayele ya maloba' }],
+    ['Georgian', crosswordIn('ka', ['კ', 'ა', 'ტ'], ['ძ', 'ა'], ['შინაური ცხოველი', 'რძეს იძლევა']), { title: 'კროსვორდი' }],
+    ['Amharic', crosswordIn('am', ['ድ', 'መ', 'ት'], ['ላ', 'ም'], ['የቤት እንስሳ', 'ወተት የምትሰጥ']), { title: 'መስቀለኛ ቃላት' }],
+    ['Gujarati', crosswordIn('gu', ['બિ', 'લા', 'ડી'], ['ગા', 'ય'], ['પાળેલું પ્રાણી', 'દૂધ આપતું પ્રાણી']), { title: 'શબ્દ કોયડો' }],
+    ['Punjabi', crosswordIn('pa', ['ਬਿ', 'ਲ', 'ਲੀ'], ['ਗ', 'ਊ'], ['ਪਾਲਤੂ ਜਾਨਵਰ', 'ਦੁੱਧ ਦੇਣ ਵਾਲਾ ਜਾਨਵਰ']), { title: 'ਸ਼ਬਦ ਬੁਝਾਰਤ' }],
+    ['Kannada', crosswordIn('kn', ['ಬೆ', 'ಕ್ಕು', 'ಹ'], ['ಹ', 'ಸು'], ['ಸಾಕು ಪ್ರಾಣಿ', 'ಹಾಲು ಕೊಡುವ ಪ್ರಾಣಿ']), { title: 'ಪದಬಂಧ' }],
+    ['Malayalam', crosswordIn('ml', ['പൂ', 'ച്ച', 'ക'], ['പ', 'ശു'], ['വളർത്തുമൃഗം', 'പാൽ തരുന്ന മൃഗം']), { title: 'പദപ്രശ്നം' }],
+    ['Odia', crosswordIn('or', ['ବି', 'ଲେ', 'ଇ'], ['ଗା', 'ଈ'], ['ଘରପୋଷା ପଶୁ', 'କ୍ଷୀର ଦେଉଥିବା ପଶୁ']), { title: 'ଶବ୍ଦ ଖେଳ' }],
+    ['Telugu', crosswordIn('te', ['పి', 'ల్లి', 'క'], ['ఆ', 'వు'], ['పెంపుడు జంతువు', 'పాలు ఇచ్చే జంతువు']), { title: 'పదవినోదం' }],
+    ['Sinhala', crosswordIn('si', ['පූ', 'සා', 'ක'], ['ග', 'ව'], ['ගෘහස්ථ සතෙක්', 'කිරි දෙන සතා']), { title: 'පද ප්‍රහේලිකාව' }],
+    ['Burmese', crosswordIn('my', ['ကြောင်', 'က', 'ခ'], ['နွား', 'မ'], ['အိမ်မွေးတိရစ္ဆာန်', 'နို့ပေးသောတိရစ္ဆာန်']), { title: 'စကားလုံးဆက်' }],
+    ['Khmer', crosswordIn('km', ['ឆ្មា', 'ក', 'ខ'], ['គោ', 'ក'], ['សត្វចិញ្ចឹម', 'សត្វដែលផ្តល់ទឹកដោះ']), { title: 'ល្បែងពាក្យ' }],
+    ['Lao', crosswordIn('lo', ['ແມວ', 'ກ', 'ຂ'], ['ງົວ', 'ກ'], ['ສັດລ້ຽງ', 'ສັດທີ່ໃຫ້ນົມ']), { title: 'ເກມຄຳສັບ' }],
+    ['Tibetan', crosswordIn('bo', ['ཞི', 'མི', 'ཀ'], ['བ', 'ཀ'], ['ཁྱིམ་གསོ་སེམས་ཅན།', 'འོ་མ་སྟེར་མཁན།']), { title: 'ཚིག་རྩེད།' }],
+    ['Dhivehi', crosswordIn('dv', ['ބު', 'ޅާ', 'ކ'], ['ގެ', 'ރި'], ['ގޭގައި ގެންގުޅޭ ޖަނަވާރެއް', 'ކިރު ދޭ ޖަނަވާރެއް']), { title: 'ބަސް ކުޅިވަރު' }],
+    ['Santali', crosswordIn('sat', ['ᱯᱩ', 'ᱥᱤ', 'ᱠ'], ['ᱜᱟ', 'ᱭ'], ['ᱚᱲᱟᱜ ᱡᱟᱱᱣᱟᱨ', 'ᱫᱩᱫᱷ ᱮᱢᱚᱜ ᱡᱟᱱᱣᱟᱨ']), { title: 'ᱟᱲᱟᱝ ᱠᱷᱮᱞ' }],
+    ['Meitei', crosswordIn('mni-Mtei', ['ꯍꯧ', 'ꯗꯣ', 'ꯡ'], ['ꯁꯟ', 'ꯗ'], ['ꯌꯨꯃꯗ ꯌꯣꯜꯂꯤꯕ ꯁꯥ', 'ꯁꯉꯣꯝ ꯄꯤꯕ ꯁꯥ']), { title: 'ꯋꯥꯍꯩ ꯁꯥꯟꯅꯕ' }],
+    ['Cherokee', crosswordIn('chr', ['Ꮺ', 'Ꮜ', 'Ꭰ'], ['Ꮹ', 'Ꭶ'], ['ᏪᏌ', 'ᏩᎦ']), { title: 'ᏪᏌ ᏩᎦ' }],
+    ['Inuktitut', crosswordIn('iu', ['ᐳ', 'ᓯ', 'ᑦ'], ['ᓄ', 'ᓇ'], ['ᐳᓯ', 'ᓄᓇ']), { title: 'ᐅᖃᐅᓰᑦ' }],
+    ['Tamazight', crosswordIn('zgh', ['ⵎ', 'ⵓ', 'ⵛ'], ['ⵜ', 'ⴼ'], ['ⴰⵎⵓⵛ', 'ⵜⴰⴼⵓⵏⴰⵙⵜ']), { title: 'ⵜⵉⴳⵓⵔⵉⵡⵉⵏ' }],
+    ['Traditional Chinese', crosswordIn('zh-Hant', ['小', '貓', '咪'], ['乳', '牛']  , ['會喵喵叫的寵物', '產奶的動物']), { title: '填字遊戲' }],
   ]
 
   it.each(SHEETS)('draws a %s crossword with its answer key in its own script', async (_name, puzzle, overrides) => {
@@ -173,6 +200,56 @@ describe('puzzle PDF', () => {
   it('finds the script of each of those languages', () => {
     const found = new Set(SHEETS.flatMap(([, puzzle, overrides]) => pdfScripts({ puzzle, labels: { ...LABELS, ...overrides } })))
     expect([...found].sort()).toEqual(PDF_SCRIPTS.filter((script) => script !== 'armenian').sort())
+  })
+
+  it('picks the Han font from the tag', () => {
+    expect(scriptOf('貓', 'zh')).toBe('sc')
+    expect(scriptOf('貓', 'zh-TW')).toBe('tc')
+    expect(scriptOf('貓', 'yue')).toBe('tc')
+    expect(scriptOf('猫', 'ja')).toBe('jp')
+    expect(scriptOf('猫', 'en')).toBe('sc')
+  })
+
+  it("takes the extended cut exactly for the Latin and Cyrillic letters Nunito lacks", () => {
+    const nunito = fontkit.create(new Uint8Array(font('nunito-regular'))) as unknown as { characterSet: number[] }
+    const covered = new Set(nunito.characterSet)
+    for (let code = 0x80; code <= 0x1fff; code++) {
+      const char = String.fromCodePoint(code)
+      if (!/[\p{Script=Latin}\p{Script=Cyrillic}\p{M}]/u.test(char) || /\p{Script=Greek}/u.test(char)) continue
+      const script = scriptOf(char, 'en')
+      if (script && script !== 'extended') continue
+      expect(script === 'extended', `U+${code.toString(16)}`).toBe(!covered.has(code))
+    }
+  })
+
+  it('names the letters no PDF font draws', () => {
+    expect(unprintable(['Hello, world', 'კატა', 'ꯍꯧꯗꯣꯡ', '貓 ねこ', 'ɔ́'])).toEqual([])
+    expect(unprintable(['ᠮᠣᠩᠭᠣᠯ', 'ok'])).toEqual(['ᠮ', 'ᠣ', 'ᠩ', 'ᠭ', 'ᠯ'])
+  })
+
+  it('draws a custom sheet: a long title, instructions, a word bank, right to left', async () => {
+    const [, puzzle] = SHEETS.find(([name]) => name === 'Dhivehi')!
+    const labels = { ...LABELS, title: 'ބަސް ކުޅިވަރު '.repeat(6).trim(), subtitle: '', wordBank: 'ބަސްތައް', footer: 'Crossword AI' }
+    const input = {
+      puzzle,
+      labels,
+      instructions: 'ކޮންމެ ޖަވާބަކީ ޖަނަވާރެއް.\nދެވަނަ ބައި',
+      wordBank: ['ބުޅާ', 'ގެރި'],
+      answers: true,
+      pageSize: 'a4' as const,
+      appearance: 'mono' as const,
+    }
+    const bytes = await buildPuzzlePdf(input, fontsFor(pdfScripts(input)))
+    expect(await pages(bytes)).toBe(2)
+    expect((await PDFDocument.load(bytes)).getTitle()).toBe(labels.title)
+  })
+
+  it('moves a word bank that does not fit under a long clue list to a page of its own', async () => {
+    const words = Array.from({ length: 40 }, (_, index) => ({ ...classic.words[index % 2]!, clue: `A rather long clue that takes room ${index}` }))
+    const puzzle = { ...classic, words }
+    const wordBank = Array.from({ length: 50 }, (_, index) => `answer${index}`)
+    const bytes = await buildPuzzlePdf({ puzzle, labels: { ...LABELS, wordBank: 'Word bank' }, wordBank, answers: false, pageSize: 'a4' }, FONTS)
+    expect(await pages(bytes)).toBeGreaterThanOrEqual(2)
   })
 
   it('builds the colourful sheet and the black-and-white sheet', async () => {

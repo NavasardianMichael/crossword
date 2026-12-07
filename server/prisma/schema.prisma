@@ -50,6 +50,10 @@ enum CreditReason {
   clearWrong
   /// A refund or chargeback taking a pack's credits back.
   refund
+  /// A custom puzzle printed (`CustomPrint`).
+  customPrint
+  /// A version of a custom puzzle published.
+  customPublish
 }
 
 /// Append-only: every change to a balance, with the balance after it, in tenths of a credit.
@@ -61,7 +65,7 @@ model CreditEntry {
   delta        Int
   balanceAfter Int
   reason       CreditReason
-  /// `generation` and `reveal`: the puzzle it paid for.
+  /// What it paid for: the puzzle (`generation` and help), the `CustomPrint` (`customPrint`).
   puzzleId     String?
   /// `purchase` and `refund`: the Paddle transaction (`txn_…`).
   paymentId    String?
@@ -141,9 +145,11 @@ enum SpendReason {
   reveal
   check
   clearWrong
+  customPrint
+  customPublish
 }
 
-/// Free monthly credits spent — one row per puzzle built or reveal that took some. `holder` is
+/// Free monthly credits spent — one row per puzzle built, help or custom print that took some. `holder` is
 /// `user:<id>` or `guest:<id>` (an httpOnly cookie the API sets).
 model FreeSpend {
   id        String      @id @default(uuid())
@@ -153,6 +159,7 @@ model FreeSpend {
   holder    String
   /// A hash of the IP: caps how many guest devices one address may spend free credits from in a month.
   ipKey     String
+  /// What it paid for, as in `CreditEntry.puzzleId`.
   puzzleId  String
   /// The free credits it took, in tenths. A holder's month adds up to at most FREE_MONTHLY_CREDITS.
   amount    Int
@@ -164,6 +171,26 @@ model FreeSpend {
   @@index([month, ipKey])
   // The hourly cap on free credits counts the spends of the last hour (`services/billing.ts`).
   @@index([createdAt])
+}
+
+/// A paid print of a custom puzzle (`docs/CUSTOM_PLAN.md`): its receipt. The PDF is built on the
+/// device; for 10 minutes and until the device reports the download, the same words may fetch
+/// their grid again without paying, so a failed render is retried for free.
+model CustomPrint {
+  /// The receipt the device holds (22 base64url characters).
+  id         String       @id
+  /// `user:<id>` or `guest:<id>`, as in `FreeSpend`.
+  holder     String
+  /// SHA-256 of what was paid for: language, format, seed, answers and clues.
+  contentKey String
+  lang       String
+  format     PuzzleFormat
+  words      Int
+  /// The device reported the PDF made: the receipt is spent.
+  usedAt     DateTime?
+  createdAt  DateTime     @default(now())
+
+  @@index([holder, createdAt])
 }
 
 enum PuzzleFormat {

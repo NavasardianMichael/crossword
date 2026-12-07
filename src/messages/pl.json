@@ -1009,7 +1009,8 @@
       "label": "Twoja krzyżówka z wpisanymi odpowiedziami",
       "noFit": "Te słowa się nie zmieściły: {words}.",
       "noFitHintClassic": "Spróbuj „Przetasuj”, dodaj słowo, które połączy je z resztą, albo usuń jedno.",
-      "noFitHintScanword": "Spróbuj „Przetasuj”, dodaj słowo łączące albo przełącz na klasyczną krzyżówkę: w szwedzkiej przed każdym słowem potrzebne jest pole na hasło."
+      "noFitHintScanword": "Spróbuj „Przetasuj”, dodaj słowo łączące albo przełącz na klasyczną krzyżówkę: w szwedzkiej przed każdym słowem potrzebne jest pole na hasło.",
+      "print": "Drukuj"
     },
     "projects": {
       "title": "Twoje krzyżówki",
@@ -1044,6 +1045,16 @@
     "faq3Question": "Gdzie zapisują się moje krzyżówki?",
     "faq3Answer": "W tej przeglądarce, na tym urządzeniu, na bieżąco podczas pisania. Wyczyszczenie danych przeglądarki je usuwa, a w innej przeglądarce ich nie zobaczysz.",
     "faq4Question": "Czy odpowiedź może mieć spację albo łącznik?",
-    "faq4Answer": "Nie: każda odpowiedź to jedno słowo z liter, bo w każdym polu mieści się jedna litera. Połącz wyrażenie w jedno słowo (BIAŁYKRUK) albo wybierz zamiast niego pojedyncze słowo."
+    "faq4Answer": "Nie: każda odpowiedź to jedno słowo z liter, bo w każdym polu mieści się jedna litera. Połącz wyrażenie w jedno słowo (BIAŁYKRUK) albo wybierz zamiast niego pojedyncze słowo.",
+    "print": {
+      "title": "Wydrukuj krzyżówkę",
+      "description": "PDF do wydruku lub wysłania otworzy się w nowej karcie. Układanie i edycja pozostają darmowe.",
+      "cost": "Wydruk: {count, plural, one {# kredyt} few {# kredyty} many {# kredytów} other {# kredytu}}",
+      "retryFree": "Już opłacone: poprzedni wydruk nie został dokończony, więc ten jest za darmo.",
+      "unsupported": "Tych liter nie da się jeszcze wydrukować: {letters}. Krzyżówkę nadal możesz układać i edytować.",
+      "footer": "Ułóż własną krzyżówkę: {url}"
+    },
+    "faq5Question": "Ile kosztuje kreator?",
+    "faq5Answer": "Układanie, edycja i budowanie diagramu są darmowe. Wydruk kosztuje 5 kredytów, więc 11 darmowych kredytów, które dostajesz co miesiąc, wystarczy na dwa wydruki."
   }
 }

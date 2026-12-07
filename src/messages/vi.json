@@ -1009,7 +1009,8 @@
       "label": "Ô chữ của bạn với đáp án đã điền",
       "noFit": "Những từ này không xếp vừa: {words}.",
       "noFitHintClassic": "Thử Xáo trộn, thêm một từ nối chúng với các từ khác, hoặc bỏ một từ.",
-      "noFitHintScanword": "Thử Xáo trộn, thêm một từ nối chúng lại, hoặc chuyển sang ô chữ cổ điển: ô chữ mũi tên cần một ô gợi ý đứng trước mỗi từ."
+      "noFitHintScanword": "Thử Xáo trộn, thêm một từ nối chúng lại, hoặc chuyển sang ô chữ cổ điển: ô chữ mũi tên cần một ô gợi ý đứng trước mỗi từ.",
+      "print": "In"
     },
     "projects": {
       "title": "Ô chữ bạn đã tạo",
@@ -1044,6 +1045,16 @@
     "faq3Question": "Ô chữ của tôi được lưu ở đâu?",
     "faq3Answer": "Trong trình duyệt này, trên thiết bị này, ngay khi bạn gõ. Xóa dữ liệu trình duyệt sẽ xóa luôn chúng, và chúng không hiện ở trình duyệt khác.",
     "faq4Question": "Đáp án có được chứa dấu cách hay gạch nối không?",
-    "faq4Answer": "Không: mỗi đáp án là một từ chỉ gồm chữ cái, vì mỗi ô chứa một chữ. Hãy viết liền cụm từ thành một từ (ÁODÀI) hoặc chọn một từ đơn."
+    "faq4Answer": "Không: mỗi đáp án là một từ chỉ gồm chữ cái, vì mỗi ô chứa một chữ. Hãy viết liền cụm từ thành một từ (ÁODÀI) hoặc chọn một từ đơn.",
+    "print": {
+      "title": "In ô chữ của bạn",
+      "description": "Tệp PDF để in hoặc gửi đi, mở ở thẻ mới. Tạo và chỉnh sửa vẫn miễn phí.",
+      "cost": "Phí in: {count, plural, other {# tín dụng}}",
+      "retryFree": "Đã thanh toán: lần in trước chưa hoàn tất, nên lần này miễn phí.",
+      "unsupported": "Chưa in được các chữ này: {letters}. Bạn vẫn có thể tạo và chỉnh sửa ô chữ.",
+      "footer": "Tự làm ô chữ của riêng bạn: {url}"
+    },
+    "faq5Question": "Tự tạo ô chữ tốn bao nhiêu?",
+    "faq5Answer": "Tạo, chỉnh sửa và dựng lưới đều miễn phí. Mỗi lần in tốn 5 tín dụng, nên 11 tín dụng miễn phí mỗi tháng đủ cho hai lần in."
   }
 }

@@ -46,7 +46,7 @@ export default async function CustomPage() {
       </Section>
 
       <Section id='faq' title={t('faqTitle')} align='center'>
-        <FaqSection namespace='Custom' count={4} />
+        <FaqSection namespace='Custom' count={5} />
       </Section>
     </>
   )

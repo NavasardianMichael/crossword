@@ -1009,7 +1009,8 @@
       "label": "Teka silang kata anda dengan jawapan diisi",
       "noFit": "Perkataan ini tidak muat: {words}.",
       "noFitHintClassic": "Cuba Susun semula, tambah perkataan yang menghubungkannya dengan yang lain, atau buang satu.",
-      "noFitHintScanword": "Cuba Susun semula, tambah perkataan yang menghubungkannya, atau tukar kepada teka silang kata klasik: teka petak memerlukan petak petunjuk di hadapan setiap perkataan."
+      "noFitHintScanword": "Cuba Susun semula, tambah perkataan yang menghubungkannya, atau tukar kepada teka silang kata klasik: teka petak memerlukan petak petunjuk di hadapan setiap perkataan.",
+      "print": "Cetak"
     },
     "projects": {
       "title": "Teka silang kata anda",
@@ -1044,6 +1045,16 @@
     "faq3Question": "Di mana teka silang kata saya disimpan?",
     "faq3Answer": "Dalam pelayar ini, pada peranti ini, semasa anda menaip. Mengosongkan data pelayar akan memadamkannya, dan ia tidak muncul dalam pelayar lain.",
     "faq4Question": "Bolehkah jawapan mengandungi jarak atau tanda sempang?",
-    "faq4Answer": "Tidak: setiap jawapan ialah satu perkataan yang terdiri daripada huruf, kerana setiap petak memuatkan satu huruf. Cantumkan frasa menjadi satu perkataan (KUALALUMPUR) atau pilih satu perkataan sahaja."
+    "faq4Answer": "Tidak: setiap jawapan ialah satu perkataan yang terdiri daripada huruf, kerana setiap petak memuatkan satu huruf. Cantumkan frasa menjadi satu perkataan (KUALALUMPUR) atau pilih satu perkataan sahaja.",
+    "print": {
+      "title": "Cetak teka anda",
+      "description": "PDF untuk dicetak atau dihantar, dibuka dalam tab baharu. Membuat dan mengedit kekal percuma.",
+      "cost": "Kos cetakan: {count, plural, other {# kredit}}",
+      "retryFree": "Sudah dibayar: cetakan terakhir anda tidak selesai, jadi yang ini percuma.",
+      "unsupported": "Huruf ini belum boleh dicetak: {letters}. Anda masih boleh membuat dan mengedit teka ini.",
+      "footer": "Cipta teka silang kata anda sendiri: {url}"
+    },
+    "faq5Question": "Berapakah kos membuat teka silang kata sendiri?",
+    "faq5Answer": "Membuat, mengedit dan membina kekisi adalah percuma. Setiap cetakan memerlukan 5 kredit, jadi 11 kredit percuma yang anda terima setiap bulan cukup untuk dua cetakan."
   }
 }

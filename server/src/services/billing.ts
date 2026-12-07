@@ -15,6 +15,7 @@ import {
   BILLING_CODE,
   CREDIT_PACKS,
   type CreditPackId,
+  CUSTOM_ACTION_CREDITS,
   FREE_MONTHLY_CREDITS,
   fromTenths,
   type HelpAction,
@@ -49,7 +50,8 @@ type Db = Prisma.TransactionClient
 
 const isUser = (payer: Payer): payer is { userId: string; ipKey: string } => 'userId' in payer
 
-const holderOf = (payer: Payer): string => (isUser(payer) ? `user:${payer.userId}` : `guest:${payer.guestId}`)
+/** `user:<id>` or `guest:<id>`: whose free credits a charge takes, and who holds a print receipt. */
+export const holderOf = (payer: Payer): string => (isUser(payer) ? `user:${payer.userId}` : `guest:${payer.guestId}`)
 
 /** The UTC calendar month free credits belong to: `2026-11`. */
 export const monthOf = (date = new Date()): string => date.toISOString().slice(0, 7)
@@ -148,7 +150,10 @@ export const assertCanPay = async (payer: Payer, credits: number): Promise<Payme
   return fromBought > 0 ? 'credits' : 'free'
 }
 
-type Reason = 'generation' | HelpAction
+/** What a custom puzzle's charge paid for (`CUSTOM_ACTION_CREDITS`). */
+export type CustomAction = 'customPrint' | 'customPublish'
+
+type Reason = 'generation' | HelpAction | CustomAction
 
 /**
  * This month's free credits first, bought credits for the rest; throws a 402 when the two do not
@@ -180,6 +185,13 @@ const charge = async (tx: Db, payer: Payer, price: number, puzzleId: string, rea
 /** Pays for a puzzle inside the transaction that stores it: a 402 rolls the puzzle back. */
 export const chargeForPuzzle = (tx: Db, payer: Payer, credits: number, puzzleId: string): Promise<void> =>
   charge(tx, payer, toTenths(credits), puzzleId, 'generation')
+
+/**
+ * Pays for printing or publishing a custom puzzle inside the transaction that records it (the
+ * print's receipt, the published version): a 402 rolls that back. `id` is what it paid for.
+ */
+export const chargeForCustom = (tx: Db, payer: Payer, action: CustomAction, id: string): Promise<void> =>
+  charge(tx, payer, toTenths(CUSTOM_ACTION_CREDITS), id, action)
 
 /**
  * Pays for help on any stored puzzle — built here, shared, or the daily: a check, a reveal or

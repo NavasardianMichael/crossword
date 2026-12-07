@@ -13,7 +13,7 @@ import { absoluteUrl } from '@helpers/url'
 export type PdfOptions = { letters: boolean; answers: boolean; appearance: PdfAppearance }
 
 /** US and Canadian printers take Letter; everyone else A4. */
-const pageSizeFor = (language: string) => (/-(US|CA)$/i.test(language) ? 'letter' : 'a4')
+export const pageSizeFor = (language: string) => (/-(US|CA)$/i.test(language) ? 'letter' : 'a4')
 
 /**
  * Builds the current puzzle as a PDF and opens it in a new tab. The tab is opened at once,
@@ -45,7 +45,7 @@ export const usePuzzlePdf = () => {
         across: t('Play.across'),
         down: t('Play.down'),
         answers: t('Play.pdf.answersTitle'),
-        playOnline: t('Play.pdf.playOnline', { url: absoluteUrl(localePath(puzzle.locale, puzzlePath(puzzle.id))) }),
+        footer: t('Play.pdf.playOnline', { url: absoluteUrl(localePath(puzzle.locale, puzzlePath(puzzle.id))) }),
       }
       const fonts = await loadPdfFonts(pdfScripts({ puzzle, labels }))
       const bytes = await buildPuzzlePdf(

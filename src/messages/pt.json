@@ -1010,7 +1010,8 @@
       "label": "Suas palavras cruzadas com as respostas preenchidas",
       "noFit": "Estas palavras não couberam: {words}.",
       "noFitHintClassic": "Tente Embaralhar, adicione uma palavra que as ligue às outras ou remova alguma.",
-      "noFitHintScanword": "Tente Embaralhar, adicione uma palavra que as ligue ou mude para as palavras cruzadas clássicas: o autodefinido precisa de uma casa de dica antes de cada palavra."
+      "noFitHintScanword": "Tente Embaralhar, adicione uma palavra que as ligue ou mude para as palavras cruzadas clássicas: o autodefinido precisa de uma casa de dica antes de cada palavra.",
+      "print": "Imprimir"
     },
     "projects": {
       "title": "Suas grades",
@@ -1045,6 +1046,16 @@
     "faq3Question": "Onde minhas grades ficam salvas?",
     "faq3Answer": "Neste navegador, neste aparelho, enquanto você digita. Limpar os dados do navegador apaga as grades, e elas não aparecem em outro navegador.",
     "faq4Question": "Uma resposta pode ter espaço ou hífen?",
-    "faq4Answer": "Não: cada resposta é uma palavra só, feita de letras, porque cada casa leva uma letra. Junte a expressão numa palavra só (BOANOITE) ou escolha uma palavra única."
+    "faq4Answer": "Não: cada resposta é uma palavra só, feita de letras, porque cada casa leva uma letra. Junte a expressão numa palavra só (BOANOITE) ou escolha uma palavra única.",
+    "print": {
+      "title": "Imprima sua grade",
+      "description": "Um PDF para imprimir ou enviar, aberto numa aba nova. Criar e editar continua grátis.",
+      "cost": "Impressão: {count, plural, one {# crédito} other {# créditos}}",
+      "retryFree": "Já está pago: sua última impressão não terminou, então esta sai de graça.",
+      "unsupported": "Ainda não dá para imprimir estas letras: {letters}. Você continua podendo criar e editar a grade.",
+      "footer": "Crie suas próprias palavras cruzadas: {url}"
+    },
+    "faq5Question": "Quanto custa o criador?",
+    "faq5Answer": "Criar, editar e montar a grade é grátis. Imprimir custa 5 créditos, então os 11 créditos grátis que você ganha todo mês dão para duas impressões."
   }
 }

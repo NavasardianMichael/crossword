@@ -1010,7 +1010,8 @@
       "label": "Dein Kreuzworträtsel mit eingetragenen Antworten",
       "noFit": "Diese Wörter haben nicht gepasst: {words}.",
       "noFitHintClassic": "Probier Mischen, füg ein Wort hinzu, das sie mit den anderen verbindet, oder entferne eines.",
-      "noFitHintScanword": "Probier Mischen, füg ein verbindendes Wort hinzu oder wechsle zum klassischen Kreuzworträtsel: Ein Schwedenrätsel braucht vor jedem Wort ein Fragefeld."
+      "noFitHintScanword": "Probier Mischen, füg ein verbindendes Wort hinzu oder wechsle zum klassischen Kreuzworträtsel: Ein Schwedenrätsel braucht vor jedem Wort ein Fragefeld.",
+      "print": "Drucken"
     },
     "projects": {
       "title": "Deine Kreuzworträtsel",
@@ -1045,6 +1046,16 @@
     "faq3Question": "Wo werden meine Kreuzworträtsel gespeichert?",
     "faq3Answer": "In diesem Browser auf diesem Gerät, schon während du tippst. Wenn du die Browserdaten löschst, sind sie weg, und in einem anderen Browser tauchen sie nicht auf.",
     "faq4Question": "Darf eine Antwort ein Leerzeichen oder einen Bindestrich enthalten?",
-    "faq4Answer": "Nein: Jede Antwort ist ein Wort aus Buchstaben, denn in jedes Feld kommt genau ein Buchstabe. Schreib eine Wendung zusammen (GUTENMORGEN) oder nimm stattdessen ein einzelnes Wort."
+    "faq4Answer": "Nein: Jede Antwort ist ein Wort aus Buchstaben, denn in jedes Feld kommt genau ein Buchstabe. Schreib eine Wendung zusammen (GUTENMORGEN) oder nimm stattdessen ein einzelnes Wort.",
+    "print": {
+      "title": "Dein Rätsel drucken",
+      "description": "Ein PDF zum Ausdrucken oder Verschicken, das sich in einem neuen Tab öffnet. Erstellen und Bearbeiten bleiben kostenlos.",
+      "cost": "Druckpreis: {count, plural, one {# Guthabenpunkt} other {# Guthabenpunkte}}",
+      "retryFree": "Schon bezahlt: Dein letzter Druck wurde nicht fertig, deshalb ist dieser kostenlos.",
+      "unsupported": "Diese Buchstaben lassen sich noch nicht drucken: {letters}. Erstellen und bearbeiten kannst du das Rätsel trotzdem.",
+      "footer": "Erstell dein eigenes Kreuzworträtsel: {url}"
+    },
+    "faq5Question": "Was kostet der Kreuzworträtsel-Generator?",
+    "faq5Answer": "Erstellen, Bearbeiten und das Bauen des Gitters sind kostenlos. Ein Ausdruck kostet 5 Guthabenpunkte – mit den 11 Gratis-Punkten, die du jeden Monat bekommst, kannst du also zweimal drucken."
   }
 }

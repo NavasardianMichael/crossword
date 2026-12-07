@@ -1009,7 +1009,8 @@
       "label": "Chemshabongo yako ikiwa na majibu yamejazwa",
       "noFit": "Maneno haya hayakutoshea: {words}.",
       "noFitHintClassic": "Jaribu Changanya, ongeza neno la kuyaunganisha na mengine, au ondoa moja.",
-      "noFitHintScanword": "Jaribu Changanya, ongeza neno la kuyaunganisha, au badili kwenda chemshabongo ya kawaida: skanwodi inahitaji kisanduku cha kidokezo mbele ya kila neno."
+      "noFitHintScanword": "Jaribu Changanya, ongeza neno la kuyaunganisha, au badili kwenda chemshabongo ya kawaida: skanwodi inahitaji kisanduku cha kidokezo mbele ya kila neno.",
+      "print": "Chapisha"
     },
     "projects": {
       "title": "Chemshabongo zako",
@@ -1044,6 +1045,16 @@
     "faq3Question": "Chemshabongo zangu zinahifadhiwa wapi?",
     "faq3Answer": "Kwenye kivinjari hiki, kwenye kifaa hiki, unapoandika. Ukifuta data ya kivinjari zitafutika, na hazionekani kwenye kivinjari kingine.",
     "faq4Question": "Jibu linaweza kuwa na nafasi au kistari?",
-    "faq4Answer": "Hapana: kila jibu ni neno moja la herufi, kwa sababu kila kisanduku hubeba herufi moja. Unganisha kifungu kiwe neno moja (HABARIZAASUBUHI) au chagua neno moja badala yake."
+    "faq4Answer": "Hapana: kila jibu ni neno moja la herufi, kwa sababu kila kisanduku hubeba herufi moja. Unganisha kifungu kiwe neno moja (HABARIZAASUBUHI) au chagua neno moja badala yake.",
+    "print": {
+      "title": "Chapisha chemshabongo yako",
+      "description": "PDF ya kuchapisha au kutuma, inafunguka kwenye kichupo kipya. Kutunga na kuhariri bado ni bure.",
+      "cost": "Gharama ya kuchapisha: {count, plural, one {mkopo #} other {mikopo #}}",
+      "retryFree": "Umeshalipia: uchapishaji wako uliopita haukukamilika, kwa hiyo huu ni bure.",
+      "unsupported": "Herufi hizi bado haziwezi kuchapishwa: {letters}. Bado unaweza kutunga na kuhariri chemshabongo.",
+      "footer": "Tunga chemshabongo yako mwenyewe: {url}"
+    },
+    "faq5Question": "Kutunga chemshabongo kunagharimu kiasi gani?",
+    "faq5Answer": "Kutunga, kuhariri na kujenga gridi ni bure. Kuchapisha kunagharimu mikopo 5, kwa hiyo mikopo 11 ya bure unayopata kila mwezi inatosha kuchapisha mara mbili."
   }
 }

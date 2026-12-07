@@ -1,6 +1,7 @@
 'use client'
 
-import { Hammer, Shuffle } from 'lucide-react'
+import { useState } from 'react'
+import { Hammer, Printer, Shuffle } from 'lucide-react'
 import { useLocale, useTranslations } from 'next-intl'
 import { useCustomEditorStore } from '@store/custom/editor/store'
 import type { CustomPreview } from '@store/custom/editor/types'
@@ -10,11 +11,12 @@ import { type CustomProject, layoutKey } from '@helpers/custom/project'
 import { Button } from '@components/ui/Button'
 import { ErrorAlert } from '@components/ui/ErrorAlert'
 import { CustomGridPreview } from './CustomGridPreview'
+import { PrintDialog } from './PrintDialog'
 
 /**
  * The grid, built when the creator asks ("Build the grid", then "Shuffle" for another arrangement):
  * free, from the server's layout. An edit to the words greys the last grid until it is built again;
- * a clue edit shows at once (clues do not move a grid).
+ * a clue edit shows at once (clues do not move a grid). An up-to-date grid can be printed (paid).
  */
 type Props = {
   project: CustomProject
@@ -32,6 +34,7 @@ export const PreviewPanel = ({ project, ready, unconnectable, leftOut }: Props) 
   const isPending = useCustomEditorStore.use.isPending()
   const error = useCustomEditorStore.use.error()
   const build = useCustomEditorStore.use.build()
+  const [printing, setPrinting] = useState(false)
 
   const stale = preview !== null && preview.key !== layoutKey(project)
   const grid = preview?.result.ok ? preview.result.grid : null
@@ -61,6 +64,11 @@ export const PreviewPanel = ({ project, ready, unconnectable, leftOut }: Props) 
             {t('shuffle')}
           </Button>
         )}
+        {grid && !stale && (
+          <Button variant='sun' onClick={() => setPrinting(true)} disabled={!canBuild} icon={<Printer aria-hidden className='size-5' />}>
+            {t('print')}
+          </Button>
+        )}
       </div>
 
       <div aria-live='polite' className='flex flex-col gap-3'>
@@ -87,6 +95,7 @@ export const PreviewPanel = ({ project, ready, unconnectable, leftOut }: Props) 
           </figcaption>
         </figure>
       )}
+      <PrintDialog open={printing} onClose={() => setPrinting(false)} project={project} />
     </section>
   )
 }

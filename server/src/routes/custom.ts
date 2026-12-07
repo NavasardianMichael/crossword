@@ -2,11 +2,12 @@ import { Router } from 'express'
 import { isLanguageTag } from '../lib/alphabet.js'
 import { fail, ok } from '../lib/api-response.js'
 import { CUSTOM_MAX_SEED, type CustomItem } from '../lib/custom.js'
+import { payerOf } from '../lib/payer.js'
 import { CUSTOM_MAX_WORDS, isFormat } from '../lib/puzzle.js'
 import { asInteger } from '../lib/request.js'
 import { asyncHandler } from '../middleware/error.js'
 import { rateLimit } from '../middleware/rateLimit.js'
-import { previewCustomLayout } from '../services/custom.js'
+import { type CustomLayoutRequest, isPrintReceipt, previewCustomLayout, printCustom, spendPrintReceipt } from '../services/custom.js'
 
 export const customRouter = Router()
 
@@ -32,6 +33,19 @@ const asLanguageTag = (value: unknown): string | null => {
   return Intl.getCanonicalLocales(value)[0]!
 }
 
+/** The body every layout-taking route shares, or the refusal to send. */
+const readLayoutRequest = (body: unknown): CustomLayoutRequest | string => {
+  const { lang: rawLang, format, seed: rawSeed, items: rawItems } = (body ?? {}) as Record<string, unknown>
+  const lang = asLanguageTag(rawLang)
+  if (!lang) return 'Unsupported language'
+  if (!isFormat(format)) return 'Unsupported format'
+  const seed = asInteger(rawSeed, 0, CUSTOM_MAX_SEED)
+  if (seed === undefined) return 'Invalid seed'
+  const items = asItems(rawItems)
+  if (!items) return 'Invalid words'
+  return { lang, format, seed, items }
+}
+
 /**
  * POST /custom/layout — a preview grid for the creator's own words (`{ lang, format, seed, items }`,
  * blank rows left out). Free and stateless: nothing is stored, nothing is charged. The browser
@@ -42,14 +56,39 @@ customRouter.post(
   // A layout is a button press ("Build grid", "Shuffle"); 30 a minute is a fast hand.
   rateLimit('customLayout', { limit: 30, windowMs: 60_000 }),
   asyncHandler(async (req, res) => {
-    const lang = asLanguageTag(req.body?.lang)
-    if (!lang) return fail(res, 'Unsupported language', 400)
-    const { format } = req.body ?? {}
-    if (!isFormat(format)) return fail(res, 'Unsupported format', 400)
-    const seed = asInteger(req.body?.seed, 0, CUSTOM_MAX_SEED)
-    if (seed === undefined) return fail(res, 'Invalid seed', 400)
-    const items = asItems(req.body?.items)
-    if (!items) return fail(res, 'Invalid words', 400)
-    return ok(res, previewCustomLayout({ lang, format, seed, items }))
+    const request = readLayoutRequest(req.body)
+    if (typeof request === 'string') return fail(res, request, 400)
+    return ok(res, previewCustomLayout(request))
+  })
+)
+
+/**
+ * POST /custom/print — `{ lang, format, seed, items, receipt? }`: pays `CUSTOM_ACTION_CREDITS` for a
+ * print (free credits first) and answers with the grid the server laid out and a receipt; the
+ * device builds the PDF. Sent again with a receipt still good for the same words (10 minutes, until
+ * spent), it answers without charging, so a failed PDF is retried for free. Refusals are the 402s
+ * and 429 of a new puzzle, and charge nothing.
+ */
+customRouter.post(
+  '/print',
+  rateLimit('customPrint', { limit: 30, windowMs: 60 * 60 * 1000 }),
+  asyncHandler(async (req, res) => {
+    const request = readLayoutRequest(req.body)
+    if (typeof request === 'string') return fail(res, request, 400)
+    const receipt: unknown = req.body?.receipt
+    if (receipt !== undefined && !isPrintReceipt(receipt)) return fail(res, 'Invalid receipt', 400)
+    return ok(res, await printCustom(payerOf(req, res), request, receipt))
+  })
+)
+
+/** POST /custom/print/:receipt/done — the PDF was made: the receipt is spent. */
+customRouter.post(
+  '/print/:receipt/done',
+  rateLimit('customPrintDone', { limit: 60, windowMs: 60 * 60 * 1000 }),
+  asyncHandler(async (req, res) => {
+    const { receipt } = req.params
+    if (!isPrintReceipt(receipt)) return fail(res, 'Invalid receipt', 400)
+    await spendPrintReceipt(payerOf(req, res), receipt)
+    return ok(res, null)
   })
 )

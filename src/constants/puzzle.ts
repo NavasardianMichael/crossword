@@ -149,6 +149,11 @@ export const CUSTOM_MIN_WORD_LENGTH = 2
 export const CUSTOM_MAX_WORD_LENGTH = 20
 /** A classic custom clue; a scanword's must still fit a cell (`MAX_SHORT_CLUE_LENGTH`). */
 export const CUSTOM_MAX_CLUE_LENGTH = 120
+/**
+ * Printing a custom puzzle, or publishing a version of it, in credits (`docs/BILLING.md`): making
+ * and editing are free, and two a month fit in the free credits.
+ */
+export const CUSTOM_ACTION_CREDITS = 5
 
 export const REPORT_REASONS = ['wrongClue', 'notAWord', 'offensive', 'typo', 'other'] as const
 export type ReportReason = (typeof REPORT_REASONS)[number]

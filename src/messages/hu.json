@@ -1009,7 +1009,8 @@
       "label": "A keresztrejtvényed kitöltött megfejtésekkel",
       "noFit": "Ezek a szavak nem fértek el: {words}.",
       "noFitHintClassic": "Nyomd meg a Keverés gombot, adj hozzá egy szót, amely összeköti őket a többivel, vagy törölj egyet.",
-      "noFitHintScanword": "Nyomd meg a Keverés gombot, adj hozzá egy összekötő szót, vagy válts klasszikus keresztrejtvényre: a skandinávban minden szó előtt kell egy meghatározásmező."
+      "noFitHintScanword": "Nyomd meg a Keverés gombot, adj hozzá egy összekötő szót, vagy válts klasszikus keresztrejtvényre: a skandinávban minden szó előtt kell egy meghatározásmező.",
+      "print": "Nyomtatás"
     },
     "projects": {
       "title": "A rejtvényeid",
@@ -1044,6 +1045,16 @@
     "faq3Question": "Hová mentődnek a rejtvényeim?",
     "faq3Answer": "Ebbe a böngészőbe, ezen az eszközön, már gépelés közben. Ha törlöd a böngésző adatait, ezek is törlődnek, és más böngészőben nem jelennek meg.",
     "faq4Question": "Lehet szóköz vagy kötőjel a megfejtésben?",
-    "faq4Answer": "Nem: minden megfejtés egyetlen, betűkből álló szó, mert minden mezőbe egy betű kerül. Írd egybe a kifejezést (JÓREGGELT), vagy válassz helyette egyetlen szót."
+    "faq4Answer": "Nem: minden megfejtés egyetlen, betűkből álló szó, mert minden mezőbe egy betű kerül. Írd egybe a kifejezést (JÓREGGELT), vagy válassz helyette egyetlen szót.",
+    "print": {
+      "title": "Rejtvény nyomtatása",
+      "description": "Nyomtatható vagy elküldhető PDF, új lapon nyílik meg. A készítés és a szerkesztés továbbra is ingyenes.",
+      "cost": "Nyomtatás: {count, plural, one {# kredit} other {# kredit}}",
+      "retryFree": "Már kifizetted: az előző nyomtatás nem fejeződött be, ezért ez most ingyenes.",
+      "unsupported": "Ezeket a betűket még nem tudjuk kinyomtatni: {letters}. A rejtvényt ettől még készítheted és szerkesztheted.",
+      "footer": "Készíts saját keresztrejtvényt: {url}"
+    },
+    "faq5Question": "Mennyibe kerül a rejtvénykészítő?",
+    "faq5Answer": "A készítés, a szerkesztés és a rács összeállítása ingyenes. A nyomtatás 5 kredit, így a havonta járó 11 ingyenes kredit két nyomtatásra elég."
   }
 }
