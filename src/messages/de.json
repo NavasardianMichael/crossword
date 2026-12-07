@@ -757,7 +757,8 @@
         "paragraphs": [
           "Wir speichern die erstellten Rätsel, damit ein geteilter Link dasselbe Gitter öffnet. Wenn du einen Hinweis meldest, speichern wir die Meldung mit einem Einweg-Hash deiner IP-Adresse, damit nicht eine einzelne Person allein einen Hinweis entfernen kann. Wir zählen außerdem anonym, wie Rätsel gespielt werden (gelöst, welche Wörter enthüllt wurden), um die Schwierigkeit anzupassen.",
           "Um jedem Gerät seine Gratis-Punkte des Monats zu gewähren, setzt die Website ein Cookie mit einer zufälligen Kennung. Bei jedem Rätsel, das mit Gratis-Punkten bezahlt wird, speichern wir diese Kennung und einen Einweg-Hash deiner IP-Adresse.",
-          "Wenn du ein selbst erstelltes Rätsel veröffentlichst, speichern wir seine Wörter, Hinweise, den Titel und weitere Extras, damit sein Link funktioniert, zusammen mit der zufälligen Kennung deines Geräts (oder deinem Konto), damit nur du es aktualisieren und seine Ergebnisse sehen kannst. Wenn du ein veröffentlichtes Rätsel löst, speichern wir deine Zeit, ob du Buchstaben aufgedeckt hast, und nur wenn du einen eingibst, den Namen, den du angibst; wer das Rätsel erstellt hat, sieht diese Angaben. Pro Gerät wird eine Lösung gespeichert, unter einem Einweg-Hash der Kennung des Geräts."
+          "Wenn du ein selbst erstelltes Rätsel veröffentlichst, speichern wir seine Wörter, Hinweise, den Titel und weitere Extras, damit sein Link funktioniert, zusammen mit der zufälligen Kennung deines Geräts (oder deinem Konto), damit nur du es aktualisieren und seine Ergebnisse sehen kannst. Wenn du ein veröffentlichtes Rätsel löst, speichern wir deine Zeit, ob du Buchstaben aufgedeckt hast, und nur wenn du einen eingibst, den Namen, den du angibst; wer das Rätsel erstellt hat, sieht diese Angaben. Pro Gerät wird eine Lösung gespeichert, unter einem Einweg-Hash der Kennung des Geräts.",
+          "Wenn du angemeldet bist, werden die Rätsel, an denen du arbeitest, auch in deinem Konto gespeichert, damit sie sich auf jedem deiner Geräte öffnen; löschst du eines, wird es auch dort gelöscht. Rätsel, die von einem Gerät aus veröffentlicht wurden, bevor du dich darauf angemeldet hast, gehen bei der Anmeldung auf dein Konto über."
         ]
       },
       {
@@ -1040,7 +1041,10 @@
       "cancel": "Behalten",
       "confirmDelete": "Löschen",
       "missing": "Dieses Kreuzworträtsel ist nicht auf diesem Gerät. Projekte bleiben in dem Browser, in dem sie erstellt wurden.",
-      "startNew": "Neues Kreuzworträtsel beginnen"
+      "startNew": "Neues Kreuzworträtsel beginnen",
+      "hintAccount": "In deinem Konto gespeichert: auf jedem Gerät, auf dem du angemeldet bist.",
+      "deleteTextAccount": "«{title}» wird endgültig aus deinem Konto und von allen Geräten entfernt.",
+      "missingAccount": "Dieses Kreuzworträtsel ist weder in deinem Konto noch auf diesem Gerät. Vielleicht wurde es auf einem anderen Gerät gelöscht."
     },
     "how": {
       "title": "So funktioniert’s",

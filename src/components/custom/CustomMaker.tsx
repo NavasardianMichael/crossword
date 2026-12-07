@@ -3,7 +3,9 @@
 import { useEffect, useId, useMemo, useRef, useState } from 'react'
 import { ClipboardPaste, Grid3x3, LayoutGrid, Upload } from 'lucide-react'
 import { useLocale, useTranslations } from 'next-intl'
+import { useAuthStore } from '@store/auth/store'
 import { useCustomEditorStore } from '@store/custom/editor/store'
+import { useCustomSyncStore } from '@store/custom/sync/store'
 import { toast } from '@store/toast/store'
 import { getPathname } from '@i18n/navigation'
 import { checkCustomItems, isBlankItem, isCustomListReady, unconnectable } from '@constants/custom'
@@ -26,7 +28,9 @@ import { WordRows } from './WordRows'
  * language, laid out as a classic crossword or a scanword. `new` (the landing page) starts a fresh
  * project, kept once something is typed, and moves the address to that project's own page without
  * reloading; `edit` opens the project named by `?id=` (read from `window.location`, so the page
- * stays static). Everything autosaves to this device. Hidden when printing.
+ * stays static). Everything autosaves to this device and, signed in, syncs to the account: a sync
+ * runs when the maker opens, a later edit from another device replaces the open project when
+ * nothing typed here waits, and signing out closes an account's project. Hidden when printing.
  */
 type Props = { mode: 'new' | 'edit' }
 
@@ -44,6 +48,13 @@ export const CustomMaker = ({ mode }: Props) => {
   const open = useCustomEditorStore.use.open()
   const update = useCustomEditorStore.use.update()
   const flush = useCustomEditorStore.use.flush()
+  const refresh = useCustomEditorStore.use.refresh()
+  const close = useCustomEditorStore.use.close()
+  const userId = useAuthStore((state) => state.user?.id ?? null)
+  const resolved = useAuthStore.use.isResolved()
+  const syncedAt = useCustomSyncStore.use.syncedAt()
+  const sync = useCustomSyncStore.use.sync()
+  const push = useCustomSyncStore.use.push()
   const [importing, setImporting] = useState<ImportSource | null>(null)
   // A new dialog per import, so it starts from this source's own defaults.
   const [importCount, setImportCount] = useState(0)
@@ -54,13 +65,17 @@ export const CustomMaker = ({ mode }: Props) => {
   const fileInput = useRef<HTMLInputElement>(null)
   const languageId = useId()
 
+  // Once per page, when the session is known (whose projects may show here): the language switch
+  // keeps the project (and its own language).
+  const started = useRef(false)
   useEffect(() => {
+    if (!resolved || started.current) return
+    started.current = true
     const id = mode === 'edit' ? new URLSearchParams(window.location.search).get('id') : null
     if (id) void open(id)
     else startNew(locale)
-    // Once per page: the language switch keeps the project (and its own language).
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [])
+  }, [resolved])
 
   // The first save on the landing page gives the project its own address, so a reload finds it.
   const projectId = project?.id
@@ -70,24 +85,44 @@ export const CustomMaker = ({ mode }: Props) => {
   }, [mode, saved, projectId, locale])
 
   useEffect(() => {
+    if (resolved && userId) void sync()
+  }, [resolved, userId, sync])
+
+  useEffect(() => {
+    if (syncedAt) void refresh()
+  }, [syncedAt, refresh])
+
+  // Signed out (or another account signed in): an account's project is no longer shown here.
+  const account = project?.account
+  useEffect(() => {
+    if (!resolved || !account || account === userId) return
+    if (mode === 'new') startNew(locale)
+    else close()
+  }, [resolved, account, userId, mode, locale, startNew, close])
+
+  useEffect(() => {
+    const save = () => {
+      flush()
+      void push()
+    }
     const onHide = () => {
-      if (document.visibilityState === 'hidden') flush()
+      if (document.visibilityState === 'hidden') save()
     }
     document.addEventListener('visibilitychange', onHide)
-    window.addEventListener('pagehide', flush)
+    window.addEventListener('pagehide', save)
     return () => {
       document.removeEventListener('visibilitychange', onHide)
-      window.removeEventListener('pagehide', flush)
+      window.removeEventListener('pagehide', save)
       flush()
     }
-  }, [flush])
+  }, [flush, push])
 
   const check = useMemo(() => (project ? checkCustomItems(project.rows, project.lang, project.format) : null), [project])
 
   if (status === 'missing') {
     return (
       <div className='panel flex flex-col items-start gap-4 p-6'>
-        <p className='text-ink-700'>{t('projects.missing')}</p>
+        <p className='text-ink-700'>{t(userId ? 'projects.missingAccount' : 'projects.missing')}</p>
         <ButtonLink href={ROUTES.custom}>{t('projects.startNew')}</ButtonLink>
       </div>
     )

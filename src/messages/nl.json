@@ -757,7 +757,8 @@
         "paragraphs": [
           "We slaan de puzzels op die worden gemaakt, zodat een gedeelde link hetzelfde raster opent. Wanneer je een omschrijving meldt, bewaren we het rapport met een eenrichtingshash van je IP-adres, alleen om te voorkomen dat één persoon een omschrijving alleen kan intrekken. We tellen ook anoniem hoe puzzels worden gespeeld (opgelost, welke woorden zijn onthuld) om de moeilijkheidsgraad af te stemmen.",
           "Om elk apparaat zijn gratis credits van de maand te geven, plaatst de site een cookie met een willekeurige ID. Bij elke puzzel die met gratis credits is betaald, bewaren we die ID en een eenrichtingshash van je IP-adres.",
-          "Als je een puzzel publiceert die je zelf hebt gemaakt, bewaren we de woorden, omschrijvingen, titel en andere extra's ervan zodat de link werkt, samen met de willekeurige ID van je apparaat (of je account), zodat alleen jij hem kunt bijwerken en de resultaten ervan kunt zien. Als je een gepubliceerde puzzel oplost, bewaren we je tijd, of je letters hebt vrijgegeven en, alleen als je er een invult, de naam die je opgeeft; de maker van de puzzel ziet die. Per apparaat wordt één oplossing bewaard, onder een eenrichtingshash van de ID van het apparaat."
+          "Als je een puzzel publiceert die je zelf hebt gemaakt, bewaren we de woorden, omschrijvingen, titel en andere extra's ervan zodat de link werkt, samen met de willekeurige ID van je apparaat (of je account), zodat alleen jij hem kunt bijwerken en de resultaten ervan kunt zien. Als je een gepubliceerde puzzel oplost, bewaren we je tijd, of je letters hebt vrijgegeven en, alleen als je er een invult, de naam die je opgeeft; de maker van de puzzel ziet die. Per apparaat wordt één oplossing bewaard, onder een eenrichtingshash van de ID van het apparaat.",
+          "Als je bent ingelogd, worden de puzzels die je maakt ook in je account bewaard, zodat ze op al je apparaten opengaan; verwijder je er een, dan verdwijnt hij daar ook. Puzzels die vanaf een apparaat zijn gepubliceerd voordat je daarop inlogde, gaan bij het inloggen over naar je account."
         ]
       },
       {
@@ -1040,7 +1041,10 @@
       "cancel": "Bewaren",
       "confirmDelete": "Verwijderen",
       "missing": "Deze puzzel staat niet op dit apparaat. Projecten blijven in de browser waarin ze zijn gemaakt.",
-      "startNew": "Nieuwe puzzel beginnen"
+      "startNew": "Nieuwe puzzel beginnen",
+      "hintAccount": "Bewaard in je account: op elk apparaat waarop je inlogt.",
+      "deleteTextAccount": "“{title}” wordt voorgoed uit je account en van al je apparaten verwijderd.",
+      "missingAccount": "Deze puzzel staat niet in je account en niet op dit apparaat. Misschien is hij op een ander apparaat verwijderd."
     },
     "how": {
       "title": "Zo werkt het",

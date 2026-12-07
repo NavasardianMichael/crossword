@@ -757,7 +757,8 @@
         "paragraphs": [
           "Armazenamos os jogos criados para que um link compartilhado abra a mesma grade. Quando você reporta uma dica, guardamos o relato com um hash anônimo do seu IP, apenas para evitar que uma única pessoa desative uma dica sozinha. Também contamos de forma anônima como os jogos são jogados para ajustar a dificuldade.",
           "Para dar a cada dispositivo os créditos grátis do mês, o site define um cookie com um identificador aleatório. A cada jogo pago com créditos grátis, guardamos esse identificador e um hash unidirecional do seu endereço IP.",
-          "Quando você publica um jogo que criou, guardamos as palavras, as dicas, o título e os demais extras dele para que o link funcione, junto com o identificador aleatório do seu dispositivo (ou a sua conta), para que só você possa atualizá-lo e ver os resultados dele. Quando você resolve um jogo publicado, guardamos o seu tempo, se você revelou letras e, só se você digitar um, o nome que informar; quem criou o jogo vê esses dados. Guardamos uma resolução por dispositivo, sob um hash unidirecional do identificador do dispositivo."
+          "Quando você publica um jogo que criou, guardamos as palavras, as dicas, o título e os demais extras dele para que o link funcione, junto com o identificador aleatório do seu dispositivo (ou a sua conta), para que só você possa atualizá-lo e ver os resultados dele. Quando você resolve um jogo publicado, guardamos o seu tempo, se você revelou letras e, só se você digitar um, o nome que informar; quem criou o jogo vê esses dados. Guardamos uma resolução por dispositivo, sob um hash unidirecional do identificador do dispositivo.",
+          "Quando você entra na sua conta, as palavras cruzadas que você está criando também ficam guardadas nela, para abrir em todos os seus aparelhos; apagar uma também a apaga de lá. As publicadas de um aparelho antes de você entrar nele passam para a sua conta quando você entra."
         ]
       },
       {
@@ -1040,7 +1041,10 @@
       "cancel": "Manter",
       "confirmDelete": "Excluir",
       "missing": "Esta grade não está neste aparelho. Os projetos ficam no navegador em que foram criados.",
-      "startNew": "Começar uma grade nova"
+      "startNew": "Começar uma grade nova",
+      "hintAccount": "Salvas na sua conta: em todo aparelho em que você entrar.",
+      "deleteTextAccount": "«{title}» será apagada da sua conta e de todos os aparelhos para sempre.",
+      "missingAccount": "Esta grade não está na sua conta nem neste aparelho. Talvez tenha sido apagada em outro aparelho."
     },
     "how": {
       "title": "Como funciona",

@@ -757,7 +757,8 @@
         "paragraphs": [
           "Nous enregistrons les grilles créées afin qu'un lien partagé affiche toujours la même grille. Lorsque vous signalez une définition, nous conservons le signalement avec un hachage unidirectionnel de votre adresse IP pour éviter qu'une personne ne retire une définition seule. Nous comptons également de façon anonyme la façon dont les grilles sont jouées (résolues, mots révélés) pour ajuster la difficulté.",
           "Pour attribuer à chaque appareil ses crédits gratuits du mois, le site dépose un cookie contenant un identifiant aléatoire. Pour chaque grille payée avec des crédits gratuits, nous conservons cet identifiant et un hachage unidirectionnel de votre adresse IP.",
-          "Lorsque vous publiez une grille que vous avez créée, nous enregistrons ses mots, ses définitions, son titre et ses autres compléments pour que son lien fonctionne, avec l'identifiant aléatoire de votre appareil (ou votre compte), afin que vous seul puissiez la mettre à jour et voir ses résultats. Lorsque vous résolvez une grille publiée, nous conservons votre temps, le fait que vous ayez révélé ou non des lettres et, seulement si vous en saisissez un, le nom que vous indiquez ; son auteur les voit. Une seule résolution est conservée par appareil, sous un hachage unidirectionnel de l'identifiant de l'appareil."
+          "Lorsque vous publiez une grille que vous avez créée, nous enregistrons ses mots, ses définitions, son titre et ses autres compléments pour que son lien fonctionne, avec l'identifiant aléatoire de votre appareil (ou votre compte), afin que vous seul puissiez la mettre à jour et voir ses résultats. Lorsque vous résolvez une grille publiée, nous conservons votre temps, le fait que vous ayez révélé ou non des lettres et, seulement si vous en saisissez un, le nom que vous indiquez ; son auteur les voit. Une seule résolution est conservée par appareil, sous un hachage unidirectionnel de l'identifiant de l'appareil.",
+          "Lorsque vous êtes connecté, les grilles que vous préparez sont aussi conservées dans votre compte, pour s'ouvrir sur chacun de vos appareils ; en supprimer une la supprime aussi de votre compte. Les grilles publiées depuis un appareil avant que vous vous y connectiez passent à votre compte au moment de la connexion."
         ]
       },
       {
@@ -1040,7 +1041,10 @@
       "cancel": "La garder",
       "confirmDelete": "Supprimer",
       "missing": "Cette grille n'est pas sur cet appareil. Les projets restent dans le navigateur où ils ont été créés.",
-      "startNew": "Commencer une nouvelle grille"
+      "startNew": "Commencer une nouvelle grille",
+      "hintAccount": "Enregistrées dans votre compte : sur chaque appareil où vous êtes connecté.",
+      "deleteTextAccount": "« {title} » sera définitivement supprimée de votre compte et de tous vos appareils.",
+      "missingAccount": "Cette grille n'est ni dans votre compte ni sur cet appareil. Elle a peut-être été supprimée sur un autre appareil."
     },
     "how": {
       "title": "Comment ça marche",

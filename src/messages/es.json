@@ -757,7 +757,8 @@
         "paragraphs": [
           "Guardamos los crucigramas creados para que un enlace compartido abra la misma cuadrícula. Cuando reportas una pista guardamos el reporte con un código único no reversible de tu dirección IP, únicamente para evitar que una sola persona retire una pista por su cuenta. También contamos de forma anónima cómo se juegan los crucigramas (si se resuelven, qué palabras se revelaron) para ajustar la dificultad.",
           "Para dar a cada dispositivo sus créditos gratis del mes, el sitio usa una cookie con un identificador aleatorio. Con cada crucigrama pagado con créditos gratis guardamos ese identificador y un código no reversible de tu IP.",
-          "Cuando publicas un crucigrama que has hecho, guardamos sus palabras, pistas, título y demás extras para que su enlace funcione, junto con el identificador aleatorio de tu dispositivo (o tu cuenta), para que solo tú puedas actualizarlo y ver sus resultados. Cuando resuelves un crucigrama publicado, guardamos tu tiempo, si revelaste letras y, solo si lo escribes, el nombre que indiques; su creador los ve. Se guarda una resolución por dispositivo, bajo un código no reversible del identificador del dispositivo."
+          "Cuando publicas un crucigrama que has hecho, guardamos sus palabras, pistas, título y demás extras para que su enlace funcione, junto con el identificador aleatorio de tu dispositivo (o tu cuenta), para que solo tú puedas actualizarlo y ver sus resultados. Cuando resuelves un crucigrama publicado, guardamos tu tiempo, si revelaste letras y, solo si lo escribes, el nombre que indiques; su creador los ve. Se guarda una resolución por dispositivo, bajo un código no reversible del identificador del dispositivo.",
+          "Cuando inicias sesión, los crucigramas que estás creando también se guardan en tu cuenta, para que se abran en todos tus dispositivos; si borras uno, se borra también de allí. Los crucigramas publicados desde un dispositivo antes de iniciar sesión en él pasan a tu cuenta cuando inicias sesión."
         ]
       },
       {
@@ -1040,7 +1041,10 @@
       "cancel": "Conservarlo",
       "confirmDelete": "Eliminar",
       "missing": "Este crucigrama no está en este dispositivo. Los proyectos se quedan en el navegador donde se crearon.",
-      "startNew": "Empezar un crucigrama nuevo"
+      "startNew": "Empezar un crucigrama nuevo",
+      "hintAccount": "Guardados en tu cuenta: en cada dispositivo donde inicies sesión.",
+      "deleteTextAccount": "«{title}» se borrará de tu cuenta y de todos tus dispositivos para siempre.",
+      "missingAccount": "Este crucigrama no está en tu cuenta ni en este dispositivo. Quizá se borró en otro dispositivo."
     },
     "how": {
       "title": "Cómo funciona",

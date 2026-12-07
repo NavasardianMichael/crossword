@@ -7,8 +7,11 @@ import {
   processLayoutResponse,
   processPrintDoneResponse,
   processPrintResponse,
+  processProjectRecordsResponse,
+  processProjectStampsResponse,
   processPublishResponse,
   processResultsResponse,
+  processSaveProjectsResponse,
   processSolveResponse,
   processStartResponse,
 } from './processors'
@@ -16,11 +19,14 @@ import type {
   CustomLayoutAPI,
   CustomPrintAPI,
   CustomPrintDoneAPI,
+  CustomProjectRecordsAPI,
+  CustomProjectStampsAPI,
   CustomPublishAPI,
   CustomResultsAPI,
   CustomSolveAPI,
   CustomStartAPI,
   GetCustomPuzzleAPI,
+  SaveCustomProjectsAPI,
 } from './types'
 
 /** Rows travel without their ids. */
@@ -74,4 +80,19 @@ export const customSolveAPI: CustomSolveAPI['api'] = async ({ id, ...solve }) =>
 export const customResultsAPI: CustomResultsAPI['api'] = async ({ id }) => {
   const { data } = await axiosInstance.get<APIResponse<CustomResultsAPI['response']>>(ENDPOINTS.results(id))
   return processResultsResponse(data)
+}
+
+export const customProjectStampsAPI: CustomProjectStampsAPI['api'] = async () => {
+  const { data } = await axiosInstance.get<APIResponse<CustomProjectStampsAPI['response']>>(ENDPOINTS.projects)
+  return processProjectStampsResponse(data)
+}
+
+export const customProjectRecordsAPI: CustomProjectRecordsAPI['api'] = async ({ ids }) => {
+  const { data } = await axiosInstance.get<APIResponse<CustomProjectRecordsAPI['response']>>(ENDPOINTS.projectRecords, { params: { ids: ids.join(',') } })
+  return processProjectRecordsResponse(data)
+}
+
+export const saveCustomProjectsAPI: SaveCustomProjectsAPI['api'] = async (payload) => {
+  const { data } = await axiosInstance.post<APIResponse<SaveCustomProjectsAPI['response']>>(ENDPOINTS.projects, payload)
+  return processSaveProjectsResponse(data)
 }

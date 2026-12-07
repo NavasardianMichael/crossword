@@ -756,7 +756,8 @@
         "paragraphs": [
           "Tunahifadhi mafumbo yaliyotengenezwa, ili kiungo kilichoshirikiwa kifungue fremu ile ile. Unaporipoti maelezo tunahifadhi ripoti hiyo pamoja na alama isiyoweza kubadilishwa ya anwani yako ya IP, ili tu mtu mmoja asiweze kuondoa maelezo peke yake. Pia tunahesabu bila jina jinsi mafumbo yanavyochezwa (yaliyotatuliwa, ni maneno gani yalifichuliwa) ili kurekebisha kiwango cha ugumu.",
           "Ili kukipa kila kifaa mikopo yake ya bure ya mwezi, tovuti inaweka kuki yenye kitambulisho cha nasibu. Kwa kila fumbo linalolipiwa kwa mikopo ya bure tunahifadhi kitambulisho hicho na alama isiyoweza kubadilishwa ya anwani yako ya IP.",
-          "Unapochapisha fumbo ulilotengeneza, tunahifadhi maneno yake, maelezo, kichwa na nyongeza nyingine ili kiungo chake kifanye kazi, pamoja na kitambulisho cha nasibu cha kifaa chako (au akaunti yako) ili wewe tu uweze kulisasisha na kuona matokeo yake. Unapotatua fumbo lililochapishwa, tunahifadhi muda wako, kama ulifichua herufi na, ikiwa tu utaliandika, jina unalotoa; aliyetengeneza fumbo huona taarifa hizo. Utatuzi mmoja huhifadhiwa kwa kila kifaa, chini ya alama isiyoweza kubadilishwa ya kitambulisho cha kifaa."
+          "Unapochapisha fumbo ulilotengeneza, tunahifadhi maneno yake, maelezo, kichwa na nyongeza nyingine ili kiungo chake kifanye kazi, pamoja na kitambulisho cha nasibu cha kifaa chako (au akaunti yako) ili wewe tu uweze kulisasisha na kuona matokeo yake. Unapotatua fumbo lililochapishwa, tunahifadhi muda wako, kama ulifichua herufi na, ikiwa tu utaliandika, jina unalotoa; aliyetengeneza fumbo huona taarifa hizo. Utatuzi mmoja huhifadhiwa kwa kila kifaa, chini ya alama isiyoweza kubadilishwa ya kitambulisho cha kifaa.",
+          "Ukiwa umeingia, chemshabongo unazotunga huhifadhiwa pia kwenye akaunti yako, ili zifunguke kwenye kila kifaa chako; ukifuta moja, inafutwa huko pia. Chemshabongo zilizochapishwa kutoka kifaa fulani kabla hujaingia kwenye kifaa hicho huhamia kwenye akaunti yako unapoingia."
         ]
       },
       {
@@ -1039,7 +1040,10 @@
       "cancel": "Iache ibaki",
       "confirmDelete": "Futa",
       "missing": "Chemshabongo hii haipo kwenye kifaa hiki. Kazi zako hubaki kwenye kivinjari zilimotungwa.",
-      "startNew": "Anza chemshabongo mpya"
+      "startNew": "Anza chemshabongo mpya",
+      "hintAccount": "Zimehifadhiwa kwenye akaunti yako: kwenye kila kifaa unachoingia nacho.",
+      "deleteTextAccount": "“{title}” itaondolewa kwenye akaunti yako na kwenye vifaa vyote kabisa.",
+      "missingAccount": "Chemshabongo hii haipo kwenye akaunti yako wala kwenye kifaa hiki. Huenda imefutwa kwenye kifaa kingine."
     },
     "how": {
       "title": "Jinsi inavyofanya kazi",

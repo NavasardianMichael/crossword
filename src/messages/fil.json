@@ -756,7 +756,8 @@
         "paragraphs": [
           "Iniiimbak namin ang mga ginagawang puzzle upang ang ibinahaging link ay magbukas ng parehong grid. Kapag nag-report ka ng clue, itinatakda namin ang report kasama ang one-way hash ng iyong IP address, upang hindi basta mabura ng isang tao ang clue nang mag-isa. Nagbibilang din kami nang anonymous sa kung paano nilalaro ang mga puzzle (kung na-solve, aling mga salita ang na-reveal) upang i-adjust ang antas ng hirap.",
           "Upang ibigay sa bawat device ang mga libreng credit nito para sa buwan, ang site ay naglalagay ng cookie na may random identifier. Sa bawat puzzle na binayaran ng libreng credit, itinatago namin ang identifier na iyon at ang one-way hash ng iyong IP address.",
-          "Kapag ini-publish mo ang puzzle na ginawa mo, itinatago namin ang mga salita, clue, pamagat at iba pang dagdag nito upang gumana ang link nito, kasama ang random identifier ng iyong device (o ang iyong account) upang ikaw lang ang makapag-update nito at makakita ng mga resulta nito. Kapag nilutas mo ang isang na-publish na puzzle, itinatago namin ang iyong oras, kung may ibinunyag kang mga titik at ang pangalang ibibigay mo, kung magta-type ka lang ng isa; nakikita ang mga ito ng gumawa ng puzzle. Isang paglutas lang ang itinatago bawat device, sa ilalim ng one-way hash ng identifier ng device."
+          "Kapag ini-publish mo ang puzzle na ginawa mo, itinatago namin ang mga salita, clue, pamagat at iba pang dagdag nito upang gumana ang link nito, kasama ang random identifier ng iyong device (o ang iyong account) upang ikaw lang ang makapag-update nito at makakita ng mga resulta nito. Kapag nilutas mo ang isang na-publish na puzzle, itinatago namin ang iyong oras, kung may ibinunyag kang mga titik at ang pangalang ibibigay mo, kung magta-type ka lang ng isa; nakikita ang mga ito ng gumawa ng puzzle. Isang paglutas lang ang itinatago bawat device, sa ilalim ng one-way hash ng identifier ng device.",
+          "Kapag naka-sign in ka, nakatago rin sa account mo ang mga crossword na ginagawa mo, para mabuksan ang mga ito sa bawat aparato mo; kapag binura mo ang isa, mabubura rin ito roon. Ang mga crossword na nailathala mula sa isang aparato bago ka nag-sign in doon ay malilipat sa account mo pag-sign in mo."
         ]
       },
       {
@@ -1039,7 +1040,10 @@
       "cancel": "Huwag burahin",
       "confirmDelete": "Burahin",
       "missing": "Wala sa aparatong ito ang krusigramang ito. Nananatili ang mga gawa sa browser kung saan ginawa ang mga ito.",
-      "startNew": "Magsimula ng bagong krusigrama"
+      "startNew": "Magsimula ng bagong krusigrama",
+      "hintAccount": "Naka-save sa account mo: nasa bawat aparatong pinag-sign in-an mo.",
+      "deleteTextAccount": "Tuluyang mabubura ang “{title}” sa account mo at sa lahat ng aparato.",
+      "missingAccount": "Wala ang krusigramang ito sa account mo o sa aparatong ito. Baka nabura ito sa ibang aparato."
     },
     "how": {
       "title": "Paano ito gumagana",

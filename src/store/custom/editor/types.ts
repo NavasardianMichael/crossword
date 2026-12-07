@@ -28,7 +28,12 @@ export type CustomEditorState = StateCommonProps & {
 export type CustomEditorActions = {
   /** A fresh project in this language, kept only once something is typed into it. */
   startNew: (lang: string) => void
+  /** The project this device holds (after a sync, signed in, when it holds none): `missing` otherwise. */
   open: (id: string) => Promise<void>
+  /** After a sync: takes a later edit of the open project made on another device, unless an edit here waits to be saved. */
+  refresh: () => Promise<void>
+  /** Shows `missing`: the open project is no longer this visitor's (someone signed out). */
+  close: () => void
   update: (settings: Partial<ProjectSettings>) => void
   setRow: (id: string, patch: Partial<CustomItem>) => void
   /** A blank row after `afterId` (at the end without it); its id, or `null` at the word limit. */

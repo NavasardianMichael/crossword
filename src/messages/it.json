@@ -756,7 +756,8 @@
         "paragraphs": [
           "Memorizziamo i puzzle creati, in modo che un link condiviso apra la stessa griglia. Quando segnali una definizione, conserviamo la segnalazione con un hash unidirezionale del tuo indirizzo IP, solo per evitare che una singola persona elimini una definizione da sola. Contiamo anche in modo anonimo come vengono giocati i puzzle (risolti, quali parole sono state svelate) per calibrare la difficoltà.",
           "Per offrire a ciascun dispositivo i suoi crediti gratuiti del mese, il sito imposta un cookie contenente un identificatore casuale. Per ogni puzzle pagato con crediti gratuiti, conserviamo tale identificatore e un hash unidirezionale del tuo indirizzo IP.",
-          "Quando pubblichi un puzzle che hai creato, conserviamo parole, definizioni, titolo e gli altri extra perché il suo link funzioni, insieme all'identificatore casuale del tuo dispositivo (o al tuo account), così che solo tu possa aggiornarlo e vederne i risultati. Quando risolvi un puzzle pubblicato, conserviamo il tuo tempo, se hai rivelato lettere e, solo se lo scrivi, il nome che indichi; chi ha creato il puzzle li vede. Conserviamo una sola soluzione per dispositivo, associata a un hash unidirezionale dell'identificatore del dispositivo."
+          "Quando pubblichi un puzzle che hai creato, conserviamo parole, definizioni, titolo e gli altri extra perché il suo link funzioni, insieme all'identificatore casuale del tuo dispositivo (o al tuo account), così che solo tu possa aggiornarlo e vederne i risultati. Quando risolvi un puzzle pubblicato, conserviamo il tuo tempo, se hai rivelato lettere e, solo se lo scrivi, il nome che indichi; chi ha creato il puzzle li vede. Conserviamo una sola soluzione per dispositivo, associata a un hash unidirezionale dell'identificatore del dispositivo.",
+          "Quando hai effettuato l'accesso, i cruciverba che stai creando vengono salvati anche nel tuo account, così si aprono su ogni tuo dispositivo; eliminarne uno lo elimina anche lì. I cruciverba pubblicati da un dispositivo prima di accedervi passano al tuo account quando accedi."
         ]
       },
       {
@@ -1039,7 +1040,10 @@
       "cancel": "Tienilo",
       "confirmDelete": "Elimina",
       "missing": "Questo cruciverba non è su questo dispositivo. I progetti restano nel browser in cui sono stati creati.",
-      "startNew": "Inizia un nuovo cruciverba"
+      "startNew": "Inizia un nuovo cruciverba",
+      "hintAccount": "Salvati nel tuo account: su ogni dispositivo in cui accedi.",
+      "deleteTextAccount": "«{title}» verrà eliminato dal tuo account e da tutti i dispositivi per sempre.",
+      "missingAccount": "Questo cruciverba non è né nel tuo account né su questo dispositivo. Forse è stato eliminato su un altro dispositivo."
     },
     "how": {
       "title": "Come funziona",

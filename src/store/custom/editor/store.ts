@@ -3,10 +3,12 @@ import { combine } from 'zustand/middleware'
 import { immer } from 'zustand/middleware/immer'
 import { customLayoutAPI } from '@api/custom/main'
 import { appendSelectors } from '@store/appendSelectors'
-import { checkCustomItems, isBlankItem, isCustomListReady } from '@constants/custom'
+import { useAuthStoreBase } from '@store/auth/store'
+import { useCustomSyncStoreBase } from '@store/custom/sync/store'
+import { checkCustomItems, clampDraft, CUSTOM_DRAFT_ANSWER_LENGTH, CUSTOM_DRAFT_CLUE_LENGTH, isBlankItem, isCustomListReady } from '@constants/custom'
 import { CUSTOM_MAX_WORDS } from '@constants/puzzle'
 import { trackEvent } from '@helpers/analytics'
-import { blankRow, filledRows, hasContent, layoutKey, newProject, randomSeed } from '@helpers/custom/project'
+import { blankRow, filledRows, hasContent, isVisibleTo, layoutKey, newProject, randomSeed } from '@helpers/custom/project'
 import { loadCustomProject, saveCustomProject } from '@helpers/offline/db'
 import type { CustomEditorActions, CustomEditorState } from './types'
 
@@ -18,6 +20,14 @@ let saveTimer: ReturnType<typeof setTimeout> | null = null
 
 /** Only the latest layout request may write; an older answer arriving late is dropped. */
 let latestBuild = 0
+
+const signedInUser = (): string | null => useAuthStoreBase.getState().user?.id ?? null
+
+/** The project as this device holds it, if whoever is signed in here may see it. */
+const loadVisible = async (id: string) => {
+  const project = await loadCustomProject(id)
+  return project && isVisibleTo(project, signedInUser()) ? project : undefined
+}
 
 export const useCustomEditorStoreBase = create<CustomEditorState & CustomEditorActions>()(
   immer(
@@ -32,6 +42,7 @@ export const useCustomEditorStoreBase = create<CustomEditorState & CustomEditorA
               state.saved = true
             })
           }
+          useCustomSyncStoreBase.getState().schedule()
         })
       }
 
@@ -58,16 +69,33 @@ export const useCustomEditorStoreBase = create<CustomEditorState & CustomEditorA
       }
 
       const actions: CustomEditorActions = {
-        startNew: (lang) => reset(newProject(lang), 'ready', false),
+        startNew: (lang) => reset(newProject(lang, signedInUser()), 'ready', false),
 
         open: async (id) => {
           reset(null, 'loading', false)
-          const project = await loadCustomProject(id)
+          let project = await loadVisible(id)
+          // Made on another device of the account: it comes with a sync.
+          if (!project && signedInUser()) {
+            await useCustomSyncStoreBase.getState().sync()
+            project = await loadVisible(id)
+          }
           // Another project was opened (or started) while this one loaded.
           if (get().status !== 'loading') return
           if (project) reset(project, 'ready', true)
           else reset(null, 'missing', false)
         },
+
+        refresh: async () => {
+          const { project, status } = get()
+          if (status !== 'ready' || !project) return
+          const stored = await loadCustomProject(project.id)
+          // A later edit came from another device, and nothing typed here waits to be saved.
+          const current = get().project
+          if (!stored || !current || current.id !== stored.id || saveTimer) return
+          if (stored.updatedAt > current.updatedAt) reset(stored, 'ready', true)
+        },
+
+        close: () => reset(null, 'missing', false),
 
         update: (settings) => {
           set((state) => {
@@ -110,7 +138,11 @@ export const useCustomEditorStoreBase = create<CustomEditorState & CustomEditorA
           const { project } = get()
           if (!project) return { added: 0, skipped: items.length }
           const room = CUSTOM_MAX_WORDS - project.rows.filter((row) => !isBlankItem(row)).length
-          const taken = items.slice(0, Math.max(0, room))
+          // Cut to the editor's own bounds, as if typed: a spreadsheet cell can hold a page.
+          const taken = items.slice(0, Math.max(0, room)).map(({ answer, clue }) => ({
+            answer: clampDraft(answer, CUSTOM_DRAFT_ANSWER_LENGTH),
+            clue: clampDraft(clue, CUSTOM_DRAFT_CLUE_LENGTH),
+          }))
           set((state) => {
             const rows = state.project!.rows
             let next = 0

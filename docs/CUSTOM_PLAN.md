@@ -174,8 +174,8 @@ commit as the code.
 | 2 | Editor (rows, paste, upload, extras, preview, Shuffle) + local projects + the maker landing | **Done 2026-12-07** |
 | 3 | Print: billing reasons, `POST /custom/print`, PDF with answer key and word bank | **Done 2026-12-07** |
 | 4 | Publish: tables, `POST /custom/publish`, `/[lang]/c/<id>`, board for custom puzzles (help toggle, completion message, device keyboard for other scripts), results (names + times), republish | **Done 2026-12-07** |
-| 5 | Accounts: project sync, guest → account handover | next |
-| 6 | Public: checks, gallery, reports, auto-unlist, admin mail, sitemap | — |
+| 5 | Accounts: project sync, guest → account handover | **Done 2026-12-08** |
+| 6 | Public: checks, gallery, reports, auto-unlist, admin mail, sitemap | next |
 | 7 | SEO: home retitle, use-case pages, JSON-LD, OG images, llms files, guides, navigation | — |
 
 Each phase ends with `pnpm verify` and screenshots (`node scripts/shot.mjs`); billing phases add
@@ -348,9 +348,57 @@ republish ownership).
   section names published puzzles and solver names. `Faq.groups` (the /faq page) does not mention the maker
   yet: phase 7.
 
-### Phase 5 — notes for the next session
+### Phase 5 — what was built
 
-- A guest's published puzzles are owned by `guest:<id>`: the handover must move `CustomPuzzle.ownerHolder` to
-  `user:<id>` (and only those of that guest cookie), or the creator loses republish and results on sign-in.
-- Synced projects should carry `published` (the page id and version) so another device of the account can
-  republish and see results.
+- **Data** (migration `20261208120000_custom_projects`): `CustomProject`, keyed `(userId, id)` — the id is the
+  device's 12-character project id, so two accounts never collide — with the plan's columns, `items` as typed
+  (blank rows included), `published` (`{ id, version, key }` or null), the device's `createdAt` and `editedAt`
+  (its `updatedAt`: **the latest edit wins**), and the server's own `updatedAt`. Accounts only: guests keep
+  theirs in IndexedDB. Twins: `CustomProjectRecord` (the wire shape: the device's project minus row ids and
+  device state), `CustomProjectStamp`, `CustomProjectSaveResult`, `CustomPublishedRef`, `isCustomProjectId`,
+  `CUSTOM_MAX_PROJECTS` (500 per account; more stay on their device), `CUSTOM_SYNC_BATCH` (10),
+  `CUSTOM_SYNC_DELETES` (100), and the draft bounds `CUSTOM_DRAFT_ANSWER_LENGTH` (60) /
+  `CUSTOM_DRAFT_CLUE_LENGTH` (200) — the editor's `maxLength`, now also applied to imports (`clampDraft`), so a
+  project always fits the 64 KB body limit.
+- **API** (`routes/custom.ts` → `services/customProjects.ts`, signed in only): `GET /custom/projects` (every
+  project's `{ id, updatedAt }`), `GET /custom/projects/records?ids=` (up to 10 in full), `POST /custom/projects`
+  (`{ projects, deleted }`; per project `kept`, `newer` with the account's later copy, or `full`). A replace is one
+  conditional update (`editedAt <= sent`), so two devices sending at once cannot let the older edit win. Drafts
+  are checked for shape and the editor's bounds only, never `checkCustomItems`. Integration: kept and read back
+  by that account only, the same id in two accounts, latest edit wins, deletions, the limit, 401s and 400s.
+- **Guest → account handover.** `routes/identity.ts › startSession` (password sign-in, password reset, Google's
+  callback) moves the device's guest pages (`CustomPuzzle.ownerHolder` `guest:<cookie>` → `user:<id>`,
+  `services/custom.ts › claimGuestPuzzles`); a failure never fails the sign-in. The guest cookie stays (a new
+  one would mint new free credits). Projects go up from the device (below). Integration: published as a guest,
+  signed in with that cookie, republished and results read with the session; the old guest cookie gets 403.
+- **Web — `store/custom/sync`.** The device is the source: a full sync (the maker opening, signed in; and
+  before the editor says `missing`) compares with the stamps, fetches what it lacks or holds older, drops what
+  another device deleted (synced, unchanged here, gone from the account), then pushes; a push (4 s after each
+  autosave, at once when the page hides, and from `AppEffects` on sign-in — a guest's projects join the first
+  account signed in, as guest games do) sends edited projects and deletions. Device state on the project
+  (`helpers/custom/project.ts`): `account` (set at creation when signed in, or when first synced), `syncedAt` (the
+  `updatedAt` the account holds; behind `updatedAt` means edits to send), `deletedAt` (a synced project deleted
+  here stays, hidden, until the deletion reaches the account). Every write the sync makes is conditional on the
+  stored copy (`replaceCustomProject`, `markCustomProjectSynced`, `dropCustomProject` in `helpers/offline/db.ts`),
+  and the autosave keeps the sync's fields, so neither undoes the other. An edit made here after another device
+  deleted the project brings it back (edit wins).
+- **Who sees what on a shared device** (`isVisibleTo`): a guest's projects, and the signed-in account's. Another
+  account's stay hidden in IndexedDB until it signs in again; signing out closes an open account project (the
+  landing starts a new one, the edit page says `missing`). The maker opens its project only once the session is
+  known. `refresh()` takes a later edit from another device into the open project when nothing typed here
+  waits to be saved.
+- **Publish key.** `published.key` is now a short digest of what the page shows (`publishKey`, cyrb53 × 2) instead
+  of the content itself (up to ~40 KB, which would not fit a sync request); `normalizeProject` turns a stored
+  content key into its digest, so projects published before keep their "up to date" state.
+- **Copy:** `Custom.projects.hintAccount`, `deleteTextAccount`, `missingAccount` (signed-in variants) and a
+  privacy paragraph (projects kept in the account; guest pages move on sign-in) in all 33; `LEGAL_UPDATED_AT`
+  bumped. Tests: `tests/unit/customProject.spec.ts` (record round trip, clamping, visibility, what needs a sync,
+  the key and its legacy form).
+
+### Phase 6 — notes for the next session
+
+- Ownership is now always `user:<id>` for a signed-in creator (guest pages move on sign-in), so "only signed-in
+  creators can tick Public" can read `ownerHolder` directly.
+- The `CustomProject` row carries no `isPublic`: Public belongs to the published page (`CustomPuzzle.isPublic`),
+  set at publish; the editor's toggle needs a new `CustomProject` field only if it should survive between
+  publishes — then add it to `CustomProjectRecord` and the twins.

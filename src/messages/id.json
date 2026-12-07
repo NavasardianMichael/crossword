@@ -757,7 +757,8 @@
         "paragraphs": [
           "Kami menyimpan teka-teki yang dibuat agar tautan yang dibagikan membuka kotak yang sama. Saat kamu melaporkan petunjuk, kami menyimpan laporan tersebut dengan hash satu arah dari alamat IP-mu, hanya agar satu orang tidak dapat menarik petunjuk sendirian. Kami juga menghitung secara anonim bagaimana teka-teki dimainkan (diselesaikan, kata mana yang dibuka) untuk menyesuaikan tingkat kesulitan.",
           "Untuk memberikan kredit gratis bulanan kepada setiap perangkat, situs menetapkan cookie yang berisi pengidentifikasi acak. Pada setiap teka-teki yang dibayar dengan kredit gratis, kami menyimpan pengidentifikasi tersebut dan hash satu arah dari alamat IP-mu.",
-          "Saat kamu menerbitkan teka-teki buatanmu, kami menyimpan kata-kata, petunjuk, judul, dan tambahan lainnya agar tautannya berfungsi, beserta pengidentifikasi acak perangkatmu (atau akunmu) agar hanya kamu yang dapat memperbaruinya dan melihat hasilnya. Saat kamu menyelesaikan teka-teki yang diterbitkan, kami menyimpan waktumu, apakah kamu membuka huruf, dan, hanya jika kamu mengetiknya, nama yang kamu berikan; pembuat teka-teki itu dapat melihat semuanya. Satu penyelesaian disimpan per perangkat, dengan hash satu arah dari pengidentifikasi perangkat tersebut."
+          "Saat kamu menerbitkan teka-teki buatanmu, kami menyimpan kata-kata, petunjuk, judul, dan tambahan lainnya agar tautannya berfungsi, beserta pengidentifikasi acak perangkatmu (atau akunmu) agar hanya kamu yang dapat memperbaruinya dan melihat hasilnya. Saat kamu menyelesaikan teka-teki yang diterbitkan, kami menyimpan waktumu, apakah kamu membuka huruf, dan, hanya jika kamu mengetiknya, nama yang kamu berikan; pembuat teka-teki itu dapat melihat semuanya. Satu penyelesaian disimpan per perangkat, dengan hash satu arah dari pengidentifikasi perangkat tersebut.",
+          "Saat kamu masuk, teka-teki silang yang sedang kamu buat juga disimpan di akunmu, agar bisa dibuka di semua perangkatmu; menghapus satu berarti menghapusnya dari akun juga. Teka-teki yang diterbitkan dari sebuah perangkat sebelum kamu masuk di sana akan berpindah ke akunmu saat kamu masuk."
         ]
       },
       {
@@ -1040,7 +1041,10 @@
       "cancel": "Simpan saja",
       "confirmDelete": "Hapus",
       "missing": "Teka-teki ini tidak ada di perangkat ini. Proyek tetap berada di peramban tempat proyek itu dibuat.",
-      "startNew": "Mulai teka-teki baru"
+      "startNew": "Mulai teka-teki baru",
+      "hintAccount": "Tersimpan di akunmu: ada di setiap perangkat tempat kamu masuk.",
+      "deleteTextAccount": "«{title}» akan dihapus dari akunmu dan semua perangkat untuk selamanya.",
+      "missingAccount": "Teka-teki ini tidak ada di akunmu maupun di perangkat ini. Mungkin sudah dihapus di perangkat lain."
     },
     "how": {
       "title": "Cara kerjanya",

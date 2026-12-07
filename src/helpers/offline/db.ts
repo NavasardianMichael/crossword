@@ -1,7 +1,7 @@
 import { type DBSchema, type IDBPDatabase, openDB } from 'idb'
 import { IDB_NAME, IDB_VERSION, SAVED_PUZZLES_LIMIT } from '@constants/app'
 import type { Direction, PuzzleView } from '@constants/puzzle'
-import type { CustomProject } from '@helpers/custom/project'
+import { type CustomProject, isVisibleTo, normalizeProject } from '@helpers/custom/project'
 import { reportError } from '@helpers/reportError'
 
 /**
@@ -134,18 +134,104 @@ export const listSavedGames = () =>
     [] as SavedGame[]
   )
 
+/**
+ * The editor's autosave. What the sync owns (`account`, `syncedAt`) is kept from the stored copy, so
+ * an editor holding an older copy never undoes it; a deletion waiting to go up is undone (the
+ * project is open, so it is wanted).
+ */
 export const saveCustomProject = (project: CustomProject) =>
-  soft('saveCustomProject', (db) => db.put('customProjects', project).then(() => undefined), undefined)
+  soft(
+    'saveCustomProject',
+    async (db) => {
+      const tx = db.transaction('customProjects', 'readwrite')
+      const stored = await tx.store.get(project.id)
+      await tx.store.put({
+        ...project,
+        account: stored?.account ?? project.account ?? null,
+        syncedAt: stored?.syncedAt ?? project.syncedAt ?? null,
+        deletedAt: null,
+      })
+      await tx.done
+    },
+    undefined
+  )
 
-export const loadCustomProject = (id: string) => soft('loadCustomProject', (db) => db.get('customProjects', id), undefined)
+export const loadCustomProject = (id: string) =>
+  soft('loadCustomProject', async (db) => {
+    const project = await db.get('customProjects', id)
+    return project && normalizeProject(project)
+  }, undefined)
 
-export const deleteCustomProject = (id: string) =>
-  soft('deleteCustomProject', (db) => db.delete('customProjects', id), undefined)
+/** Deletes a project here; one the account holds is kept hidden until the deletion reaches it. */
+export const removeCustomProject = (id: string) =>
+  soft(
+    'removeCustomProject',
+    async (db) => {
+      const tx = db.transaction('customProjects', 'readwrite')
+      const stored = await tx.store.get(id)
+      if (stored?.syncedAt !== null && stored?.syncedAt !== undefined) await tx.store.put({ ...stored, deletedAt: Date.now() })
+      else if (stored) await tx.store.delete(id)
+      await tx.done
+    },
+    undefined
+  )
 
-/** Most recently edited first. Never pruned: projects are the creator's own work. */
-export const listCustomProjects = () =>
+/** The projects `userId` (null: signed out) sees here, most recently edited first. Never pruned: they are the creator's own work. */
+export const listCustomProjects = (userId: string | null) =>
   soft(
     'listCustomProjects',
-    async (db) => (await db.getAllFromIndex('customProjects', 'updatedAt')).reverse(),
+    async (db) =>
+      (await db.getAllFromIndex('customProjects', 'updatedAt'))
+        .reverse()
+        .filter((project) => isVisibleTo(project, userId))
+        .map(normalizeProject),
     [] as CustomProject[]
+  )
+
+/** Every project on the device, hidden ones and deletions included: what the sync compares. */
+export const listEveryCustomProject = () =>
+  soft('listEveryCustomProject', async (db) => (await db.getAll('customProjects')).map(normalizeProject), [] as CustomProject[])
+
+/**
+ * Writes `project` only if the stored copy is still the one the caller read (`expected`: its
+ * `updatedAt`, or null for none): an edit saved meanwhile is never overwritten. Whether it wrote.
+ */
+export const replaceCustomProject = (project: CustomProject, expected: number | null) =>
+  soft(
+    'replaceCustomProject',
+    async (db) => {
+      const tx = db.transaction('customProjects', 'readwrite')
+      const stored = await tx.store.get(project.id)
+      const written = (stored?.updatedAt ?? null) === expected
+      if (written) await tx.store.put(project)
+      await tx.done
+      return written
+    },
+    false
+  )
+
+/** The account holds the edit of `updatedAt`: recorded on the stored copy, whatever was edited since. */
+export const markCustomProjectSynced = (id: string, account: string, updatedAt: number) =>
+  soft(
+    'markCustomProjectSynced',
+    async (db) => {
+      const tx = db.transaction('customProjects', 'readwrite')
+      const stored = await tx.store.get(id)
+      if (stored) await tx.store.put({ ...stored, account, syncedAt: updatedAt })
+      await tx.done
+    },
+    undefined
+  )
+
+/** Drops the stored copy if it is still the one the caller read (`updatedAt`) or a deletion. */
+export const dropCustomProject = (id: string, updatedAt: number) =>
+  soft(
+    'dropCustomProject',
+    async (db) => {
+      const tx = db.transaction('customProjects', 'readwrite')
+      const stored = await tx.store.get(id)
+      if (stored && (stored.deletedAt || stored.updatedAt === updatedAt)) await tx.store.delete(id)
+      await tx.done
+    },
+    undefined
   )

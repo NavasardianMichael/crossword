@@ -4,7 +4,14 @@ import { type KeyboardEvent, useEffect, useRef } from 'react'
 import { Plus, Trash2 } from 'lucide-react'
 import { useTranslations } from 'next-intl'
 import { useCustomEditorStore } from '@store/custom/editor/store'
-import { type CustomIssue, type CustomListCheck, isCustomError, maxClueLength } from '@constants/custom'
+import {
+  CUSTOM_DRAFT_ANSWER_LENGTH,
+  CUSTOM_DRAFT_CLUE_LENGTH,
+  type CustomIssue,
+  type CustomListCheck,
+  isCustomError,
+  maxClueLength,
+} from '@constants/custom'
 import { CUSTOM_MAX_WORD_LENGTH, CUSTOM_MAX_WORDS, CUSTOM_MIN_WORD_LENGTH, type PuzzleFormat } from '@constants/puzzle'
 import { cn } from '@helpers/cn'
 import { textDirection } from '@helpers/custom/languages'
@@ -106,7 +113,7 @@ export const WordRows = ({ rows, check, lang, format, flagged }: Props) => {
                   autoComplete='off'
                   autoCapitalize='off'
                   spellCheck={false}
-                  maxLength={60}
+                  maxLength={CUSTOM_DRAFT_ANSWER_LENGTH}
                   className={cn(FIELD_CLASS, 'font-display font-bold placeholder:font-sans placeholder:font-normal')}
                 />
                 {result && result.cells.length > 0 && (
@@ -124,7 +131,7 @@ export const WordRows = ({ rows, check, lang, format, flagged }: Props) => {
                 lang={lang}
                 dir={dir}
                 autoComplete='off'
-                maxLength={200}
+                maxLength={CUSTOM_DRAFT_CLUE_LENGTH}
                 className={cn(FIELD_CLASS, 'col-span-2 col-start-2 row-start-2 sm:col-span-1 sm:col-start-3 sm:row-start-1')}
               />
               <IconButton

@@ -137,7 +137,7 @@ describe('free credits', () => {
 
   it('pauses free credits past the hourly cap, but never puzzles paid with bought ones', async () => {
     const { user, cookie } = await newUser(100)
-    const recent = await prisma.freeSpend.count({ where: { createdAt: { gte: new Date(Date.now() - 60 * 60 * 1000) } } })
+    const recent = await prisma.freeSpend.count({ where: { reason: 'generation', createdAt: { gte: new Date(Date.now() - 60 * 60 * 1000) } } })
     const filler = Array.from({ length: Math.max(0, config.billing.freePuzzlesPerHour - recent) }, () => ({
       month: monthOf(),
       holder: `guest:cap-${randomUUID()}`,

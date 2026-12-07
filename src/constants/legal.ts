@@ -1,5 +1,5 @@
 /** Shown as "Last updated" on the privacy and terms pages. Change it with the copy. */
-export const LEGAL_UPDATED_AT = new Date('2026-11-29T00:00:00Z')
+export const LEGAL_UPDATED_AT = new Date('2026-12-08T00:00:00Z')
 
 /**
  * When the public copy (home, formats, topics, rules, FAQ, about) last changed: the sitemap's

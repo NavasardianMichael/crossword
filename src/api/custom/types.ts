@@ -1,6 +1,15 @@
 import type { BillingStatus } from '@api/billing/types'
 import type { Endpoint } from '@interfaces/api'
-import type { CustomGrid, CustomItem, CustomLayoutView, CustomPuzzleView, CustomResultsView } from '@constants/custom'
+import type {
+  CustomGrid,
+  CustomItem,
+  CustomLayoutView,
+  CustomProjectRecord,
+  CustomProjectSaveResult,
+  CustomProjectStamp,
+  CustomPuzzleView,
+  CustomResultsView,
+} from '@constants/custom'
 import type { PuzzleFormat } from '@constants/puzzle'
 
 /** A preview layout of the creator's own words (blank rows left out); free and stateless. */
@@ -56,3 +65,14 @@ export type CustomSolvePayload = { id: string; version: number; seconds: number;
 export type CustomSolveAPI = Endpoint<{ payload: CustomSolvePayload; response: { recorded: boolean }; processed: { recorded: boolean } }>
 
 export type CustomResultsAPI = Endpoint<{ payload: { id: string }; response: CustomResultsView; processed: CustomResultsView }>
+
+/** Every project of the signed-in account, by id and last edit. */
+export type CustomProjectStampsAPI = Endpoint<{ payload: void; response: CustomProjectStamp[]; processed: CustomProjectStamp[] }>
+
+/** Some of the account's projects in full (up to `CUSTOM_SYNC_BATCH`). */
+export type CustomProjectRecordsAPI = Endpoint<{ payload: { ids: string[] }; response: CustomProjectRecord[]; processed: CustomProjectRecord[] }>
+
+/** Projects edited here (up to `CUSTOM_SYNC_BATCH`) and ids deleted here; an outcome per project sent. */
+export type SaveCustomProjectsPayload = { projects: CustomProjectRecord[]; deleted: string[] }
+
+export type SaveCustomProjectsAPI = Endpoint<{ payload: SaveCustomProjectsPayload; response: CustomProjectSaveResult[]; processed: CustomProjectSaveResult[] }>

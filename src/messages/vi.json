@@ -756,7 +756,8 @@
         "paragraphs": [
           "Chúng tôi lưu trữ các câu đố được tạo ra để liên kết được chia sẻ mở cùng một lưới ô chữ. Khi bạn báo cáo một gợi ý, chúng tôi lưu báo cáo đó cùng mã hóa một chiều địa chỉ IP của bạn, mục đích chỉ để một người không thể tự mình loại bỏ một gợi ý. Chúng tôi cũng đếm ẩn danh cách các câu đố được chơi (đã giải, những từ nào được tiết lộ) để điều chỉnh độ khó.",
           "Để cung cấp cho mỗi thiết bị tín dụng miễn phí hàng tháng, trang web đặt một cookie chứa mã định danh ngẫu nhiên. Với mỗi câu đố được trả bằng tín dụng miễn phí, chúng tôi lưu mã định danh đó và mã hóa một chiều địa chỉ IP của bạn.",
-          "Khi bạn đăng một câu đố do mình tạo, chúng tôi lưu các từ, gợi ý, tiêu đề và các phần bổ sung khác của nó để liên kết hoạt động được, cùng với mã định danh ngẫu nhiên của thiết bị bạn (hoặc tài khoản của bạn) để chỉ bạn mới có thể cập nhật câu đố và xem kết quả của nó. Khi bạn giải một câu đố đã đăng, chúng tôi lưu thời gian của bạn, việc bạn có mở chữ hay không và, chỉ khi bạn nhập vào, tên bạn đưa ra; người tạo câu đố sẽ thấy những thông tin này. Mỗi thiết bị chỉ được lưu một lượt giải, gắn với mã hóa một chiều của mã định danh thiết bị."
+          "Khi bạn đăng một câu đố do mình tạo, chúng tôi lưu các từ, gợi ý, tiêu đề và các phần bổ sung khác của nó để liên kết hoạt động được, cùng với mã định danh ngẫu nhiên của thiết bị bạn (hoặc tài khoản của bạn) để chỉ bạn mới có thể cập nhật câu đố và xem kết quả của nó. Khi bạn giải một câu đố đã đăng, chúng tôi lưu thời gian của bạn, việc bạn có mở chữ hay không và, chỉ khi bạn nhập vào, tên bạn đưa ra; người tạo câu đố sẽ thấy những thông tin này. Mỗi thiết bị chỉ được lưu một lượt giải, gắn với mã hóa một chiều của mã định danh thiết bị.",
+          "Khi bạn đã đăng nhập, các ô chữ bạn đang soạn cũng được lưu trong tài khoản, để mở được trên mọi thiết bị của bạn; xóa một ô chữ thì nó cũng bị xóa khỏi tài khoản. Những ô chữ đã xuất bản từ một thiết bị trước khi bạn đăng nhập trên đó sẽ chuyển sang tài khoản của bạn khi bạn đăng nhập."
         ]
       },
       {
@@ -1039,7 +1040,10 @@
       "cancel": "Giữ lại",
       "confirmDelete": "Xóa",
       "missing": "Ô chữ này không có trên thiết bị này. Ô chữ bạn tạo chỉ nằm trong trình duyệt đã dùng để tạo.",
-      "startNew": "Tạo ô chữ mới"
+      "startNew": "Tạo ô chữ mới",
+      "hintAccount": "Lưu trong tài khoản của bạn: có trên mọi thiết bị bạn đăng nhập.",
+      "deleteTextAccount": "“{title}” sẽ bị xóa vĩnh viễn khỏi tài khoản và mọi thiết bị.",
+      "missingAccount": "Ô chữ này không có trong tài khoản lẫn trên thiết bị này. Có thể nó đã bị xóa trên một thiết bị khác."
     },
     "how": {
       "title": "Cách hoạt động",

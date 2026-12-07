@@ -32,9 +32,10 @@ model User {
   createdAt              DateTime  @default(now())
   updatedAt              DateTime  @updatedAt
 
-  creditEntries CreditEntry[]
-  payments      Payment[]
-  plays         PuzzlePlay[]
+  creditEntries  CreditEntry[]
+  payments       Payment[]
+  plays          PuzzlePlay[]
+  customProjects CustomProject[]
 }
 
 enum CreditReason {
@@ -192,6 +193,37 @@ model CustomPrint {
 
   @@index([holder, createdAt])
 }
+
+/// A signed-in creator's custom project (`docs/CUSTOM_PLAN.md`, phase 5): the editor's draft, kept so every
+/// device of the account has it. Guests keep theirs in the browser; they come up when that browser signs in.
+/// Keyed within the account: the id is made by the device that started the project.
+model CustomProject {
+  /// 12 base62 characters, from the device (`helpers/custom/project.ts`).
+  id                String
+  userId            String
+  user              User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  title             String
+  instructions      String
+  /// A BCP-47 tag: any language.
+  lang              String
+  format            PuzzleFormat
+  /// `[{ answer, clue }]` as typed, blank rows included.
+  items             Json
+  wordBank          Boolean
+  answerKey         Boolean
+  helpAllowed       Boolean
+  completionMessage String
+  seed              Int?
+  /// `{ id, version, key }` of the page it was last published to, or null.
+  published         Json?
+  /// The device's clock: when the project was started, and its last edit (the latest edit wins).
+  createdAt         DateTime
+  editedAt          DateTime
+  updatedAt         DateTime     @updatedAt
+
+  @@id([userId, id])
+}
+
 /// A published custom puzzle (`docs/CUSTOM_PLAN.md`): the page `/[lang]/c/<id>`. Not a `Puzzle`: its
 /// words are the creator's, never pool entries. Republishing keeps the id and bumps `version`; solvers
 /// part-way through an older version start over.
@@ -247,7 +279,6 @@ model CustomSolve {
   @@unique([puzzleId, version, deviceKey])
   @@index([puzzleId, createdAt])
 }
-
 
 enum PuzzleFormat {
   classic

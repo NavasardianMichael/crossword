@@ -756,7 +756,8 @@
         "paragraphs": [
           "Przechowujemy utworzone łamigłówki, aby udostępniony link otwierał tę samą siatkę. Gdy zgłaszasz definicję, zachowujemy zgłoszenie z jednokierunkowym hashem Twojego adresu IP, tylko po to, by jedna osoba nie mogła sama wycofać hasła. Liczymy też anonimowo, jak rozgrywane są łamigłówki (rozwiązane, które słowa zostały odkryte), aby dostosować poziom trudności.",
           "Aby przyznać każdemu urządzeniu darmowe kredyty na dany miesiąc, strona ustawia plik cookie z losowym identyfikatorem. Przy każdej łamigłówce opłaconej darmowymi kredytami zachowujemy ten identyfikator oraz jednokierunkowy hash Twojego adresu IP.",
-          "Gdy publikujesz łamigłówkę, którą utworzyłeś, przechowujemy jej słowa, definicje, tytuł i inne dodatki, aby działał jej link, wraz z losowym identyfikatorem Twojego urządzenia (lub Twoim kontem), aby tylko Ty mógł ją aktualizować i widzieć jej wyniki. Gdy rozwiązujesz opublikowaną łamigłówkę, zachowujemy Twój czas, informację, czy odkrywałeś litery, oraz — tylko jeśli je wpiszesz — podane przez Ciebie imię; widzi je autor łamigłówki. Na każde urządzenie zachowujemy jedno rozwiązanie, pod jednokierunkowym hashem identyfikatora urządzenia."
+          "Gdy publikujesz łamigłówkę, którą utworzyłeś, przechowujemy jej słowa, definicje, tytuł i inne dodatki, aby działał jej link, wraz z losowym identyfikatorem Twojego urządzenia (lub Twoim kontem), aby tylko Ty mógł ją aktualizować i widzieć jej wyniki. Gdy rozwiązujesz opublikowaną łamigłówkę, zachowujemy Twój czas, informację, czy odkrywałeś litery, oraz — tylko jeśli je wpiszesz — podane przez Ciebie imię; widzi je autor łamigłówki. Na każde urządzenie zachowujemy jedno rozwiązanie, pod jednokierunkowym hashem identyfikatora urządzenia.",
+          "Gdy jesteś zalogowany, krzyżówki, które tworzysz, są przechowywane także na Twoim koncie, żeby otwierały się na każdym Twoim urządzeniu; usunięcie krzyżówki usuwa ją i stamtąd. Krzyżówki opublikowane z urządzenia przed zalogowaniem się na nim przechodzą na Twoje konto, gdy się zalogujesz."
         ]
       },
       {
@@ -1039,7 +1040,10 @@
       "cancel": "Zostaw",
       "confirmDelete": "Usuń",
       "missing": "Tej krzyżówki nie ma na tym urządzeniu. Projekty zostają w przeglądarce, w której powstały.",
-      "startNew": "Zacznij nową krzyżówkę"
+      "startNew": "Zacznij nową krzyżówkę",
+      "hintAccount": "Zapisane na koncie: na każdym urządzeniu, na którym się zalogujesz.",
+      "deleteTextAccount": "„{title}” zniknie z konta i ze wszystkich urządzeń na zawsze.",
+      "missingAccount": "Tej krzyżówki nie ma ani na koncie, ani na tym urządzeniu. Może została usunięta na innym urządzeniu."
     },
     "how": {
       "title": "Jak to działa",

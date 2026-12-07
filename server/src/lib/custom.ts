@@ -244,3 +244,70 @@ export type CustomSolveView = { name: string | null; seconds: number; helped: bo
 
 /** `GET /custom/puzzles/:id/results`, for its creator only. */
 export type CustomResultsView = { version: number; playCount: number; solveCount: number; solves: CustomSolveView[] }
+
+// --- Projects on the account ------------------------------------------------------------------
+
+/**
+ * A draft row's bounds, in UTF-16 units (the editor's `maxLength`): looser than the checks, so a
+ * draft keeps what was typed or pasted while it is flagged, yet a synced project stays small.
+ */
+export const CUSTOM_DRAFT_ANSWER_LENGTH = 60
+export const CUSTOM_DRAFT_CLUE_LENGTH = 200
+
+/** `text` cut to `max` UTF-16 units, never between the two halves of a surrogate pair. */
+export const clampDraft = (text: string, max: number): string => {
+  if (text.length <= max) return text
+  const cut = text.slice(0, max)
+  const last = cut.charCodeAt(cut.length - 1)
+  return last >= 0xd800 && last <= 0xdbff ? cut.slice(0, -1) : cut
+}
+
+/** A signed-in creator's projects the account keeps; more stay on the device they were made on. */
+export const CUSTOM_MAX_PROJECTS = 500
+
+/** Projects in one sync request (each one at most about 45 KB of JSON). */
+export const CUSTOM_SYNC_BATCH = 10
+
+/** Deletions in one sync request. */
+export const CUSTOM_SYNC_DELETES = 100
+
+const PROJECT_ID_PATTERN = /^[0-9A-Za-z]{12}$/
+
+/** A project's id, made on the device that started it (12 base62 characters). */
+export const isCustomProjectId = (value: unknown): value is string => typeof value === 'string' && PROJECT_ID_PATTERN.test(value)
+
+/** The page a project was last published to: its id, version, and a digest of what was sent. */
+export type CustomPublishedRef = { id: string; version: number; key: string }
+
+/** A project as the account keeps it: the device's shape without row ids or what only that device knows. */
+export type CustomProjectRecord = {
+  id: string
+  title: string
+  instructions: string
+  /** A BCP-47 tag. */
+  lang: string
+  format: PuzzleFormat
+  /** As typed, blank rows included. */
+  items: CustomItem[]
+  wordBank: boolean
+  answerKey: boolean
+  helpAllowed: boolean
+  completionMessage: string
+  seed: number | null
+  published: CustomPublishedRef | null
+  /** The device's clock, epoch ms. The newest `updatedAt` wins. */
+  createdAt: number
+  updatedAt: number
+}
+
+/** `GET /custom/projects`: every project of the account, by id and last edit. */
+export type CustomProjectStamp = { id: string; updatedAt: number }
+
+/**
+ * `POST /custom/projects`, per project sent: `kept`; `newer`, the account holds a later edit (sent
+ * back); `full`, the account is at `CUSTOM_MAX_PROJECTS` and this one stays on the device.
+ */
+export type CustomProjectSaveResult =
+  | { id: string; status: 'kept' }
+  | { id: string; status: 'newer'; project: CustomProjectRecord }
+  | { id: string; status: 'full' }

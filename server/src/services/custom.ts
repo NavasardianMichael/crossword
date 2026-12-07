@@ -164,7 +164,7 @@ const notOwner = () => new HttpError(403, 'Not your puzzle', 403)
  * POST /custom/publish: the server lays the words out again (never trusting a grid from the
  * device) and writes the page, charging `CUSTOM_ACTION_CREDITS` in the same transaction. With a
  * `puzzleId` it republishes: same link, the version goes up, and only the holder who published it
- * may (a guest's puzzles move to the account with phase 5).
+ * may (a guest's puzzles move to the account when that device signs in: `claimGuestPuzzles`).
  */
 export const publishCustom = async (payer: Payer, request: CustomPublishRequest): Promise<CustomPublishView> => {
   const result = layOut(request, PAID_BUDGET_MS)
@@ -214,6 +214,16 @@ export const publishCustom = async (payer: Payer, request: CustomPublishRequest)
     if (config.billing.enabled) await chargeForCustom(tx, payer, 'customPublish', `${id}:1`)
   })
   return { id, version: 1, billing: await billing() }
+}
+
+/**
+ * Signing in on a device that published as a guest: those pages move to the account, so the creator
+ * keeps republishing them and reading their results there (and on every other device of the account).
+ * Only the pages of this device's guest cookie move. Answers how many did.
+ */
+export const claimGuestPuzzles = async (userId: string, guestId: string): Promise<number> => {
+  const { count } = await prisma.customPuzzle.updateMany({ where: { ownerHolder: `guest:${guestId}` }, data: { ownerHolder: `user:${userId}` } })
+  return count
 }
 
 /** A published puzzle as its page shows it, or null. */

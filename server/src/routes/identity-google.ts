@@ -1,5 +1,5 @@
 import { type NextFunction, type Request, type Response, Router } from 'express'
-import { issueSession } from './identity.js'
+import { startSession } from './identity.js'
 import { config, isGoogleOAuthConfigured } from '../config.js'
 import { ensureGoogleStrategy, GOOGLE_ERROR, GOOGLE_STRATEGY, type GoogleIdentity, passport } from '../lib/google-oauth.js'
 import { prisma } from '../lib/prisma.js'
@@ -7,7 +7,7 @@ import { buildWebUrl, HOME_PATH, RETURN_TO_QUERY, safeReturnPath, SIGN_IN_PATH }
 
 /**
  * Google sign-in. Every branch ends in a redirect back to the web app.
- * `issueSession` is imported from the router that mounts this one; it is only used inside
+ * `startSession` is imported from the router that mounts this one; it is only used inside
  * handlers, so the cycle is safe.
  */
 export const googleRouter = Router()
@@ -74,8 +74,8 @@ googleRouter.get('/callback', (req: Request, res: Response, next: NextFunction) 
       }
 
       upsertGoogleUser(identity)
-        .then((user) => {
-          issueSession(res, user)
+        .then(async (user) => {
+          await startSession(req, res, user)
           const returnPath = req.oauthFlow?.returnPath
           res.redirect(buildWebUrl(config.corsOrigin, safeReturnPath(returnPath) ?? HOME_PATH))
         })

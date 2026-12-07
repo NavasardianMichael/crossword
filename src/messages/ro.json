@@ -757,7 +757,8 @@
         "paragraphs": [
           "Stocăm puzzle-urile create, astfel încât un link distribuit să deschidă aceeași grilă. Când raportezi un indiciu, păstrăm raportul împreună cu un hash unidirecțional al adresei tale IP, doar pentru ca o singură persoană să nu poată retrage un indiciu de una singură. De asemenea, numărăm anonim cum sunt jucate puzzle-urile (rezolvate, ce cuvinte au fost dezvăluite) pentru a ajusta dificultatea.",
           "Pentru a oferi fiecărui dispozitiv creditele gratuite ale lunii, site-ul setează un cookie care conține un identificator aleatoriu. La fiecare puzzle plătit cu credite gratuite păstrăm acel identificator și un hash unidirecțional al adresei tale IP.",
-          "Când publici un puzzle făcut de tine, păstrăm cuvintele, indiciile, titlul și celelalte elemente suplimentare ale lui, pentru ca linkul lui să funcționeze, împreună cu identificatorul aleatoriu al dispozitivului tău (sau contul tău), pentru ca doar tu să-l poți actualiza și să-i vezi rezultatele. Când rezolvi un puzzle publicat, păstrăm timpul tău, dacă ai dezvăluit litere și, doar dacă îl scrii, numele pe care îl dai; autorul puzzle-ului le vede. Se păstrează o singură rezolvare per dispozitiv, sub un hash unidirecțional al identificatorului dispozitivului."
+          "Când publici un puzzle făcut de tine, păstrăm cuvintele, indiciile, titlul și celelalte elemente suplimentare ale lui, pentru ca linkul lui să funcționeze, împreună cu identificatorul aleatoriu al dispozitivului tău (sau contul tău), pentru ca doar tu să-l poți actualiza și să-i vezi rezultatele. Când rezolvi un puzzle publicat, păstrăm timpul tău, dacă ai dezvăluit litere și, doar dacă îl scrii, numele pe care îl dai; autorul puzzle-ului le vede. Se păstrează o singură rezolvare per dispozitiv, sub un hash unidirecțional al identificatorului dispozitivului.",
+          "Când ești conectat, rebusurile la care lucrezi sunt păstrate și în contul tău, ca să se deschidă pe fiecare aparat al tău; dacă ștergi unul, se șterge și de acolo. Rebusurile publicate de pe un aparat înainte să te conectezi pe el trec în contul tău când te conectezi."
         ]
       },
       {
@@ -1040,7 +1041,10 @@
       "cancel": "Păstrează-l",
       "confirmDelete": "Șterge",
       "missing": "Rebusul ăsta nu e pe acest aparat. Proiectele rămân în browserul în care au fost făcute.",
-      "startNew": "Începe un rebus nou"
+      "startNew": "Începe un rebus nou",
+      "hintAccount": "Salvate în contul tău: pe orice aparat pe care te conectezi.",
+      "deleteTextAccount": "„{title}” va dispărea definitiv din cont și de pe toate aparatele.",
+      "missingAccount": "Rebusul ăsta nu e nici în cont, nici pe acest aparat. Poate a fost șters pe alt aparat."
     },
     "how": {
       "title": "Cum funcționează",

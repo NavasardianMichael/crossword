@@ -2,17 +2,25 @@ import { Router } from 'express'
 import { isLanguageTag } from '../lib/alphabet.js'
 import { fail, ok } from '../lib/api-response.js'
 import {
+  CUSTOM_DRAFT_ANSWER_LENGTH,
+  CUSTOM_DRAFT_CLUE_LENGTH,
   CUSTOM_MAX_INSTRUCTIONS_LENGTH,
   CUSTOM_MAX_MESSAGE_LENGTH,
   CUSTOM_MAX_SEED,
   CUSTOM_MAX_SOLVE_SECONDS,
   CUSTOM_MAX_SOLVER_NAME_LENGTH,
   CUSTOM_MAX_TITLE_LENGTH,
+  CUSTOM_SYNC_BATCH,
+  CUSTOM_SYNC_DELETES,
   type CustomItem,
+  type CustomProjectRecord,
+  type CustomPublishedRef,
+  isCustomProjectId,
 } from '../lib/custom.js'
 import { payerOf } from '../lib/payer.js'
 import { CUSTOM_MAX_WORDS, isFormat } from '../lib/puzzle.js'
 import { asInteger, isPuzzleId } from '../lib/request.js'
+import { requireAuth } from '../middleware/auth.js'
 import { asyncHandler } from '../middleware/error.js'
 import { rateLimit } from '../middleware/rateLimit.js'
 import {
@@ -27,6 +35,7 @@ import {
   spendPrintReceipt,
   startCustomPuzzle,
 } from '../services/custom.js'
+import { projectRecords, projectStamps, saveProjects } from '../services/customProjects.js'
 
 export const customRouter = Router()
 
@@ -53,7 +62,6 @@ const asLanguageTag = (value: unknown): string | null => {
 }
 
 const CONTROL = /[\u0000-\u0008\u000B-\u001F\u007F]/g
-const PROJECT_ID_PATTERN = /^[0-9A-Za-z]{12}$/
 
 /**
  * Free text of the extras: trimmed, control characters dropped (line breaks kept where `multiline`),
@@ -148,7 +156,7 @@ customRouter.post(
     if (typeof body.wordBank !== 'boolean' || typeof body.helpAllowed !== 'boolean') return fail(res, 'Invalid extras', 400)
     const { puzzleId, projectId } = body
     if (puzzleId !== undefined && !isPuzzleId(puzzleId)) return fail(res, 'Invalid puzzle id', 400, 400)
-    if (projectId !== undefined && (typeof projectId !== 'string' || !PROJECT_ID_PATTERN.test(projectId))) return fail(res, 'Invalid project', 400)
+    if (projectId !== undefined && !isCustomProjectId(projectId)) return fail(res, 'Invalid project', 400)
     const published = await publishCustom(payerOf(req, res), {
       ...request,
       title,
@@ -213,5 +221,95 @@ customRouter.get(
     if (!isPuzzleId(req.params.id)) return fail(res, 'Invalid puzzle id', 400, 400)
     res.setHeader('Cache-Control', 'private, no-store')
     return ok(res, await customResults(payerOf(req, res), req.params.id))
+  })
+)
+
+// --- Projects on the account (signed in) -------------------------------------------------------
+
+const asBoundedText = (value: unknown, max: number): string | null => (typeof value === 'string' && value.length <= max ? value : null)
+
+/** A time stamp from the device's clock (epoch ms). */
+const asStamp = (value: unknown): number | null =>
+  typeof value === 'number' && Number.isSafeInteger(value) && value > 0 && value <= 8.64e15 ? value : null
+
+const asPublishedRef = (value: unknown): CustomPublishedRef | null | undefined => {
+  if (value === null) return null
+  const { id, version, key } = (value ?? {}) as Record<string, unknown>
+  if (!isPuzzleId(id) || asInteger(version, 1, 2 ** 31 - 1) === undefined || typeof key !== 'string' || key.length > 64) return undefined
+  return { id, version: version as number, key }
+}
+
+/**
+ * A draft as the device keeps it: the editor's own bounds (`maxLength`), nothing stricter — a project
+ * may hold words the checks flag. Null when anything is out of shape.
+ */
+const asProjectRecord = (value: unknown): CustomProjectRecord | null => {
+  const body = (value ?? {}) as Record<string, unknown>
+  const { id, lang, format, items: rawItems, seed: rawSeed } = body
+  if (!isCustomProjectId(id) || typeof lang !== 'string' || lang.length > MAX_TAG_LENGTH || !isLanguageTag(lang) || !isFormat(format)) return null
+  if (!Array.isArray(rawItems) || rawItems.length > CUSTOM_MAX_WORDS) return null
+  const items: CustomItem[] = []
+  for (const item of rawItems as { answer?: unknown; clue?: unknown }[]) {
+    const answer = asBoundedText(item?.answer, CUSTOM_DRAFT_ANSWER_LENGTH)
+    const clue = asBoundedText(item?.clue, CUSTOM_DRAFT_CLUE_LENGTH)
+    if (answer === null || clue === null) return null
+    items.push({ answer, clue })
+  }
+  const title = asBoundedText(body.title, CUSTOM_MAX_TITLE_LENGTH)
+  const instructions = asBoundedText(body.instructions, CUSTOM_MAX_INSTRUCTIONS_LENGTH)
+  const completionMessage = asBoundedText(body.completionMessage, CUSTOM_MAX_MESSAGE_LENGTH)
+  if (title === null || instructions === null || completionMessage === null) return null
+  const { wordBank, answerKey, helpAllowed } = body
+  if (typeof wordBank !== 'boolean' || typeof answerKey !== 'boolean' || typeof helpAllowed !== 'boolean') return null
+  const seed = rawSeed === null ? null : asInteger(rawSeed, 0, CUSTOM_MAX_SEED)
+  const published = asPublishedRef(body.published)
+  const createdAt = asStamp(body.createdAt)
+  const updatedAt = asStamp(body.updatedAt)
+  if (seed === undefined || published === undefined || createdAt === null || updatedAt === null) return null
+  return { id, title, instructions, lang, format, items, wordBank, answerKey, helpAllowed, completionMessage, seed, published, createdAt, updatedAt }
+}
+
+/** GET /custom/projects — every project of the account, `[{ id, updatedAt }]`: the device asks for what it lacks. */
+customRouter.get(
+  '/projects',
+  rateLimit('customProjects', { limit: 600, windowMs: 60 * 60 * 1000 }),
+  requireAuth,
+  asyncHandler(async (req, res) => {
+    res.setHeader('Cache-Control', 'private, no-store')
+    return ok(res, await projectStamps(req.session!.userId))
+  })
+)
+
+/** GET /custom/projects/records?ids=a,b — those projects in full (up to `CUSTOM_SYNC_BATCH`; unknown ids left out). */
+customRouter.get(
+  '/projects/records',
+  rateLimit('customProjectRecords', { limit: 600, windowMs: 60 * 60 * 1000 }),
+  requireAuth,
+  asyncHandler(async (req, res) => {
+    const ids = typeof req.query.ids === 'string' ? req.query.ids.split(',') : []
+    if (!ids.length || ids.length > CUSTOM_SYNC_BATCH || !ids.every(isCustomProjectId)) return fail(res, 'Invalid projects', 400)
+    res.setHeader('Cache-Control', 'private, no-store')
+    return ok(res, await projectRecords(req.session!.userId, ids))
+  })
+)
+
+/**
+ * POST /custom/projects — `{ projects, deleted }`: projects edited on this device (up to
+ * `CUSTOM_SYNC_BATCH`) and the ids of ones deleted here. Answers per project: `kept`, `newer` (the
+ * account's later edit, to take) or `full`. The latest edit wins, by the device's `updatedAt`.
+ */
+customRouter.post(
+  '/projects',
+  // Sent a few seconds after typing stops, so a long session of edits stays well under this.
+  rateLimit('customProjectsSave', { limit: 1200, windowMs: 60 * 60 * 1000 }),
+  requireAuth,
+  asyncHandler(async (req, res) => {
+    const { projects: rawProjects, deleted: rawDeleted } = (req.body ?? {}) as Record<string, unknown>
+    const projects = Array.isArray(rawProjects) && rawProjects.length <= CUSTOM_SYNC_BATCH ? rawProjects.map(asProjectRecord) : null
+    const deleted = rawDeleted === undefined ? [] : rawDeleted
+    if (!projects || projects.some((project) => project === null)) return fail(res, 'Invalid projects', 400)
+    if (!Array.isArray(deleted) || deleted.length > CUSTOM_SYNC_DELETES || !deleted.every(isCustomProjectId)) return fail(res, 'Invalid projects', 400)
+    if (new Set(projects.map((project) => project!.id)).size !== projects.length) return fail(res, 'Invalid projects', 400)
+    return ok(res, await saveProjects(req.session!.userId, projects as CustomProjectRecord[], deleted as string[]))
   })
 )

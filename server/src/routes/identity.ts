@@ -5,6 +5,7 @@ import { AUTH_CODE } from '../lib/auth-codes.js'
 import { sendVerificationLink } from '../lib/email-verification.js'
 import { hashPassword, needsRehash, validatePassword, verifyDummyPassword, verifyPassword } from '../lib/password.js'
 import { buildPasswordResetUrl, issuePasswordResetToken, sendPasswordChangedEmail, sendPasswordResetEmail } from '../lib/password-reset.js'
+import { guestIdOf } from '../lib/payer.js'
 import { prisma } from '../lib/prisma.js'
 import { asEmail, asFullName } from '../lib/request.js'
 import { clearSessionCookie, setSessionCookie } from '../lib/session.js'
@@ -12,13 +13,29 @@ import { hashUrlToken } from '../lib/token.js'
 import { toUserView } from '../lib/user-view.js'
 import { asyncHandler } from '../middleware/error.js'
 import { emailRateLimit, rateLimit } from '../middleware/rateLimit.js'
+import { claimGuestPuzzles } from '../services/custom.js'
 
 export const identityRouter = Router()
 
 identityRouter.use('/google', googleRouter)
 
-export const issueSession = (res: Response, user: { id: string; tokenVersion: number }): void =>
+const issueSession = (res: Response, user: { id: string; tokenVersion: number }): void =>
   setSessionCookie(res, { userId: user.id, tokenVersion: user.tokenVersion })
+
+/**
+ * Signs the account in on this device, and moves to it what the device made as a guest (its
+ * published custom puzzles). A failed move never fails the sign-in: the next one tries again.
+ */
+export const startSession = async (req: Request, res: Response, user: { id: string; tokenVersion: number }): Promise<void> => {
+  issueSession(res, user)
+  const guestId = guestIdOf(req)
+  if (!guestId) return
+  try {
+    await claimGuestPuzzles(user.id, guestId)
+  } catch (error) {
+    console.error('[identity] guest puzzles not moved', error)
+  }
+}
 
 /** Anonymous is an answer, not an error: `null` with a 200, so no 401 lands in the console. */
 identityRouter.get(
@@ -83,7 +100,7 @@ identityRouter.post(
     }
     if (!user.emailVerifiedAt) return fail(res, 'Email is not verified', AUTH_CODE.emailNotVerified, 403)
 
-    issueSession(res, user)
+    await startSession(req, res, user)
     ok(res, toUserView(user))
   })
 )
@@ -170,7 +187,7 @@ identityRouter.post(
         tokenVersion: { increment: 1 },
       },
     })
-    issueSession(res, updated)
+    await startSession(req, res, updated)
     void sendPasswordChangedEmail(updated.email)
     ok(res, toUserView(updated))
   })

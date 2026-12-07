@@ -44,6 +44,10 @@
 - **Account seen-list:** signed in, `store/puzzle/plays` reports every game changed since the last
   report (`POST /puzzles/plays`, word states from `wordStates`): after progress is saved (debounced),
   when the page hides, and on sign-in, which also carries the games played here as a guest.
+- **Custom projects on the account:** `store/custom/sync` compares the device's projects with the
+  account's (`/custom/projects`), latest `updatedAt` wins; every write it makes to IndexedDB is
+  conditional on the stored copy, and the autosave keeps its fields (`account`, `syncedAt`). Lists and the
+  editor show only `isVisibleTo` projects: a guest's, or the signed-in account's.
 - **Billing:** `store/billing` holds the bought credits and this month's free ones, refreshed on
   sign-in/out and after every create. A 402 from `POST /puzzles` opens `CreditsRefusalDialog`
   (sign in / buy credits), never a retry; other create failures go through `CreateErrorAlert`.

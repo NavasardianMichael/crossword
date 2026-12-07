@@ -756,7 +756,8 @@
         "paragraphs": [
           "Vi sparar pusslen som skapas så att en delad länk öppnar samma rutnät. När du rapporterar en ledtråd sparar vi rapporten med en envägshash av din IP-adress, enbart för att en enskild person inte ska kunna ta bort en ledtråd på egen hand. Vi räknar också anonymt hur pussel spelas (om de löses och vilka ord som avslöjades) för att finjustera svårighetsgraden.",
           "För att ge varje enhet dess gratiskrediter för månaden sätter webbplatsen en cookie med en slumpmässig identifierare. Vid varje pussel som betalas med gratiskrediter sparar vi den identifieraren och en envägshash av din IP-adress.",
-          "När du publicerar ett pussel som du har gjort sparar vi dess ord, ledtrådar, titel och övriga tillägg så att länken fungerar, tillsammans med din enhets slumpmässiga identifierare (eller ditt konto) så att bara du kan uppdatera det och se dess resultat. När du löser ett publicerat pussel sparar vi din tid, om du avslöjade bokstäver och, bara om du skriver ett, det namn du anger; den som skapade pusslet ser dem. En lösning sparas per enhet, under en envägshash av enhetens identifierare."
+          "När du publicerar ett pussel som du har gjort sparar vi dess ord, ledtrådar, titel och övriga tillägg så att länken fungerar, tillsammans med din enhets slumpmässiga identifierare (eller ditt konto) så att bara du kan uppdatera det och se dess resultat. När du löser ett publicerat pussel sparar vi din tid, om du avslöjade bokstäver och, bara om du skriver ett, det namn du anger; den som skapade pusslet ser dem. En lösning sparas per enhet, under en envägshash av enhetens identifierare.",
+          "När du är inloggad sparas korsorden du gör även i ditt konto, så att de öppnas på alla dina enheter; raderar du ett raderas det också där. Korsord som publicerats från en enhet innan du loggade in på den flyttas till ditt konto när du loggar in."
         ]
       },
       {
@@ -1039,7 +1040,10 @@
       "cancel": "Behåll det",
       "confirmDelete": "Ta bort",
       "missing": "Korsordet finns inte på den här enheten. Projekt stannar i webbläsaren där de skapades.",
-      "startNew": "Börja på ett nytt korsord"
+      "startNew": "Börja på ett nytt korsord",
+      "hintAccount": "Sparade i ditt konto: på varje enhet där du loggar in.",
+      "deleteTextAccount": "”{title}” tas bort från ditt konto och alla enheter för gott.",
+      "missingAccount": "Det här korsordet finns varken i ditt konto eller på den här enheten. Det kan ha raderats på en annan enhet."
     },
     "how": {
       "title": "Så fungerar det",

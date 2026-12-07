@@ -756,7 +756,8 @@
         "paragraphs": [
           "Eltároljuk a létrehozott rejtvényeket, hogy a megosztott link ugyanazt a rácsot nyissa meg. Amikor jelentesz egy meghatározást, eltároljuk a jelentést az IP-címed egyirányú kivonatával (hash), kizárólag azért, hogy egy személy ne tudjon egyedül kivonni egy meghatározást. Névtelenül számoljuk a rejtvények teljesítését is a nehézség finomításához.",
           "Ahhoz, hogy minden eszköz megkaphassa a havi ingyenes kreditjeit, az oldal elhelyez egy véletlenszerű azonosítót tartalmazó sütit. Minden ingyenes kreditekkel fizetett rejtvény esetén elmentjük ezt az azonosítót és az IP-címed egyirányú kivonatát.",
-          "Amikor közzéteszel egy általad készített rejtvényt, eltároljuk a szavait, meghatározásait, címét és egyéb kiegészítőit, hogy a linkje működjön, az eszközöd véletlenszerű azonosítójával (vagy a fiókoddal) együtt, hogy csak te frissíthesd és láthasd az eredményeit. Amikor megfejtesz egy közzétett rejtvényt, megőrizzük az idődet, azt, hogy felfedtél-e betűket, és – csak ha beírsz egyet – a megadott nevedet; ezeket a rejtvény készítője látja. Eszközönként egy megfejtést őrzünk meg, az eszköz azonosítójának egyirányú kivonatához kötve."
+          "Amikor közzéteszel egy általad készített rejtvényt, eltároljuk a szavait, meghatározásait, címét és egyéb kiegészítőit, hogy a linkje működjön, az eszközöd véletlenszerű azonosítójával (vagy a fiókoddal) együtt, hogy csak te frissíthesd és láthasd az eredményeit. Amikor megfejtesz egy közzétett rejtvényt, megőrizzük az idődet, azt, hogy felfedtél-e betűket, és – csak ha beírsz egyet – a megadott nevedet; ezeket a rejtvény készítője látja. Eszközönként egy megfejtést őrzünk meg, az eszköz azonosítójának egyirányú kivonatához kötve.",
+          "Ha be vagy jelentkezve, az éppen készülő rejtvényeidet a fiókodban is tároljuk, hogy minden eszközödön megnyíljanak; ha törölsz egyet, onnan is törlődik. Az egy eszközről a bejelentkezésed előtt közzétett rejtvények a bejelentkezéskor a fiókodhoz kerülnek."
         ]
       },
       {
@@ -1039,7 +1040,10 @@
       "cancel": "Megtartom",
       "confirmDelete": "Törlés",
       "missing": "Ez a rejtvény nincs ezen az eszközön. A projektek abban a böngészőben maradnak, ahol készültek.",
-      "startNew": "Új rejtvény kezdése"
+      "startNew": "Új rejtvény kezdése",
+      "hintAccount": "A fiókodba mentve: minden eszközön, ahol bejelentkezel.",
+      "deleteTextAccount": "„{title}” végleg eltűnik a fiókodból és minden eszközről.",
+      "missingAccount": "Ez a rejtvény nincs se a fiókodban, se ezen az eszközön. Lehet, hogy egy másik eszközön törölték."
     },
     "how": {
       "title": "Így működik",

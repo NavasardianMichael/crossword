@@ -2,7 +2,8 @@ import { randomUUID } from 'node:crypto'
 import request from 'supertest'
 import { afterAll, describe, expect, it } from 'vitest'
 import { createApp } from '../../server/src/app'
-import type { CustomLayoutView } from '../../server/src/lib/custom'
+import { CUSTOM_MAX_PROJECTS, type CustomLayoutView, type CustomProjectRecord } from '../../server/src/lib/custom'
+import { hashPassword } from '../../server/src/lib/password'
 import { prisma } from '../../server/src/lib/prisma'
 import { BILLING_CODE, CUSTOM_ACTION_CREDITS, FREE_MONTHLY_CREDITS, fromTenths, toTenths } from '../../server/src/lib/puzzle'
 import { signSession } from '../../server/src/lib/session'
@@ -12,7 +13,8 @@ import { PRINT_RECEIPT_MS } from '../../server/src/services/custom'
 /**
  * The custom maker: the preview (`POST /custom/layout`), stateless and free, in any language; and
  * the paid print (`POST /custom/print`), whose receipt lets a failed PDF be fetched again for free; and
- * publishing (`POST /custom/publish`): the page, republishing, solves and the creator's results.
+ * publishing (`POST /custom/publish`): the page, republishing, solves and the creator's results; and
+ * the account's projects (`/custom/projects`) and a guest's pages moving to the account on sign-in.
  */
 const app = createApp()
 const ORIGIN = 'http://localhost:7007'
@@ -325,5 +327,131 @@ describe('Custom puzzle solves and results', () => {
     expect((await solve('', '10.3.0.5', id, { version: 1, seconds: -1, helped: false })).status).toBe(400)
     expect((await solve('', '10.3.0.5', id, { version: 1, seconds: 10, helped: false, name: 'x'.repeat(41) })).status).toBe(400)
     expect((await solve('', '10.3.0.5', 'Nonexist00', { version: 1, seconds: 10, helped: false })).status).toBe(404)
+  })
+})
+
+const project = (overrides: Partial<CustomProjectRecord> = {}): CustomProjectRecord => ({
+  id: 'Proj00000001',
+  title: 'Space',
+  instructions: '',
+  lang: 'en',
+  format: 'classic',
+  items: [...ITEMS, { answer: '', clue: '' }],
+  wordBank: false,
+  answerKey: true,
+  helpAllowed: true,
+  completionMessage: '',
+  seed: 7,
+  published: null,
+  createdAt: 1_765_000_000_000,
+  updatedAt: 1_765_000_100_000,
+  ...overrides,
+})
+
+const saveProjects = (cookie: string, body: object) =>
+  request(app).post('/custom/projects').set('Origin', ORIGIN).set('X-Forwarded-For', '10.4.0.1').set('Cookie', cookie).send(body)
+const stamps = (cookie: string) => request(app).get('/custom/projects').set('Cookie', cookie)
+const records = (cookie: string, ids: string[]) => request(app).get(`/custom/projects/records?ids=${ids.join(',')}`).set('Cookie', cookie)
+
+describe('/custom/projects', () => {
+  it('keeps a project for the account and gives it back, to that account only', async () => {
+    const { cookie } = await newUser()
+    const sent = project({ published: { id: 'AbCdE12345', version: 2, key: 'k1' } })
+    const saved = await saveProjects(cookie, { projects: [sent] })
+    expect(saved.status).toBe(200)
+    expect(saved.body.value).toEqual([{ id: sent.id, status: 'kept' }])
+
+    expect((await stamps(cookie)).body.value).toEqual([{ id: sent.id, updatedAt: sent.updatedAt }])
+    expect((await records(cookie, [sent.id, 'Unknown00000'])).body.value).toEqual([sent])
+
+    const other = await newUser()
+    expect((await stamps(other.cookie)).body.value).toEqual([])
+    expect((await records(other.cookie, [sent.id])).body.value).toEqual([])
+    // The same id in another account is another project.
+    expect((await saveProjects(other.cookie, { projects: [project({ title: 'Theirs' })] })).body.value).toEqual([{ id: sent.id, status: 'kept' }])
+    expect((await records(cookie, [sent.id])).body.value[0].title).toBe('Space')
+  })
+
+  it('lets the latest edit win, and sends the later one back', async () => {
+    const { cookie } = await newUser()
+    await saveProjects(cookie, { projects: [project()] })
+    const later = project({ title: 'Later', updatedAt: 1_765_000_200_000, published: { id: 'AbCdE12345', version: 1, key: 'k' } })
+    expect((await saveProjects(cookie, { projects: [later] })).body.value).toEqual([{ id: later.id, status: 'kept' }])
+
+    const older = project({ title: 'Older', updatedAt: 1_765_000_150_000 })
+    expect((await saveProjects(cookie, { projects: [older] })).body.value).toEqual([{ id: older.id, status: 'newer', project: later }])
+    // An unpublished edit clears the page it pointed to.
+    const latest = project({ title: 'Latest', updatedAt: 1_765_000_300_000 })
+    await saveProjects(cookie, { projects: [latest] })
+    expect((await records(cookie, [latest.id])).body.value).toEqual([latest])
+  })
+
+  it('deletes projects deleted on a device', async () => {
+    const { cookie } = await newUser()
+    const a = project({ id: 'ProjA0000001' })
+    const b = project({ id: 'ProjB0000001' })
+    await saveProjects(cookie, { projects: [a, b] })
+    expect((await saveProjects(cookie, { projects: [], deleted: [a.id] })).status).toBe(200)
+    expect((await stamps(cookie)).body.value).toEqual([{ id: b.id, updatedAt: b.updatedAt }])
+  })
+
+  it('stops taking new projects at the limit', async () => {
+    const { user, cookie } = await newUser()
+    const { id: _id, items, published: _published, createdAt, updatedAt, ...columns } = project()
+    await prisma.customProject.createMany({
+      data: Array.from({ length: CUSTOM_MAX_PROJECTS }, (_, index) => ({
+        ...columns,
+        id: `Full${String(index).padStart(8, '0')}`,
+        userId: user.id,
+        items,
+        createdAt: new Date(createdAt),
+        editedAt: new Date(updatedAt),
+      })),
+    })
+    expect((await saveProjects(cookie, { projects: [project()] })).body.value).toEqual([{ id: 'Proj00000001', status: 'full' }])
+    // An edit to one it holds still goes in.
+    const edited = project({ id: 'Full00000003', updatedAt: updatedAt + 1 })
+    expect((await saveProjects(cookie, { projects: [edited] })).body.value).toEqual([{ id: edited.id, status: 'kept' }])
+  })
+
+  it('is for accounts, and refuses what a device would not send', async () => {
+    expect((await stamps('')).status).toBe(401)
+    expect((await saveProjects('', { projects: [project()] })).status).toBe(401)
+    const { cookie } = await newUser()
+    const bad = [
+      { projects: [project({ id: 'short' })] },
+      { projects: [project({ lang: 'not a tag' })] },
+      { projects: [project({ items: [{ answer: 'x'.repeat(61), clue: '' }] })] },
+      { projects: [project({ title: 'x'.repeat(81) })] },
+      { projects: [project({ seed: -1 })] },
+      { projects: [project({ published: { id: 'bad', version: 1, key: 'k' } })] },
+      { projects: [project({ updatedAt: 0 })] },
+      { projects: [project(), project()] },
+      { projects: Array.from({ length: 11 }, (_, index) => project({ id: `Many${String(index).padStart(8, '0')}` })) },
+      { projects: [], deleted: ['nope'] },
+    ]
+    for (const body of bad) expect((await saveProjects(cookie, body)).status).toBe(400)
+    expect((await records(cookie, ['bad'])).status).toBe(400)
+  })
+})
+
+describe('signing in after publishing as a guest', () => {
+  it('moves the guest device’s pages to the account', async () => {
+    const guestPublish = await publish('', '10.5.0.1', PUBLISH)
+    const guest = guestCookieOf(guestPublish)
+    const { id } = guestPublish.body.value
+    const otherGuest = (await publish('', '10.5.0.2', PUBLISH)).body.value.id as string
+
+    const email = `${randomUUID()}@test.local`
+    await prisma.user.create({ data: { email, fullName: 'Creator', passwordHash: await hashPassword('a long passphrase 42'), emailVerifiedAt: new Date(), credits: toTenths(20) } })
+    const login = await request(app).post('/identity/login').set('Origin', ORIGIN).set('Cookie', guest).send({ email, password: 'a long passphrase 42' })
+    expect(login.status).toBe(200)
+    const session = ([] as string[]).concat(login.headers['set-cookie'] ?? []).find((cookie) => cookie.startsWith('crossword-session='))!.split(';')[0]!
+
+    expect((await results(session, id)).status).toBe(200)
+    expect((await publish(session, '10.5.0.1', { ...PUBLISH, puzzleId: id })).body.value).toMatchObject({ id, version: 2 })
+    // The guest cookie no longer holds it; another device's guest page never moved.
+    expect((await results(guest, id)).status).toBe(403)
+    expect((await results(session, otherGuest)).status).toBe(403)
   })
 })

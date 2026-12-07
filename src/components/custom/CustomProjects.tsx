@@ -3,21 +3,24 @@
 import { useEffect, useState } from 'react'
 import { FilePenLine, Trash2 } from 'lucide-react'
 import { useFormatter, useLocale, useTranslations } from 'next-intl'
+import { useAuthStore } from '@store/auth/store'
 import { useCustomEditorStore } from '@store/custom/editor/store'
+import { useCustomSyncStore } from '@store/custom/sync/store'
 import { isBlankItem } from '@constants/custom'
 import { customEditPath } from '@constants/routes'
 import { languageName } from '@helpers/custom/languages'
 import type { CustomProject } from '@helpers/custom/project'
-import { deleteCustomProject, listCustomProjects } from '@helpers/offline/db'
+import { listCustomProjects, removeCustomProject } from '@helpers/offline/db'
 import { AppLink } from '@components/ui/bare/AppLink'
 import { Button } from '@components/ui/Button'
 import { Dialog } from '@components/ui/Dialog'
 import { IconButton } from '@components/ui/IconButton'
 
 /**
- * The creator's projects on this device, most recently edited first; the one open in the maker
- * above is left out. Read after mount (IndexedDB does not exist on the server), so the server
- * render shows nothing here.
+ * The creator's projects, most recently edited first; the one open in the maker above is left out.
+ * A guest's live on this device; signed in, the account's come from every device (the maker above
+ * syncs, and the list reads the device again after every sync). Read after mount (IndexedDB does not
+ * exist on the server), so the server render shows nothing here.
  */
 export const CustomProjects = ({ className }: { className?: string }) => {
   const t = useTranslations('Custom.projects')
@@ -26,18 +29,23 @@ export const CustomProjects = ({ className }: { className?: string }) => {
   const locale = useLocale()
   const openId = useCustomEditorStore((state) => state.project?.id)
   const saved = useCustomEditorStore.use.saved()
+  const userId = useAuthStore((state) => state.user?.id ?? null)
+  const resolved = useAuthStore.use.isResolved()
+  const syncedAt = useCustomSyncStore.use.syncedAt()
+  const schedule = useCustomSyncStore.use.schedule()
   const [projects, setProjects] = useState<CustomProject[] | null>(null)
   const [deleting, setDeleting] = useState<CustomProject | null>(null)
 
   useEffect(() => {
+    if (!resolved) return
     let cancelled = false
-    void listCustomProjects().then((list) => {
+    void listCustomProjects(userId).then((list) => {
       if (!cancelled) setProjects(list)
     })
     return () => {
       cancelled = true
     }
-  }, [saved])
+  }, [saved, resolved, userId, syncedAt])
 
   const shown = projects?.filter((project) => project.id !== openId) ?? []
   if (!shown.length) return null
@@ -46,7 +54,8 @@ export const CustomProjects = ({ className }: { className?: string }) => {
 
   const remove = async () => {
     if (!deleting) return
-    await deleteCustomProject(deleting.id)
+    await removeCustomProject(deleting.id)
+    schedule()
     setProjects((list) => list?.filter((project) => project.id !== deleting.id) ?? null)
     setDeleting(null)
   }
@@ -56,7 +65,7 @@ export const CustomProjects = ({ className }: { className?: string }) => {
       <h2 id='custom-projects-title' className='text-h3 font-extrabold'>
         {t('title')}
       </h2>
-      <p className='mb-4 text-body-sm text-ink-700'>{t('hint')}</p>
+      <p className='mb-4 text-body-sm text-ink-700'>{t(userId ? 'hintAccount' : 'hint')}</p>
       <ul className='grid gap-3 sm:grid-cols-2 lg:grid-cols-3'>
         {shown.map((project) => (
           <li key={project.id} className='flex items-center gap-2 rounded-panel border-2 border-line-strong bg-white p-3'>
@@ -87,7 +96,7 @@ export const CustomProjects = ({ className }: { className?: string }) => {
         open={deleting !== null}
         onClose={() => setDeleting(null)}
         title={t('deleteTitle')}
-        description={deleting ? t('deleteText', { title: titleOf(deleting) }) : undefined}
+        description={deleting ? t(userId ? 'deleteTextAccount' : 'deleteText', { title: titleOf(deleting) }) : undefined}
         footer={
           <>
             <Button variant='ghost' size='sm' onClick={() => setDeleting(null)}>
