@@ -68,8 +68,10 @@ and no hreflang set (it exists in one language only).
   (pick a small, maintained xlsx reader; check its licence and bundle size).
 - **Extras**: title, instructions, word bank on/off, completion message, help on/off (applies at
   publish), all editable for free.
-- **Preview**: the grid is shown **filled with the answers** (the creator's view) with a Shuffle
-  button for another layout (free). There is no free empty-grid view, and print CSS hides the
+- **Preview**: the grid is shown **filled with the answers** (the creator's view), built when the
+  creator presses **Build the grid** (decided 2026-12-07: a button, not a rebuild on every edit),
+  then **Shuffle** for another layout (free). An edit to the words greys the grid until it is built
+  again; clue edits show at once. There is no free empty-grid view, and print CSS hides the
   editor: the empty grid is what the PDF and the published page sell.
 - Projects autosave (IndexedDB via `helpers/offline/db.ts`; to the account when signed in).
 
@@ -116,8 +118,8 @@ Same engine (`server/src/lib/layout/`), new option `placeAll` (`layout/custom.ts
 ## Data
 
 ```text
-CustomProject   id, userId?, title, instructions, lang (BCP-47), format, items Json [{answer, display, clue}],
-                wordBank, helpAllowed, completionMessage, seed, createdAt, updatedAt
+CustomProject   id, userId?, title, instructions, lang (BCP-47), format, items Json [{answer, clue}],
+                wordBank, answerKey, helpAllowed, completionMessage, seed, createdAt, updatedAt
                 (accounts only; guests keep the same shape in IndexedDB and upload it on sign-in)
 CustomPuzzle    id (10 base62, like Puzzle), projectId?, ownerHolder (user:<id> | guest:<id>),
                 version, lang, format, layoutVersion, data Json (view: grid, clues, title, extras),
@@ -169,8 +171,8 @@ commit as the code.
 | # | Phase | Status |
 |---|---|---|
 | 1 | Any-script cells (twins) + every-word layout + fuzz tests | **Done 2026-12-07** |
-| 2 | Editor (rows, paste, upload, extras, preview, Shuffle) + local projects + the maker landing | next |
-| 3 | Print: billing reasons, `POST /custom/print`, PDF with answer key and word bank | — |
+| 2 | Editor (rows, paste, upload, extras, preview, Shuffle) + local projects + the maker landing | **Done 2026-12-07** |
+| 3 | Print: billing reasons, `POST /custom/print`, PDF with answer key and word bank | next |
 | 4 | Publish: tables, `POST /custom/publish`, `/[lang]/c/<id>`, board for custom puzzles (help toggle, completion message, device keyboard for other scripts), results (names + times), republish | — |
 | 5 | Accounts: project sync, guest → account handover | — |
 | 6 | Public: checks, gallery, reports, auto-unlist, admin mail, sitemap | — |
@@ -209,13 +211,53 @@ republish ownership).
 - Tests: `tests/unit/layout/custom.spec.ts` (fuzz, stems, 2-cell words, Georgian, reproducibility,
   unbuildable and unconnectable lists); grid invariants shared in `tests/unit/layout/invariants.ts`.
 
-### Phase 2 — notes for the next session
+### Phase 2 — what was built
 
-- The layout runs on the server (`lib/layout` is server-only): add the stateless, rate-limited
-  `POST /custom/layout` route (words as typed + language tag + format + seed → normalized words,
-  cell counts, per-row errors, and the layout or the `unconnectable`/`noFit` words). Validate rows
-  there with `normalizeWordIn` and the `CUSTOM_*` limits; the editor runs the same checks live with
-  the web alphabet twin.
-- Layout runs on the event loop: pass a `deadline` (about 300 ms) so one request cannot stall the API.
-- Projects for guests live in IndexedDB (`helpers/offline/db.ts`: add a store, bump its version).
-- All copy goes through `en.json` + `pnpm i18n:sync --from=<file>` for the 33 catalogues.
+- **Decided with the owner (2026-12-07):** the maker stays **hidden until phase 4**: `/[lang]/custom`
+  and `/custom/edit` are `noIndex`, out of the sitemap (`ROUTES.custom` is not in `INDEXABLE_ROUTES`)
+  and the navigation, with no Print/Publish buttons yet; phase 4 adds the buttons and lists the page,
+  phase 7 gives it its SEO. The preview is built **on a button**. `.xlsx` is read with
+  **read-excel-file** (MIT), its single-thread build (`read-excel-file/universal-single-thread`: no
+  worker, so no `blob:` for a CSP to allow), imported only when a file is chosen. The landing's editor
+  **edits a new project**: kept once something is typed, and the address becomes
+  `/custom/edit?id=…` through `history.replaceState` (no reload).
+- **Shared checks — a third twin pair**, `src/constants/custom.ts` ↔ `server/src/lib/custom.ts`
+  (`tests/unit/twins.spec.ts`): `checkCustomItem(s)` (issues `answerMissing`, `letters`, `script`,
+  `tooShort`, `tooLong`, `duplicate`, `clueMissing`, `clueTooLong`, and the warning
+  `clueHasAnswer`), `isCustomListReady`, `unconnectable` (moved here from `layout/custom.ts`, so the
+  editor flags those words before asking the server), the wire types `CustomGrid` /
+  `CustomLayoutView`, and the extras' limits (title 80, instructions 600, message 300). Tests:
+  `tests/unit/custom.spec.ts`.
+- **`POST /custom/layout`** (`routes/custom.ts` → `services/custom.ts`): `{ lang, format, seed, items }`
+  with blank rows left out; refuses (400) a list the editor would not send; 30 a minute per address;
+  250 ms layout budget. `layoutCustom`'s `noFit` hint pass now has its own 80 ms budget past the
+  deadline (it ran unbounded: 0.5 s on 50 long unbuildable words; now about 0.35 s worst).
+  Integration: `tests/integration/custom.spec.ts`.
+- **Web:** `api/custom/`, `store/custom/editor` (project, autosave 400 ms after the last edit and on
+  hide, build/shuffle, imports), `helpers/custom/` (`project.ts` the device's project shape,
+  `importRows.ts` paste/CSV/table parsing with header detection, `spreadsheet.ts` the file reader,
+  `languages.ts` the language list, names and text direction), IndexedDB store `customProjects`
+  (`IDB_VERSION` 2; an older tab steps aside on `blocking`), components in `components/custom/`
+  (`CustomMaker`, `WordRows`, `ImportDialog`, `ExtrasPanel`, `PreviewPanel`, `CustomGridPreview`,
+  `LanguagePicker`, `CustomProjects`); the board's arrow and sticker constants moved to
+  `components/puzzle/gridParts.ts` so the preview draws scanwords the same way. Tests:
+  `tests/unit/customImport.spec.ts`.
+- **Project shape** (`helpers/custom/project.ts`): rows carry an `id` (React keys only, dropped when
+  sent); `answerKey` was added to the plan's fields (a toggle, on by default; the teachers' preset
+  will rely on it). New projects start with five blank rows, `helpAllowed` on, word bank off.
+- **Languages:** the 33 first, then about 120 more (`MORE_LANGUAGE_TAGS`, Turkish first: it is not
+  among the 33), named with `Intl.DisplayNames`; any other code the browser can name may be typed.
+  Direction from `Intl.Locale#getTextInfo()`, else the tag's likely script (Arabic, Hebrew, Thaana…).
+- **Copy:** `Custom.*` and `Seo.custom*` in all 33 catalogues, written natively per language.
+  Copy is never machine-translated any more: `pnpm i18n:sync` lost its Gemini mode (owner's
+  decision, 2026-12-07) and only applies text written per language.
+
+### Phase 3 — notes for the next session
+
+- Add `CUSTOM_ACTION_CREDITS = 5` to the puzzle twins and the `customPrint` / `customPublish` reasons
+  (`docs/BILLING.md`); `POST /custom/print` re-validates with `checkCustomItems` + `layoutCustom` from
+  the project's `seed`, exactly as the preview did, and returns the grid with the receipt.
+- The PDF (`helpers/puzzle/pdf.ts`) takes a `PuzzleView`; custom grids are `CustomGrid` + the rows'
+  clues, and cells of other languages need `displayCellIn` and fonts for scripts outside the 33
+  (Georgian, Amharic…: check `scripts/pdf-fonts.py` coverage, fall back gracefully).
+- The Print button goes in `PreviewPanel` next to Shuffle, enabled only for an up-to-date grid.

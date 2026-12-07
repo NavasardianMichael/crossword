@@ -20,6 +20,8 @@ export type AnalyticsEvent =
   | 'puzzle_refused'
   | 'begin_checkout'
   | 'purchase'
+  /** The custom maker laid a word list out (`result`: ok, unconnectable, noFit). */
+  | 'custom_layout'
 
 export const trackEvent = (event: AnalyticsEvent, params: Record<string, unknown> = {}): void => {
   if (GA_ID) sendGAEvent('event', event, params)

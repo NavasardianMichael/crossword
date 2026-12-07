@@ -1,6 +1,7 @@
 import { type DBSchema, type IDBPDatabase, openDB } from 'idb'
 import { IDB_NAME, IDB_VERSION, SAVED_PUZZLES_LIMIT } from '@constants/app'
 import type { Direction, PuzzleView } from '@constants/puzzle'
+import type { CustomProject } from '@helpers/custom/project'
 import { reportError } from '@helpers/reportError'
 
 /**
@@ -8,7 +9,8 @@ import { reportError } from '@helpers/reportError'
  * - `puzzles` — every puzzle the device received, keyed by id;
  * - `progress` — the player's letters, marks, cursor and clock per puzzle;
  * - `queue` — no longer read or written: it held prefetched puzzles, and every puzzle is now paid
- *   for when built, so none is built before it is asked for. Kept in the schema of existing databases.
+ *   for when built, so none is built before it is asked for. Kept in the schema of existing databases;
+ * - `customProjects` — the custom maker's projects (`docs/CUSTOM_PLAN.md`), keyed by id.
  *
  * Every accessor fails soft: IndexedDB can be missing (old browsers, some private modes) and
  * the game must still run online without it.
@@ -34,6 +36,7 @@ interface CrosswordDB extends DBSchema {
   puzzles: { key: string; value: PuzzleView & { savedAt: number } }
   progress: { key: string; value: Progress; indexes: { updatedAt: number } }
   queue: { key: string; value: QueuedPuzzle }
+  customProjects: { key: string; value: CustomProject; indexes: { updatedAt: number } }
 }
 
 let dbPromise: Promise<IDBPDatabase<CrosswordDB>> | null = null
@@ -52,6 +55,15 @@ const getDb = (): Promise<IDBPDatabase<CrosswordDB>> | null => {
         db.createObjectStore('progress', { keyPath: 'puzzleId' }).createIndex('updatedAt', 'updatedAt')
         db.createObjectStore('queue', { keyPath: 'key' })
       }
+      if (oldVersion < 2) {
+        db.createObjectStore('customProjects', { keyPath: 'id' }).createIndex('updatedAt', 'updatedAt')
+      }
+    },
+    // Another tab opens a newer version: step aside, or its upgrade waits for this tab to close.
+    blocking() {
+      const closing = dbPromise
+      dbPromise = null
+      void closing?.then((db) => db.close())
     },
     terminated() {
       dbPromise = null
@@ -118,4 +130,20 @@ export const listSavedGames = () =>
       return games.slice(0, SAVED_PUZZLES_LIMIT).map(({ puzzle, progress: saved }): SavedGame => ({ puzzle, progress: saved }))
     },
     [] as SavedGame[]
+  )
+
+export const saveCustomProject = (project: CustomProject) =>
+  soft('saveCustomProject', (db) => db.put('customProjects', project).then(() => undefined), undefined)
+
+export const loadCustomProject = (id: string) => soft('loadCustomProject', (db) => db.get('customProjects', id), undefined)
+
+export const deleteCustomProject = (id: string) =>
+  soft('deleteCustomProject', (db) => db.delete('customProjects', id), undefined)
+
+/** Most recently edited first. Never pruned: projects are the creator's own work. */
+export const listCustomProjects = () =>
+  soft(
+    'listCustomProjects',
+    async (db) => (await db.getAllFromIndex('customProjects', 'updatedAt')).reverse(),
+    [] as CustomProject[]
   )

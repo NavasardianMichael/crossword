@@ -8,6 +8,13 @@ export const ROUTES = {
   crossword: '/crossword',
   scanword: '/scanword',
   topics: '/topics',
+  /**
+   * The custom maker (`docs/CUSTOM_PLAN.md`): noindex, out of the sitemap and the navigation until
+   * creators can publish (phase 4); then it joins `INDEXABLE_ROUTES`.
+   */
+  custom: '/custom',
+  /** One project, `?id=` read from `window.location`. Never indexed. */
+  customEdit: '/custom/edit',
   /** Only in the languages that have guides (`@content/locales`). */
   guides: '/guides',
   history: '/history',
@@ -83,3 +90,5 @@ export const guidePath = (slug: string): string => `${ROUTES.guides}/${slug}`
 export const PUZZLE_ROUTE_PREFIX = '/p'
 
 export const puzzlePath = (id: string): string => `${PUZZLE_ROUTE_PREFIX}/${id}`
+
+export const customEditPath = (id: string): string => `${ROUTES.customEdit}?id=${encodeURIComponent(id)}`

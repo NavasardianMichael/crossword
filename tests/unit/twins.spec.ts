@@ -22,6 +22,7 @@ describe('twin files', () => {
   it.each([
     ['src/constants/puzzle.ts', 'server/src/lib/puzzle.ts'],
     ['src/constants/alphabet.ts', 'server/src/lib/alphabet.ts'],
+    ['src/constants/custom.ts', 'server/src/lib/custom.ts'],
   ])('%s matches %s', (web, server) => {
     expect(below(web)).toBe(below(server))
   })

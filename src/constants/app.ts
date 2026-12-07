@@ -48,7 +48,8 @@ export const STORAGE_KEYS = {
 export const SEEN_LIMIT = MAX_EXCLUDE
 
 export const IDB_NAME = 'crossword'
-export const IDB_VERSION = 1
+/** 2 added the custom maker's projects. */
+export const IDB_VERSION = 2
 
 /** Puzzles kept on the device for "continue" and offline play. */
 export const SAVED_PUZZLES_LIMIT = 30

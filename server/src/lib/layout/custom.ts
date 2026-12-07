@@ -1,4 +1,5 @@
 import { type Layout, layoutPuzzle, type LayoutWord } from './index.js'
+import { unconnectable } from '../custom.js'
 import type { GridSpec, PuzzleFormat } from '../puzzle.js'
 
 /**
@@ -31,32 +32,6 @@ export const CUSTOM_MAX_BOX: Record<PuzzleFormat, { width: number; height: numbe
 }
 
 const DEFAULT_ATTEMPTS = 40
-
-/**
- * Words outside the largest group of words that share letters (directly or through each other).
- * A grid only holds words that cross, so these can never be placed with the rest.
- */
-export const unconnectable = (words: readonly (readonly string[])[]): number[] => {
-  const parent = words.map((_, index) => index)
-  const root = (index: number): number => {
-    while (parent[index] !== index) index = parent[index] = parent[parent[index]!]!
-    return index
-  }
-  const firstWithCell = new Map<string, number>()
-  words.forEach((cells, index) => {
-    for (const cell of cells) {
-      const other = firstWithCell.get(cell)
-      if (other === undefined) firstWithCell.set(cell, index)
-      else parent[root(index)] = root(other)
-    }
-  })
-
-  const sizes = new Map<number, number>()
-  for (let index = 0; index < words.length; index++) sizes.set(root(index), (sizes.get(root(index)) ?? 0) + 1)
-  let largest = -1
-  for (const [group, size] of sizes) if (largest < 0 || size > sizes.get(largest)!) largest = group
-  return words.flatMap((_, index) => (root(index) === largest ? [] : [index]))
-}
 
 /** Box sizes to try, smallest first: estimated from the letters to place, grown a step at a time. */
 const boxes = (format: PuzzleFormat, words: readonly (readonly string[])[]): { width: number; height: number }[] => {
@@ -101,14 +76,18 @@ export const layoutCustom = (
     })
     if (layout) return { ok: true, layout }
   }
-  return { ok: false, reason: 'noFit', words: leftOut(format, candidates, seed, attemptsPerSize) }
+  // Naming the left-out words gets a short budget of its own past the deadline (it is only a hint).
+  const until = deadline === Infinity ? Infinity : Math.max(deadline, Date.now()) + LEFT_OUT_MS
+  return { ok: false, reason: 'noFit', words: leftOut(format, candidates, seed, attemptsPerSize, until) }
 }
 
+const LEFT_OUT_MS = 80
+
 /** The words the fullest attempt in the largest box could not place. */
-const leftOut = (format: PuzzleFormat, candidates: readonly LayoutWord[], seed: number, attempts: number): number[] => {
+const leftOut = (format: PuzzleFormat, candidates: readonly LayoutWord[], seed: number, attempts: number, until: number): number[] => {
   const spec: GridSpec = { ...CUSTOM_MAX_BOX[format], minWords: 1, maxWords: candidates.length }
   let fullest: Layout | null = null
-  for (let i = 0; i < attempts; i++) {
+  for (let i = 0; i < attempts && (i === 0 || Date.now() < until); i++) {
     const layout = layoutPuzzle(format, candidates, spec, { seed: seed + i, maxAttempts: 1, placeAll: true })
     if (layout && (!fullest || layout.words.length > fullest.words.length)) fullest = layout
   }

@@ -3,7 +3,7 @@ import { absoluteUrl } from '@helpers/url'
 
 /**
  * Every page is locale-prefixed, so each private path needs the `*` wildcard. The play shell
- * is personal, not content.
+ * and the custom maker's project editor are personal, not content.
  *
  * Two noindexed pages are deliberately *not* disallowed, because a crawler that may not fetch
  * a page never sees its `noindex`:
@@ -19,7 +19,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: '*',
       allow: '/',
-      disallow: ['/*/play', '/*/payments', '/monitoring'],
+      disallow: ['/*/play', '/*/custom/edit', '/*/payments', '/monitoring'],
     },
     sitemap: absoluteUrl('/sitemap.xml'),
   }

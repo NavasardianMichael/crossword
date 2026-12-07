@@ -25,7 +25,7 @@ pnpm test:e2e                 # Playwright, needs `POOL_REFILL_ENABLED=false RAT
 node scripts/shot.mjs /en/credits [--mobile|--desktop] [--full]   # PNGs of one page (desktop + mobile), needs `pnpm dev`
 pnpm screenshots              # re-capture the manifest's install screenshots, needs `pnpm dev` running
 pnpm check:messages           # every catalogue matches en.json (keys, placeholders, plurals, nothing left in English)
-pnpm i18n:sync --from=copy.json   # apply copy written per language to every catalogue, no Gemini (also --remove=, --show=)
+pnpm i18n:sync --from=copy.json   # apply copy written per language to every catalogue (also --remove=, --show=)
 pnpm --filter crossword-server exec tsx prisma/check-seed.ts [locale]   # validate seed words + prompt material
 pnpm --filter crossword-server exec tsx prisma/seed-status.ts [locale [--sample=40]]   # seed counts per language; a language's words; a review sample
 pnpm build:api                # server/dist + the deployable out/api release
@@ -43,7 +43,7 @@ gh workflow run deploy.yml    # redeploy web + API with no code change (a change
 | Native prompt material: style guides, examples, subtopics | `server/src/lib/content/{en,ru,hy}.ts` |
 | Seed words (non-AI base, integration data) | hand-written `server/prisma/seed/entries.<locale>.json` (all 33) · Claude-written `seed/claude/<locale>/*.json` (`docs/WORD_SEEDING_BRIEF.md`) · reader `prisma/seedFiles.ts` · loader `prisma/seed.ts` · checker `prisma/check-seed.ts` (balance too; `tests/unit/seed.spec.ts`) |
 | The daily crossword | `docs/DAILY_PLAN.md` · `server/src/services/daily.ts` · job `jobs/dailyBuild.ts` · route `routes/daily.ts` · web `src/app/[lang]/daily/` + `src/components/daily/` |
-| The custom maker (own words, any language) — **in progress, phase by phase** | `docs/CUSTOM_PLAN.md` (decisions + **Status**: start at the first phase not done) · layout `server/src/lib/layout/custom.ts` · any-language cells: the `*In` functions in the alphabet twins |
+| The custom maker (own words, any language) — **in progress, phase by phase** | `docs/CUSTOM_PLAN.md` (decisions + **Status**: start at the first phase not done) · row checks: twin `src/constants/custom.ts` ↔ `server/src/lib/custom.ts` · layout `server/src/lib/layout/custom.ts` · route `routes/custom.ts` · web `src/app/[lang]/custom/`, `src/components/custom/`, `src/store/custom/editor/`, `src/helpers/custom/` · any-language cells: the `*In` functions in the alphabet twins |
 | Generation: prompt, validation, judge pass | `server/src/services/entryGen.ts`, `entryValidation.ts` |
 | The pool: upsert, diversity seeding, drawing, reports | `server/src/services/entryPool.ts` · refill job `server/src/jobs/poolRefill.ts` |
 | Building + storing a puzzle, fallback ladder | `server/src/services/puzzleBuilder.ts` · routes `server/src/routes/puzzles.ts` |
@@ -69,7 +69,7 @@ Per-layer rules: `src/CLAUDE.md` (web) and `server/CLAUDE.md` (API).
 ## Working rules
 
 - **Inspect before writing.** Follow the structure of neighbouring files in the same domain.
-- **Twin files stay identical** below their marker line — `tests/unit/twins.spec.ts`.
+- **Twin files stay identical** below their marker line (puzzle, alphabet, custom) — `tests/unit/twins.spec.ts`.
 - **Named exports declared inline**; default exports only where a framework requires them.
 - **Errors for two audiences**: translated copy by error *kind* in production (`ErrorAlert`,
   `classifyError`), the original message added in development. Never render a server's message.
@@ -78,10 +78,9 @@ Per-layer rules: `src/CLAUDE.md` (web) and `server/CLAUDE.md` (API).
   translated word for word) in all 33 catalogues; `pnpm check:messages` keeps them in step. Write
   the copy for every language into one JSON file (scratchpad) and apply it with
   `pnpm i18n:sync --from=<file>`; read a key everywhere with `--show=`. Never open or edit the
-  catalogues one by one.
-- **Never call Gemini without asking** (the owner's key): `pnpm i18n:sync` without
-  `--from`/`--remove`/`--show`, or the API with its refill job on — start it with
-  `POOL_REFILL_ENABLED=false`. A hook asks first (`.claude/hooks/ask-before-gemini.mjs`).
+  catalogues one by one. Copy is never machine-translated: Gemini writes only puzzle words and clues.
+- **Never call Gemini without asking** (the owner's key): the API with its refill job on — start
+  it with `POOL_REFILL_ENABLED=false`. A hook asks first (`.claude/hooks/ask-before-gemini.mjs`).
 - **Look at visual changes before calling them done:** `node scripts/shot.mjs <path>` (desktop
   and mobile), then open the PNGs. If nothing runs on :7007, start
   `POOL_REFILL_ENABLED=false pnpm dev` in the background.
