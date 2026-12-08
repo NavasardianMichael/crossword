@@ -10,8 +10,9 @@ import { toast } from '@store/toast/store'
 import { getPathname } from '@i18n/navigation'
 import { checkCustomItems, isBlankItem, isCustomListReady, unconnectable } from '@constants/custom'
 import { CUSTOM_MAX_WORDS, CUSTOM_MIN_WORDS, FORMATS } from '@constants/puzzle'
-import { ROUTES } from '@constants/routes'
+import { type CustomUseCase, ROUTES } from '@constants/routes'
 import { cn } from '@helpers/cn'
+import { CUSTOM_PRESETS, presetFields } from '@helpers/custom/presets'
 import { layoutKey } from '@helpers/custom/project'
 import { readSpreadsheet, SPREADSHEET_ACCEPT, SpreadsheetError } from '@helpers/custom/spreadsheet'
 import { ButtonLink } from '@components/ui/bare/AppLink'
@@ -31,12 +32,13 @@ import { WordRows } from './WordRows'
  * stays static). Everything autosaves to this device and, signed in, syncs to the account: a sync
  * runs when the maker opens, a later edit from another device replaces the open project when
  * nothing typed here waits, and signing out closes an account's project. Hidden when printing.
+ * On a use-case page, `preset` sets a new project's defaults (`helpers/custom/presets.ts`).
  */
-type Props = { mode: 'new' | 'edit' }
+type Props = { mode: 'new' | 'edit'; preset?: CustomUseCase }
 
 const FORMAT_ICONS = { classic: Grid3x3, scanword: LayoutGrid } as const
 
-export const CustomMaker = ({ mode }: Props) => {
+export const CustomMaker = ({ mode, preset }: Props) => {
   const t = useTranslations('Custom')
   const formats = useTranslations('Formats')
   const locale = useLocale()
@@ -73,7 +75,7 @@ export const CustomMaker = ({ mode }: Props) => {
     started.current = true
     const id = mode === 'edit' ? new URLSearchParams(window.location.search).get('id') : null
     if (id) void open(id)
-    else startNew(locale)
+    else startNew(locale, presetFields(preset))
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [resolved])
 
@@ -96,9 +98,9 @@ export const CustomMaker = ({ mode }: Props) => {
   const account = project?.account
   useEffect(() => {
     if (!resolved || !account || account === userId) return
-    if (mode === 'new') startNew(locale)
+    if (mode === 'new') startNew(locale, presetFields(preset))
     else close()
-  }, [resolved, account, userId, mode, locale, startNew, close])
+  }, [resolved, account, userId, mode, locale, preset, startNew, close])
 
   useEffect(() => {
     const save = () => {
@@ -183,7 +185,7 @@ export const CustomMaker = ({ mode }: Props) => {
                 {t('editor.language')}
               </label>
               <LanguagePicker id={languageId} value={project.lang} onChange={(lang) => update({ lang })} />
-              <p className='mt-1 text-body-sm text-ink-500'>{t('editor.languageHint')}</p>
+              <p className='mt-1 text-body-sm text-ink-500'>{t(preset && CUSTOM_PRESETS[preset].learning ? 'editor.languageHintLearning' : 'editor.languageHint')}</p>
             </div>
             <fieldset>
               <legend className='mb-1.5 font-semibold text-ink-900'>{t('editor.format')}</legend>
@@ -246,7 +248,7 @@ export const CustomMaker = ({ mode }: Props) => {
             </p>
           </section>
 
-          <ExtrasPanel key={project.id} project={project} />
+          <ExtrasPanel key={project.id} project={project} promptMessage={Boolean(preset && CUSTOM_PRESETS[preset].promptMessage)} />
         </div>
 
         <div className='lg:sticky lg:top-24'>

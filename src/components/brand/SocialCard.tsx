@@ -1,5 +1,5 @@
 import type { CSSProperties, ReactNode } from 'react'
-import type { PuzzleView } from '@constants/puzzle'
+import type { PuzzleView, WordView } from '@constants/puzzle'
 import { emblemDataUri } from '@helpers/brand'
 import { CORAL, CREAM, INK, LAVENDER, LINE, MINT, SKY, SUN, TEAL, WHITE } from '@styles/tokens'
 
@@ -164,7 +164,9 @@ const GRID_BOX = 430
  * The puzzle's shape with every cell blank: what a shared link promises without giving any of
  * it away. The longest across word is lit like the board's active word.
  */
-const GridPreview = ({ puzzle }: { puzzle: PuzzleView }) => {
+type GridShape = Pick<PuzzleView, 'format' | 'width' | 'height' | 'cells'> & { words: Pick<WordView, 'dir' | 'length' | 'row' | 'col'>[] }
+
+const GridPreview = ({ puzzle }: { puzzle: GridShape }) => {
   const cell = Math.floor(GRID_BOX / Math.max(puzzle.width, puzzle.height))
   const gap = Math.max(2, Math.round(cell * 0.08))
   const lit = [...puzzle.words].filter((word) => word.dir === 'across').sort((a, b) => b.length - a.length)[0]
@@ -208,6 +210,47 @@ const GridPreview = ({ puzzle }: { puzzle: PuzzleView }) => {
   )
 }
 
+/** The card's tilted frame around the blank grid. */
+const GridFrame = ({ puzzle }: { puzzle: GridShape }) => (
+  <div
+    style={{
+      display: 'flex',
+      alignItems: 'center',
+      justifyContent: 'center',
+      width: 500,
+      height: 500,
+      borderRadius: 40,
+      border: `4px solid ${INK[900]}`,
+      background: CREAM[50],
+      boxShadow: `0 12px 0 ${LINE.strong}`,
+      transform: 'rotate(-2deg)',
+    }}
+  >
+    <GridPreview puzzle={puzzle} />
+  </div>
+)
+
+const CallToAction = ({ children }: { children: ReactNode }) => (
+  <div
+    style={{
+      display: 'flex',
+      alignSelf: 'flex-start',
+      marginTop: 8,
+      padding: '14px 30px',
+      borderRadius: 20,
+      border: `4px solid ${INK[900]}`,
+      background: CORAL[400],
+      boxShadow: `0 8px 0 ${INK[900]}`,
+      fontFamily: HEADING,
+      fontSize: 34,
+      whiteSpace: 'nowrap',
+      fontWeight: 700,
+    }}
+  >
+    {children}
+  </div>
+)
+
 type PuzzleCardProps = {
   puzzle: PuzzleView
   appName: string
@@ -220,22 +263,7 @@ type PuzzleCardProps = {
 
 export const PuzzleCard = ({ puzzle, appName, format, topic, difficulty, meta, cta }: PuzzleCardProps) => (
   <div style={{ ...PAPER, alignItems: 'center', gap: 64, padding: '0 80px' }}>
-    <div
-      style={{
-        display: 'flex',
-        alignItems: 'center',
-        justifyContent: 'center',
-        width: 500,
-        height: 500,
-        borderRadius: 40,
-        border: `4px solid ${INK[900]}`,
-        background: CREAM[50],
-        boxShadow: `0 12px 0 ${LINE.strong}`,
-        transform: 'rotate(-2deg)',
-      }}
-    >
-      <GridPreview puzzle={puzzle} />
-    </div>
+    <GridFrame puzzle={puzzle} />
     <div style={{ display: 'flex', flexDirection: 'column', gap: 26, flex: 1 }}>
       <Brand appName={appName} size={34} />
       <div style={{ display: 'flex', fontFamily: HEADING, fontSize: 84, fontWeight: 700, lineHeight: 1.05, letterSpacing: -1 }}>
@@ -250,24 +278,46 @@ export const PuzzleCard = ({ puzzle, appName, format, topic, difficulty, meta, c
         </Chip>
       </div>
       <div style={{ display: 'flex', fontSize: 32, color: INK[700] }}>{meta}</div>
+      <CallToAction>{cta}</CallToAction>
+    </div>
+  </div>
+)
+
+type CustomPuzzleCardProps = {
+  puzzle: GridShape
+  appName: string
+  /** The creator's title, or the format's name when there is none (or it cannot be drawn). */
+  title: string
+  format: string
+  meta: string
+  cta: string
+}
+
+/** A published custom puzzle: its title over the blank grid's side, never a clue or an answer. */
+export const CustomPuzzleCard = ({ puzzle, appName, title, format, meta, cta }: CustomPuzzleCardProps) => (
+  <div style={{ ...PAPER, alignItems: 'center', gap: 64, padding: '0 80px' }}>
+    <GridFrame puzzle={puzzle} />
+    <div style={{ display: 'flex', flexDirection: 'column', gap: 24, flex: 1 }}>
+      <Brand appName={appName} size={34} />
       <div
         style={{
           display: 'flex',
-          alignSelf: 'flex-start',
-          marginTop: 8,
-          padding: '14px 30px',
-          borderRadius: 20,
-          border: `4px solid ${INK[900]}`,
-          background: CORAL[400],
-          boxShadow: `0 8px 0 ${INK[900]}`,
           fontFamily: HEADING,
-          fontSize: 34,
-          whiteSpace: 'nowrap',
+          fontSize: [...title].length > 40 ? 46 : [...title].length > 18 ? 60 : 76,
           fontWeight: 700,
+          lineHeight: 1.08,
+          letterSpacing: -1,
         }}
       >
-        {cta}
+        {title}
       </div>
+      <div style={{ display: 'flex', flexWrap: 'wrap', gap: 14 }}>
+        <Chip background={MINT[100]} border={MINT[400]}>
+          {format}
+        </Chip>
+      </div>
+      <div style={{ display: 'flex', fontSize: 32, color: INK[700] }}>{meta}</div>
+      <CallToAction>{cta}</CallToAction>
     </div>
   </div>
 )

@@ -21,7 +21,7 @@ export const goraKorsord: Guide = {
     'crossword maker svenska',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-12-08',
   intro: [
     'Att göra korsord för hand är ett tålamodsprov. Orden ska haka i varandra utan att lämna hål, varje bokstav ska fungera åt två håll samtidigt, och när rutnätet äntligen går ihop återstår det svåraste: en rättvis ledtråd till varje ord. Med en korsordsgenerator slipper du pusslandet med rutorna och kan ägna dig åt det roliga – vad korsordet ska handla om och vem som ska lösa det.',
     'Här går vi igenom hur du skapar ett korsord online, från det första valet till ett färdigt rutnät som du kan lösa i mobilen, skicka till en vän eller skriva ut till klassen. På vägen får du också veta hur en bra ledtråd ser ut, så att du kan bedöma korsordet innan någon annan sätter pennan i det.',
@@ -179,7 +179,7 @@ export const goraKorsord: Guide = {
     {
       question: 'Kan jag skriva in egna ord och ledtrådar?',
       answer:
-        'Inte i dagsläget. Orden och ledtrådarna skrivs utifrån ämnet och svårighetsgraden du väljer och kontrolleras sedan av koden. Det du bestämmer är formen, ämnet, storleken och svårighetsgraden.',
+        'Ja, med [korsordsmakaren](/custom): skriv eller klistra in dina ord och ledtrådar, på vilket språk som helst, så får varje ord sin plats i rutnätet. Korsorden i den här guiden är den andra sorten: där skrivs orden och ledtrådarna utifrån ämnet och svårighetsgraden du väljer och kontrolleras sedan av koden. Läs mer i guiden om att [göra eget korsord med egna ord](/guides/gora-eget-korsord).',
     },
     {
       question: 'Kan jag göra ett svenskt korsord med pilar?',

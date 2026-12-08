@@ -21,7 +21,7 @@ export const korsordForBarn: Guide = {
     'korsord for barn',
   ],
   published: '2026-11-23',
-  updated: '2026-11-29',
+  updated: '2026-12-08',
   intro: [
     'Korsord för barn är ett av de enklaste sätten att få in ordförråd, stavning och läsförståelse i en lektion utan att det känns som en övning. Ett korsord har ett tydligt mål, ger snabb återkoppling och är lika roligt att lösa ensam som i par. Det fungerar på lågstadiet, på SFI och vid köksbordet hemma.',
     'Den här guiden är skriven för lärare, föräldrar och alla som lär ut svenska eller lär sig själva. Du får veta hur du väljer rätt nivå för åldern, hur du skriver ut korsord med facit, hur du kan använda dem i undervisningen och hur korsord hjälper den som lär sig svenska som andraspråk.',
@@ -161,7 +161,7 @@ export const korsordForBarn: Guide = {
     {
       question: 'Kan jag lägga in elevernas egna glosor?',
       answer:
-        'Nej, det går inte att skriva in en egen ordlista. Du väljer ämne, storlek och svårighetsgrad, och orden skrivs utifrån dem.',
+        'Ja, med [korsordsmakaren för lärare](/custom/teachers): skriv eller klistra in glosorna med en ledtråd till varje ord, så får varje ord sin plats i rutnätet, med facit och ordlista om du vill. Se guiden om [korsord med glosor](/guides/korsord-med-glosor). Korsorden om ett ämne som den här guiden handlar om skrivs åt dig och passar för repetition och allmän ordträning.',
     },
     {
       question: 'Hur skriver jag ut ett korsord utan svaren?',

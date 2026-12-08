@@ -6,6 +6,7 @@ export const PRIMARY_NAV = [
   { labelKey: 'daily', href: ROUTES.daily },
   { labelKey: 'crossword', href: ROUTES.crossword },
   { labelKey: 'scanword', href: ROUTES.scanword },
+  { labelKey: 'create', href: ROUTES.custom },
   { labelKey: 'topics', href: ROUTES.topics },
   { labelKey: 'credits', href: ROUTES.credits },
 ] as const
@@ -14,6 +15,7 @@ export const PRIMARY_NAV = [
 export const SECONDARY_NAV = [
   /** Shown only in the languages that have guides (`hasGuides`, `@content/locales`). */
   { labelKey: 'guides', href: ROUTES.guides },
+  { labelKey: 'gallery', href: ROUTES.customGallery },
   { labelKey: 'rules', href: ROUTES.rules },
   { labelKey: 'faq', href: ROUTES.faq },
 ] as const

@@ -1,7 +1,11 @@
+import { kruiswoordpuzzelAndereTalen } from './kruiswoordpuzzel-andere-talen'
 import { kruiswoordpuzzelMaken } from './kruiswoordpuzzel-maken'
+import { kruiswoordpuzzelMakenMetEigenWoorden } from './kruiswoordpuzzel-maken-met-eigen-woorden'
 import { kruiswoordpuzzelOplossenTips } from './kruiswoordpuzzel-oplossen-tips'
 import { kruiswoordpuzzelVoorKinderen } from './kruiswoordpuzzel-voor-kinderen'
+import { kruiswoordpuzzelWoordenschat } from './kruiswoordpuzzel-woordenschat'
 import { nederlandseKruiswoordpuzzel } from './nederlandse-kruiswoordpuzzel'
+import { persoonlijkeKruiswoordpuzzel } from './persoonlijke-kruiswoordpuzzel'
 import { zweedsePuzzel } from './zweedse-puzzel'
 import type { Guide } from '../../types'
 
@@ -11,5 +15,9 @@ export const guides: readonly Guide[] = [
   kruiswoordpuzzelOplossenTips,
   zweedsePuzzel,
   kruiswoordpuzzelVoorKinderen,
+  kruiswoordpuzzelMakenMetEigenWoorden,
+  persoonlijkeKruiswoordpuzzel,
+  kruiswoordpuzzelWoordenschat,
+  kruiswoordpuzzelAndereTalen,
   nederlandseKruiswoordpuzzel,
 ]

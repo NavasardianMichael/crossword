@@ -21,7 +21,7 @@ export const kruiswoordpuzzelVoorKinderen: Guide = {
     'kruiswoordpuzzel maken voor de klas',
   ],
   published: '2026-11-23',
-  updated: '2026-11-29',
+  updated: '2026-12-08',
   intro: [
     'Een kruiswoordpuzzel voor kinderen is een van de dankbaarste werkvormen die er zijn. Hij herhaalt woordenschat zonder dat het als overhoring voelt, houdt een klas een duidelijk afgebakende tijd bezig en is voor de meeste kinderen gewoon leuk. Wie ooit heeft meegemaakt hoe stil groep 6 kan worden boven een puzzel, weet waar we het over hebben.',
     'Deze gids is voor leerkrachten, ouders en iedereen die met kinderen of taalleerders werkt. Je leest welke maat en welk niveau bij welke leeftijd passen, hoe je van een online puzzel een werkblad met antwoordblad maakt en hoe je kruiswoordpuzzels inzet bij het leren van een andere taal.',
@@ -82,7 +82,7 @@ export const kruiswoordpuzzelVoorKinderen: Guide = {
         },
         {
           kind: 'p',
-          text: 'Een eerlijke kanttekening: een eigen woordenlijst, bijvoorbeeld de woorden van een bepaald hoofdstuk, kun je niet invoeren. De woorden worden bij het gekozen onderwerp geschreven. Daar staat tegenover dat elke nieuwe puzzel nieuwe woorden bevat, omdat je apparaat onthoudt welke het al heeft laten zien. Voor herhaling over meerdere weken is dat een echt voordeel.',
+          text: 'Goed om te weten: bij een onderwerp worden de woorden en hints voor jou geschreven bij het gekozen onderwerp en niveau. Dat maakt deze puzzels ideaal voor herhaling en algemene woordenschat. Wil je juist een eigen woordenlijst overhoren, bijvoorbeeld de woorden van een bepaald hoofdstuk, dan past de [puzzelmaker voor leerkrachten](/custom/teachers) jouw woorden en hints in een raster, met een woordenlijst en oplossingen: zie [kruiswoordpuzzel voor woordenschat](/guides/kruiswoordpuzzel-woordenschat). Bij de onderwerppuzzels geldt bovendien dat elke nieuwe puzzel nieuwe woorden bevat, omdat je apparaat onthoudt welke het al heeft laten zien. Voor herhaling over meerdere weken is dat een echt voordeel.',
         },
         {
           kind: 'clues',
@@ -168,7 +168,7 @@ export const kruiswoordpuzzelVoorKinderen: Guide = {
     {
       question: 'Kan ik mijn eigen woordenlijst invoeren?',
       answer:
-        'Nee, een eigen woordenlijst kan op dit moment niet. Je kiest een onderwerp, een maat en een niveau, en de woorden en hints worden daarbij geschreven.',
+        'Ja, met de [puzzelmaker voor leerkrachten](/custom/teachers): typ of plak je woorden met bij elk een hint, en elk woord krijgt een plek in het raster, met oplossingen en een woordenlijst als je dat wilt. De onderwerppuzzels in deze gids worden voor je geschreven en zijn geschikt voor herhaling en algemene woordenschat.',
     },
     {
       question: 'Hebben mijn leerlingen een account nodig?',

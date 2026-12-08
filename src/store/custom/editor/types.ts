@@ -26,8 +26,11 @@ export type CustomEditorState = StateCommonProps & {
 }
 
 export type CustomEditorActions = {
-  /** A fresh project in this language, kept only once something is typed into it. */
-  startNew: (lang: string) => void
+  /**
+   * A fresh project in this language, kept only once something is typed into it; `start` sets its
+   * first fields (a use-case preset, or a sample's words, which are kept at once).
+   */
+  startNew: (lang: string, start?: Partial<CustomProject>) => void
   /** The project this device holds (after a sync, signed in, when it holds none): `missing` otherwise. */
   open: (id: string) => Promise<void>
   /** After a sync: takes a later edit of the open project made on another device, unless an edit here waits to be saved. */

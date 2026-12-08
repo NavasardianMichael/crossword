@@ -20,7 +20,7 @@ export const motsCroisesPourEnfants: Guide = {
     'mots croisés pour apprendre le français',
   ],
   published: '2026-11-23',
-  updated: '2026-11-29',
+  updated: '2026-12-08',
   intro: [
     'Les mots croisés pour enfants ont un don rare : ils font chercher des mots sans que personne n’ait l’impression de faire un exercice. Un élève qui bute sur une définition relit, compte les cases, épelle à mi-voix et vérifie son orthographe, tout cela de son propre chef. Pour un enseignant, un parent ou un formateur en français langue étrangère, c’est un outil précieux.',
     'Ce guide s’adresse à vous : comment choisir une grille adaptée à l’âge et au niveau, comment l’imprimer avec une page de solutions, comment l’utiliser en classe ou à la maison, et ce qu’elle apporte à ceux qui apprennent le français.',
@@ -150,7 +150,7 @@ export const motsCroisesPourEnfants: Guide = {
     {
       question: 'Peut-on créer des mots croisés avec sa propre liste de mots ?',
       answer:
-        'Pas pour le moment : vous choisissez le format, le thème, la taille et la difficulté, et les mots sont écrits pour ce choix. Prenez le thème le plus proche de votre séquence, par exemple les animaux ou la géographie.',
+        'Oui, avec le [créateur pour les enseignants](/custom/teachers) : tapez ou collez vos mots avec une définition pour chacun, et tous sont placés dans la grille, avec un corrigé et une liste des mots si vous le souhaitez. Voir notre guide des [mots croisés de vocabulaire](/guides/mots-croises-vocabulaire). Les grilles sur un thème décrites ici sont écrites pour vous et conviennent aux révisions et au vocabulaire général.',
     },
     {
       question: 'Les mots croisés à imprimer sont-ils gratuits ?',

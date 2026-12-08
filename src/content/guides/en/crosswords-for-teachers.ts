@@ -21,7 +21,7 @@ export const crosswordsForTeachers: Guide = {
     'crossword for english learners',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-12-08',
   intro: [
     'Crosswords are one of the few classroom activities that students ask for. A crossword for students turns vocabulary review into a game with a clear goal, keeps a room quiet and focused, and rewards careful spelling in a way a worksheet rarely does: one wrong letter and the crossing word stops fitting.',
     'This guide is for teachers, tutors and parents who want crossword puzzles for kids, teens or language learners without spending an evening building them by hand. It covers choosing the right size and difficulty for an age group, printing a crossword with an answer key, sharing a puzzle for homework, and using crosswords with ESL students and other language learners.',
@@ -79,7 +79,7 @@ export const crosswordsForTeachers: Guide = {
         },
         {
           kind: 'p',
-          text: 'One thing to know up front: you cannot type in your own word list. The words and clues are written for the topic and difficulty you choose, then checked by code, which drops any word that does not fit the grid or any clue that gives its answer away. That makes these puzzles best for review, warm-ups and general vocabulary rather than for testing a specific list of ten words. Because each device leaves out words it has already shown, you can make one puzzle after another on the same topic without repeats.',
+          text: 'One thing to know up front: on a topic, the words and clues are written for the topic and difficulty you choose, then checked by code, which drops any word that does not fit the grid or any clue that gives its answer away. That makes these puzzles best for review, warm-ups and general vocabulary. To test a specific list of words instead, the [crossword maker for teachers](/custom/teachers) fits your own words and clues into a grid, with a word bank and an answer key: see [vocabulary crosswords for class](/guides/vocabulary-crossword). Because each device leaves out words it has already shown, you can make one puzzle after another on the same topic without repeats.',
         },
       ],
     },
@@ -182,7 +182,7 @@ export const crosswordsForTeachers: Guide = {
     {
       question: 'Can I make a crossword from my own vocabulary list?',
       answer:
-        'Not at the moment. You choose the format, topic, size and difficulty, and the words and clues are written for those choices, then checked by code. The puzzles work best for topic review and general vocabulary practice.',
+        'Yes, with the [crossword maker](/custom/teachers): type or paste your words with a clue for each, and every word is fitted into the grid, with an answer key and a word bank if you want them. The topic puzzles on this page are written for you and suit review and general vocabulary practice.',
     },
     {
       question: 'Do students need an account to play?',

@@ -20,7 +20,7 @@ export const cruciverbaPerBambini: Guide = {
     'cruciverba didattici',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-12-08',
   intro: [
     'I cruciverba per bambini hanno un talento raro: fanno cercare parole senza che nessuno si accorga di fare un esercizio. Un bambino che si blocca su una definizione la rilegge, conta le caselle, compita a mezza voce e controlla l’ortografia, tutto di sua iniziativa. Per un insegnante, un genitore o chi insegna italiano agli stranieri, è uno strumento prezioso.',
     'Questa guida è per te: come scegliere uno schema adatto all’età e al livello, come stamparlo con una pagina di soluzioni, come usarlo in classe o a casa e che cosa può dare a chi sta imparando l’italiano.',
@@ -150,7 +150,7 @@ export const cruciverbaPerBambini: Guide = {
     {
       question: 'Posso creare un cruciverba con le parole che scelgo io?',
       answer:
-        'Per ora no: scegli formato, tema, dimensioni e difficoltà, e le parole vengono scritte per quella scelta. Prendi il tema più vicino all’unità didattica, per esempio gli animali o la geografia.',
+        'Sì, con il [generatore di cruciverba per insegnanti](/custom/teachers): scrivi o incolla le tue parole con una definizione per ciascuna, e ogni parola trova posto nella griglia, con le soluzioni e l’elenco delle parole se li vuoi. Gli schemi a tema di questa pagina, invece, vengono scritti per te e sono adatti al ripasso e al lessico generale. Vedi la guida al [cruciverba didattico](/guides/cruciverba-didattico).',
     },
     {
       question: 'I cruciverba da stampare sono gratis?',

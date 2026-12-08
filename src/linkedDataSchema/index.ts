@@ -3,6 +3,7 @@ import type {
   Article,
   BreadcrumbList,
   CollectionPage,
+  CreativeWork,
   FAQPage,
   Game,
   HowTo,
@@ -10,13 +11,14 @@ import type {
   Organization,
   Person,
   VideoGame,
+  WebApplication,
   WebPage,
   WebSite,
   WithContext,
 } from 'schema-dts'
 import type { Locale } from '@i18n/config'
 import { localePath } from '@i18n/pathname'
-import { APP_NAME, AUTHOR, ogImagePath } from '@constants/app'
+import { APP_NAME, AUTHOR, ogImagePath, ogMakerImagePath } from '@constants/app'
 import { CREDIT_PACKS } from '@constants/puzzle'
 import { absoluteUrl } from '@helpers/url'
 
@@ -258,3 +260,72 @@ export const dailyPageSchema = (page: PageInput, game: { name: string; descripti
     mainEntity,
   }
 }
+
+/**
+ * The custom maker, on its landing and use-case pages: a web app that is free to use — making,
+ * editing and building the grid cost nothing (printing and publishing take credits, said in the
+ * page's copy and FAQ). Its features are the maker's steps.
+ */
+export const makerSchema = (page: PageInput, app: { siteName: string; features: string[] }): WithContext<WebApplication> => ({
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  ...pageFields(page),
+  applicationCategory: 'GameApplication',
+  applicationSubCategory: 'Crossword maker',
+  operatingSystem: 'Any',
+  browserRequirements: 'Requires JavaScript',
+  isAccessibleForFree: true,
+  offers: { '@type': 'Offer', price: 0, priceCurrency: 'USD' },
+  featureList: app.features,
+  image: absoluteUrl(ogMakerImagePath(page.locale)),
+  author,
+  publisher: { '@type': 'Organization', name: app.siteName, url: absoluteUrl(localePath(page.locale, '/')), logo: absoluteUrl('/icon') },
+})
+
+/** The gallery of player-made puzzles: each card links to the puzzle's one canonical URL, in any language. */
+export const customGallerySchema = (page: PageInput, items: { name: string; url: string }[]): WithContext<CollectionPage> => ({
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  ...pageFields(page),
+  mainEntity: {
+    '@type': 'ItemList',
+    numberOfItems: items.length,
+    itemListElement: items.map(({ name, url }, index) => ({ '@type': 'ListItem', position: index + 1, name, url })),
+  },
+})
+
+/**
+ * A published custom puzzle in the gallery (only a listed one: the others are `noindex`). Its maker
+ * is anonymous, so there is no author; the site publishes it.
+ */
+export const customPuzzleSchema = (puzzle: {
+  url: string
+  name: string
+  description: string
+  lang: string
+  genre: string
+  image: string
+  published: string
+  updated: string
+  siteName: string
+  siteLocale: Locale
+}): WithContext<CreativeWork> => ({
+  '@context': 'https://schema.org',
+  '@type': 'CreativeWork',
+  '@id': `${puzzle.url}#puzzle`,
+  name: puzzle.name,
+  description: puzzle.description,
+  url: puzzle.url,
+  inLanguage: puzzle.lang,
+  genre: [puzzle.genre, 'Word game', 'Puzzle'],
+  isAccessibleForFree: true,
+  image: puzzle.image,
+  datePublished: puzzle.published,
+  dateModified: puzzle.updated,
+  publisher: {
+    '@type': 'Organization',
+    name: puzzle.siteName,
+    url: absoluteUrl(localePath(puzzle.siteLocale, '/')),
+    logo: absoluteUrl('/icon'),
+  },
+})

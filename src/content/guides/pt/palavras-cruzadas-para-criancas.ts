@@ -21,7 +21,7 @@ export const palavrasCruzadasParaCriancas: Guide = {
     'cruzadinhas para português como língua estrangeira',
   ],
   published: '2026-11-23',
-  updated: '2026-11-29',
+  updated: '2026-12-08',
   intro: [
     'Palavras cruzadas para crianças são uma das atividades mais certeiras da sala de aula: envolvem a turma inteira, se corrigem num instante e revisam vocabulário sem cara de exercício. Funcionam igualmente bem em casa, numa tarde de chuva, e com adultos que estão aprendendo português como língua estrangeira.',
     'Neste guia você encontra como escolher o tamanho e a dificuldade de acordo com a idade, ideias para usar cruzadinhas na escola, como imprimir palavras cruzadas com respostas em PDF e o que esse passatempo oferece a quem estuda português. Tudo com grades escritas diretamente em português, nunca traduzidas.',
@@ -156,7 +156,7 @@ export const palavrasCruzadasParaCriancas: Guide = {
     {
       question: 'Posso colocar as palavras da matéria da aula?',
       answer:
-        'Não dá para digitar uma lista própria de palavras. O que você pode fazer é escolher entre doze temas e três níveis de dificuldade, e o site escreve palavras e dicas adequadas.',
+        'Sim, com o [criador de palavras cruzadas para professores](/custom/teachers): digite ou cole as palavras da matéria com uma dica para cada uma, e todas são encaixadas na grade, com gabarito e banco de palavras se você quiser. Veja [cruzadinha de vocabulário](/guides/cruzadinha-de-vocabulario). As grades por tema desta página são escritas para você e servem para revisão e vocabulário geral.',
     },
     {
       question: 'Os alunos precisam se cadastrar?',

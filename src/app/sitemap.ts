@@ -3,7 +3,7 @@ import { DEFAULT_LOCALE, type Locale, LOCALES } from '@i18n/config'
 import { localePath } from '@i18n/pathname'
 import { CONTENT_UPDATED_AT } from '@constants/legal'
 import { TOPICS } from '@constants/puzzle'
-import { guidePath, type RouteKey, ROUTES, SITEMAP_ROUTES, topicPath } from '@constants/routes'
+import { CUSTOM_USE_CASES, customUseCasePath, guidePath, type RouteKey, ROUTES, SITEMAP_ROUTES, topicPath } from '@constants/routes'
 import { GUIDES } from '@content/index'
 import { GUIDE_LOCALES } from '@content/locales'
 import type { Guide } from '@content/types'
@@ -29,7 +29,8 @@ const PRIORITY: Partial<Record<RouteKey, number>> = { home: 1, daily: 0.9, cross
 /**
  * Every public page (`SITEMAP_ROUTES`) × every locale, each entry carrying the full `hreflang` set (and
  * `x-default`) so crawlers see one page in three languages rather than competing
- * near-duplicates. Topic landing pages are included: each has real sample clues on it. Guides
+ * near-duplicates. Topic landing pages are included: each has real sample clues on it, and so are
+ * the maker's use-case pages, each with its own sample. Guides
  * exist in some languages only, so each lists just the languages it is written in.
  * `lastModified` is when the copy changed, not the build time. Public custom puzzles in the gallery
  * are listed once each, at their one canonical URL (their language's prefix, or English), with no
@@ -99,6 +100,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   return [
     ...SITEMAP_ROUTES.flatMap((key) => entry(ROUTES[key], CHANGE_FREQUENCY[key], PRIORITY[key] ?? 0.5, CONTENT_UPDATED_AT)),
     ...TOPICS.flatMap((topic) => entry(topicPath(topic), 'weekly', 0.6, CONTENT_UPDATED_AT)),
+    ...CUSTOM_USE_CASES.flatMap((useCase) => entry(customUseCasePath(useCase), 'monthly', 0.7, CONTENT_UPDATED_AT)),
     ...partial(Object.fromEntries(GUIDE_LOCALES.map((locale) => [locale, ROUTES.guides])), 'weekly', 0.6, latestGuide),
     ...guidePages,
     ...(await fetchCustomSitemap()).map(({ id, lang, updatedAt }) => ({

@@ -20,7 +20,7 @@ export const creerDesMotsCroises: Guide = {
     'créer des mots croisés à imprimer',
   ],
   published: '2026-11-23',
-  updated: '2026-11-29',
+  updated: '2026-12-08',
   intro: [
     'Créer des mots croisés à la main, c’est un travail de patience. Il faut trouver des mots qui se croisent proprement, puis écrire pour chacun une définition juste, ni trop facile ni impossible. Les verbicrucistes y passent des heures. Un générateur de mots croisés se charge de l’assemblage, et vous gardez l’essentiel : décider de quoi parle la grille et pour qui elle est faite.',
     'Ce guide vous accompagne du premier choix jusqu’à la grille terminée, que l’on peut résoudre sur un téléphone, envoyer à un ami ou imprimer pour une classe. Vous y verrez aussi ce qui distingue une bonne définition d’une mauvaise, pour juger une grille avant de la faire circuler.',
@@ -181,7 +181,7 @@ export const creerDesMotsCroises: Guide = {
     {
       question: 'Puis-je entrer mes propres mots et mes propres définitions ?',
       answer:
-        'Pas pour le moment. Les mots et les définitions sont écrits pour le thème et la difficulté choisis, puis vérifiés par le code. Vous choisissez le format, le thème, la taille et la difficulté.',
+        'Oui, avec le [créateur de mots croisés](/custom) : tapez ou collez vos mots et vos définitions, dans n’importe quelle langue, et chaque mot est placé dans la grille. Les grilles décrites dans ce guide sont l’autre formule : leurs mots et leurs définitions sont écrits pour le thème et la difficulté choisis, puis vérifiés par le code. Voir [des mots croisés avec vos propres mots](/guides/mots-croises-avec-ses-propres-mots).',
     },
     {
       question: 'Peut-on imprimer les mots croisés ?',

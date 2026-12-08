@@ -8,7 +8,7 @@ export const ROUTES = {
   crossword: '/crossword',
   scanword: '/scanword',
   topics: '/topics',
-  /** The custom maker (`docs/CUSTOM_PLAN.md`): indexed and in the sitemap; the navigation link comes with phase 7. */
+  /** The custom maker (`docs/CUSTOM_PLAN.md`): indexed, in the sitemap and the header ("Create"). */
   custom: '/custom',
   /** One project, `?id=` read from `window.location`. Never indexed. */
   customEdit: '/custom/edit',
@@ -91,6 +91,18 @@ export const guidePath = (slug: string): string => `${ROUTES.guides}/${slug}`
 export const PUZZLE_ROUTE_PREFIX = '/p'
 
 export const puzzlePath = (id: string): string => `${PUZZLE_ROUTE_PREFIX}/${id}`
+
+/**
+ * The maker's use-case pages (`/custom/teachers`): the same maker with its own preset, copy and a
+ * sample, in every language. English slugs, like the topics'.
+ */
+export const CUSTOM_USE_CASES = ['teachers', 'kids', 'gifts', 'learners'] as const
+
+export type CustomUseCase = (typeof CUSTOM_USE_CASES)[number]
+
+export const customUseCasePath = (useCase: CustomUseCase): string => `${ROUTES.custom}/${useCase}`
+
+export const isCustomUseCase = (value: unknown): value is CustomUseCase => (CUSTOM_USE_CASES as readonly unknown[]).includes(value)
 
 export const customEditPath = (id: string): string => `${ROUTES.customEdit}?id=${encodeURIComponent(id)}`
 

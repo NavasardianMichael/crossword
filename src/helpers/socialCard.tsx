@@ -2,11 +2,14 @@ import { ImageResponse } from 'next/og'
 import { createTranslator } from 'next-intl'
 import { readFile } from 'node:fs/promises'
 import path from 'node:path'
-import { getDirection, LOCALE_LABELS } from '@i18n/config'
+import { DEFAULT_LOCALE, getDirection, LOCALE_LABELS } from '@i18n/config'
+import { tagLocale } from '@constants/alphabet'
 import { OG_IMAGE_SIZE } from '@constants/app'
+import type { CustomPuzzleView } from '@constants/custom'
 import type { Locale, PuzzleView } from '@constants/puzzle'
+import { puzzleDirection } from '@helpers/custom/languages'
 import { getSiteUrl } from '@helpers/url'
-import { PuzzleCard, SiteCard } from '@components/brand/SocialCard'
+import { CustomPuzzleCard, PuzzleCard, SiteCard } from '@components/brand/SocialCard'
 
 /**
  * The faces the link-preview cards render with — the PDF's static TrueType files, read from
@@ -78,6 +81,42 @@ export const renderPuzzleCard = async (puzzle: PuzzleView, init?: ResponseInit) 
       format={t(`Formats.${puzzle.format}.name`)}
       topic={t(puzzle.topic === 'any' ? 'Topics.any' : `Topics.${puzzle.topic}.name`)}
       difficulty={t(`Difficulty.${puzzle.difficulty}`)}
+      meta={t('Seo.ogPuzzleMeta', { size: `${puzzle.width}×${puzzle.height}`, words: puzzle.words.length })}
+      cta={t('Seo.ogPuzzleCta')}
+    />,
+    { ...OG_IMAGE_SIZE, ...init, fonts: await loadFonts() }
+  )
+}
+
+/** The custom maker's card: its headline, in the page's language. */
+export const renderMakerCard = async (locale: Locale, init?: ResponseInit) => {
+  const t = await translator(locale)
+  return new ImageResponse(
+    <SiteCard
+      appName={t('Common.appName')}
+      eyebrow={t('Custom.hero.eyebrow')}
+      title={t.raw('Custom.hero.title') as string}
+      languages={[t('Seo.ogMakerChip')]}
+      host={new URL(getSiteUrl()).host}
+    />,
+    { ...OG_IMAGE_SIZE, ...init, fonts: await loadFonts() }
+  )
+}
+
+/**
+ * A published custom puzzle's card, in its language when that is one of the site's (else English).
+ * A right-to-left title would come out reversed (see `cardLocale`): the format's name stands in.
+ */
+export const renderCustomPuzzleCard = async (puzzle: CustomPuzzleView, init?: ResponseInit) => {
+  const t = await translator(tagLocale(puzzle.lang) ?? DEFAULT_LOCALE)
+  const format = t(`Formats.${puzzle.format}.name`)
+  const title = puzzle.title && puzzleDirection(puzzle.lang) === 'ltr' ? puzzle.title : format
+  return new ImageResponse(
+    <CustomPuzzleCard
+      puzzle={puzzle}
+      appName={t('Common.appName')}
+      title={title}
+      format={format}
       meta={t('Seo.ogPuzzleMeta', { size: `${puzzle.width}×${puzzle.height}`, words: puzzle.words.length })}
       cta={t('Seo.ogPuzzleCta')}
     />,

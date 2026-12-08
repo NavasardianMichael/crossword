@@ -21,7 +21,7 @@ export const criarPalavrasCruzadas: Guide = {
     'palavras cruzadas online gratis',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-12-08',
   intro: [
     'Criar palavras cruzadas à mão dá muito mais trabalho do que parece. Encaixar palavras que se cruzem direitinho já é um passatempo por si só, e escrever para cada uma delas uma dica justa, nem óbvia demais nem impossível, é um segundo passatempo em cima do primeiro. Um gerador de palavras cruzadas cuida da parte mecânica, e o seu tempo vai para o que importa: sobre o que é a grade e para quem ela é.',
     'Neste guia você vê, passo a passo, como fazer palavras cruzadas online no Palavras Cruzadas IA: da primeira escolha até uma grade pronta para jogar no celular, mandar para um amigo ou imprimir para a turma. E, de quebra, o que separa uma boa cruzadinha de uma fraca, coisa útil até para quem continua montando as suas no papel quadriculado.',
@@ -178,7 +178,7 @@ export const criarPalavrasCruzadas: Guide = {
     {
       question: 'Posso colocar as minhas próprias palavras e dicas?',
       answer:
-        'Por enquanto, não. As palavras e as dicas são escritas para o tema e a dificuldade que você escolhe e depois conferidas pelo código. O que você decide é o formato, o tema, o tamanho e a dificuldade.',
+        'Sim, com o [criador de palavras cruzadas](/custom): digite ou cole as suas palavras e dicas, em qualquer idioma, e todas são encaixadas na grade. As grades descritas neste guia são do outro tipo: as palavras e as dicas são escritas para o tema e a dificuldade que você escolhe e depois conferidas pelo código. Veja [palavras cruzadas personalizadas](/guides/palavras-cruzadas-personalizadas).',
     },
     {
       question: 'Como imprimir as palavras cruzadas com as respostas?',

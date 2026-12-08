@@ -20,7 +20,7 @@ export const krizovkyProDeti: Guide = {
     'krizovky pro deti',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-12-08',
   intro: [
     'Křížovky pro děti jsou jeden z nejjednodušších způsobů, jak zařídit, aby opakování slovíček nepůsobilo jako opakování. Žák, který hledá odpověď do mřížky, čte legendu pozorně, píše slovo písmeno po písmenu a hned si ho ověřuje se slovy, která ho kříží. A celé je to hra, kterou chce dohrát.',
     'Tenhle návod je pro učitele, rodiče a všechny, kdo se učí jazyk. Poradíme, jak zvolit velikost a obtížnost podle věku, jak připravit křížovku k tisku s řešením na samostatné stránce a jak ji zapojit do hodiny tak, aby nebyla jen vatou na posledních pět minut před zvoněním.',
@@ -173,7 +173,7 @@ export const krizovkyProDeti: Guide = {
     {
       question: 'Můžu zadat slova z naší hodiny?',
       answer:
-        'Zatím ne. Vyberete téma, velikost a obtížnost a slova i legendy vzniknou pro tuto volbu. Jak to funguje krok za krokem, popisujeme v návodu [jak vytvořit křížovku](/guides/jak-vytvorit-krizovku).',
+        'Ano, v [tvůrci pro učitele](/custom/teachers): napište nebo vložte slova z hodiny s legendou ke každému a tvůrce je poskládá do mřížky, se seznamem slov a řešením, pokud o ně stojíte. Jak na to, popisujeme v návodu [křížovka se slovíčky](/guides/krizovka-se-slovicky). Křížovky na zvolené téma z tohoto návodu vznikají pro vás a hodí se na opakování a běžnou slovní zásobu.',
     },
   ],
   related: ['make', 'solve', 'language-cs'],

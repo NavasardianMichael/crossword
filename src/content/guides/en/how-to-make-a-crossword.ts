@@ -19,7 +19,7 @@ export const howToMakeACrossword: Guide = {
     'printable crossword maker',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-12-08',
   intro: [
     'Making a crossword by hand takes longer than most people expect. Finding words that cross cleanly is a puzzle in itself, and writing a fair clue for every one of them is a second puzzle on top. A generator does the fitting for you, so your time goes where it matters: choosing what the puzzle is about and who it is for.',
     'This guide walks through making a crossword online, from the first choice to a finished grid you can play on a phone, send to a friend or print for a class. It also covers what makes a crossword good, so you can tell a strong puzzle from a weak one before anyone else sees it.',
@@ -175,7 +175,7 @@ export const howToMakeACrossword: Guide = {
     {
       question: 'Can I type in my own words and clues?',
       answer:
-        'Not at the moment. The words and clues are written for your topic and difficulty, then checked by code. What you choose is the format, the topic, the size and the difficulty.',
+        'Yes, with the [crossword maker](/custom): type or paste your words and clues, in any language, and every word is fitted into the grid. The puzzles described in this guide are the other kind: their words and clues are written for your topic and difficulty, then checked by code. See [a crossword with your own words](/guides/make-a-crossword-with-your-own-words).',
     },
     {
       question: 'Can I print the crossword?',

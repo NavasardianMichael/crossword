@@ -21,7 +21,7 @@ export const keresztrejtvenyKeszites: Guide = {
     'crossword maker magyarul',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-12-08',
   intro: [
     'A keresztrejtvény készítés kézzel sokkal tovább tart, mint gondolnád. A szavaknak hézag nélkül kell egymásba kapaszkodniuk, minden betűnek két irányban is meg kell állnia a helyét, és amikor végre összeáll a rács, jön a legnehezebb rész: minden szóhoz egy tisztességes, mégsem túl könnyű meghatározás. Egy keresztrejtvény-készítő leveszi a válladról a rács összerakását, így arra jut időd, ami igazán számít: miről szóljon a rejtvény, és kinek készül.',
     'Ez az útmutató végigvezet azon, hogyan készíts keresztrejtvényt online, az első választástól a kész rácsig, amelyet fejthetsz a telefonodon, elküldhetsz egy barátodnak, vagy kinyomtathatsz az osztálynak. Közben azt is megmutatjuk, miről ismerni fel a jó meghatározást, hogy még azelőtt megítélhesd a rejtvényt, mielőtt bárki más ceruzát fogna.',
@@ -178,7 +178,7 @@ export const keresztrejtvenyKeszites: Guide = {
     {
       question: 'Beírhatom a saját szavaimat és meghatározásaimat?',
       answer:
-        'Jelenleg nem. A szavak és a meghatározások a választott témához és nehézséghez készülnek, és a kód ellenőrzi őket. Te a formát, a témát, a méretet és a nehézséget választod meg.',
+        'Igen, a [keresztrejtvény-készítővel](/custom): írd be vagy illeszd be a szavaidat és a meghatározásaidat, bármilyen nyelven, és minden szó helyet kap a rácsban. Az ebben az útmutatóban leírt rejtvények a másik fajtából valók: a szavaik és a meghatározásaik a választott témához és nehézséghez készülnek, a kód pedig ellenőrzi őket. Lásd: [keresztrejtvény saját szavakkal](/guides/keresztrejtveny-sajat-szavakkal).',
     },
     {
       question: 'Kinyomtathatom a rejtvényt megfejtéssel együtt?',

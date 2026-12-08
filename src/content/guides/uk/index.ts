@@ -1,3 +1,7 @@
+import { krosvordBudYakoyuMovoyu } from './krosvord-bud-yakoyu-movoyu'
+import { krosvordIzVlasnykhSliv } from './krosvord-iz-vlasnykh-sliv'
+import { krosvordUPodarunok } from './krosvord-u-podarunok'
+import { krosvordZiSlovnykovykhSliv } from './krosvord-zi-slovnykovykh-sliv'
 import { krosvordyDlyaShkolyariv } from './krosvordy-dlya-shkolyariv'
 import { krosvordyUkrayinskoyu } from './krosvordy-ukrayinskoyu'
 import { shchoTakeSkanvord } from './shcho-take-skanvord'
@@ -11,5 +15,9 @@ export const guides: readonly Guide[] = [
   yakRozghaduvatyKrosvordy,
   shchoTakeSkanvord,
   krosvordyDlyaShkolyariv,
+  krosvordIzVlasnykhSliv,
+  krosvordUPodarunok,
+  krosvordZiSlovnykovykhSliv,
+  krosvordBudYakoyuMovoyu,
   krosvordyUkrayinskoyu,
 ]

@@ -20,7 +20,7 @@ export const creareCruciverba: Guide = {
     'crea cruciverba',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-12-08',
   intro: [
     'Creare un cruciverba a mano è un rompicapo prima ancora di diventare un gioco. Bisogna trovare parole che si incastrino senza lasciare buchi, poi scrivere per ognuna una definizione onesta, né banale né impossibile. Gli autori di enigmistica ci passano ore con matita e gomma. Un generatore di cruciverba fa l’incastro al posto tuo e ti lascia la parte che conta davvero: decidere di che cosa parla lo schema e per chi è pensato.',
     'In questa guida vediamo come creare un cruciverba online dalla prima scelta allo schema finito, da risolvere sul telefono, mandare a un amico o stampare per la classe. E vediamo anche che cosa rende buona una definizione, così puoi giudicare uno schema prima di farlo girare.',
@@ -181,7 +181,7 @@ export const creareCruciverba: Guide = {
     {
       question: 'Posso inserire parole e definizioni mie?',
       answer:
-        'Per ora no. Le parole e le definizioni vengono scritte per il tema e la difficoltà che scegli, poi controllate dal codice. Tu scegli formato, tema, dimensioni e difficoltà.',
+        'Sì, con il [generatore di cruciverba personalizzati](/custom): scrivi o incolla parole e definizioni, in qualsiasi lingua, e ogni parola trova posto nella griglia. Gli schemi descritti in questa guida sono l’altro tipo: parole e definizioni vengono scritte per il tema e la difficoltà che scegli, poi controllate dal codice. Vedi la guida al [cruciverba personalizzato](/guides/cruciverba-personalizzato).',
     },
     {
       question: 'Posso stampare il cruciverba?',

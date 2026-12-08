@@ -5,7 +5,7 @@
   locale-free constants in `constants/routes.ts`.
 - **Metadata:** every page's `generateMetadata` goes through `pageMetadata()` (self-canonical,
   hreflang for all locales + `x-default`, site name and the language's `/og/<locale>.png` preview —
-  a page's `openGraph` replaces the layout's; a shared puzzle gets its own `/og/p/<id>.png`). Personal pages (`/p/[id]`, `/c/[id]`, `/play`, `/history`) pass
+  a page's `openGraph` replaces the layout's; a shared puzzle gets its own `/og/p/<id>.png`, a published custom one `/og/c/<id>-<version>.png`, the maker's pages `/og/custom/<locale>.png`). Personal pages (`/p/[id]`, `/c/[id]`, `/play`, `/history`) pass
   `noIndex` (a published custom puzzle `/c/[id]` also passes `canonicalLocale`: one language, one canonical URL, and is indexed only while `listed`: public and in the gallery); `/play` is also disallowed in `robots.ts`, but `/history` (linked from the navigation)
   and `/p/` are not, so crawlers see their `noindex` and link-preview bots can read a shared puzzle. A preview never shows a clue or an answer.
 - **Structured data:** builders in `linkedDataSchema/`; `ContentPage` emits its own (HowTo,

@@ -2,7 +2,7 @@ import { beforeAll, describe, expect, it, vi } from 'vitest'
 import { LOCALES } from '@i18n/config'
 import { CONTENT_UPDATED_AT } from '@constants/legal'
 import { TOPICS } from '@constants/puzzle'
-import { SITEMAP_ROUTES } from '@constants/routes'
+import { CUSTOM_USE_CASES, SITEMAP_ROUTES } from '@constants/routes'
 import { GUIDES } from '@content/index'
 import { GUIDE_LOCALES } from '@content/locales'
 import robots from '../../../src/app/robots'
@@ -31,8 +31,9 @@ describe('sitemap', () => {
     customEntries = all.filter(({ url }) => isCustom(url))
   })
 
-  it('lists every public page and topic page in every locale', () => {
-    expect(entries).toHaveLength((SITEMAP_ROUTES.length + TOPICS.length) * LOCALES.length)
+  it('lists every public page, topic page and maker use-case page in every locale', () => {
+    expect(entries).toHaveLength((SITEMAP_ROUTES.length + TOPICS.length + CUSTOM_USE_CASES.length) * LOCALES.length)
+    for (const useCase of CUSTOM_USE_CASES) expect(entries.filter(({ url }) => url.endsWith(`/custom/${useCase}`))).toHaveLength(LOCALES.length)
   })
 
   it('leaves out credits, contact and the legal pages, which nobody searches for', () => {

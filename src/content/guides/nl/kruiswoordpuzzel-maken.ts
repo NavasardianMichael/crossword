@@ -21,7 +21,7 @@ export const kruiswoordpuzzelMaken: Guide = {
     'crossword maker nederlands',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-12-08',
   intro: [
     'Wie ooit zelf een kruiswoordpuzzel wilde maken, weet hoe snel dat uit de hand loopt. De woorden moeten netjes kruisen, er mag geen vakje overblijven en bij elk woord hoort een omschrijving die eerlijk is zonder alles weg te geven. Met pen en ruitjespapier ben je zo een avond verder. Een generator neemt het passen en meten van je over, zodat jij je kunt richten op wat ertoe doet: waar gaat de puzzel over, en voor wie is hij?',
     'In deze gids lopen we stap voor stap door hoe je online een kruiswoordpuzzel maakt, van de eerste keuze tot een kant-en-klaar raster dat je op je telefoon oplost, naar vrienden stuurt of voor de klas print. Onderweg lees je ook waar je een goede omschrijving aan herkent.',
@@ -182,7 +182,7 @@ export const kruiswoordpuzzelMaken: Guide = {
     {
       question: 'Kan ik mijn eigen woorden en hints invoeren?',
       answer:
-        'Op dit moment niet. De woorden en hints worden geschreven bij jouw onderwerp en niveau en daarna door de code gecontroleerd. Jij kiest de vorm, het onderwerp, de grootte en het niveau.',
+        'Ja, met de [puzzelmaker](/custom): typ of plak je woorden en hints, in elke taal, en elk woord krijgt een plek in het raster. De puzzels in deze gids zijn de andere soort: hun woorden en hints worden geschreven bij jouw onderwerp en niveau en daarna door de code gecontroleerd. Zie [kruiswoordpuzzel maken met eigen woorden](/guides/kruiswoordpuzzel-maken-met-eigen-woorden).',
     },
     {
       question: 'Kan ik de kruiswoordpuzzel printen?',

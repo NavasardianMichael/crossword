@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { BookOpen, CalendarDays, CircleHelp, Coins, GraduationCap, Grid3x3, History, LayoutGrid, type LucideIcon, Mail, Menu, Shapes } from 'lucide-react'
+import { BookOpen, CalendarDays, CircleHelp, Coins, GraduationCap, Grid3x3, History, LayoutGrid, type LucideIcon, Mail, Menu, PenLine, Shapes } from 'lucide-react'
 import { useLocale, useTranslations } from 'next-intl'
 import { usePathname } from '@i18n/navigation'
 import { ROUTES } from '@constants/routes'
@@ -18,6 +18,7 @@ const ITEMS: { labelKey: string; href: string; icon: LucideIcon }[] = [
   { labelKey: 'daily', href: ROUTES.daily, icon: CalendarDays },
   { labelKey: 'crossword', href: ROUTES.crossword, icon: Grid3x3 },
   { labelKey: 'scanword', href: ROUTES.scanword, icon: LayoutGrid },
+  { labelKey: 'create', href: ROUTES.custom, icon: PenLine },
   { labelKey: 'topics', href: ROUTES.topics, icon: Shapes },
   { labelKey: 'credits', href: ROUTES.credits, icon: Coins },
   { labelKey: 'guides', href: ROUTES.guides, icon: GraduationCap },

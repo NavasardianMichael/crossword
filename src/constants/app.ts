@@ -12,6 +12,10 @@ export const APP_NAME = 'Crossword AI'
  */
 export const ogImagePath = (locale: Locale): string => `/og/${locale}.png`
 export const ogPuzzleImagePath = (id: string): string => `/og/p/${id}.png`
+/** The custom maker's card (its landing, use-case and gallery pages). */
+export const ogMakerImagePath = (locale: Locale): string => `/og/custom/${locale}.png`
+/** A published custom puzzle's card; the version in the name, since republishing changes the page at the same URL. */
+export const ogCustomPuzzleImagePath = (id: string, version: number): string => `/og/c/${id}-${version}.png`
 export const OG_IMAGE_SIZE = { width: 1200, height: 630 } as const
 
 export const SITE_URL_FALLBACK = 'http://localhost:7007'

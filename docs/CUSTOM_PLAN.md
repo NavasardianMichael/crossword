@@ -31,6 +31,9 @@ earns that keyword and gives the maker its own pages in every language.
 | URL | `/[lang]/custom` (the owner's choice over `/crossword-maker`: the path carries little ranking weight). |
 | Keywords | **The maker owns "crossword maker / generator / make your own crossword"**; the home page is retitled to free AI crosswords and scanwords and links to the maker. |
 | Entry | Row editor, paste a list, CSV/Excel upload. |
+| Guides | **Four new maker guides in each of the 15 guide languages** (decided 2026-12-08): make a crossword with your own words, a crossword for a gift, vocabulary crosswords for class, a crossword in any language. The existing `make` and `teachers` guides (the AI generator) stay as they are; the new ones take their own slugs and phrases ("with your own words", "vocabulary"). |
+| Use-case samples | **Each use-case page has a hand-written sample in each of the 33 languages** (decided 2026-12-08): 8–10 native words with clues, shown as the finished grid, and a "Start with these words" button that loads them into the editor. |
+| Use-case presets | (decided 2026-12-08) **Teachers:** classic, answer key and word bank on, help off. **Kids:** classic, word bank on, help on. **Gifts:** help on, the completion message prompted (a placeholder suggests one). **Learners:** word bank on, help on, the puzzle language picker first. |
 
 ## Kept apart from the pool (easy to get wrong)
 

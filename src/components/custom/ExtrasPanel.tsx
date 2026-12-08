@@ -13,15 +13,16 @@ import { FIELD_CLASS } from './WordRows'
 /**
  * What goes around the grid: a title and instructions (in the puzzle's language), the word bank,
  * the answer key page, help for solvers and the message shown when it is solved. All free to edit;
- * they take effect when the puzzle is printed or shared.
+ * they take effect when the puzzle is printed or shared. `promptMessage` (the gifts page) opens it
+ * and suggests a message for whoever solves it.
  */
-export const ExtrasPanel = ({ project }: { project: CustomProject }) => {
+export const ExtrasPanel = ({ project, promptMessage = false }: { project: CustomProject; promptMessage?: boolean }) => {
   const t = useTranslations('Custom.extras')
   const update = useCustomEditorStore.use.update()
   const ids = { title: useId(), instructions: useId(), message: useId(), messageNote: useId() }
   const dir = textDirection(project.lang)
   // Open from the start when something is already filled in; after that the creator decides.
-  const [initiallyOpen] = useState(() => Boolean(project.title || project.instructions || project.completionMessage))
+  const [initiallyOpen] = useState(() => promptMessage || Boolean(project.title || project.instructions || project.completionMessage))
 
   return (
     <details className='group panel p-0' open={initiallyOpen || undefined}>
@@ -78,7 +79,7 @@ export const ExtrasPanel = ({ project }: { project: CustomProject }) => {
             onChange={(event) => update({ completionMessage: event.target.value })}
             maxLength={CUSTOM_MAX_MESSAGE_LENGTH}
             rows={2}
-            placeholder={t('messagePlaceholder')}
+            placeholder={t(promptMessage ? 'messagePlaceholderGift' : 'messagePlaceholder')}
             aria-describedby={ids.messageNote}
             lang={project.lang}
             dir={dir}

@@ -28,8 +28,12 @@ export type ContentSection = {
 
 export type FaqItem = { question: string; answer: string }
 
-/** The subjects every language may write a guide on. */
-export const GUIDE_TOPICS = ['make', 'solve', 'scanword', 'teachers'] as const
+/**
+ * The subjects every language may write a guide on. The last four are the custom maker's
+ * (`docs/CUSTOM_PLAN.md`): a crossword with your own words, as a gift, vocabulary for class, and in
+ * any language; `make` and `teachers` are about the AI-written puzzles.
+ */
+export const GUIDE_TOPICS = ['make', 'solve', 'scanword', 'teachers', 'own-words', 'gift', 'vocabulary', 'any-language'] as const
 
 export type GuideTopic = (typeof GUIDE_TOPICS)[number]
 

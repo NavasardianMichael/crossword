@@ -20,7 +20,7 @@ export const krzyzowkiDlaDzieci: Guide = {
     'krzyzowki dla dzieci',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-12-08',
   intro: [
     'Krzyżówki dla dzieci to jeden z najprostszych sposobów, żeby powtórka słówek nie wyglądała jak powtórka. Uczeń, który szuka odpowiedzi w diagramie, uważnie czyta hasło, pisze słowo litera po literze i od razu sprawdza je z krzyżującymi się wyrazami – a wszystko to w formie zabawy, którą chce się dokończyć.',
     'Ten poradnik jest dla nauczycieli, rodziców i wszystkich, którzy uczą się języka. Podpowiadamy, jak dobrać rozmiar i poziom do wieku, jak przygotować krzyżówkę do druku z odpowiedziami na osobnej stronie i jak wpleść ją w lekcję, żeby nie była tylko zapychaczem na ostatnie pięć minut przed dzwonkiem.',
@@ -173,7 +173,7 @@ export const krzyzowkiDlaDzieci: Guide = {
     {
       question: 'Czy mogę wpisać słowa z naszej lekcji?',
       answer:
-        'Na razie nie. Wybierasz temat, rozmiar i poziom, a słowa i hasła powstają dla tego wyboru. Jak to działa krok po kroku, opisujemy w poradniku [jak zrobić krzyżówkę](/guides/jak-zrobic-krzyzowke).',
+        'Tak, w [kreatorze dla nauczycieli](/custom/teachers): wpisz albo wklej słowa z lekcji z hasłem do każdego, a kreator wpasuje je w diagram, z listą słów i rozwiązaniem, jeśli ich chcesz. Jak to zrobić, opisujemy w poradniku [krzyżówka ze słówkami](/guides/krzyzowka-ze-slowkami). Krzyżówki na wybrany temat z tego poradnika powstają dla ciebie i sprawdzają się przy powtórkach i ogólnym słownictwie.',
     },
   ],
   related: ['make', 'solve', 'language-pl'],

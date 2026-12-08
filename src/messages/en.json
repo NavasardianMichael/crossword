@@ -32,7 +32,9 @@
     "terms": "Terms",
     "contact": "Contact",
     "guides": "Guides",
-    "daily": "Daily"
+    "daily": "Daily",
+    "create": "Create",
+    "gallery": "Gallery"
   },
   "Errors": {
     "network": "Can't reach the server. Check your connection and try again.",
@@ -58,8 +60,8 @@
     "gotIt": "Got it"
   },
   "Seo": {
-    "homeTitle": "AI Crossword Generator, Free to Try | Crossword AI",
-    "homeDescription": "Make a crossword or scanword online in 33 languages. Pick a topic and a difficulty, and AI writes new clues every time. Your first puzzle each month is free.",
+    "homeTitle": "Free AI Crosswords and Scanwords, Always New | Crossword AI",
+    "homeDescription": "Play new crosswords and scanwords online in 33 languages. Pick a topic and a difficulty, and AI writes fresh clues every time. Free credits every month.",
     "keywords": "crossword generator, AI crossword, free crossword, crossword puzzle online, crossword maker, scanword, word puzzle, make a crossword, animals crossword, food crossword, geography crossword, history crossword, science crossword, sport crossword",
     "crosswordTitle": "Crossword Puzzles Online, Free to Try",
     "crosswordDescription": "Play crossword puzzles online, written by AI: numbered Across and Down clues, 12 topics, three difficulty levels. Your first puzzle each month is free.",
@@ -95,12 +97,14 @@
     "guidesDescription": "How to make a crossword, solve one faster, play scanwords and use puzzles in class: practical guides with examples and sample clues.",
     "dailyTitle": "Daily Crossword — Free, New Every Day",
     "dailyDescription": "Play a free classic crossword every day, new at 00:00 UTC and the same for everyone. No sign-up. Yesterday's answers are on the same page.",
-    "customTitle": "Crossword maker: make a crossword with your own words",
-    "customDescription": "Type your words and clues and get a crossword or a scanword with every word in place, in any language. Free to make and edit.",
+    "customTitle": "Crossword Maker: Make Your Own Crossword Free",
+    "customDescription": "Make your own crossword or scanword online, free: type your words and clues in any language, and every word is fitted into the grid. Print it or share a link.",
     "customEditTitle": "Edit your crossword",
     "customPuzzleDescription": "A {format, select, scanword {scanword} other {crossword}} of {count, plural, one {# word} other {# words}}, made by its creator. Solve it free online, on a phone or a computer.",
     "customGalleryTitle": "Crosswords made by players — free to solve",
-    "customGalleryDescription": "Public crosswords and scanwords made by players with their own words and clues. Solve them free in your browser, or make your own."
+    "customGalleryDescription": "Public crosswords and scanwords made by players with their own words and clues. Solve them free in your browser, or make your own.",
+    "ogMakerChip": "Your words · Any language",
+    "ogMakerAlt": "Crossword AI — make your own crossword with your words"
   },
   "Formats": {
     "classic": {
@@ -255,7 +259,8 @@
     "faq6Answer": "Open the ⋯ menu above the grid and choose “Report a clue”. Once three different players report the same clue, it is retired and never appears again.",
     "faqMore": "See all questions and answers →",
     "faq7Question": "Can I make a crossword with my own words?",
-    "faq7Answer": "Yes, in any language: type your words and clues, or paste them, and the maker fits every word into a classic crossword or a scanword. Making and editing are free; printing it as a PDF or publishing it as a page for others to solve costs 5 credits each time, so the free credits cover two a month. No AI writes these puzzles."
+    "faq7Answer": "Yes, in any language: type your words and clues, or paste them, and the maker fits every word into a classic crossword or a scanword. Making and editing are free; printing it as a PDF or publishing it as a page for others to solve costs 5 credits each time, so the free credits cover two a month. No AI writes these puzzles.",
+    "makerLink": "Have your own words? Make your own crossword"
   },
   "CrosswordPage": {
     "hero": {
@@ -701,6 +706,27 @@
         ]
       },
       {
+        "title": "Making your own crossword",
+        "items": [
+          {
+            "question": "Can I make a crossword with my own words?",
+            "answer": "Yes, with the crossword maker: type or paste your words and clues, in any language, and every word is fitted into a classic crossword or a scanword."
+          },
+          {
+            "question": "What does it cost to make my own crossword?",
+            "answer": "Making, editing and building the grid are free. A PDF print or a published page costs 5 credits each time, so the 11 free credits each month cover two."
+          },
+          {
+            "question": "Can other people solve my crossword online?",
+            "answer": "Yes: publish it and share the link. Anyone solves it in the browser without an account. You decide whether they may check and reveal letters (free for them), and you see their names and times."
+          },
+          {
+            "question": "What is the gallery?",
+            "answer": "Crosswords their makers chose to make public. A signed-in creator with a verified email can make a published page public; once it has 10 or more words and 3 solvers, it appears in the gallery and in search results."
+          }
+        ]
+      },
+      {
         "title": "Privacy",
         "items": [
           {
@@ -928,7 +954,7 @@
   "Custom": {
     "hero": {
       "eyebrow": "Crossword maker",
-      "title": "Make a crossword with <mark>your own words</mark>",
+      "title": "Make your own crossword, <mark>free</mark>",
       "subtitle": "Type your words and clues, and every one of them is fitted into a grid, in any language.",
       "lede": "For a class, a birthday, a team quiz or the language you're learning: a classic crossword or a scanword, made from your list."
     },
@@ -953,7 +979,8 @@
       "paste": "Paste a list",
       "upload": "Upload a file",
       "new": "New crossword",
-      "saved": "Saved on this device"
+      "saved": "Saved on this device",
+      "languageHintLearning": "The language you're learning. The clues can be in yours."
     },
     "issues": {
       "answerMissing": "Type the word for this clue.",
@@ -1004,7 +1031,8 @@
       "helpHint": "Free for them. Takes effect when you share the puzzle.",
       "message": "Message when solved",
       "messagePlaceholder": "Happy birthday, Anna!",
-      "messageNote": "Anyone who looks at the page's code can read it, so keep secrets out of it."
+      "messageNote": "Anyone who looks at the page's code can read it, so keep secrets out of it.",
+      "messagePlaceholderGift": "Happy birthday, Anna! Your present is hidden behind the sofa."
     },
     "preview": {
       "title": "Your grid",
@@ -1065,7 +1093,7 @@
     "faq2Question": "Why doesn't one of my words fit?",
     "faq2Answer": "Words in a grid have to cross, so each one needs a letter in common with another. Add a word that links it up, press Shuffle, or switch to the classic crossword: a scanword also needs room for a clue square in front of every word.",
     "faq3Question": "Where are my crosswords saved?",
-    "faq3Answer": "In this browser, on this device, as you type. Clearing the browser's data deletes them, and they don't show up in another browser.",
+    "faq3Answer": "In this browser as you type and, once you sign in, in your account too, so they show up on your other devices. Crosswords made before signing in join the account.",
     "faq4Question": "Can an answer have a space or a hyphen?",
     "faq4Answer": "No: each answer is one word of letters, because every square holds one letter. Join a phrase into one word (ICECREAM) or pick a single word instead.",
     "print": {
@@ -1077,7 +1105,7 @@
       "footer": "Make your own crossword: {url}"
     },
     "faq5Question": "What does the maker cost?",
-    "faq5Answer": "Making, editing and building the grid are free. Printing costs 5 credits, so the 11 free credits you get every month cover two prints.",
+    "faq5Answer": "Making, editing and building the grid are free. Each PDF print and each publish (a page others solve online) costs 5 credits, so the 11 free credits you get every month cover two.",
     "publish": {
       "title": "Publish your puzzle",
       "titleAgain": "Update your published puzzle",
@@ -1158,6 +1186,133 @@
       "other": "In other languages",
       "solves": "{count, plural, one {Solved # time} other {Solved # times}}",
       "cta": "See crosswords others made"
+    },
+    "useCases": {
+      "title": "Ideas to start from",
+      "subtitle": "The same maker, set up for a class, for kids, for a gift or for a new language, each with a sample to begin with.",
+      "sampleCta": "Start with these words",
+      "sampleGridLabel": "Sample crossword: {title}",
+      "sampleScanwordNote": "In a scanword the clues are inside the grid: each shaded square holds a clue, and its arrow points to the answer.",
+      "moreTitle": "Other ways to use the maker",
+      "toMaker": "Open the crossword maker"
+    }
+  },
+  "CustomUseCases": {
+    "teachers": {
+      "metaTitle": "Crossword Maker for Teachers, Free, With Answer Key",
+      "metaDescription": "Make a vocabulary crossword for your class from your own word list: a printable PDF with an answer key and word bank, or a link students solve online.",
+      "cardTitle": "For teachers",
+      "cardText": "This week's vocabulary, a printable sheet and an answer key.",
+      "hero": {
+        "eyebrow": "Crossword maker for teachers",
+        "title": "Turn this week's words into a <mark>class crossword</mark>",
+        "subtitle": "Paste your vocabulary list with a clue for each word, then print a worksheet with an answer key or send a link.",
+        "lede": "It starts as a classic crossword with the answer key and the word bank on, and checking off for solvers. Change any of it. Just as handy for tutors, parents and anyone running a quiz."
+      },
+      "sampleTitle": "A crossword made for a lesson",
+      "sampleText": "Ten words from a science lesson, with the clues a teacher would write. Start with them and swap in your own.",
+      "whyTitle": "Why it works in class",
+      "why1Title": "Your words, your clues",
+      "why1": "Students practise exactly the words you taught, defined the way you explained them, not a random list.",
+      "why2Title": "Print it or share it",
+      "why2": "A PDF with the grid, the clues, a word bank and an answer key page, or a link each student solves on a phone or a computer.",
+      "why3Title": "Any subject, any language",
+      "why3": "Science terms, historical figures, a foreign language's vocabulary: any language and alphabet works, with 5 to 50 words.",
+      "faq1Question": "Can I print a crossword with an answer key?",
+      "faq1Answer": "Yes. The PDF has the grid and the clues for students and, with the answer key on (it is, on this page), a last page with the solved grid. A print costs 5 credits; the 11 free credits each month cover two.",
+      "faq2Question": "How many words should a class crossword have?",
+      "faq2Answer": "Between 10 and 20 suits most lessons: enough to practise, short enough to finish in class. The maker takes 5 to 50, and long words cross more easily than short ones.",
+      "faq3Question": "Can students solve it online?",
+      "faq3Answer": "Yes: publish it and share the link. Students solve it in the browser without an account, and you see their names and times. Checking and revealing start off on this page, so the work is theirs; you can turn them on.",
+      "faq4Question": "Can I reuse a crossword next year?",
+      "faq4Answer": "Your crosswords are saved as you type, in this browser, and in your account once you sign in. Open one, change a few words, and print or publish it again."
+    },
+    "kids": {
+      "metaTitle": "Crossword Maker for Kids: Easy Puzzles With Your Words",
+      "metaDescription": "Make an easy crossword for children with words they know: names, pets, favourite animals or spelling words. Free to make; print it or play it on a phone.",
+      "cardTitle": "For kids",
+      "cardText": "Easy crosswords with words a child knows, and a word bank for help.",
+      "hero": {
+        "eyebrow": "Crosswords for kids",
+        "title": "An easy crossword made of <mark>words they know</mark>",
+        "subtitle": "Their friends' names, the family pet, this week's spelling words: type them in with a simple clue each.",
+        "lede": "It starts as a classic crossword with the word bank on, so young solvers can pick from the list, and with check and reveal allowed. Grown-ups who like an easy puzzle are welcome too."
+      },
+      "sampleTitle": "A crossword for young solvers",
+      "sampleText": "Ten animals with clues a child can read. Use them as they are, or swap in your own.",
+      "whyTitle": "Why kids like it",
+      "why1Title": "Words from their world",
+      "why1": "A puzzle about their own family, class or favourite things is far more fun than one about strangers.",
+      "why2Title": "Help when they need it",
+      "why2": "The word bank lists every answer, and on a shared link they can check a letter or reveal a word, free.",
+      "why3Title": "On paper or on a tablet",
+      "why3": "Print it for a car trip or a rainy afternoon, or send a link to play on a phone or a tablet.",
+      "faq1Question": "What age is this for?",
+      "faq1Answer": "Any child who can read short words, roughly from age six. Use short, familiar words and simple clues for the youngest, and add longer words as they grow.",
+      "faq2Question": "How do I make it easier?",
+      "faq2Answer": "Fewer words (8 to 12), short clues, the word bank on, and check and reveal allowed. A classic crossword is easier to read than a scanword.",
+      "faq3Question": "Do kids need an account to play?",
+      "faq3Answer": "No. Anyone with the link plays it in the browser, free, with no sign-up.",
+      "faq4Question": "Can I put my child's name in it?",
+      "faq4Answer": "Yes, but answers and messages can be read by anyone with the link, so keep surnames, addresses and school names out of a puzzle you share."
+    },
+    "gifts": {
+      "metaTitle": "Birthday Crossword Maker: a Personal Puzzle Gift",
+      "metaDescription": "Make a personal crossword for a birthday, an anniversary or a party, full of memories and inside jokes, with a message that appears when it is solved.",
+      "cardTitle": "For gifts and parties",
+      "cardText": "Memories and inside jokes, with a message that shows when it's solved.",
+      "hero": {
+        "eyebrow": "A crossword as a gift",
+        "title": "A crossword about <mark>someone you love</mark>",
+        "subtitle": "Fill it with shared memories, nicknames and inside jokes, and leave a message that appears the moment it's solved.",
+        "lede": "For birthdays, anniversaries, weddings, a farewell at work or a treasure hunt. The message field is open from the start: write what they'll see at the end."
+      },
+      "sampleTitle": "A birthday crossword",
+      "sampleText": "A birthday scanword whose message sends the solver to the real present. Start with it and make it about your person.",
+      "whyTitle": "Why it makes a good gift",
+      "why1Title": "Only they can solve it",
+      "why1": "Clues like ‘Where we met’ or ‘Your first car’ make a puzzle nobody else could have made.",
+      "why2Title": "A surprise at the end",
+      "why2": "The message appears when the last letter is in: a birthday wish, a riddle, or where the present is hidden.",
+      "why3Title": "Wrap it or send it",
+      "why3": "Print it for a card or a frame, or send a link they solve on their phone, wherever they are.",
+      "faq1Question": "Can I add a message that appears when it's solved?",
+      "faq1Answer": "Yes: write it under ‘Message when solved’. It appears on the shared page when the puzzle is complete. It travels with the page, so it is no secret from anyone who reads the page's code.",
+      "faq2Question": "What makes good clues for a personal crossword?",
+      "faq2Answer": "Moments only the two of you know: places, nicknames, a favourite dish, the name of a pet. Mix in a few easy ones so the solver gets going.",
+      "faq3Question": "Can I print it for a card?",
+      "faq3Answer": "Yes, as a PDF with the grid and the clues, and an answer key page if you like. A print costs 5 credits; the free credits each month cover two prints or links.",
+      "faq4Question": "Can a group solve it at a party?",
+      "faq4Answer": "Share the link and everyone plays on their own phone, and you see who finished and how fast. Or print copies and race on paper."
+    },
+    "learners": {
+      "metaTitle": "Vocabulary Crossword Maker for Language Learners",
+      "metaDescription": "Make a vocabulary crossword in the language you're learning: answers in Spanish, French, Japanese or any other language, clues in yours. Free to make.",
+      "cardTitle": "For language learners",
+      "cardText": "New words in the language you're learning, with clues in your own.",
+      "hero": {
+        "eyebrow": "Vocabulary crosswords",
+        "title": "Learn new words with a <mark>crossword you made</mark>",
+        "subtitle": "Answers in the language you're learning, clues in yours or in that one. Any language and alphabet works.",
+        "lede": "Pick the puzzle's language first: it can be any language, not only the site's. The word bank and check and reveal start on, so every mistake becomes practice. For students, teachers and self-learners alike."
+      },
+      "sampleTitle": "A vocabulary crossword",
+      "sampleText": "Ten Spanish food words with English clues. Start with them, or put in the words from your own course.",
+      "whyTitle": "Why it helps words stick",
+      "why1Title": "Recall, not just recognition",
+      "why1": "Writing a word letter by letter from its meaning fixes its spelling far better than ticking it off a list.",
+      "why2Title": "Any language, any alphabet",
+      "why2": "Accents, Cyrillic, Arabic, Devanagari, Japanese kana: letters are counted the way the language writes them.",
+      "why3Title": "Swap puzzles with a partner",
+      "why3": "Make a crossword for a classmate or a language partner, and solve theirs. Share it with a link.",
+      "faq1Question": "Can the clues be in a different language from the answers?",
+      "faq1Answer": "Yes. The answers must be in the puzzle's language; the clues can be in any language. Translating from your language into the new one is a classic exercise.",
+      "faq2Question": "Which languages can I make a crossword in?",
+      "faq2Answer": "Any. The site's 33 languages keep their spelling rules, and any other language is split into letters as it is written. Choose it under ‘Puzzle language’.",
+      "faq3Question": "How do I type letters my keyboard doesn't have?",
+      "faq3Answer": "Add a keyboard for that language on your phone or computer. When you solve a shared puzzle in a language the site has no keyboard for, a field opens your device's own keyboard.",
+      "faq4Question": "What should go in a vocabulary crossword?",
+      "faq4Answer": "Words from one lesson or theme, 10 to 20 of them, each a single word with no spaces. Mix the lengths: long words cross more easily."
     }
   }
 }

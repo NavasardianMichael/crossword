@@ -21,7 +21,7 @@ export const jakZrobicKrzyzowke: Guide = {
     'generator krzyzowek',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-12-08',
   intro: [
     'Jak zrobić krzyżówkę, którą naprawdę da się rozwiązać? Ręcznie zajmuje to więcej czasu, niż się wydaje. Znalezienie słów, które ładnie się krzyżują, to łamigłówka sama w sobie, a potem trzeba jeszcze do każdego napisać uczciwe hasło. Generator krzyżówek online zdejmuje z ciebie układanie diagramu, więc możesz się skupić na tym, co najważniejsze: o czym ma być krzyżówka i dla kogo.',
     'W tym poradniku krok po kroku pokazujemy, jak zrobić krzyżówkę online – od pierwszego wyboru do gotowego diagramu, który rozwiążesz na telefonie, wyślesz znajomym albo wydrukujesz dla klasy. Podpowiadamy też, po czym poznać dobre hasło, żeby słabą krzyżówkę odróżnić od dobrej, zanim zobaczy ją ktokolwiek inny.',
@@ -178,7 +178,7 @@ export const jakZrobicKrzyzowke: Guide = {
     {
       question: 'Czy mogę wpisać własne słowa i hasła?',
       answer:
-        'Na razie nie. Słowa i hasła powstają dla wybranego tematu i poziomu, a potem sprawdza je kod. Ty decydujesz o rodzaju krzyżówki, temacie, rozmiarze i poziomie trudności.',
+        'Tak, w [kreatorze krzyżówek](/custom): wpisz albo wklej swoje słowa i hasła, w dowolnym języku, a każde słowo zostanie wpasowane w diagram. Krzyżówki opisane w tym poradniku to ten drugi rodzaj: ich słowa i hasła powstają dla wybranego tematu i poziomu, a potem sprawdza je kod. Zobacz [krzyżówka z własnymi hasłami](/guides/krzyzowka-z-wlasnymi-haslami).',
     },
     {
       question: 'Czy krzyżówkę da się wydrukować?',

@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest'
 import { isLocale, type Locale, LOCALES } from '@i18n/config'
 import { normalizeWord } from '@constants/alphabet'
 import { TOPICS } from '@constants/puzzle'
-import { guidePath, INDEXABLE_ROUTES, ROUTES, topicPath } from '@constants/routes'
+import { CUSTOM_USE_CASES, customUseCasePath, guidePath, INDEXABLE_ROUTES, ROUTES, topicPath } from '@constants/routes'
 import { GUIDES, guideSubject, guideTexts, wordCount } from '@content/index'
 import { GUIDE_LOCALES } from '@content/locales'
 import { type Guide,GUIDE_TOPICS } from '@content/types'
@@ -36,6 +36,7 @@ const linkable = (locale: Locale): Set<string> =>
   new Set<string>([
     ...INDEXABLE_ROUTES.map((key) => ROUTES[key]),
     ...TOPICS.map(topicPath),
+    ...CUSTOM_USE_CASES.map(customUseCasePath),
     ROUTES.guides,
     ...(GUIDES[locale] ?? []).map((guide) => guidePath(guide.slug)),
   ])

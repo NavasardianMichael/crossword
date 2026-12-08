@@ -21,7 +21,7 @@ export const crearCrucigrama: Guide = {
     'crusigrama online',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-12-08',
   intro: [
     'Crear un crucigrama a mano lleva bastante más tiempo del que parece. Encajar palabras que se crucen bien ya es un pasatiempo en sí mismo, y escribir para cada una una definición justa, ni demasiado obvia ni imposible, es un segundo pasatiempo encima del primero. Un generador de crucigramas se encarga de la parte mecánica para que tú te dediques a lo importante: de qué va el crucigrama y para quién es.',
     'En esta guía verás, paso a paso, cómo hacer un crucigrama online en Crucigramas IA: desde la primera elección hasta una cuadrícula terminada que puedes resolver en el móvil, mandar a un amigo o imprimir para clase. Y, de paso, qué distingue un buen crucigrama de uno flojo, algo útil incluso si los sigues haciendo con lápiz y papel cuadriculado.',
@@ -178,7 +178,7 @@ export const crearCrucigrama: Guide = {
     {
       question: '¿Puedo escribir mis propias palabras y definiciones?',
       answer:
-        'Por ahora no. Las palabras y las definiciones se escriben para el tema y la dificultad que eliges, y el código las revisa. Lo que tú decides es el formato, el tema, el tamaño y la dificultad.',
+        'Sí, con el [creador de crucigramas](/custom): escribe o pega tus palabras y tus definiciones, en cualquier idioma, y cada palabra se encaja en la cuadrícula. Los crucigramas de esta guía son la otra modalidad: sus palabras y definiciones se escriben para el tema y la dificultad que eliges, y el código las revisa. Lo explicamos en [un crucigrama con tus propias palabras](/guides/crucigrama-con-tus-propias-palabras).',
     },
     {
       question: '¿Cómo imprimo el crucigrama con las respuestas?',

@@ -69,7 +69,10 @@ export const useCustomEditorStoreBase = create<CustomEditorState & CustomEditorA
       }
 
       const actions: CustomEditorActions = {
-        startNew: (lang) => reset(newProject(lang, signedInUser()), 'ready', false),
+        startNew: (lang, start) => {
+          reset({ ...newProject(lang, signedInUser()), ...start }, 'ready', false)
+          if (start && hasContent(get().project!)) touched()
+        },
 
         open: async (id) => {
           reset(null, 'loading', false)

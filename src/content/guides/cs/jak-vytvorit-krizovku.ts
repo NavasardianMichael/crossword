@@ -21,7 +21,7 @@ export const jakVytvoritKrizovku: Guide = {
     'generator krizovek',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-12-08',
   intro: [
     'Jak vytvořit křížovku, která se dá opravdu vyluštit? Ručně to zabere víc času, než by člověk čekal. Najít slova, která se pěkně kříží, je samo o sobě hlavolam, a k tomu je potřeba ke každému napsat férovou legendu. Generátor křížovek online za vás poskládá mřížku, takže se můžete soustředit na to podstatné: o čem křížovka bude a pro koho.',
     'V tomhle návodu projdeme krok za krokem, jak vytvořit křížovku online – od první volby po hotovou mřížku, kterou vyluštíte na telefonu, pošlete kamarádům nebo vytisknete pro třídu. Poradíme také, podle čeho poznat dobrou legendu, abyste slabou křížovku odhalili dřív, než ji uvidí někdo další.',
@@ -178,7 +178,7 @@ export const jakVytvoritKrizovku: Guide = {
     {
       question: 'Můžu zadat vlastní slova a legendy?',
       answer:
-        'Zatím ne. Slova a legendy vznikají pro zvolené téma a obtížnost a pak je kontroluje kód. Vy vybíráte typ křížovky, téma, velikost a obtížnost.',
+        'Ano, v [tvůrci křížovek](/custom): napište nebo vložte svá slova a legendy, v jakémkoli jazyce, a každé slovo se poskládá do mřížky. Křížovky popsané v tomhle návodu jsou ten druhý druh: jejich slova a legendy vznikají pro zvolené téma a obtížnost a pak je kontroluje kód. Viz [křížovka z vlastních slov](/guides/krizovka-z-vlastnich-slov).',
     },
     {
       question: 'Dá se křížovka vytisknout?',

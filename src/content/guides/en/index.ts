@@ -2,6 +2,8 @@ import { arabicCrossword } from './arabic-crossword'
 import { armenianCrossword } from './armenian-crossword'
 import { bengaliCrossword } from './bengali-crossword'
 import { chineseCrossword } from './chinese-crossword'
+import { crosswordGift } from './crossword-gift'
+import { crosswordInAnyLanguage } from './crossword-in-any-language'
 import { crosswordsForTeachers } from './crosswords-for-teachers'
 import { czechCrossword } from './czech-crossword'
 import { dutchCrossword } from './dutch-crossword'
@@ -18,6 +20,7 @@ import { indonesianCrossword } from './indonesian-crossword'
 import { italianCrossword } from './italian-crossword'
 import { japaneseCrossword } from './japanese-crossword'
 import { koreanCrossword } from './korean-crossword'
+import { makeACrosswordWithYourOwnWords } from './make-a-crossword-with-your-own-words'
 import { malayCrossword } from './malay-crossword'
 import { marathiCrossword } from './marathi-crossword'
 import { persianCrossword } from './persian-crossword'
@@ -34,6 +37,7 @@ import { thaiCrossword } from './thai-crossword'
 import { ukrainianCrossword } from './ukrainian-crossword'
 import { urduCrossword } from './urdu-crossword'
 import { vietnameseCrossword } from './vietnamese-crossword'
+import { vocabularyCrossword } from './vocabulary-crossword'
 import type { Guide } from '../../types'
 
 /** English guides, in the order the hub lists them. */
@@ -42,6 +46,10 @@ export const guides: readonly Guide[] = [
   howToSolveCrosswords,
   scanwordArrowwordPuzzles,
   crosswordsForTeachers,
+  makeACrosswordWithYourOwnWords,
+  crosswordGift,
+  vocabularyCrossword,
+  crosswordInAnyLanguage,
   hungarianCrossword,
   ukrainianCrossword,
   romanianCrossword,

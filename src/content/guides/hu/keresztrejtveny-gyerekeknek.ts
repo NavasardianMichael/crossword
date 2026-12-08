@@ -21,7 +21,7 @@ export const keresztrejtvenyGyerekeknek: Guide = {
     'rejtvény gyerekeknek',
   ],
   published: '2026-11-23',
-  updated: '2026-11-29',
+  updated: '2026-12-08',
   intro: [
     'A keresztrejtvény gyerekeknek az egyik legegyszerűbb módja annak, hogy a szókincs, a helyesírás és a szövegértés úgy kerüljön be az órába, hogy közben senki ne érezze feladatnak. A rejtvénynek világos célja van, azonnal visszajelez, és ugyanolyan jó egyedül fejteni, mint párban. Működik alsó tagozaton, a magyart idegen nyelvként tanulóknál és otthon, a konyhaasztalnál is.',
     'Ezt az útmutatót tanítóknak, tanároknak, szülőknek és mindenkinek írtuk, aki nyelvet tanít vagy tanul. Megmutatjuk, hogyan válaszd ki a korosztálynak megfelelő szintet, hogyan nyomtass keresztrejtvényt megoldással, hogyan építsd be az órába, és miben segít a rejtvény a nyelvtanulóknak.',
@@ -161,7 +161,7 @@ export const keresztrejtvenyGyerekeknek: Guide = {
     {
       question: 'Beírhatom a saját szólistámat?',
       answer:
-        'Nem, saját szólistát nem lehet megadni. A témát, a méretet és a nehézséget választod meg, és a szavak ezekhez készülnek.',
+        'Igen, a [keresztrejtvény-készítővel](/custom/teachers): írd be vagy illeszd be a szavaidat, mindegyikhez egy meghatározással, és minden szó helyet kap a rácsban, kérésre megoldókulccsal és szólistával. Az ezen az oldalon leírt témarejtvények szavai neked készülnek, és ismétlésre, általános szókincsgyakorlásra valók. Lásd: [szókincs-keresztrejtvény órára](/guides/szokincs-keresztrejtveny).',
     },
     {
       question: 'Hogyan nyomtatok rejtvényt megfejtés nélkül?',
