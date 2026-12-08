@@ -179,5 +179,5 @@ export const keresztrejtvenyGyerekeknek: Guide = {
         'Válassz kis méretet és könnyű szintet, és fejtsétek együtt. A könnyű meghatározások gyakori szavakat és egyenes megfogalmazást használnak, de nem kifejezetten kisgyerekeknek készülnek, ezért sokat segít, ha egy felnőtt felolvassa őket.',
     },
   ],
-  related: ['make', 'language-hu', 'solve'],
+  related: ['make', 'vocabulary', 'language-hu', 'solve'],
 }

@@ -176,5 +176,5 @@ export const krizovkyProDeti: Guide = {
         'Ano, v [tvůrci pro učitele](/custom/teachers): napište nebo vložte slova z hodiny s legendou ke každému a tvůrce je poskládá do mřížky, se seznamem slov a řešením, pokud o ně stojíte. Jak na to, popisujeme v návodu [křížovka se slovíčky](/guides/krizovka-se-slovicky). Křížovky na zvolené téma z tohoto návodu vznikají pro vás a hodí se na opakování a běžnou slovní zásobu.',
     },
   ],
-  related: ['make', 'solve', 'language-cs'],
+  related: ['make', 'vocabulary', 'solve', 'language-cs'],
 }

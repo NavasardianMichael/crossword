@@ -196,5 +196,5 @@ export const goraKorsord: Guide = {
       answer: 'Nej. Varje enhet minns orden den har visat, och varje nytt korsord lämnar dem utanför.',
     },
   ],
-  related: ['solve', 'scanword', 'teachers'],
+  related: ['own-words', 'solve', 'scanword', 'teachers'],
 }

@@ -204,5 +204,5 @@ export const kreuzwortraetselErstellen: Guide = {
       answer: 'Nein. Dein Gerät merkt sich die Wörter, die es dir gezeigt hat, und jedes neue Rätsel lässt sie weg.',
     },
   ],
-  related: ['solve', 'scanword', 'teachers'],
+  related: ['own-words', 'solve', 'scanword', 'teachers'],
 }

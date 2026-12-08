@@ -195,5 +195,5 @@ export const jakZrobicKrzyzowke: Guide = {
       answer: 'Nie. Każde urządzenie pamięta słowa, które już pokazało, i każda nowa krzyżówka je pomija.',
     },
   ],
-  related: ['solve', 'scanword', 'teachers'],
+  related: ['own-words', 'solve', 'scanword', 'teachers'],
 }

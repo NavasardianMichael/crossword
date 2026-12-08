@@ -203,5 +203,5 @@ export const creerDesMotsCroises: Guide = {
       answer: 'Non. Chaque appareil retient les mots qu’il a montrés, et chaque nouvelle grille les laisse de côté.',
     },
   ],
-  related: ['solve', 'scanword', 'teachers', 'language-fr'],
+  related: ['own-words', 'solve', 'scanword', 'teachers', 'language-fr'],
 }

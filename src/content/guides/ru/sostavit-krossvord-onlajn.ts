@@ -196,5 +196,5 @@ export const sostavitKrossvordOnlajn: Guide = {
         'Нет. Устройство запоминает показанные слова, и каждый новый кроссворд их исключает. Если очистить данные сайта в браузере, список начнётся заново.',
     },
   ],
-  related: ['solve', 'scanword', 'teachers'],
+  related: ['own-words', 'solve', 'scanword', 'teachers'],
 }

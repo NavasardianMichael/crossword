@@ -176,5 +176,5 @@ export const krzyzowkiDlaDzieci: Guide = {
         'Tak, w [kreatorze dla nauczycieli](/custom/teachers): wpisz albo wklej słowa z lekcji z hasłem do każdego, a kreator wpasuje je w diagram, z listą słów i rozwiązaniem, jeśli ich chcesz. Jak to zrobić, opisujemy w poradniku [krzyżówka ze słówkami](/guides/krzyzowka-ze-slowkami). Krzyżówki na wybrany temat z tego poradnika powstają dla ciebie i sprawdzają się przy powtórkach i ogólnym słownictwie.',
     },
   ],
-  related: ['make', 'solve', 'language-pl'],
+  related: ['make', 'vocabulary', 'solve', 'language-pl'],
 }

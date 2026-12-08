@@ -204,5 +204,5 @@ export const kruiswoordpuzzelMaken: Guide = {
       answer: 'Nee. Je apparaat onthoudt de woorden die het je heeft laten zien, en elke nieuwe puzzel laat ze weg.',
     },
   ],
-  related: ['solve', 'scanword', 'teachers'],
+  related: ['own-words', 'solve', 'scanword', 'teachers'],
 }

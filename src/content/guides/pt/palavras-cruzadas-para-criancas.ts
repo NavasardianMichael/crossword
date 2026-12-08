@@ -169,5 +169,5 @@ export const palavrasCruzadasParaCriancas: Guide = {
         'Sim. As dicas são escritas de forma nativa em português, não traduzidas, e o nível fácil usa vocabulário frequente. É um treino de vocabulário muito completo.',
     },
   ],
-  related: ['make', 'language-pt', 'scanword'],
+  related: ['make', 'vocabulary', 'language-pt', 'scanword'],
 }

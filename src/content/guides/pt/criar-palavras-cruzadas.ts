@@ -195,5 +195,5 @@ export const criarPalavrasCruzadas: Guide = {
       answer: 'Não. Cada aparelho lembra as palavras que já mostrou, e toda grade nova as deixa de fora.',
     },
   ],
-  related: ['solve', 'scanword', 'teachers'],
+  related: ['own-words', 'solve', 'scanword', 'teachers'],
 }

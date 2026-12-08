@@ -197,5 +197,5 @@ export const khachbarKazmel: Guide = {
       answer: 'Ոչ։ Ձեր սարքը հիշում է արդեն ցույց տրված բառերը, և յուրաքանչյուր նոր խաչբառ դրանք շրջանցում է։',
     },
   ],
-  related: ['solve', 'scanword', 'teachers', 'language-hy'],
+  related: ['own-words', 'solve', 'scanword', 'teachers', 'language-hy'],
 }

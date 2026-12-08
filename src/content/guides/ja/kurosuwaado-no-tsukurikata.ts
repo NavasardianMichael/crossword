@@ -195,5 +195,5 @@ export const kurosuwaadoNoTsukurikata: Guide = {
       answer: '出てきません。端末はすでに見せた言葉を覚えていて、新しいパズルではそれを外します。',
     },
   ],
-  related: ['solve', 'scanword', 'teachers'],
+  related: ['own-words', 'solve', 'scanword', 'teachers'],
 }

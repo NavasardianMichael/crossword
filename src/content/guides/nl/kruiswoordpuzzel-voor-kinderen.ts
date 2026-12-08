@@ -181,5 +181,5 @@ export const kruiswoordpuzzelVoorKinderen: Guide = {
         'Meld hem via “Meld een hint” in het puzzelmenu. Gemelde hints worden bekeken en uit de roulatie gehaald. Voor de les zelf maak je gewoon een nieuwe puzzel.',
     },
   ],
-  related: ['make', 'solve', 'language-nl'],
+  related: ['make', 'vocabulary', 'solve', 'language-nl'],
 }

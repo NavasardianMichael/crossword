@@ -168,5 +168,5 @@ export const crucigramasParaNinos: Guide = {
         'Sí. Las definiciones están escritas de forma nativa en español, no traducidas, y la dificultad fácil usa vocabulario frecuente. Es una práctica de vocabulario muy completa.',
     },
   ],
-  related: ['make', 'language-es', 'scanword'],
+  related: ['make', 'vocabulary', 'language-es', 'scanword'],
 }

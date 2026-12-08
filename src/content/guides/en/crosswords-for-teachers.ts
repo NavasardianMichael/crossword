@@ -200,5 +200,5 @@ export const crosswordsForTeachers: Guide = {
         'Your first puzzle each month is free, with no account needed. After that there are one-time credit packs, with no subscription, and students opening a puzzle you shared never pay. See the [credits page](/credits) for details.',
     },
   ],
-  related: ['make', 'solve', 'scanword'],
+  related: ['make', 'vocabulary', 'solve', 'scanword'],
 }

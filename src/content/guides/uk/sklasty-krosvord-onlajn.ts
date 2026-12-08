@@ -195,5 +195,5 @@ export const sklastyKrosvordOnlajn: Guide = {
       answer: 'Ні. Кожен пристрій пам’ятає слова, які вже показував, і кожен новий кросворд їх оминає.',
     },
   ],
-  related: ['solve', 'scanword', 'teachers'],
+  related: ['own-words', 'solve', 'scanword', 'teachers'],
 }

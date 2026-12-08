@@ -195,5 +195,5 @@ export const keresztrejtvenyKeszites: Guide = {
       answer: 'Nem. Minden eszköz megjegyzi, milyen szavakat mutatott már, és minden új rejtvény kihagyja őket.',
     },
   ],
-  related: ['solve', 'scanword', 'teachers'],
+  related: ['own-words', 'solve', 'scanword', 'teachers'],
 }

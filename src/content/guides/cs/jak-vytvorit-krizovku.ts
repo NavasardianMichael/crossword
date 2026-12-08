@@ -195,5 +195,5 @@ export const jakVytvoritKrizovku: Guide = {
       answer: 'Ne. Každé zařízení si pamatuje slova, která už ukázalo, a každá nová křížovka je vynechá.',
     },
   ],
-  related: ['solve', 'scanword', 'teachers'],
+  related: ['own-words', 'solve', 'scanword', 'teachers'],
 }

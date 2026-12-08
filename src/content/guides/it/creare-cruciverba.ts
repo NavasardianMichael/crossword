@@ -203,5 +203,5 @@ export const creareCruciverba: Guide = {
       answer: 'No. Ogni dispositivo ricorda le parole che ha mostrato, e ogni schema nuovo le lascia fuori.',
     },
   ],
-  related: ['solve', 'scanword', 'teachers', 'language-it'],
+  related: ['own-words', 'solve', 'scanword', 'teachers', 'language-it'],
 }

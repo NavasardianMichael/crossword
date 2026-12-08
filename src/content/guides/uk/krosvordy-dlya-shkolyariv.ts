@@ -166,5 +166,5 @@ export const krosvordyDlyaShkolyariv: Guide = {
         'Перший кросворд щомісяця безкоштовний, без реєстрації. Далі можна разово купити кредити, без підписки, а відкриття спільного кросворда завжди безкоштовне. Подробиці — на [сторінці кредитів](/credits).',
     },
   ],
-  related: ['make', 'solve', 'language-uk'],
+  related: ['make', 'vocabulary', 'solve', 'language-uk'],
 }

@@ -176,5 +176,5 @@ export const krossvordyDlyaShkolnikov: Guide = {
         'Первый кроссворд каждый месяц бесплатный, без аккаунта. Дальше — разовые пакеты кредитов, без подписки; ученикам, которые открывают кроссворд по ссылке, ничего платить не нужно. Подробнее — на странице [кредитов](/credits).',
     },
   ],
-  related: ['make', 'solve', 'language-ru'],
+  related: ['make', 'vocabulary', 'solve', 'language-ru'],
 }

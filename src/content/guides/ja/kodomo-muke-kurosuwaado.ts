@@ -178,5 +178,5 @@ export const kodomoMukeKurosuwaado: Guide = {
         '毎月最初の一枚は無料で、登録はいりません。それ以降はクレジットを一回きりで購入でき、定期購読ではありません。共有されたパズルを開くのはいつでも無料です。詳しくは[クレジットのページ](/credits)をご覧ください。',
     },
   ],
-  related: ['make', 'solve', 'language-ja'],
+  related: ['make', 'vocabulary', 'solve', 'language-ja'],
 }

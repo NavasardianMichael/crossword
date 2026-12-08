@@ -54,13 +54,6 @@ turned down; a turned-down one can leave a line under "Decided against" so it is
 - **Suggested:** reword to "11 free credits every month (a medium puzzle)", with a `updated` bump, a
   group of languages at a time.
 
-### Link the older guides to the new maker guides (2026-12-09) — small
-
-- **Why:** the make and teachers guides now mention the maker in a sentence, but their `related` lists
-  (`['solve','scanword','teachers']`, `['make','solve','scanword']`) don't include `own-words` or
-  `vocabulary`, so the guide footer doesn't lead there.
-- **Suggested:** add `own-words` to make's `related` and `vocabulary` to teachers', in every guide language.
-
 ## Codebase and tooling
 
 ### A dev script for a signed-in, verified test user (2026-12-08) — small

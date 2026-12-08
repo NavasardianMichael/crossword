@@ -195,5 +195,5 @@ export const crearCrucigrama: Guide = {
       answer: 'No. Cada dispositivo recuerda las palabras que ya mostró, y cada crucigrama nuevo las deja fuera.',
     },
   ],
-  related: ['solve', 'scanword', 'teachers'],
+  related: ['own-words', 'solve', 'scanword', 'teachers'],
 }

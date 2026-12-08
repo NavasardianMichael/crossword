@@ -197,5 +197,5 @@ export const khachbarDprocakanneriHamar: Guide = {
         'Նույն սարքում ստեղծված խաչբառերում՝ ոչ, քանի որ սարքը հիշում է արդեն ցույց տրված բառերը։ Այսպես ամեն շաբաթ կարող եք նոր խաչբառ տալ՝ առանց վախենալու, որ աշակերտներն արդեն գիտեն պատասխանները։',
     },
   ],
-  related: ['make', 'solve', 'language-hy'],
+  related: ['make', 'vocabulary', 'solve', 'language-hy'],
 }

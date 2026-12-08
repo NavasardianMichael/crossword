@@ -173,5 +173,5 @@ export const motsCroisesPourEnfants: Guide = {
         'Signalez-la depuis le menu de la grille. Les définitions signalées sont relues et retirées. Les consignes données à l’intelligence artificielle écartent déjà la politique, les drames et la grossièreté.',
     },
   ],
-  related: ['make', 'solve', 'language-fr'],
+  related: ['make', 'vocabulary', 'solve', 'language-fr'],
 }

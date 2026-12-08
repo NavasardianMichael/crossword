@@ -181,5 +181,5 @@ export const kreuzwortraetselFuerSchueler: Guide = {
         'Melde sie über „Frage melden“ im Rätselmenü. Gemeldete Fragen werden geprüft und aussortiert. Für die Stunde selbst kannst du einfach ein neues Rätsel erstellen.',
     },
   ],
-  related: ['make', 'solve', 'language-de'],
+  related: ['make', 'vocabulary', 'solve', 'language-de'],
 }

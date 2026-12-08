@@ -173,5 +173,5 @@ export const cruciverbaPerBambini: Guide = {
         'Segnalala dal menu dello schema: le definizioni segnalate vengono controllate e ritirate. Le istruzioni date all’intelligenza artificiale escludono già politica, tragedie e volgarità.',
     },
   ],
-  related: ['make', 'solve', 'language-it'],
+  related: ['make', 'vocabulary', 'solve', 'language-it'],
 }

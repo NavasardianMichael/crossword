@@ -191,5 +191,5 @@ export const howToMakeACrossword: Guide = {
       answer: 'No. Each device remembers the words it has shown, and every new puzzle leaves them out.',
     },
   ],
-  related: ['solve', 'scanword', 'teachers'],
+  related: ['own-words', 'solve', 'scanword', 'teachers'],
 }

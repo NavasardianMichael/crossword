@@ -179,5 +179,5 @@ export const korsordForBarn: Guide = {
         'Välj liten storlek och lätt nivå och lös tillsammans. Ledtrådarna på lätt nivå använder vanliga ord och raka definitioner, men de är skrivna för alla åldrar, så en vuxen som läser högt gör det lättare.',
     },
   ],
-  related: ['make', 'language-sv', 'solve'],
+  related: ['make', 'vocabulary', 'language-sv', 'solve'],
 }
