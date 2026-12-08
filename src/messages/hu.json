@@ -98,7 +98,9 @@
     "customTitle": "Keresztrejtvény készítése saját szavakból, online",
     "customDescription": "Írd be a szavaidat és a meghatározásokat, és kapsz egy keresztrejtvényt vagy skandináv rejtvényt, amelyben minden szó a helyére kerül, bármilyen nyelven. Ingyen elkészítheted és szerkesztheted.",
     "customEditTitle": "Rejtvény szerkesztése",
-    "customPuzzleDescription": "{count, plural, one {# szavas} other {# szavas}} {format, select, scanword {skandináv rejtvény} other {keresztrejtvény}}, a készítője állította össze. Fejtsd meg ingyen online, telefonon vagy számítógépen."
+    "customPuzzleDescription": "{count, plural, one {# szavas} other {# szavas}} {format, select, scanword {skandináv rejtvény} other {keresztrejtvény}}, a készítője állította össze. Fejtsd meg ingyen online, telefonon vagy számítógépen.",
+    "customGalleryTitle": "Játékosok által készített rejtvények – fejtsd meg ingyen",
+    "customGalleryDescription": "Játékosok saját szavaikkal és meghatározásaikkal készített nyilvános keresztrejtvényei és svédrejtvényei. Fejtsd meg ingyen a böngészőben, vagy készíts sajátot."
   },
   "Formats": {
     "classic": {
@@ -757,7 +759,8 @@
           "Eltároljuk a létrehozott rejtvényeket, hogy a megosztott link ugyanazt a rácsot nyissa meg. Amikor jelentesz egy meghatározást, eltároljuk a jelentést az IP-címed egyirányú kivonatával (hash), kizárólag azért, hogy egy személy ne tudjon egyedül kivonni egy meghatározást. Névtelenül számoljuk a rejtvények teljesítését is a nehézség finomításához.",
           "Ahhoz, hogy minden eszköz megkaphassa a havi ingyenes kreditjeit, az oldal elhelyez egy véletlenszerű azonosítót tartalmazó sütit. Minden ingyenes kreditekkel fizetett rejtvény esetén elmentjük ezt az azonosítót és az IP-címed egyirányú kivonatát.",
           "Amikor közzéteszel egy általad készített rejtvényt, eltároljuk a szavait, meghatározásait, címét és egyéb kiegészítőit, hogy a linkje működjön, az eszközöd véletlenszerű azonosítójával (vagy a fiókoddal) együtt, hogy csak te frissíthesd és láthasd az eredményeit. Amikor megfejtesz egy közzétett rejtvényt, megőrizzük az idődet, azt, hogy felfedtél-e betűket, és – csak ha beírsz egyet – a megadott nevedet; ezeket a rejtvény készítője látja. Eszközönként egy megfejtést őrzünk meg, az eszköz azonosítójának egyirányú kivonatához kötve.",
-          "Ha be vagy jelentkezve, az éppen készülő rejtvényeidet a fiókodban is tároljuk, hogy minden eszközödön megnyíljanak; ha törölsz egyet, onnan is törlődik. Az egy eszközről a bejelentkezésed előtt közzétett rejtvények a bejelentkezéskor a fiókodhoz kerülnek."
+          "Ha be vagy jelentkezve, az éppen készülő rejtvényeidet a fiókodban is tároljuk, hogy minden eszközödön megnyíljanak; ha törölsz egyet, onnan is törlődik. Az egy eszközről a bejelentkezésed előtt közzétett rejtvények a bejelentkezéskor a fiókodhoz kerülnek.",
+          "Ha egy közzétett rejtvényedet nyilvánossá teszed, megjelenhet a galériánkban és a keresési találatok között, a címével és azzal, hányszor fejtették meg; bármikor visszaállíthatod privátra, és a linkje továbbra is működik. Ha jelentesz egy közzétett rejtvényt, a jelentést az IP-címed egyirányú hash-ével együtt tároljuk, és a jelentett rejtvény kikerülhet a galériából."
         ]
       },
       {
@@ -1123,6 +1126,38 @@
       "nameSaved": "Kész: a készítő látni fogja a nevedet és az idődet.",
       "shareText": "Meg tudod fejteni ezt a keresztrejtvényt?",
       "shareTextTitled": "Meg tudod fejteni ezt: „{title}”?"
+    },
+    "report": {
+      "open": "Rejtvény jelentése",
+      "title": "Mi a baj ezzel a rejtvénnyel?",
+      "reasons": {
+        "spam": "Spam vagy reklám",
+        "personal": "Valakinek a személyes adatait tartalmazza"
+      },
+      "thanks": "Köszönjük! Megnézzük."
+    },
+    "listing": {
+      "label": "Nyilvános",
+      "hint": "A nyilvános rejtvények megjelenhetnek a galériában és a keresési találatok között. A link így is, úgy is működik.",
+      "signIn": "Szeretnéd, hogy bekerüljön a nyilvános rejtvények galériájába?",
+      "signInCta": "Jelentkezz be",
+      "listed": "Bent van a galériában.",
+      "galleryLink": "Galéria megnyitása",
+      "unlisted": "Jelentések után kikerült a galériából. A link továbbra is működik.",
+      "verify": "Erősítsd meg az e-mail-címed, és bekerülhet a galériába.",
+      "words": "A galériába legalább {min} szavas rejtvények kerülnek.",
+      "reported": "Valaki jelentette, ezért vár, amíg meg nem nézzük.",
+      "solves": "Akkor kerül a galériába, ha {min, plural, other {#}} ember megfejtette ezt a változatot (eddig: {count})."
+    },
+    "gallery": {
+      "eyebrow": "Galéria",
+      "title": "Játékosok által készített rejtvények",
+      "intro": "A szerkesztőnkkel készült nyilvános rejtvények, minden nyelven. Válassz egyet, és fejtsd meg ingyen a böngészőben.",
+      "here": "Magyarul",
+      "empty": "Még nincs nyilvános magyar rejtvény. Készíts egyet, tedd nyilvánossá – lehet, hogy az lesz az első.",
+      "other": "Más nyelveken",
+      "solves": "{count, plural, one {# alkalommal megfejtve} other {# alkalommal megfejtve}}",
+      "cta": "Mások rejtvényei"
     }
   }
 }

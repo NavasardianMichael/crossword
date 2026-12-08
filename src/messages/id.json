@@ -98,7 +98,9 @@
     "customTitle": "Buat TTS sendiri dari kata-katamu, gratis",
     "customDescription": "Ketik kata dan petunjukmu, lalu dapatkan teka-teki silang atau silang Swedia dengan semua kata terpasang, dalam bahasa apa pun. Gratis dibuat dan diedit.",
     "customEditTitle": "Edit teka-teki silangmu",
-    "customPuzzleDescription": "{format, select, scanword {Silang Swedia} other {Teka-teki silang}} berisi {count, plural, other {# kata}}, dibuat sendiri oleh pembuatnya. Selesaikan gratis secara online, di ponsel atau komputer."
+    "customPuzzleDescription": "{format, select, scanword {Silang Swedia} other {Teka-teki silang}} berisi {count, plural, other {# kata}}, dibuat sendiri oleh pembuatnya. Selesaikan gratis secara online, di ponsel atau komputer.",
+    "customGalleryTitle": "Teka-teki silang buatan pemain — gratis dimainkan",
+    "customGalleryDescription": "Teka-teki silang dan scanword publik buatan pemain dengan kata dan petunjuk mereka sendiri. Mainkan gratis di peramban, atau buat sendiri."
   },
   "Formats": {
     "classic": {
@@ -758,7 +760,8 @@
           "Kami menyimpan teka-teki yang dibuat agar tautan yang dibagikan membuka kotak yang sama. Saat kamu melaporkan petunjuk, kami menyimpan laporan tersebut dengan hash satu arah dari alamat IP-mu, hanya agar satu orang tidak dapat menarik petunjuk sendirian. Kami juga menghitung secara anonim bagaimana teka-teki dimainkan (diselesaikan, kata mana yang dibuka) untuk menyesuaikan tingkat kesulitan.",
           "Untuk memberikan kredit gratis bulanan kepada setiap perangkat, situs menetapkan cookie yang berisi pengidentifikasi acak. Pada setiap teka-teki yang dibayar dengan kredit gratis, kami menyimpan pengidentifikasi tersebut dan hash satu arah dari alamat IP-mu.",
           "Saat kamu menerbitkan teka-teki buatanmu, kami menyimpan kata-kata, petunjuk, judul, dan tambahan lainnya agar tautannya berfungsi, beserta pengidentifikasi acak perangkatmu (atau akunmu) agar hanya kamu yang dapat memperbaruinya dan melihat hasilnya. Saat kamu menyelesaikan teka-teki yang diterbitkan, kami menyimpan waktumu, apakah kamu membuka huruf, dan, hanya jika kamu mengetiknya, nama yang kamu berikan; pembuat teka-teki itu dapat melihat semuanya. Satu penyelesaian disimpan per perangkat, dengan hash satu arah dari pengidentifikasi perangkat tersebut.",
-          "Saat kamu masuk, teka-teki silang yang sedang kamu buat juga disimpan di akunmu, agar bisa dibuka di semua perangkatmu; menghapus satu berarti menghapusnya dari akun juga. Teka-teki yang diterbitkan dari sebuah perangkat sebelum kamu masuk di sana akan berpindah ke akunmu saat kamu masuk."
+          "Saat kamu masuk, teka-teki silang yang sedang kamu buat juga disimpan di akunmu, agar bisa dibuka di semua perangkatmu; menghapus satu berarti menghapusnya dari akun juga. Teka-teki yang diterbitkan dari sebuah perangkat sebelum kamu masuk di sana akan berpindah ke akunmu saat kamu masuk.",
+          "Jika kamu menjadikan teka-teki terbitanmu publik, teka-teki itu bisa muncul di galeri kami dan di hasil pencarian, beserta judulnya dan berapa kali sudah diselesaikan; kamu bisa menjadikannya pribadi lagi kapan saja, dan tautannya tetap berfungsi. Saat kamu melaporkan teka-teki yang diterbitkan, kami menyimpan laporan itu bersama hash satu arah dari alamat IP-mu, dan teka-teki yang dilaporkan bisa dikeluarkan dari galeri."
         ]
       },
       {
@@ -1124,6 +1127,38 @@
       "nameSaved": "Beres: pembuatnya akan melihat nama dan waktumu.",
       "shareText": "Bisakah kamu menyelesaikan teka-teki silang ini?",
       "shareTextTitled": "Bisakah kamu menyelesaikan «{title}»?"
+    },
+    "report": {
+      "open": "Laporkan teka-teki ini",
+      "title": "Ada masalah apa dengan teka-teki ini?",
+      "reasons": {
+        "spam": "Isinya spam atau iklan",
+        "personal": "Memuat data pribadi seseorang"
+      },
+      "thanks": "Terima kasih! Kami akan memeriksanya."
+    },
+    "listing": {
+      "label": "Publik",
+      "hint": "Teka-teki publik bisa muncul di galeri dan di hasil pencarian. Tautannya tetap berfungsi bagaimanapun juga.",
+      "signIn": "Mau teka-teki ini masuk galeri teka-teki publik?",
+      "signInCta": "Masuk",
+      "listed": "Sudah masuk galeri.",
+      "galleryLink": "Lihat galeri",
+      "unlisted": "Dikeluarkan dari galeri setelah ada laporan. Tautannya masih berfungsi.",
+      "verify": "Konfirmasi alamat surelmu agar bisa masuk galeri.",
+      "words": "Galeri menerima teka-teki berisi {min} kata atau lebih.",
+      "reported": "Ada yang melaporkannya, jadi menunggu sampai kami memeriksanya.",
+      "solves": "Akan masuk galeri setelah {min, plural, other {#}} orang menyelesaikan versi ini (sejauh ini: {count})."
+    },
+    "gallery": {
+      "eyebrow": "Galeri",
+      "title": "Teka-teki silang buatan pemain",
+      "intro": "Teka-teki publik yang dibuat dengan pembuat kami, dalam semua bahasa. Pilih satu dan selesaikan di peramban, gratis.",
+      "here": "Dalam bahasa Indonesia",
+      "empty": "Belum ada teka-teki publik dalam bahasa Indonesia. Buat satu, jadikan publik, dan bisa jadi yang pertama.",
+      "other": "Dalam bahasa lain",
+      "solves": "{count, plural, other {Diselesaikan # kali}}",
+      "cta": "Lihat teka-teki buatan orang lain"
     }
   }
 }

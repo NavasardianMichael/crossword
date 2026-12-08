@@ -98,7 +98,9 @@
     "customTitle": "Créer des mots croisés personnalisés avec vos propres mots",
     "customDescription": "Saisissez vos mots et vos définitions, et obtenez des mots croisés ou des mots fléchés où chaque mot trouve sa place, dans n'importe quelle langue. Création et modification gratuites.",
     "customEditTitle": "Modifier votre grille",
-    "customPuzzleDescription": "Des {format, select, scanword {mots fléchés} other {mots croisés}} de {count, plural, one {# mot} other {# mots}}, créés par leur auteur. À résoudre gratuitement en ligne, sur téléphone ou sur ordinateur."
+    "customPuzzleDescription": "Des {format, select, scanword {mots fléchés} other {mots croisés}} de {count, plural, one {# mot} other {# mots}}, créés par leur auteur. À résoudre gratuitement en ligne, sur téléphone ou sur ordinateur.",
+    "customGalleryTitle": "Mots croisés créés par les joueurs — à résoudre gratuitement",
+    "customGalleryDescription": "Des mots croisés et mots fléchés publics, créés par des joueurs avec leurs propres mots et définitions. Résolvez-les gratuitement dans le navigateur ou créez les vôtres."
   },
   "Formats": {
     "classic": {
@@ -758,7 +760,8 @@
           "Nous enregistrons les grilles créées afin qu'un lien partagé affiche toujours la même grille. Lorsque vous signalez une définition, nous conservons le signalement avec un hachage unidirectionnel de votre adresse IP pour éviter qu'une personne ne retire une définition seule. Nous comptons également de façon anonyme la façon dont les grilles sont jouées (résolues, mots révélés) pour ajuster la difficulté.",
           "Pour attribuer à chaque appareil ses crédits gratuits du mois, le site dépose un cookie contenant un identifiant aléatoire. Pour chaque grille payée avec des crédits gratuits, nous conservons cet identifiant et un hachage unidirectionnel de votre adresse IP.",
           "Lorsque vous publiez une grille que vous avez créée, nous enregistrons ses mots, ses définitions, son titre et ses autres compléments pour que son lien fonctionne, avec l'identifiant aléatoire de votre appareil (ou votre compte), afin que vous seul puissiez la mettre à jour et voir ses résultats. Lorsque vous résolvez une grille publiée, nous conservons votre temps, le fait que vous ayez révélé ou non des lettres et, seulement si vous en saisissez un, le nom que vous indiquez ; son auteur les voit. Une seule résolution est conservée par appareil, sous un hachage unidirectionnel de l'identifiant de l'appareil.",
-          "Lorsque vous êtes connecté, les grilles que vous préparez sont aussi conservées dans votre compte, pour s'ouvrir sur chacun de vos appareils ; en supprimer une la supprime aussi de votre compte. Les grilles publiées depuis un appareil avant que vous vous y connectiez passent à votre compte au moment de la connexion."
+          "Lorsque vous êtes connecté, les grilles que vous préparez sont aussi conservées dans votre compte, pour s'ouvrir sur chacun de vos appareils ; en supprimer une la supprime aussi de votre compte. Les grilles publiées depuis un appareil avant que vous vous y connectiez passent à votre compte au moment de la connexion.",
+          "Si vous rendez publique une grille publiée, elle peut apparaître dans notre galerie et dans les moteurs de recherche, avec son titre et le nombre de fois où elle a été résolue ; vous pouvez la rendre privée à tout moment, et son lien continue de fonctionner. Quand vous signalez une grille publiée, nous conservons le signalement avec une empreinte irréversible de votre adresse IP, et une grille signalée peut être retirée de la galerie."
         ]
       },
       {
@@ -1124,6 +1127,38 @@
       "nameSaved": "C'est fait : l'auteur verra votre nom et votre temps.",
       "shareText": "Saurez-vous résoudre cette grille ?",
       "shareTextTitled": "Saurez-vous résoudre « {title} » ?"
+    },
+    "report": {
+      "open": "Signaler cette grille",
+      "title": "Qu'est-ce qui ne va pas dans cette grille ?",
+      "reasons": {
+        "spam": "C'est du spam ou de la publicité",
+        "personal": "Elle dévoile des informations personnelles"
+      },
+      "thanks": "Merci ! Nous allons y jeter un œil."
+    },
+    "listing": {
+      "label": "Publique",
+      "hint": "Les grilles publiques peuvent apparaître dans la galerie et dans les moteurs de recherche. Le lien fonctionne dans tous les cas.",
+      "signIn": "Vous voulez qu'elle figure dans la galerie des grilles publiques ?",
+      "signInCta": "Connectez-vous",
+      "listed": "Elle est dans la galerie.",
+      "galleryLink": "Voir la galerie",
+      "unlisted": "Retirée de la galerie après des signalements. Le lien fonctionne toujours.",
+      "verify": "Confirmez votre adresse e-mail pour qu'elle puisse rejoindre la galerie.",
+      "words": "La galerie accueille les grilles de {min} mots ou plus.",
+      "reported": "Quelqu'un l'a signalée : elle attend que nous y jetions un œil.",
+      "solves": "Elle rejoindra la galerie quand {min, plural, one {# personne aura} other {# personnes auront}} résolu cette version (pour l'instant : {count})."
+    },
+    "gallery": {
+      "eyebrow": "Galerie",
+      "title": "Des grilles créées par les joueurs",
+      "intro": "Des grilles publiques créées avec notre outil, dans toutes les langues. Choisissez-en une et résolvez-la dans votre navigateur, gratuitement.",
+      "here": "En français",
+      "empty": "Pas encore de grille publique en français. Créez la vôtre, rendez-la publique : elle pourrait être la première.",
+      "other": "Dans d'autres langues",
+      "solves": "{count, plural, one {Résolue # fois} other {Résolue # fois}}",
+      "cta": "Voir les grilles des autres"
     }
   }
 }

@@ -7,6 +7,10 @@ export const ENDPOINTS = {
   start: (id: string) => `/custom/puzzles/${encodeURIComponent(id)}/start`,
   solve: (id: string) => `/custom/puzzles/${encodeURIComponent(id)}/solve`,
   results: (id: string) => `/custom/puzzles/${encodeURIComponent(id)}/results`,
+  report: (id: string) => `/custom/puzzles/${encodeURIComponent(id)}/report`,
+  listing: (id: string) => `/custom/puzzles/${encodeURIComponent(id)}/listing`,
+  gallery: '/custom/gallery',
+  sitemap: '/custom/sitemap',
   projects: '/custom/projects',
   projectRecords: '/custom/projects/records',
 } as const

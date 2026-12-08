@@ -6,6 +6,7 @@ import { CustomMaker } from '@components/custom/CustomMaker'
 import { CustomProjects } from '@components/custom/CustomProjects'
 import { FaqSection } from '@components/marketing/FaqSection'
 import { Hero } from '@components/marketing/Hero'
+import { ButtonLink } from '@components/ui/bare/AppLink'
 import { Section } from '@components/ui/layout/Section'
 
 /**
@@ -30,6 +31,12 @@ export default async function CustomPage() {
       </div>
 
       <CustomProjects className='container-page pt-6' />
+
+      <div className='container-page flex justify-center pt-8'>
+        <ButtonLink href={ROUTES.customGallery} variant='outline'>
+          {t('gallery.cta')}
+        </ButtonLink>
+      </div>
 
       <Section id='how' title={t('how.title')}>
         <ol className='grid gap-4 sm:grid-cols-2 lg:grid-cols-4'>

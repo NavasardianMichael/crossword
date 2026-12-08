@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url'
 import { type Locale, LOCALE_LABELS, LOCALES } from '@i18n/config'
 import { localePath } from '@i18n/pathname'
 import { APP_NAME, AUTHOR } from '@constants/app'
+import { CUSTOM_LISTING_MIN_SOLVES, CUSTOM_LISTING_MIN_WORDS } from '@constants/custom'
 import { CHECK_CREDITS, CLEAR_WRONG_CREDITS, CREDIT_PACKS, CUSTOM_ACTION_CREDITS, DIFFICULTIES, FORMATS, FREE_MONTHLY_CREDITS, GRID_SPECS, REVEAL_CREDITS, SIZES, TOPICS } from '@constants/puzzle'
 import { guidePath, ROUTES, topicPath } from '@constants/routes'
 import { guidesFor } from '@content/index'
@@ -42,7 +43,7 @@ const keyFacts = (): string[] => {
     `Free to try: ${FREE_MONTHLY_CREDITS} free credits a month — enough for a medium puzzle — with no account and no sign-up (an account adds ${FREE_MONTHLY_CREDITS} more; free credits don't carry over), then credit packs with no subscription (${CREDIT_PACKS.map(({ credits, usd }) => `${credits} credits for $${usd}`).join(', ')}). Opening a shared puzzle is always free; checking costs ${CHECK_CREDITS.cell} credit for a letter, ${CHECK_CREDITS.word} for a word and ${CHECK_CREDITS.puzzle} for the whole puzzle, revealing ${REVEAL_CREDITS.cell}, ${REVEAL_CREDITS.word} and ${REVEAL_CREDITS.puzzle}, and clearing wrong letters ${CLEAR_WRONG_CREDITS}.`,
     `Languages: ${LOCALES.map((locale) => LOCALE_LABELS[locale]).join(', ')} — each with its own word pool, written natively, not translated.`,
     `Daily crossword: a free classic crossword in every language, new every day at 00:00 UTC and the same for everyone, with no sign-up, at ${absoluteUrl(localePath('en', ROUTES.daily))} (and /<language>/daily); yesterday's answers are on the same page.`,
-    `Crossword maker: anyone makes a classic crossword or a scanword from their own words and clues, in any language and script (not only these ${LOCALES.length}), at ${absoluteUrl(localePath('en', ROUTES.custom))} (and /<language>/custom). Making and editing are free; each PDF print and each publish (a page anyone with the link solves online, with free check and reveal if the creator allows, and the solvers' names and times for the creator) costs ${CUSTOM_ACTION_CREDITS} credits, so the free credits cover two a month. No AI writes these puzzles.`,
+    `Crossword maker: anyone makes a classic crossword or a scanword from their own words and clues, in any language and script (not only these ${LOCALES.length}), at ${absoluteUrl(localePath('en', ROUTES.custom))} (and /<language>/custom). Making and editing are free; each PDF print and each publish (a page anyone with the link solves online, with free check and reveal if the creator allows, and the solvers' names and times for the creator) costs ${CUSTOM_ACTION_CREDITS} credits, so the free credits cover two a month. No AI writes these puzzles. A creator who signs in can make a published page public: once it has ${CUSTOM_LISTING_MIN_WORDS} or more words, ${CUSTOM_LISTING_MIN_SOLVES} solvers, a verified email and no open reports, it joins the gallery of player-made crosswords at ${absoluteUrl(localePath('en', ROUTES.customGallery))} and search results.`,
     `Formats: classic crossword (numbered Across/Down clue lists; ${grid('classic')} grids) and scanword (clues inside the grid with arrows; ${grid('scanword')} grids).`,
     `${TOPICS.length} topics, ${DIFFICULTIES.length} difficulty levels (easy, medium, hard) and ${SIZES.length} sizes (small, medium, large).`,
     "No repeats: each device (and each account) remembers the words it has been shown and leaves them out of new puzzles; only after a player has used up a language's unseen words do the oldest-seen ones come back.",
@@ -62,6 +63,7 @@ const pageLinks = (locale: Locale): string[] => {
     link(t('Seo.crosswordTitle'), ROUTES.crossword, t('Seo.crosswordDescription')),
     link(t('Seo.scanwordTitle'), ROUTES.scanword, t('Seo.scanwordDescription')),
     link(t('Seo.customTitle'), ROUTES.custom, t('Seo.customDescription')),
+    link(t('Seo.customGalleryTitle'), ROUTES.customGallery, t('Seo.customGalleryDescription')),
     link(t('Seo.rulesTitle'), ROUTES.rules, t('Seo.rulesDescription')),
     link(t('Seo.faqTitle'), ROUTES.faq, t('Seo.faqDescription')),
     link(t('Seo.creditsTitle'), ROUTES.credits, t('Seo.creditsDescription')),

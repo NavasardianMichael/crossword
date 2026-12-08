@@ -4,29 +4,39 @@ import type { CustomItem } from '@constants/custom'
 import { ENDPOINTS } from './endpoints'
 import {
   processCustomPuzzleResponse,
+  processGalleryResponse,
   processLayoutResponse,
+  processListingResponse,
   processPrintDoneResponse,
   processPrintResponse,
   processProjectRecordsResponse,
   processProjectStampsResponse,
   processPublishResponse,
+  processReportResponse,
   processResultsResponse,
   processSaveProjectsResponse,
+  processSetPublicResponse,
+  processSitemapResponse,
   processSolveResponse,
   processStartResponse,
 } from './processors'
 import type {
+  CustomGalleryAPI,
   CustomLayoutAPI,
+  CustomListingAPI,
   CustomPrintAPI,
   CustomPrintDoneAPI,
   CustomProjectRecordsAPI,
   CustomProjectStampsAPI,
   CustomPublishAPI,
+  CustomReportAPI,
   CustomResultsAPI,
+  CustomSitemapAPI,
   CustomSolveAPI,
   CustomStartAPI,
   GetCustomPuzzleAPI,
   SaveCustomProjectsAPI,
+  SetCustomPublicAPI,
 } from './types'
 
 /** Rows travel without their ids. */
@@ -95,4 +105,29 @@ export const customProjectRecordsAPI: CustomProjectRecordsAPI['api'] = async ({ 
 export const saveCustomProjectsAPI: SaveCustomProjectsAPI['api'] = async (payload) => {
   const { data } = await axiosInstance.post<APIResponse<SaveCustomProjectsAPI['response']>>(ENDPOINTS.projects, payload)
   return processSaveProjectsResponse(data)
+}
+
+export const customReportAPI: CustomReportAPI['api'] = async ({ id, ...report }) => {
+  await axiosInstance.post(ENDPOINTS.report(id), report)
+  return processReportResponse({ value: null, error: null })
+}
+
+export const customListingAPI: CustomListingAPI['api'] = async ({ id }) => {
+  const { data } = await axiosInstance.get<APIResponse<CustomListingAPI['response']>>(ENDPOINTS.listing(id))
+  return processListingResponse(data)
+}
+
+export const setCustomPublicAPI: SetCustomPublicAPI['api'] = async ({ id, isPublic }) => {
+  const { data } = await axiosInstance.post<APIResponse<SetCustomPublicAPI['response']>>(ENDPOINTS.listing(id), { isPublic })
+  return processSetPublicResponse(data)
+}
+
+export const customGalleryAPI: CustomGalleryAPI['api'] = async ({ locale }) => {
+  const { data } = await axiosInstance.get<APIResponse<CustomGalleryAPI['response']>>(ENDPOINTS.gallery, { params: { locale } })
+  return processGalleryResponse(data)
+}
+
+export const customSitemapAPI: CustomSitemapAPI['api'] = async () => {
+  const { data } = await axiosInstance.get<APIResponse<CustomSitemapAPI['response']>>(ENDPOINTS.sitemap)
+  return processSitemapResponse(data)
 }

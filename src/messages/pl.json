@@ -98,7 +98,9 @@
     "customTitle": "Generator krzyżówek: stwórz krzyżówkę z własnych słów",
     "customDescription": "Wpisz swoje słowa i hasła, a dostaniesz krzyżówkę lub krzyżówkę szwedzką, w której zmieści się każde słowo, w dowolnym języku. Tworzenie i edycja za darmo.",
     "customEditTitle": "Edytuj swoją krzyżówkę",
-    "customPuzzleDescription": "{format, select, scanword {Krzyżówka szwedzka} other {Krzyżówka}} z {count, plural, one {# słowa} few {# słów} many {# słów} other {# słowa}}, ułożona przez autora. Rozwiąż ją za darmo online, na telefonie lub komputerze."
+    "customPuzzleDescription": "{format, select, scanword {Krzyżówka szwedzka} other {Krzyżówka}} z {count, plural, one {# słowa} few {# słów} many {# słów} other {# słowa}}, ułożona przez autora. Rozwiąż ją za darmo online, na telefonie lub komputerze.",
+    "customGalleryTitle": "Krzyżówki ułożone przez graczy — rozwiązuj za darmo",
+    "customGalleryDescription": "Publiczne krzyżówki i panoramy ułożone przez graczy z własnych słów i haseł. Rozwiązuj za darmo w przeglądarce albo ułóż własną."
   },
   "Formats": {
     "classic": {
@@ -757,7 +759,8 @@
           "Przechowujemy utworzone łamigłówki, aby udostępniony link otwierał tę samą siatkę. Gdy zgłaszasz definicję, zachowujemy zgłoszenie z jednokierunkowym hashem Twojego adresu IP, tylko po to, by jedna osoba nie mogła sama wycofać hasła. Liczymy też anonimowo, jak rozgrywane są łamigłówki (rozwiązane, które słowa zostały odkryte), aby dostosować poziom trudności.",
           "Aby przyznać każdemu urządzeniu darmowe kredyty na dany miesiąc, strona ustawia plik cookie z losowym identyfikatorem. Przy każdej łamigłówce opłaconej darmowymi kredytami zachowujemy ten identyfikator oraz jednokierunkowy hash Twojego adresu IP.",
           "Gdy publikujesz łamigłówkę, którą utworzyłeś, przechowujemy jej słowa, definicje, tytuł i inne dodatki, aby działał jej link, wraz z losowym identyfikatorem Twojego urządzenia (lub Twoim kontem), aby tylko Ty mógł ją aktualizować i widzieć jej wyniki. Gdy rozwiązujesz opublikowaną łamigłówkę, zachowujemy Twój czas, informację, czy odkrywałeś litery, oraz — tylko jeśli je wpiszesz — podane przez Ciebie imię; widzi je autor łamigłówki. Na każde urządzenie zachowujemy jedno rozwiązanie, pod jednokierunkowym hashem identyfikatora urządzenia.",
-          "Gdy jesteś zalogowany, krzyżówki, które tworzysz, są przechowywane także na Twoim koncie, żeby otwierały się na każdym Twoim urządzeniu; usunięcie krzyżówki usuwa ją i stamtąd. Krzyżówki opublikowane z urządzenia przed zalogowaniem się na nim przechodzą na Twoje konto, gdy się zalogujesz."
+          "Gdy jesteś zalogowany, krzyżówki, które tworzysz, są przechowywane także na Twoim koncie, żeby otwierały się na każdym Twoim urządzeniu; usunięcie krzyżówki usuwa ją i stamtąd. Krzyżówki opublikowane z urządzenia przed zalogowaniem się na nim przechodzą na Twoje konto, gdy się zalogujesz.",
+          "Jeśli ustawisz opublikowaną krzyżówkę jako publiczną, może trafić do naszej galerii i do wyników wyszukiwania, z tytułem i liczbą rozwiązań; w każdej chwili możesz ją z powrotem ukryć, a link nadal będzie działać. Gdy zgłaszasz opublikowaną krzyżówkę, przechowujemy zgłoszenie z jednokierunkowym skrótem Twojego adresu IP, a zgłoszona krzyżówka może zostać usunięta z galerii."
         ]
       },
       {
@@ -1123,6 +1126,38 @@
       "nameSaved": "Gotowe: autor zobaczy Twoje imię i czas.",
       "shareText": "Rozwiążesz tę krzyżówkę?",
       "shareTextTitled": "Rozwiążesz „{title}”?"
+    },
+    "report": {
+      "open": "Zgłoś tę krzyżówkę",
+      "title": "Co jest nie tak z tą krzyżówką?",
+      "reasons": {
+        "spam": "To spam lub reklama",
+        "personal": "Są tu czyjeś dane osobowe"
+      },
+      "thanks": "Dziękujemy! Przyjrzymy się temu."
+    },
+    "listing": {
+      "label": "Publiczna",
+      "hint": "Publiczne krzyżówki mogą trafić do galerii i do wyników wyszukiwania. Link działa w każdym przypadku.",
+      "signIn": "Chcesz, żeby trafiła do galerii publicznych krzyżówek?",
+      "signInCta": "Zaloguj się",
+      "listed": "Jest w galerii.",
+      "galleryLink": "Zobacz galerię",
+      "unlisted": "Usunięta z galerii po zgłoszeniach. Link nadal działa.",
+      "verify": "Potwierdź adres e-mail, a będzie mogła trafić do galerii.",
+      "words": "Do galerii trafiają krzyżówki z co najmniej {min} słowami.",
+      "reported": "Ktoś ją zgłosił, więc czeka, aż się jej przyjrzymy.",
+      "solves": "Trafi do galerii, gdy tę wersję rozwiąże {min, plural, one {# osoba} few {# osoby} many {# osób} other {# osoby}} (na razie: {count})."
+    },
+    "gallery": {
+      "eyebrow": "Galeria",
+      "title": "Krzyżówki ułożone przez graczy",
+      "intro": "Publiczne krzyżówki ułożone w naszym kreatorze, we wszystkich językach. Wybierz jedną i rozwiąż ją w przeglądarce, za darmo.",
+      "here": "Po polsku",
+      "empty": "Nie ma jeszcze publicznych krzyżówek po polsku. Ułóż swoją, ustaw ją jako publiczną — może będzie pierwsza.",
+      "other": "W innych językach",
+      "solves": "{count, plural, one {Rozwiązana # raz} few {Rozwiązana # razy} many {Rozwiązana # razy} other {Rozwiązana # razy}}",
+      "cta": "Zobacz krzyżówki innych"
     }
   }
 }

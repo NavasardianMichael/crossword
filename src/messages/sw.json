@@ -98,7 +98,9 @@
     "customTitle": "Tunga chemshabongo kwa maneno yako mwenyewe",
     "customDescription": "Andika maneno na vidokezo vyako upate chemshabongo au skanwodi yenye kila neno mahali pake, kwa lugha yoyote. Bure kutunga na kuhariri.",
     "customEditTitle": "Hariri chemshabongo yako",
-    "customPuzzleDescription": "{format, select, scanword {Skanwodi} other {Chemshabongo}} yenye {count, plural, one {neno #} other {maneno #}}, iliyotungwa na mtunzi wake. Itatue bure mtandaoni, kwenye simu au kompyuta."
+    "customPuzzleDescription": "{format, select, scanword {Skanwodi} other {Chemshabongo}} yenye {count, plural, one {neno #} other {maneno #}}, iliyotungwa na mtunzi wake. Itatue bure mtandaoni, kwenye simu au kompyuta.",
+    "customGalleryTitle": "Chemshabongo zilizotungwa na wachezaji — tatua bure",
+    "customGalleryDescription": "Chemshabongo za umma zilizotungwa na wachezaji kwa maneno na vidokezo vyao wenyewe. Zitatue bure kwenye kivinjari, au tunga yako."
   },
   "Formats": {
     "classic": {
@@ -757,7 +759,8 @@
           "Tunahifadhi mafumbo yaliyotengenezwa, ili kiungo kilichoshirikiwa kifungue fremu ile ile. Unaporipoti maelezo tunahifadhi ripoti hiyo pamoja na alama isiyoweza kubadilishwa ya anwani yako ya IP, ili tu mtu mmoja asiweze kuondoa maelezo peke yake. Pia tunahesabu bila jina jinsi mafumbo yanavyochezwa (yaliyotatuliwa, ni maneno gani yalifichuliwa) ili kurekebisha kiwango cha ugumu.",
           "Ili kukipa kila kifaa mikopo yake ya bure ya mwezi, tovuti inaweka kuki yenye kitambulisho cha nasibu. Kwa kila fumbo linalolipiwa kwa mikopo ya bure tunahifadhi kitambulisho hicho na alama isiyoweza kubadilishwa ya anwani yako ya IP.",
           "Unapochapisha fumbo ulilotengeneza, tunahifadhi maneno yake, maelezo, kichwa na nyongeza nyingine ili kiungo chake kifanye kazi, pamoja na kitambulisho cha nasibu cha kifaa chako (au akaunti yako) ili wewe tu uweze kulisasisha na kuona matokeo yake. Unapotatua fumbo lililochapishwa, tunahifadhi muda wako, kama ulifichua herufi na, ikiwa tu utaliandika, jina unalotoa; aliyetengeneza fumbo huona taarifa hizo. Utatuzi mmoja huhifadhiwa kwa kila kifaa, chini ya alama isiyoweza kubadilishwa ya kitambulisho cha kifaa.",
-          "Ukiwa umeingia, chemshabongo unazotunga huhifadhiwa pia kwenye akaunti yako, ili zifunguke kwenye kila kifaa chako; ukifuta moja, inafutwa huko pia. Chemshabongo zilizochapishwa kutoka kifaa fulani kabla hujaingia kwenye kifaa hicho huhamia kwenye akaunti yako unapoingia."
+          "Ukiwa umeingia, chemshabongo unazotunga huhifadhiwa pia kwenye akaunti yako, ili zifunguke kwenye kila kifaa chako; ukifuta moja, inafutwa huko pia. Chemshabongo zilizochapishwa kutoka kifaa fulani kabla hujaingia kwenye kifaa hicho huhamia kwenye akaunti yako unapoingia.",
+          "Ukifanya chemshabongo uliyochapisha kuwa ya umma, inaweza kuonekana kwenye maonyesho yetu na kwenye matokeo ya utafutaji, pamoja na kichwa chake na idadi ya mara ilivyotatuliwa; unaweza kuifanya ya faragha tena wakati wowote, na kiungo chake kinaendelea kufanya kazi. Unaporipoti chemshabongo iliyochapishwa, tunahifadhi ripoti hiyo pamoja na hashi ya njia moja ya anwani yako ya IP, na chemshabongo iliyoripotiwa inaweza kuondolewa kwenye maonyesho."
         ]
       },
       {
@@ -1123,6 +1126,38 @@
       "nameSaved": "Tayari: mtunzi ataona jina lako na muda wako.",
       "shareText": "Je, unaweza kutatua chemshabongo hii?",
       "shareTextTitled": "Je, unaweza kutatua “{title}”?"
+    },
+    "report": {
+      "open": "Ripoti chemshabongo hii",
+      "title": "Chemshabongo hii ina tatizo gani?",
+      "reasons": {
+        "spam": "Ni barua taka au tangazo",
+        "personal": "Inaonyesha taarifa binafsi za mtu"
+      },
+      "thanks": "Asante! Tutaiangalia."
+    },
+    "listing": {
+      "label": "Ya umma",
+      "hint": "Chemshabongo za umma zinaweza kuonekana kwenye maonyesho na kwenye matokeo ya utafutaji. Kiungo kinafanya kazi kwa vyovyote vile.",
+      "signIn": "Unataka iwe kwenye maonyesho ya chemshabongo za umma?",
+      "signInCta": "Ingia",
+      "listed": "Iko kwenye maonyesho.",
+      "galleryLink": "Tazama maonyesho",
+      "unlisted": "Imeondolewa kwenye maonyesho baada ya ripoti. Kiungo bado kinafanya kazi.",
+      "verify": "Thibitisha anwani yako ya barua pepe, nayo itaweza kuingia kwenye maonyesho.",
+      "words": "Maonyesho yanapokea chemshabongo zenye maneno {min} au zaidi.",
+      "reported": "Mtu ameiripoti, kwa hiyo inasubiri hadi tuiangalie.",
+      "solves": "Itaingia kwenye maonyesho watu {min, plural, other {#}} wakishatatua toleo hili (hadi sasa: {count})."
+    },
+    "gallery": {
+      "eyebrow": "Maonyesho",
+      "title": "Chemshabongo zilizotungwa na wachezaji",
+      "intro": "Chemshabongo za umma zilizotungwa kwa zana yetu, kwa lugha zote. Chagua moja uitatue kwenye kivinjari, bure.",
+      "here": "Kwa Kiswahili",
+      "empty": "Bado hakuna chemshabongo za umma kwa Kiswahili. Tunga moja, uifanye ya umma — huenda ikawa ya kwanza.",
+      "other": "Kwa lugha nyingine",
+      "solves": "{count, plural, one {Imetatuliwa mara #} other {Imetatuliwa mara #}}",
+      "cta": "Tazama chemshabongo za wengine"
     }
   }
 }

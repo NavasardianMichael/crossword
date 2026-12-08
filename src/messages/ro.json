@@ -98,7 +98,9 @@
     "customTitle": "Fă un rebus online din propriile cuvinte",
     "customDescription": "Scrie-ți cuvintele și definițiile și primești cuvinte încrucișate sau un rebus scandinav cu fiecare cuvânt la locul lui, în orice limbă. Îl faci și îl modifici gratuit.",
     "customEditTitle": "Editează-ți rebusul",
-    "customPuzzleDescription": "{format, select, scanword {Un rebus scandinav} other {Un rebus}} cu {count, plural, one {# cuvânt} few {# cuvinte} other {# de cuvinte}}, făcut de autorul lui. Rezolvă-l gratuit online, pe telefon sau pe calculator."
+    "customPuzzleDescription": "{format, select, scanword {Un rebus scandinav} other {Un rebus}} cu {count, plural, one {# cuvânt} few {# cuvinte} other {# de cuvinte}}, făcut de autorul lui. Rezolvă-l gratuit online, pe telefon sau pe calculator.",
+    "customGalleryTitle": "Rebusuri făcute de jucători — rezolvă-le gratuit",
+    "customGalleryDescription": "Rebusuri și careuri publice făcute de jucători cu propriile cuvinte și definiții. Rezolvă-le gratuit în browser sau fă-ți propriul rebus."
   },
   "Formats": {
     "classic": {
@@ -758,7 +760,8 @@
           "Stocăm puzzle-urile create, astfel încât un link distribuit să deschidă aceeași grilă. Când raportezi un indiciu, păstrăm raportul împreună cu un hash unidirecțional al adresei tale IP, doar pentru ca o singură persoană să nu poată retrage un indiciu de una singură. De asemenea, numărăm anonim cum sunt jucate puzzle-urile (rezolvate, ce cuvinte au fost dezvăluite) pentru a ajusta dificultatea.",
           "Pentru a oferi fiecărui dispozitiv creditele gratuite ale lunii, site-ul setează un cookie care conține un identificator aleatoriu. La fiecare puzzle plătit cu credite gratuite păstrăm acel identificator și un hash unidirecțional al adresei tale IP.",
           "Când publici un puzzle făcut de tine, păstrăm cuvintele, indiciile, titlul și celelalte elemente suplimentare ale lui, pentru ca linkul lui să funcționeze, împreună cu identificatorul aleatoriu al dispozitivului tău (sau contul tău), pentru ca doar tu să-l poți actualiza și să-i vezi rezultatele. Când rezolvi un puzzle publicat, păstrăm timpul tău, dacă ai dezvăluit litere și, doar dacă îl scrii, numele pe care îl dai; autorul puzzle-ului le vede. Se păstrează o singură rezolvare per dispozitiv, sub un hash unidirecțional al identificatorului dispozitivului.",
-          "Când ești conectat, rebusurile la care lucrezi sunt păstrate și în contul tău, ca să se deschidă pe fiecare aparat al tău; dacă ștergi unul, se șterge și de acolo. Rebusurile publicate de pe un aparat înainte să te conectezi pe el trec în contul tău când te conectezi."
+          "Când ești conectat, rebusurile la care lucrezi sunt păstrate și în contul tău, ca să se deschidă pe fiecare aparat al tău; dacă ștergi unul, se șterge și de acolo. Rebusurile publicate de pe un aparat înainte să te conectezi pe el trec în contul tău când te conectezi.",
+          "Dacă faci public un rebus publicat, acesta poate apărea în galeria noastră și în rezultatele căutărilor, cu titlul și de câte ori a fost rezolvat; îl poți face din nou privat oricând, iar linkul lui continuă să funcționeze. Când raportezi un rebus publicat, păstrăm raportarea împreună cu un hash ireversibil al adresei tale IP, iar un rebus raportat poate fi scos din galerie."
         ]
       },
       {
@@ -1124,6 +1127,38 @@
       "nameSaved": "Gata: autorul îți va vedea numele și timpul.",
       "shareText": "Poți rezolva acest rebus?",
       "shareTextTitled": "Poți rezolva „{title}”?"
+    },
+    "report": {
+      "open": "Raportează acest rebus",
+      "title": "Ce nu e în regulă cu acest rebus?",
+      "reasons": {
+        "spam": "E spam sau reclamă",
+        "personal": "Conține datele personale ale cuiva"
+      },
+      "thanks": "Mulțumim! Ne uităm."
+    },
+    "listing": {
+      "label": "Public",
+      "hint": "Rebusurile publice pot apărea în galerie și în rezultatele căutărilor. Linkul funcționează oricum.",
+      "signIn": "Vrei să apară în galeria rebusurilor publice?",
+      "signInCta": "Conectează-te",
+      "listed": "E în galerie.",
+      "galleryLink": "Vezi galeria",
+      "unlisted": "Scos din galerie după raportări. Linkul funcționează în continuare.",
+      "verify": "Confirmă-ți adresa de e-mail și va putea intra în galerie.",
+      "words": "În galerie intră rebusuri cu cel puțin {min} cuvinte.",
+      "reported": "Cineva l-a raportat, așa că așteaptă până ne uităm.",
+      "solves": "Intră în galerie după ce {min, plural, one {# persoană rezolvă} few {# persoane rezolvă} other {# de persoane rezolvă}} această versiune (până acum: {count})."
+    },
+    "gallery": {
+      "eyebrow": "Galerie",
+      "title": "Rebusuri făcute de jucători",
+      "intro": "Rebusuri publice făcute cu editorul nostru, în toate limbile. Alege unul și rezolvă-l în browser, gratuit.",
+      "here": "În română",
+      "empty": "Încă nu există rebusuri publice în română. Fă unul, fă-l public și ar putea fi primul.",
+      "other": "În alte limbi",
+      "solves": "{count, plural, one {Rezolvat o dată} few {Rezolvat de # ori} other {Rezolvat de # de ori}}",
+      "cta": "Vezi rebusurile altora"
     }
   }
 }

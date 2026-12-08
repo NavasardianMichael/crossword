@@ -98,7 +98,9 @@
     "customTitle": "Vytvořit křížovku online z vlastních slov",
     "customDescription": "Napište svá slova a legendy a dostanete křížovku nebo skandinávku, ve které má každé slovo své místo, v jakémkoli jazyce. Tvorba i úpravy zdarma.",
     "customEditTitle": "Úprava křížovky",
-    "customPuzzleDescription": "{format, select, scanword {Skandinávka} other {Křížovka}} o {count, plural, one {# slově} few {# slovech} many {# slova} other {# slovech}} od jejího autora. Vyluštěte ji zdarma online, na telefonu nebo počítači."
+    "customPuzzleDescription": "{format, select, scanword {Skandinávka} other {Křížovka}} o {count, plural, one {# slově} few {# slovech} many {# slova} other {# slovech}} od jejího autora. Vyluštěte ji zdarma online, na telefonu nebo počítači.",
+    "customGalleryTitle": "Křížovky od hráčů — luštěte zdarma",
+    "customGalleryDescription": "Veřejné křížovky a osmisměrky od hráčů s jejich vlastními slovy a legendami. Luštěte zdarma v prohlížeči, nebo si vytvořte vlastní."
   },
   "Formats": {
     "classic": {
@@ -757,7 +759,8 @@
           "Ukládáme vytvořené křížovky, aby sdílený odkaz otevřel stejnou mřížku. Když nahlásíš nápovědu, uložíme hlášení s jednosměrným hashem tvojí IP adresy pouze proto, aby jeden člověk nemohl nápovědu vyřadit sám. Anonymně také počítáme, jak se křížovky hrají (vyřešení, která slova byla odhalena), abychom ladili obtížnost.",
           "Aby každé zařízení získalo své bezplatné kredity na daný měsíc, stránka nastavuje cookie s náhodným identifikátorem. S každou křížovkou zaplacenou bezplatnými kredity si tento identifikátor a jednosměrný hash IP adresy ukládáme.",
           "Když zveřejníš křížovku, kterou jsi vytvořil, uložíme její slova, nápovědy, název a další doplňky, aby fungoval její odkaz, spolu s náhodným identifikátorem tvého zařízení (nebo tvým účtem), aby ji mohl aktualizovat a vidět její výsledky jen ty. Když vyluštíš zveřejněnou křížovku, uložíme tvůj čas, zda jsi odhalil písmena, a jméno, které uvedeš, ale jen pokud ho vyplníš; vidí je autor křížovky. Na každé zařízení se ukládá jedno vyluštění, pod jednosměrným hashem identifikátoru zařízení.",
-          "Když jste přihlášení, křížovky, které tvoříte, se ukládají i do vašeho účtu, aby se otevřely na každém vašem zařízení; smazáním křížovky ji smažete i tam. Křížovky zveřejněné ze zařízení předtím, než jste se na něm přihlásili, přejdou po přihlášení na váš účet."
+          "Když jste přihlášení, křížovky, které tvoříte, se ukládají i do vašeho účtu, aby se otevřely na každém vašem zařízení; smazáním křížovky ji smažete i tam. Křížovky zveřejněné ze zařízení předtím, než jste se na něm přihlásili, přejdou po přihlášení na váš účet.",
+          "Když zveřejněnou křížovku nastavíte jako veřejnou, může se objevit v naší galerii a ve výsledcích vyhledávání, s názvem a počtem vyluštění; kdykoli ji můžete znovu skrýt a její odkaz bude dál fungovat. Když nahlásíte zveřejněnou křížovku, uložíme hlášení spolu s jednosměrným hashem vaší IP adresy a nahlášená křížovka může být z galerie vyřazena."
         ]
       },
       {
@@ -1123,6 +1126,38 @@
       "nameSaved": "Hotovo: autor uvidí vaše jméno a čas.",
       "shareText": "Vyluštíte tuhle křížovku?",
       "shareTextTitled": "Vyluštíte „{title}“?"
+    },
+    "report": {
+      "open": "Nahlásit tuto křížovku",
+      "title": "Co je s touto křížovkou špatně?",
+      "reasons": {
+        "spam": "Je to spam nebo reklama",
+        "personal": "Jsou v ní něčí osobní údaje"
+      },
+      "thanks": "Děkujeme! Podíváme se na to."
+    },
+    "listing": {
+      "label": "Veřejná",
+      "hint": "Veřejné křížovky se mohou objevit v galerii a ve výsledcích vyhledávání. Odkaz funguje tak jako tak.",
+      "signIn": "Chcete ji mít v galerii veřejných křížovek?",
+      "signInCta": "Přihlaste se",
+      "listed": "Je v galerii.",
+      "galleryLink": "Otevřít galerii",
+      "unlisted": "Po nahlášeních vyřazena z galerie. Odkaz dál funguje.",
+      "verify": "Potvrďte svou e-mailovou adresu a bude moct do galerie.",
+      "words": "Do galerie patří křížovky s nejméně {min} slovy.",
+      "reported": "Někdo ji nahlásil, takže čeká, než se na ni podíváme.",
+      "solves": "Do galerie se dostane, až tuto verzi vyluští {min, plural, one {# člověk} few {# lidé} many {# lidí} other {# lidí}} (zatím: {count})."
+    },
+    "gallery": {
+      "eyebrow": "Galerie",
+      "title": "Křížovky od hráčů",
+      "intro": "Veřejné křížovky vytvořené v našem editoru, ve všech jazycích. Vyberte si jednu a luštěte ji zdarma v prohlížeči.",
+      "here": "V češtině",
+      "empty": "Zatím tu nejsou žádné veřejné křížovky v češtině. Vytvořte vlastní, zveřejněte ji — může být první.",
+      "other": "V jiných jazycích",
+      "solves": "{count, plural, one {Vyluštěna #×} few {Vyluštěna #×} many {Vyluštěna #×} other {Vyluštěna #×}}",
+      "cta": "Křížovky ostatních"
     }
   }
 }

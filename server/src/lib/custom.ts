@@ -235,6 +235,8 @@ export type CustomPuzzleView = {
   /** Solvers may check and reveal, free. */
   helpAllowed: boolean
   completionMessage: string
+  /** In the gallery: public, past the checks, not unlisted. Only then is the page indexed. */
+  listed: boolean
   publishedAt: string
   updatedAt: string
 }
@@ -311,3 +313,56 @@ export type CustomProjectSaveResult =
   | { id: string; status: 'kept' }
   | { id: string; status: 'newer'; project: CustomProjectRecord }
   | { id: string; status: 'full' }
+
+// --- Public puzzles: the gallery and reports --------------------------------------------------
+
+/**
+ * What a solver may report about a published puzzle. Not the pool's reasons: a typo or a wrong clue
+ * is the creator's own business, while these are why a page should leave the gallery.
+ */
+export const CUSTOM_REPORT_REASONS = ['offensive', 'spam', 'personal', 'other'] as const
+export type CustomReportReason = (typeof CUSTOM_REPORT_REASONS)[number]
+
+export const isCustomReportReason = (value: unknown): value is CustomReportReason =>
+  CUSTOM_REPORT_REASONS.includes(value as CustomReportReason)
+
+/** Open reports that unlist a page by themselves (one `offensive` is enough). */
+export const CUSTOM_UNLIST_REPORTS = 2
+
+/** A public page joins the gallery with at least this many words... */
+export const CUSTOM_LISTING_MIN_WORDS = 10
+
+/** ...and this many solves of its live version, each from a different device. */
+export const CUSTOM_LISTING_MIN_SOLVES = 3
+
+/**
+ * `GET /custom/puzzles/:id/listing`, for its creator: whether it is public, whether the gallery
+ * shows it, and what it still lacks. `unlisted`: taken out after reports (the link still works).
+ */
+export type CustomListingView = {
+  isPublic: boolean
+  listed: boolean
+  unlisted: boolean
+  words: number
+  solves: number
+  verified: boolean
+  openReports: number
+}
+
+/** A card in the gallery. */
+export type CustomGalleryItem = {
+  id: string
+  title: string
+  /** A BCP-47 tag. */
+  lang: string
+  format: PuzzleFormat
+  words: number
+  solveCount: number
+  listedAt: string
+}
+
+/** `GET /custom/gallery?locale=`: the page's language first, then the others. */
+export type CustomGalleryView = { here: CustomGalleryItem[]; other: CustomGalleryItem[] }
+
+/** `GET /custom/sitemap`: the gallery's puzzles, newest first, each at its one canonical URL. */
+export type CustomSitemapEntry = { id: string; lang: string; updatedAt: string }

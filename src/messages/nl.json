@@ -98,7 +98,9 @@
     "customTitle": "Zelf een kruiswoordpuzzel maken met je eigen woorden",
     "customDescription": "Typ je woorden en hints en krijg een kruiswoordpuzzel of Zweedse puzzel waarin elk woord een plek heeft, in elke taal. Gratis maken en aanpassen.",
     "customEditTitle": "Je kruiswoordpuzzel aanpassen",
-    "customPuzzleDescription": "Een zelfgemaakte {format, select, scanword {Zweedse puzzel} other {kruiswoordpuzzel}} met {count, plural, one {# woord} other {# woorden}}. Los hem gratis online op, op je telefoon of computer."
+    "customPuzzleDescription": "Een zelfgemaakte {format, select, scanword {Zweedse puzzel} other {kruiswoordpuzzel}} met {count, plural, one {# woord} other {# woorden}}. Los hem gratis online op, op je telefoon of computer.",
+    "customGalleryTitle": "Puzzels gemaakt door spelers — gratis oplossen",
+    "customGalleryDescription": "Openbare kruiswoordpuzzels en zweedse puzzels, gemaakt door spelers met hun eigen woorden en omschrijvingen. Los ze gratis op in je browser of maak er zelf een."
   },
   "Formats": {
     "classic": {
@@ -758,7 +760,8 @@
           "We slaan de puzzels op die worden gemaakt, zodat een gedeelde link hetzelfde raster opent. Wanneer je een omschrijving meldt, bewaren we het rapport met een eenrichtingshash van je IP-adres, alleen om te voorkomen dat één persoon een omschrijving alleen kan intrekken. We tellen ook anoniem hoe puzzels worden gespeeld (opgelost, welke woorden zijn onthuld) om de moeilijkheidsgraad af te stemmen.",
           "Om elk apparaat zijn gratis credits van de maand te geven, plaatst de site een cookie met een willekeurige ID. Bij elke puzzel die met gratis credits is betaald, bewaren we die ID en een eenrichtingshash van je IP-adres.",
           "Als je een puzzel publiceert die je zelf hebt gemaakt, bewaren we de woorden, omschrijvingen, titel en andere extra's ervan zodat de link werkt, samen met de willekeurige ID van je apparaat (of je account), zodat alleen jij hem kunt bijwerken en de resultaten ervan kunt zien. Als je een gepubliceerde puzzel oplost, bewaren we je tijd, of je letters hebt vrijgegeven en, alleen als je er een invult, de naam die je opgeeft; de maker van de puzzel ziet die. Per apparaat wordt één oplossing bewaard, onder een eenrichtingshash van de ID van het apparaat.",
-          "Als je bent ingelogd, worden de puzzels die je maakt ook in je account bewaard, zodat ze op al je apparaten opengaan; verwijder je er een, dan verdwijnt hij daar ook. Puzzels die vanaf een apparaat zijn gepubliceerd voordat je daarop inlogde, gaan bij het inloggen over naar je account."
+          "Als je bent ingelogd, worden de puzzels die je maakt ook in je account bewaard, zodat ze op al je apparaten opengaan; verwijder je er een, dan verdwijnt hij daar ook. Puzzels die vanaf een apparaat zijn gepubliceerd voordat je daarop inlogde, gaan bij het inloggen over naar je account.",
+          "Zet je een gepubliceerde puzzel op openbaar, dan kan hij in onze galerij en in zoekresultaten verschijnen, met zijn titel en hoe vaak hij is opgelost; je kunt hem altijd weer privé maken, en de link blijft werken. Meld je een gepubliceerde puzzel, dan bewaren we de melding met een onomkeerbare hash van je IP-adres, en een gemelde puzzel kan uit de galerij worden gehaald."
         ]
       },
       {
@@ -1124,6 +1127,38 @@
       "nameSaved": "Klaar: de maker ziet je naam en tijd.",
       "shareText": "Kun jij deze kruiswoordpuzzel oplossen?",
       "shareTextTitled": "Kun jij “{title}” oplossen?"
+    },
+    "report": {
+      "open": "Deze puzzel melden",
+      "title": "Wat is er mis met deze puzzel?",
+      "reasons": {
+        "spam": "Het is spam of reclame",
+        "personal": "Er staan iemands persoonlijke gegevens in"
+      },
+      "thanks": "Bedankt! We kijken ernaar."
+    },
+    "listing": {
+      "label": "Openbaar",
+      "hint": "Openbare puzzels kunnen in de galerij en in zoekresultaten verschijnen. De link werkt hoe dan ook.",
+      "signIn": "Wil je hem in de galerij met openbare puzzels?",
+      "signInCta": "Log in",
+      "listed": "Hij staat in de galerij.",
+      "galleryLink": "Naar de galerij",
+      "unlisted": "Na meldingen uit de galerij gehaald. De link werkt nog steeds.",
+      "verify": "Bevestig je e-mailadres, dan kan hij de galerij in.",
+      "words": "In de galerij komen puzzels van {min} woorden of meer.",
+      "reported": "Iemand heeft hem gemeld, dus hij wacht tot we ernaar gekeken hebben.",
+      "solves": "Hij komt in de galerij zodra {min, plural, one {# persoon} other {# mensen}} deze versie {min, plural, one {heeft} other {hebben}} opgelost (tot nu toe: {count})."
+    },
+    "gallery": {
+      "eyebrow": "Galerij",
+      "title": "Puzzels gemaakt door spelers",
+      "intro": "Openbare puzzels, gemaakt met onze maker, in alle talen. Kies er een en los hem gratis op in je browser.",
+      "here": "In het Nederlands",
+      "empty": "Nog geen openbare puzzels in het Nederlands. Maak er een, zet hem op openbaar en misschien is hij de eerste.",
+      "other": "In andere talen",
+      "solves": "{count, plural, one {# keer opgelost} other {# keer opgelost}}",
+      "cta": "Puzzels van anderen bekijken"
     }
   }
 }

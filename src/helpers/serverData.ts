@@ -1,7 +1,7 @@
-import { getCustomPuzzleAPI } from '@api/custom/main'
+import { customGalleryAPI, customSitemapAPI, getCustomPuzzleAPI } from '@api/custom/main'
 import { getDailyAPI, getPuzzleAPI, getSamplesAPI } from '@api/puzzles/main'
 import type { DailyView, Sample } from '@api/puzzles/types'
-import type { CustomPuzzleView } from '@constants/custom'
+import type { CustomGalleryView, CustomPuzzleView, CustomSitemapEntry } from '@constants/custom'
 import type { Locale, PuzzleView, Topic } from '@constants/puzzle'
 
 /**
@@ -41,5 +41,23 @@ export const fetchCustomPuzzle = async (id: string): Promise<CustomPuzzleView | 
     return await getCustomPuzzleAPI({ id })
   } catch {
     return null
+  }
+}
+
+/** The gallery of public custom puzzles; empty when the API is unreachable. */
+export const fetchCustomGallery = async (locale: Locale): Promise<CustomGalleryView> => {
+  try {
+    return await customGalleryAPI({ locale })
+  } catch {
+    return { here: [], other: [] }
+  }
+}
+
+/** The listed custom puzzles for the sitemap; none when the API is unreachable. */
+export const fetchCustomSitemap = async (): Promise<CustomSitemapEntry[]> => {
+  try {
+    return await customSitemapAPI()
+  } catch {
+    return []
   }
 }

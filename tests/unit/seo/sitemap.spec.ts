@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest'
+import { beforeAll, describe, expect, it, vi } from 'vitest'
 import { LOCALES } from '@i18n/config'
 import { CONTENT_UPDATED_AT } from '@constants/legal'
 import { TOPICS } from '@constants/puzzle'
@@ -8,12 +8,28 @@ import { GUIDE_LOCALES } from '@content/locales'
 import robots from '../../../src/app/robots'
 import sitemap from '../../../src/app/sitemap'
 
+/** Two pages in the gallery: one in a site language, one in a language the site is not in. */
+vi.mock('@helpers/serverData', () => ({
+  fetchCustomSitemap: async () => [
+    { id: 'AbCdEfGhIjKl', lang: 'hy', updatedAt: '2026-12-01T10:00:00.000Z' },
+    { id: 'MnOpQrStUvWx', lang: 'tlh', updatedAt: '2026-12-02T10:00:00.000Z' },
+  ],
+}))
+
 describe('sitemap', () => {
-  const all = sitemap()
-  /** Guides exist in some languages only: tested on their own below. */
+  type Sitemap = Awaited<ReturnType<typeof sitemap>>
+  /** Guides exist in some languages only, published custom puzzles in one: tested on their own below. */
   const isGuide = (url: string) => /\/[a-z]{2,3}\/guides(\/|$)/.test(url)
-  const entries = all.filter(({ url }) => !isGuide(url))
-  const guideEntries = all.filter(({ url }) => isGuide(url))
+  const isCustom = (url: string) => /\/c\/[^/]+$/.test(url)
+  let entries: Sitemap = []
+  let guideEntries: Sitemap = []
+  let customEntries: Sitemap = []
+  beforeAll(async () => {
+    const all = await sitemap()
+    entries = all.filter(({ url }) => !isGuide(url) && !isCustom(url))
+    guideEntries = all.filter(({ url }) => isGuide(url))
+    customEntries = all.filter(({ url }) => isCustom(url))
+  })
 
   it('lists every public page and topic page in every locale', () => {
     expect(entries).toHaveLength((SITEMAP_ROUTES.length + TOPICS.length) * LOCALES.length)
@@ -56,6 +72,12 @@ describe('sitemap', () => {
 
   it('dates entries by when the copy changed, not by the build', () => {
     for (const { lastModified } of entries) expect(new Date(lastModified!).getTime()).toBe(CONTENT_UPDATED_AT.getTime())
+  })
+
+  it('lists each gallery puzzle once, at its canonical URL, dated by its last change', () => {
+    expect(customEntries.map(({ url }) => new URL(url).pathname)).toEqual(['/hy/c/AbCdEfGhIjKl', '/en/c/MnOpQrStUvWx'])
+    expect(customEntries.every(({ alternates }) => !alternates)).toBe(true)
+    expect(new Date(customEntries[0]!.lastModified!).toISOString()).toBe('2026-12-01T10:00:00.000Z')
   })
 
   it('lists the FAQ page', () => {

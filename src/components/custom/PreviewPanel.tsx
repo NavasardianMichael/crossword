@@ -13,6 +13,7 @@ import { ShareDialog } from '@components/puzzle/ShareDialog'
 import { Button } from '@components/ui/Button'
 import { ErrorAlert } from '@components/ui/ErrorAlert'
 import { CustomGridPreview } from './CustomGridPreview'
+import { GalleryListing } from './GalleryListing'
 import { PrintDialog } from './PrintDialog'
 import { PublishDialog } from './PublishDialog'
 import { ResultsDialog } from './ResultsDialog'
@@ -21,8 +22,8 @@ import { ResultsDialog } from './ResultsDialog'
  * The grid, built when the creator asks ("Build the grid", then "Shuffle" for another arrangement):
  * free, from the server's layout. An edit to the words greys the last grid until it is built again;
  * a clue edit shows at once (clues do not move a grid). An up-to-date grid can be printed and
- * published (both paid). Once published: the link, the results, and a note when the project has
- * changed since (publishing again updates the same page).
+ * published (both paid). Once published: the link, the results, the gallery switch, and a note when
+ * the project has changed since (publishing again updates the same page).
  */
 type Props = {
   project: CustomProject
@@ -107,6 +108,7 @@ export const PreviewPanel = ({ project, ready, unconnectable, leftOut }: Props) 
               {t('open')}
             </Button>
           </div>
+          <GalleryListing puzzleId={published.id} projectId={project.id} />
         </div>
       ) : null}
 

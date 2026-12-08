@@ -1,5 +1,6 @@
 import { createHash, randomBytes } from 'node:crypto'
 import { type BillingStatus, billingStatus, chargeForCustom, holderOf } from './billing.js'
+import { isListed, reviewAfterSolve, reviewListing } from './customListing.js'
 import { config } from '../config.js'
 import {
   checkCustomItems,
@@ -155,7 +156,7 @@ export type CustomPublishView = {
   billing: BillingStatus | null
 }
 
-type StoredView = Omit<CustomPuzzleView, 'id' | 'version' | 'publishedAt' | 'updatedAt'>
+type StoredView = Omit<CustomPuzzleView, 'id' | 'version' | 'listed' | 'publishedAt' | 'updatedAt'>
 
 const notFound = () => new HttpError(404, 'Puzzle not found', 404)
 const notOwner = () => new HttpError(403, 'Not your puzzle', 403)
@@ -205,6 +206,8 @@ export const publishCustom = async (payer: Payer, request: CustomPublishRequest)
       if (config.billing.enabled) await chargeForCustom(tx, payer, 'customPublish', `${id}:${updated.version}`)
       return updated
     })
+    // A new version starts with no solves: a listed page waits for the checks again.
+    await reviewListing(id)
     return { id, version, billing: await billing() }
   }
 
@@ -228,12 +231,16 @@ export const claimGuestPuzzles = async (userId: string, guestId: string): Promis
 
 /** A published puzzle as its page shows it, or null. */
 export const getCustomPuzzle = async (id: string): Promise<CustomPuzzleView | null> => {
-  const puzzle = await prisma.customPuzzle.findUnique({ where: { id }, select: { data: true, version: true, publishedAt: true, updatedAt: true } })
+  const puzzle = await prisma.customPuzzle.findUnique({
+    where: { id },
+    select: { data: true, version: true, publishedAt: true, updatedAt: true, indexedAt: true, unlistedAt: true },
+  })
   if (!puzzle) return null
   return {
     id,
     version: puzzle.version,
     ...(puzzle.data as StoredView),
+    listed: isListed(puzzle),
     publishedAt: puzzle.publishedAt.toISOString(),
     updatedAt: puzzle.updatedAt.toISOString(),
   }
@@ -278,7 +285,10 @@ export const recordCustomSolve = async (payer: Payer, id: string, solve: CustomS
     // Two sends at once from one device: the other one counted it.
     if ((error as { code?: string }).code !== 'P2002') throw error
     if (solve.name !== null) await prisma.customSolve.update({ where: key, data: { name: solve.name } })
+    return { recorded: true }
   }
+  // A new device's solve may be the one a public page waited for.
+  await reviewAfterSolve(id)
   return { recorded: true }
 }
 

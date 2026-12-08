@@ -98,7 +98,9 @@
     "customTitle": "Pembuat teka silang kata: cipta teka dengan perkataan anda sendiri",
     "customDescription": "Taip perkataan dan petunjuk anda, dan dapatkan teka silang kata atau teka petak dengan setiap perkataan di tempatnya, dalam apa-apa bahasa. Percuma untuk dicipta dan disunting.",
     "customEditTitle": "Sunting teka silang kata anda",
-    "customPuzzleDescription": "{format, select, scanword {Teka petak} other {Teka silang kata}} dengan {count, plural, other {# perkataan}}, dicipta sendiri oleh penciptanya. Selesaikan secara percuma dalam talian, pada telefon atau komputer."
+    "customPuzzleDescription": "{format, select, scanword {Teka petak} other {Teka silang kata}} dengan {count, plural, other {# perkataan}}, dicipta sendiri oleh penciptanya. Selesaikan secara percuma dalam talian, pada telefon atau komputer.",
+    "customGalleryTitle": "Silang kata buatan pemain — selesaikan secara percuma",
+    "customGalleryDescription": "Silang kata awam yang dicipta pemain dengan perkataan dan petunjuk mereka sendiri. Selesaikan secara percuma dalam pelayar, atau cipta sendiri."
   },
   "Formats": {
     "classic": {
@@ -757,7 +759,8 @@
           "Kami menyimpan teka-teki yang dicipta supaya pautan yang dikongsi membuka kisi yang sama. Apabila anda melaporkan petunjuk, kami menyimpan laporan tersebut dengan hash satu arah alamat IP anda, bertujuan supaya seorang individu tidak boleh memadamkan petunjuk secara bersendirian. Kami juga mengira secara tanpa nama bagaimana teka-teki dimainkan (diselesaikan, perkataan yang didedahkan) untuk melaras kesukaran.",
           "Untuk memberikan setiap peranti kredit percuma bulanannya, tapak ini menetapkan kuki yang mengandungi pengenalpasti rawak. Bagi setiap teka-teki yang dibayar dengan kredit percuma, kami menyimpan pengenalpasti tersebut dan hash satu arah alamat IP anda.",
           "Apabila anda menerbitkan teka-teki yang anda cipta, kami menyimpan perkataan, petunjuk, tajuk dan tambahan lain teka-teki itu supaya pautannya berfungsi, bersama pengenalpasti rawak peranti anda (atau akaun anda) supaya hanya anda yang boleh mengemas kini teka-teki itu dan melihat keputusannya. Apabila anda menyelesaikan teka-teki yang diterbitkan, kami menyimpan masa anda, sama ada anda mendedahkan huruf dan, hanya jika anda menaipnya, nama yang anda berikan; penciptanya dapat melihat semua itu. Satu penyelesaian disimpan bagi setiap peranti, di bawah hash satu arah pengenalpasti peranti tersebut.",
-          "Apabila anda log masuk, silang kata yang sedang anda cipta turut disimpan dalam akaun anda, supaya boleh dibuka pada setiap peranti anda; memadam satu turut memadamnya dari akaun. Silang kata yang diterbitkan dari sesebuah peranti sebelum anda log masuk padanya akan berpindah ke akaun anda apabila anda log masuk."
+          "Apabila anda log masuk, silang kata yang sedang anda cipta turut disimpan dalam akaun anda, supaya boleh dibuka pada setiap peranti anda; memadam satu turut memadamnya dari akaun. Silang kata yang diterbitkan dari sesebuah peranti sebelum anda log masuk padanya akan berpindah ke akaun anda apabila anda log masuk.",
+          "Jika anda menjadikan silang kata yang diterbitkan sebagai awam, ia boleh muncul dalam galeri kami dan dalam hasil carian, bersama tajuknya dan berapa kali ia telah diselesaikan; anda boleh menjadikannya peribadi semula pada bila-bila masa, dan pautannya terus berfungsi. Apabila anda melaporkan silang kata yang diterbitkan, kami menyimpan laporan itu bersama cincangan sehala alamat IP anda, dan silang kata yang dilaporkan boleh dikeluarkan daripada galeri."
         ]
       },
       {
@@ -1123,6 +1126,38 @@
       "nameSaved": "Siap: pencipta akan melihat nama dan masa anda.",
       "shareText": "Boleh selesaikan teka silang kata ini?",
       "shareTextTitled": "Boleh selesaikan “{title}”?"
+    },
+    "report": {
+      "open": "Laporkan silang kata ini",
+      "title": "Apakah masalah silang kata ini?",
+      "reasons": {
+        "spam": "Ia spam atau iklan",
+        "personal": "Ia mendedahkan maklumat peribadi seseorang"
+      },
+      "thanks": "Terima kasih! Kami akan menyemaknya."
+    },
+    "listing": {
+      "label": "Awam",
+      "hint": "Silang kata awam boleh muncul dalam galeri dan hasil carian. Pautannya tetap berfungsi walau apa pun.",
+      "signIn": "Mahu ia dalam galeri silang kata awam?",
+      "signInCta": "Log masuk",
+      "listed": "Ia ada dalam galeri.",
+      "galleryLink": "Lihat galeri",
+      "unlisted": "Dikeluarkan daripada galeri selepas laporan. Pautannya masih berfungsi.",
+      "verify": "Sahkan alamat e-mel anda dan ia boleh masuk ke galeri.",
+      "words": "Galeri menerima silang kata dengan {min} perkataan atau lebih.",
+      "reported": "Ada yang melaporkannya, jadi ia menunggu sehingga kami menyemaknya.",
+      "solves": "Ia masuk ke galeri apabila {min, plural, other {#}} orang menyelesaikan versi ini (setakat ini: {count})."
+    },
+    "gallery": {
+      "eyebrow": "Galeri",
+      "title": "Silang kata buatan pemain",
+      "intro": "Silang kata awam yang dicipta dengan alat kami, dalam semua bahasa. Pilih satu dan selesaikan dalam pelayar, percuma.",
+      "here": "Dalam bahasa Melayu",
+      "empty": "Belum ada silang kata awam dalam bahasa Melayu. Cipta satu, jadikan ia awam, dan mungkin ia yang pertama.",
+      "other": "Dalam bahasa lain",
+      "solves": "{count, plural, other {Diselesaikan # kali}}",
+      "cta": "Lihat silang kata buatan orang lain"
     }
   }
 }

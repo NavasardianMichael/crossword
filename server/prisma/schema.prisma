@@ -243,10 +243,13 @@ model CustomPuzzle {
   /// The `CustomPuzzleView` minus id, version and dates, solution included: it travels with the page.
   data          Json
   helpAllowed   Boolean
-  /// Phase 6: a signed-in creator's opt-in to the gallery; indexed once it passes the checks.
+  /// A signed-in creator's opt-in to the gallery (free, any time); listed once it passes the checks.
   isPublic      Boolean      @default(false)
+  /// In the gallery, the sitemap and search engines since then (`services/customListing.ts`); null otherwise.
   indexedAt     DateTime?
+  /// Taken out after reports: never listed again until the admin relists it (`prisma/custom-review.ts`).
   unlistedAt    DateTime?
+  /// Reports ever made, open or resolved.
   reportCount   Int          @default(0)
   /// Boards started (a device's first start of a version) and solves recorded, over every version.
   playCount     Int          @default(0)
@@ -254,10 +257,12 @@ model CustomPuzzle {
   publishedAt   DateTime     @default(now())
   updatedAt     DateTime     @updatedAt
 
-  solves CustomSolve[]
+  solves  CustomSolve[]
+  reports CustomReport[]
 
   @@index([ownerHolder, updatedAt])
   @@index([projectId])
+  @@index([indexedAt])
 }
 
 /// A solve of a published custom puzzle: one per device per version. The name is optional and typed by
@@ -278,6 +283,25 @@ model CustomSolve {
 
   @@unique([puzzleId, version, deviceKey])
   @@index([puzzleId, createdAt])
+}
+
+/// A report of a published custom puzzle: one per address per puzzle. Two open reports, or one
+/// `offensive`, unlist the page and mail the admin (`services/customListing.ts`).
+model CustomReport {
+  id          String       @id @default(uuid())
+  puzzleId    String
+  puzzle      CustomPuzzle @relation(fields: [puzzleId], references: [id], onDelete: Cascade)
+  /// `CUSTOM_REPORT_REASONS`.
+  reason      String
+  /// The reporter's own words, only when `reason` is `other`.
+  note        String?
+  /// A hash of the reporter's IP, as in `EntryReport`: one person cannot unlist a page alone.
+  reporterKey String
+  /// The admin looked at it (`prisma/custom-review.ts`); open until then.
+  resolvedAt  DateTime?
+  createdAt   DateTime     @default(now())
+
+  @@unique([puzzleId, reporterKey])
 }
 
 enum PuzzleFormat {

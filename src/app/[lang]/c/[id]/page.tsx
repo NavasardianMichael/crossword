@@ -9,8 +9,8 @@ import { MissingPuzzle } from '@components/puzzle/MissingPuzzle'
 
 /**
  * A published custom puzzle (`docs/CUSTOM_PLAN.md`). Rendered per request: republishing changes it
- * at the same URL. Unlisted (noindex) until phase 6's public, checked puzzles. It exists in one
- * language: every prefix canonicals to its language's (or English) URL, with no hreflang. A link
+ * at the same URL. Unlisted (noindex) unless it is in the gallery (`listed`: public, past the checks,
+ * not taken out after reports). It exists in one language: every prefix canonicals to its language's (or English) URL, with no hreflang. A link
  * preview shows its title and size, never a clue or an answer.
  */
 type Props = { params: Promise<{ id: string }> }
@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: puzzle.title || t(`Formats.${puzzle.format}.name`),
     description: t('Seo.customPuzzleDescription', { format: puzzle.format, count: puzzle.words.length }),
     canonicalLocale: canonicalLocaleOf(puzzle.lang),
-    noIndex: true,
+    noIndex: !puzzle.listed,
   })
 }
 

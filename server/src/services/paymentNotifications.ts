@@ -1,6 +1,6 @@
+import { attempt, deliver } from './adminMail.js'
 import { buildPaymentMail, buildUnmatchedMail, type BuyerFacts, type PaymentFacts, type PaymentMailEvent } from './paymentMail.js'
 import { config } from '../config.js'
-import { type InternalMailPayload, isMailConfigured, sendInternalMail } from '../lib/mail.js'
 import { prisma } from '../lib/prisma.js'
 import { type CreditPackId, fromTenths } from '../lib/puzzle.js'
 import { createRateLimiter } from '../lib/rateLimit.js'
@@ -46,32 +46,6 @@ const loadFacts = async (paymentId: string): Promise<PaymentFacts | null> => {
   return {
     payment: { ...payment, credits: fromTenths(payment.credits), refundedCredits: fromTenths(payment.refundedCredits), sandbox: config.paddle.sandbox },
     buyer,
-  }
-}
-
-/**
- * Sent only in production: a dev machine with the mail engine configured (for verification
- * mail) would otherwise fill the admin inbox with sandbox purchases. Elsewhere it prints.
- */
-const deliver = async (payload: InternalMailPayload): Promise<void> => {
-  if (config.nodeEnv !== 'production') {
-    const lines = Object.entries(payload.details ?? {}).map(([key, value]) => (value === '' ? key : `  ${key}: ${String(value)}`))
-    console.log(`[notify] ${payload.subject} (not sent outside production)\n${payload.body}\n${lines.join('\n')}`)
-    return
-  }
-  if (!isMailConfigured()) {
-    console.error(`[notify] "${payload.subject}" not sent: MAIL_API_URL or MAIL_API_KEY is empty`)
-    return
-  }
-  const result = await sendInternalMail(payload)
-  if (!result.ok) console.error(`[notify] "${payload.subject}" not sent: ${result.status} ${result.message}`)
-}
-
-const attempt = async (label: string, send: () => Promise<void>): Promise<void> => {
-  try {
-    await send()
-  } catch (error) {
-    console.error(`[notify] ${label} mail failed`, error instanceof Error ? error.message : error)
   }
 }
 

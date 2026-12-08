@@ -98,7 +98,9 @@
     "customTitle": "Tạo ô chữ: làm ô chữ bằng từ của riêng bạn",
     "customDescription": "Nhập từ và gợi ý, bạn có ngay ô chữ hoặc ô chữ mũi tên chứa đủ mọi từ, bằng bất kỳ ngôn ngữ nào. Tạo và sửa miễn phí.",
     "customEditTitle": "Sửa ô chữ của bạn",
-    "customPuzzleDescription": "{format, select, scanword {Ô chữ mũi tên} other {Ô chữ}} gồm {count, plural, other {# từ}} do chính người tạo soạn. Giải miễn phí trực tuyến, trên điện thoại hay máy tính."
+    "customPuzzleDescription": "{format, select, scanword {Ô chữ mũi tên} other {Ô chữ}} gồm {count, plural, other {# từ}} do chính người tạo soạn. Giải miễn phí trực tuyến, trên điện thoại hay máy tính.",
+    "customGalleryTitle": "Ô chữ do người chơi tạo — giải miễn phí",
+    "customGalleryDescription": "Ô chữ và scanword công khai do người chơi tạo bằng từ và gợi ý của riêng họ. Giải miễn phí trên trình duyệt hoặc tự tạo ô chữ của bạn."
   },
   "Formats": {
     "classic": {
@@ -757,7 +759,8 @@
           "Chúng tôi lưu trữ các câu đố được tạo ra để liên kết được chia sẻ mở cùng một lưới ô chữ. Khi bạn báo cáo một gợi ý, chúng tôi lưu báo cáo đó cùng mã hóa một chiều địa chỉ IP của bạn, mục đích chỉ để một người không thể tự mình loại bỏ một gợi ý. Chúng tôi cũng đếm ẩn danh cách các câu đố được chơi (đã giải, những từ nào được tiết lộ) để điều chỉnh độ khó.",
           "Để cung cấp cho mỗi thiết bị tín dụng miễn phí hàng tháng, trang web đặt một cookie chứa mã định danh ngẫu nhiên. Với mỗi câu đố được trả bằng tín dụng miễn phí, chúng tôi lưu mã định danh đó và mã hóa một chiều địa chỉ IP của bạn.",
           "Khi bạn đăng một câu đố do mình tạo, chúng tôi lưu các từ, gợi ý, tiêu đề và các phần bổ sung khác của nó để liên kết hoạt động được, cùng với mã định danh ngẫu nhiên của thiết bị bạn (hoặc tài khoản của bạn) để chỉ bạn mới có thể cập nhật câu đố và xem kết quả của nó. Khi bạn giải một câu đố đã đăng, chúng tôi lưu thời gian của bạn, việc bạn có mở chữ hay không và, chỉ khi bạn nhập vào, tên bạn đưa ra; người tạo câu đố sẽ thấy những thông tin này. Mỗi thiết bị chỉ được lưu một lượt giải, gắn với mã hóa một chiều của mã định danh thiết bị.",
-          "Khi bạn đã đăng nhập, các ô chữ bạn đang soạn cũng được lưu trong tài khoản, để mở được trên mọi thiết bị của bạn; xóa một ô chữ thì nó cũng bị xóa khỏi tài khoản. Những ô chữ đã xuất bản từ một thiết bị trước khi bạn đăng nhập trên đó sẽ chuyển sang tài khoản của bạn khi bạn đăng nhập."
+          "Khi bạn đã đăng nhập, các ô chữ bạn đang soạn cũng được lưu trong tài khoản, để mở được trên mọi thiết bị của bạn; xóa một ô chữ thì nó cũng bị xóa khỏi tài khoản. Những ô chữ đã xuất bản từ một thiết bị trước khi bạn đăng nhập trên đó sẽ chuyển sang tài khoản của bạn khi bạn đăng nhập.",
+          "Nếu bạn đặt một ô chữ đã đăng thành công khai, ô chữ đó có thể xuất hiện trong thư viện của chúng tôi và trong kết quả tìm kiếm, kèm tiêu đề và số lần được giải; bạn có thể đặt lại thành riêng tư bất cứ lúc nào, và đường liên kết vẫn dùng được. Khi bạn báo cáo một ô chữ đã đăng, chúng tôi lưu báo cáo cùng một mã băm một chiều của địa chỉ IP của bạn, và ô chữ bị báo cáo có thể bị gỡ khỏi thư viện."
         ]
       },
       {
@@ -1123,6 +1126,38 @@
       "nameSaved": "Xong: người tạo sẽ thấy tên và thời gian của bạn.",
       "shareText": "Bạn giải được ô chữ này không?",
       "shareTextTitled": "Bạn giải được “{title}” không?"
+    },
+    "report": {
+      "open": "Báo cáo ô chữ này",
+      "title": "Ô chữ này có vấn đề gì?",
+      "reasons": {
+        "spam": "Đây là thư rác hoặc quảng cáo",
+        "personal": "Có thông tin cá nhân của ai đó"
+      },
+      "thanks": "Cảm ơn bạn! Chúng tôi sẽ xem xét."
+    },
+    "listing": {
+      "label": "Công khai",
+      "hint": "Ô chữ công khai có thể xuất hiện trong thư viện và trong kết quả tìm kiếm. Đường liên kết vẫn dùng được trong mọi trường hợp.",
+      "signIn": "Bạn muốn ô chữ này có mặt trong thư viện ô chữ công khai?",
+      "signInCta": "Đăng nhập",
+      "listed": "Ô chữ đã có trong thư viện.",
+      "galleryLink": "Xem thư viện",
+      "unlisted": "Đã bị gỡ khỏi thư viện sau các báo cáo. Đường liên kết vẫn dùng được.",
+      "verify": "Hãy xác nhận địa chỉ email để ô chữ có thể vào thư viện.",
+      "words": "Thư viện nhận các ô chữ có từ {min} từ trở lên.",
+      "reported": "Có người đã báo cáo, nên ô chữ chờ đến khi chúng tôi xem xét.",
+      "solves": "Ô chữ sẽ vào thư viện khi {min, plural, other {#}} người giải xong phiên bản này (hiện có: {count})."
+    },
+    "gallery": {
+      "eyebrow": "Thư viện",
+      "title": "Ô chữ do người chơi tạo",
+      "intro": "Các ô chữ công khai được tạo bằng công cụ của chúng tôi, đủ mọi ngôn ngữ. Chọn một ô chữ và giải ngay trên trình duyệt, miễn phí.",
+      "here": "Bằng tiếng Việt",
+      "empty": "Chưa có ô chữ công khai nào bằng tiếng Việt. Hãy tạo một ô chữ, đặt công khai, và nó có thể là ô chữ đầu tiên.",
+      "other": "Bằng các ngôn ngữ khác",
+      "solves": "{count, plural, other {Đã được giải # lần}}",
+      "cta": "Xem ô chữ của người khác"
     }
   }
 }

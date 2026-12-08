@@ -98,7 +98,9 @@
     "customTitle": "Skapa eget korsord med dina egna ord – gratis",
     "customDescription": "Skriv dina ord och ledtrådar och få ett korsord eller rutkorsord där varje ord får plats, på vilket språk som helst. Gratis att skapa och redigera.",
     "customEditTitle": "Redigera ditt korsord",
-    "customPuzzleDescription": "Ett hemmagjort {format, select, scanword {rutkorsord} other {korsord}} med {count, plural, one {# ord} other {# ord}}. Lös det gratis på nätet, på telefon eller dator."
+    "customPuzzleDescription": "Ett hemmagjort {format, select, scanword {rutkorsord} other {korsord}} med {count, plural, one {# ord} other {# ord}}. Lös det gratis på nätet, på telefon eller dator.",
+    "customGalleryTitle": "Korsord gjorda av spelare – lös dem gratis",
+    "customGalleryDescription": "Offentliga korsord gjorda av spelare med egna ord och ledtrådar. Lös dem gratis i webbläsaren eller gör ett eget."
   },
   "Formats": {
     "classic": {
@@ -757,7 +759,8 @@
           "Vi sparar pusslen som skapas så att en delad länk öppnar samma rutnät. När du rapporterar en ledtråd sparar vi rapporten med en envägshash av din IP-adress, enbart för att en enskild person inte ska kunna ta bort en ledtråd på egen hand. Vi räknar också anonymt hur pussel spelas (om de löses och vilka ord som avslöjades) för att finjustera svårighetsgraden.",
           "För att ge varje enhet dess gratiskrediter för månaden sätter webbplatsen en cookie med en slumpmässig identifierare. Vid varje pussel som betalas med gratiskrediter sparar vi den identifieraren och en envägshash av din IP-adress.",
           "När du publicerar ett pussel som du har gjort sparar vi dess ord, ledtrådar, titel och övriga tillägg så att länken fungerar, tillsammans med din enhets slumpmässiga identifierare (eller ditt konto) så att bara du kan uppdatera det och se dess resultat. När du löser ett publicerat pussel sparar vi din tid, om du avslöjade bokstäver och, bara om du skriver ett, det namn du anger; den som skapade pusslet ser dem. En lösning sparas per enhet, under en envägshash av enhetens identifierare.",
-          "När du är inloggad sparas korsorden du gör även i ditt konto, så att de öppnas på alla dina enheter; raderar du ett raderas det också där. Korsord som publicerats från en enhet innan du loggade in på den flyttas till ditt konto när du loggar in."
+          "När du är inloggad sparas korsorden du gör även i ditt konto, så att de öppnas på alla dina enheter; raderar du ett raderas det också där. Korsord som publicerats från en enhet innan du loggade in på den flyttas till ditt konto när du loggar in.",
+          "Gör du ett publicerat korsord offentligt kan det synas i vårt galleri och i sökresultat, med sin titel och hur många gånger det har lösts; du kan göra det privat igen när som helst, och länken fortsätter att fungera. När du anmäler ett publicerat korsord sparar vi anmälan tillsammans med en envägshash av din IP-adress, och ett anmält korsord kan tas bort ur galleriet."
         ]
       },
       {
@@ -1123,6 +1126,38 @@
       "nameSaved": "Klart: skaparen ser ditt namn och din tid.",
       "shareText": "Kan du lösa det här korsordet?",
       "shareTextTitled": "Kan du lösa ”{title}”?"
+    },
+    "report": {
+      "open": "Anmäl det här korsordet",
+      "title": "Vad är fel med det här korsordet?",
+      "reasons": {
+        "spam": "Det är spam eller reklam",
+        "personal": "Det visar någons personuppgifter"
+      },
+      "thanks": "Tack! Vi tittar på det."
+    },
+    "listing": {
+      "label": "Offentligt",
+      "hint": "Offentliga korsord kan synas i galleriet och i sökresultat. Länken fungerar oavsett.",
+      "signIn": "Vill du ha det i galleriet med offentliga korsord?",
+      "signInCta": "Logga in",
+      "listed": "Det finns i galleriet.",
+      "galleryLink": "Se galleriet",
+      "unlisted": "Borttaget ur galleriet efter anmälningar. Länken fungerar fortfarande.",
+      "verify": "Bekräfta din e-postadress så kan det komma med i galleriet.",
+      "words": "Galleriet tar korsord med minst {min} ord.",
+      "reported": "Någon har anmält det, så det väntar tills vi har tittat.",
+      "solves": "Det kommer med i galleriet när {min, plural, one {# person} other {# personer}} har löst den här versionen (hittills: {count})."
+    },
+    "gallery": {
+      "eyebrow": "Galleri",
+      "title": "Korsord gjorda av spelare",
+      "intro": "Offentliga korsord gjorda med vårt verktyg, på alla språk. Välj ett och lös det gratis i webbläsaren.",
+      "here": "På svenska",
+      "empty": "Inga offentliga korsord på svenska än. Gör ett, gör det offentligt – det kan bli det första.",
+      "other": "På andra språk",
+      "solves": "{count, plural, one {Löst # gång} other {Löst # gånger}}",
+      "cta": "Se korsord som andra gjort"
     }
   }
 }

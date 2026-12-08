@@ -12,6 +12,8 @@ export const ROUTES = {
   custom: '/custom',
   /** One project, `?id=` read from `window.location`. Never indexed. */
   customEdit: '/custom/edit',
+  /** Public custom puzzles that passed the checks, the page's language first. Indexed, in the sitemap. */
+  customGallery: '/custom/gallery',
   /** Only in the languages that have guides (`@content/locales`). */
   guides: '/guides',
   history: '/history',
@@ -43,6 +45,7 @@ export const INDEXABLE_ROUTES: readonly RouteKey[] = [
   'scanword',
   'topics',
   'custom',
+  'customGallery',
   'rules',
   'faq',
   'credits',

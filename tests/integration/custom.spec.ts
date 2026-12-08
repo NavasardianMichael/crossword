@@ -455,3 +455,120 @@ describe('signing in after publishing as a guest', () => {
     expect((await results(session, otherGuest)).status).toBe(403)
   })
 })
+
+const TEN = [
+  ['planet', 'Earth is one'],
+  ['orbit', 'A path around a star'],
+  ['comet', 'An icy visitor with a tail'],
+  ['moon', 'It lights the night'],
+  ['star', 'The Sun is one'],
+  ['meteor', 'A shooting star'],
+  ['nebula', 'A cloud where stars are born'],
+  ['rocket', 'It goes to space'],
+  ['galaxy', 'The Milky Way is one'],
+  ['crater', 'A hole left by an impact'],
+].map(([answer, clue]) => ({ answer: answer!, clue: clue! }))
+
+const listing = (cookie: string, id: string) => request(app).get(`/custom/puzzles/${id}/listing`).set('Cookie', cookie)
+const setPublic = (cookie: string, id: string, isPublic: boolean) =>
+  request(app).post(`/custom/puzzles/${id}/listing`).set('Origin', ORIGIN).set('Cookie', cookie).send({ isPublic })
+const report = (ip: string, id: string, body: object) =>
+  request(app).post(`/custom/puzzles/${id}/report`).set('Origin', ORIGIN).set('X-Forwarded-For', ip).send(body)
+const gallery = (locale: string) => request(app).get(`/custom/gallery?locale=${locale}`)
+const page = async (id: string) => (await request(app).get(`/custom/puzzles/${id}`)).body.value
+
+/** A signed-in creator's public page of ten words, solved on `solvers` devices. */
+const listedPuzzle = async (ip: string, { solvers = 3, lang = 'en' } = {}) => {
+  const { user, cookie } = await newUser(40)
+  const published = await publish(cookie, ip, { ...PUBLISH, lang, items: TEN, seed: 3 })
+  expect(published.status).toBe(201)
+  const { id } = published.body.value as { id: string }
+  await setPublic(cookie, id, true)
+  for (let device = 0; device < solvers; device++) {
+    const solver = await newUser()
+    await solve(solver.cookie, ip, id, { version: 1, seconds: 100 + device, helped: false })
+  }
+  return { user, cookie, id }
+}
+
+describe('the gallery', () => {
+  it('lists a public page once it passes the checks, and shows it where its language lives', async () => {
+    const { cookie, id } = await listedPuzzle('10.6.0.1', { solvers: 2 })
+    expect((await listing(cookie, id)).body.value).toMatchObject({ isPublic: true, listed: false, words: 10, solves: 2, verified: true, openReports: 0 })
+    expect((await page(id)).listed).toBe(false)
+
+    const third = await newUser()
+    await solve(third.cookie, '10.6.0.1', id, { version: 1, seconds: 90, helped: false })
+    expect((await listing(cookie, id)).body.value).toMatchObject({ listed: true, solves: 3 })
+    expect((await page(id)).listed).toBe(true)
+
+    const en = (await gallery('en')).body.value
+    expect(en.here.map(({ id: each }: { id: string }) => each)).toContain(id)
+    expect(en.here.find(({ id: each }: { id: string }) => each === id)).toMatchObject({ title: 'Space words', lang: 'en', format: 'classic', words: 10, solveCount: 3 })
+    expect((await gallery('ru')).body.value.other.map(({ id: each }: { id: string }) => each)).toContain(id)
+    expect((await request(app).get('/custom/sitemap')).body.value.map(({ id: each }: { id: string }) => each)).toContain(id)
+
+    // A republish starts a version with no solves: out until it passes again.
+    await publish(cookie, '10.6.0.1', { ...PUBLISH, items: TEN, seed: 3, puzzleId: id })
+    expect((await page(id)).listed).toBe(false)
+    // Private again: never listed.
+    expect((await setPublic(cookie, id, false)).body.value).toMatchObject({ isPublic: false, listed: false })
+  })
+
+  it('needs ten words, a verified email and a signed-in owner', async () => {
+    const { cookie } = await newUser(40)
+    const { id: short } = (await publish(cookie, '10.6.0.2', PUBLISH)).body.value
+    await setPublic(cookie, short, true)
+    for (let device = 0; device < 3; device++) await solve((await newUser()).cookie, '10.6.0.2', short, { version: 1, seconds: 50, helped: false })
+    expect((await listing(cookie, short)).body.value).toMatchObject({ words: 6, solves: 3, listed: false })
+
+    const { user, cookie: unverifiedCookie, id } = await listedPuzzle('10.6.0.3', { solvers: 0 })
+    await prisma.user.update({ where: { id: user.id }, data: { emailVerifiedAt: null } })
+    for (let device = 0; device < 3; device++) await solve((await newUser()).cookie, '10.6.0.3', id, { version: 1, seconds: 50, helped: false })
+    expect((await listing(unverifiedCookie, id)).body.value).toMatchObject({ verified: false, listed: false })
+
+    const guest = await publish('', '10.6.0.4', PUBLISH)
+    const guestId = guest.body.value.id as string
+    expect((await setPublic(guestCookieOf(guest), guestId, true)).status).toBe(401)
+    expect((await setPublic((await newUser()).cookie, short, true)).status).toBe(403)
+    expect((await listing((await newUser()).cookie, short)).status).toBe(403)
+    expect((await setPublic(cookie, 'Nonexist00', true)).status).toBe(404)
+  })
+})
+
+describe('reports of a published page', () => {
+  it('takes a listed page out at the first report, and unlists it at the second', async () => {
+    const { cookie, id } = await listedPuzzle('10.7.0.1')
+    expect((await page(id)).listed).toBe(true)
+
+    expect((await report('10.7.1.1', id, { reason: 'spam' })).status).toBe(200)
+    expect((await listing(cookie, id)).body.value).toMatchObject({ listed: false, unlisted: false, openReports: 1 })
+    // The same address again changes nothing.
+    await report('10.7.1.1', id, { reason: 'spam' })
+    expect((await listing(cookie, id)).body.value).toMatchObject({ unlisted: false, openReports: 1 })
+
+    await report('10.7.1.2', id, { reason: 'other', note: 'Someone’s phone number' })
+    expect((await listing(cookie, id)).body.value).toMatchObject({ listed: false, unlisted: true, openReports: 2 })
+    expect((await request(app).get(`/custom/puzzles/${id}`)).status).toBe(200)
+    expect((await prisma.customPuzzle.findUnique({ where: { id } }))!.reportCount).toBe(2)
+  })
+
+  it('unlists at once for an offensive one, even a page that is not public', async () => {
+    const { cookie } = await newUser(20)
+    const { id } = (await publish(cookie, '10.7.0.2', PUBLISH)).body.value
+    await report('10.7.2.1', id, { reason: 'offensive' })
+    expect((await listing(cookie, id)).body.value).toMatchObject({ unlisted: true })
+    // Public later: never listed while unlisted.
+    expect((await setPublic(cookie, id, true)).body.value).toMatchObject({ isPublic: true, listed: false, unlisted: true })
+  })
+
+  it('refuses a bad report', async () => {
+    const { cookie } = await newUser(20)
+    const { id } = (await publish(cookie, '10.7.0.3', PUBLISH)).body.value
+    expect((await report('10.7.3.1', id, { reason: 'typo' })).status).toBe(400)
+    expect((await report('10.7.3.1', id, { reason: 'other' })).status).toBe(400)
+    expect((await report('10.7.3.1', id, { reason: 'other', note: 'x'.repeat(501) })).status).toBe(400)
+    expect((await report('10.7.3.1', 'Nonexist00', { reason: 'spam' })).status).toBe(404)
+    expect((await gallery('xx')).status).toBe(400)
+  })
+})

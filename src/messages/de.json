@@ -98,7 +98,9 @@
     "customTitle": "Kreuzworträtsel selbst erstellen – mit deinen eigenen Wörtern",
     "customDescription": "Gib deine Wörter und Fragen ein und bekomm ein Kreuzworträtsel oder Schwedenrätsel, in dem jedes Wort seinen Platz hat – in jeder Sprache. Erstellen und Bearbeiten kostenlos.",
     "customEditTitle": "Dein Kreuzworträtsel bearbeiten",
-    "customPuzzleDescription": "Ein selbst gemachtes {format, select, scanword {Schwedenrätsel} other {Kreuzworträtsel}} mit {count, plural, one {# Wort} other {# Wörtern}}. Löse es kostenlos online, auf dem Handy oder am Computer."
+    "customPuzzleDescription": "Ein selbst gemachtes {format, select, scanword {Schwedenrätsel} other {Kreuzworträtsel}} mit {count, plural, one {# Wort} other {# Wörtern}}. Löse es kostenlos online, auf dem Handy oder am Computer.",
+    "customGalleryTitle": "Kreuzworträtsel von Spielern – kostenlos lösen",
+    "customGalleryDescription": "Öffentliche Kreuzworträtsel und Schwedenrätsel, von Spielern mit eigenen Wörtern und Hinweisen erstellt. Kostenlos im Browser lösen oder selbst eins machen."
   },
   "Formats": {
     "classic": {
@@ -758,7 +760,8 @@
           "Wir speichern die erstellten Rätsel, damit ein geteilter Link dasselbe Gitter öffnet. Wenn du einen Hinweis meldest, speichern wir die Meldung mit einem Einweg-Hash deiner IP-Adresse, damit nicht eine einzelne Person allein einen Hinweis entfernen kann. Wir zählen außerdem anonym, wie Rätsel gespielt werden (gelöst, welche Wörter enthüllt wurden), um die Schwierigkeit anzupassen.",
           "Um jedem Gerät seine Gratis-Punkte des Monats zu gewähren, setzt die Website ein Cookie mit einer zufälligen Kennung. Bei jedem Rätsel, das mit Gratis-Punkten bezahlt wird, speichern wir diese Kennung und einen Einweg-Hash deiner IP-Adresse.",
           "Wenn du ein selbst erstelltes Rätsel veröffentlichst, speichern wir seine Wörter, Hinweise, den Titel und weitere Extras, damit sein Link funktioniert, zusammen mit der zufälligen Kennung deines Geräts (oder deinem Konto), damit nur du es aktualisieren und seine Ergebnisse sehen kannst. Wenn du ein veröffentlichtes Rätsel löst, speichern wir deine Zeit, ob du Buchstaben aufgedeckt hast, und nur wenn du einen eingibst, den Namen, den du angibst; wer das Rätsel erstellt hat, sieht diese Angaben. Pro Gerät wird eine Lösung gespeichert, unter einem Einweg-Hash der Kennung des Geräts.",
-          "Wenn du angemeldet bist, werden die Rätsel, an denen du arbeitest, auch in deinem Konto gespeichert, damit sie sich auf jedem deiner Geräte öffnen; löschst du eines, wird es auch dort gelöscht. Rätsel, die von einem Gerät aus veröffentlicht wurden, bevor du dich darauf angemeldet hast, gehen bei der Anmeldung auf dein Konto über."
+          "Wenn du angemeldet bist, werden die Rätsel, an denen du arbeitest, auch in deinem Konto gespeichert, damit sie sich auf jedem deiner Geräte öffnen; löschst du eines, wird es auch dort gelöscht. Rätsel, die von einem Gerät aus veröffentlicht wurden, bevor du dich darauf angemeldet hast, gehen bei der Anmeldung auf dein Konto über.",
+          "Machst du ein veröffentlichtes Rätsel öffentlich, kann es in unserer Galerie und in Suchergebnissen erscheinen, mit seinem Titel und wie oft es gelöst wurde; du kannst es jederzeit wieder privat machen, und sein Link funktioniert weiter. Meldest du ein veröffentlichtes Rätsel, speichern wir die Meldung mit einem nicht umkehrbaren Hash deiner IP-Adresse, und ein gemeldetes Rätsel kann aus der Galerie genommen werden."
         ]
       },
       {
@@ -1124,6 +1127,38 @@
       "nameSaved": "Erledigt: Wer das Rätsel erstellt hat, sieht deinen Namen und deine Zeit.",
       "shareText": "Schaffst du dieses Kreuzworträtsel?",
       "shareTextTitled": "Schaffst du «{title}»?"
+    },
+    "report": {
+      "open": "Dieses Rätsel melden",
+      "title": "Was stimmt mit diesem Rätsel nicht?",
+      "reasons": {
+        "spam": "Es ist Spam oder Werbung",
+        "personal": "Es zeigt persönliche Daten von jemandem"
+      },
+      "thanks": "Danke! Wir sehen es uns an."
+    },
+    "listing": {
+      "label": "Öffentlich",
+      "hint": "Öffentliche Rätsel können in der Galerie und in Suchergebnissen erscheinen. Der Link funktioniert so oder so.",
+      "signIn": "Soll es in die Galerie der öffentlichen Rätsel?",
+      "signInCta": "Melde dich an",
+      "listed": "Es ist in der Galerie.",
+      "galleryLink": "Zur Galerie",
+      "unlisted": "Nach Meldungen aus der Galerie genommen. Der Link funktioniert weiterhin.",
+      "verify": "Bestätige deine E-Mail-Adresse, dann kann es in die Galerie.",
+      "words": "In die Galerie kommen Rätsel ab {min} Wörtern.",
+      "reported": "Jemand hat es gemeldet, deshalb wartet es, bis wir es uns angesehen haben.",
+      "solves": "Es kommt in die Galerie, sobald {min, plural, one {# Person} other {# Personen}} diese Version gelöst {min, plural, one {hat} other {haben}} (bisher: {count})."
+    },
+    "gallery": {
+      "eyebrow": "Galerie",
+      "title": "Kreuzworträtsel von Spielern",
+      "intro": "Öffentliche Rätsel, erstellt mit unserem Editor, in allen Sprachen. Such dir eines aus und löse es kostenlos im Browser.",
+      "here": "Auf Deutsch",
+      "empty": "Noch keine öffentlichen Rätsel auf Deutsch. Erstelle eins, mach es öffentlich – vielleicht ist es das erste.",
+      "other": "In anderen Sprachen",
+      "solves": "{count, plural, one {# Mal gelöst} other {# Mal gelöst}}",
+      "cta": "Rätsel von anderen ansehen"
     }
   }
 }

@@ -7,6 +7,8 @@ import { guidePath, type RouteKey, ROUTES, SITEMAP_ROUTES, topicPath } from '@co
 import { GUIDES } from '@content/index'
 import { GUIDE_LOCALES } from '@content/locales'
 import type { Guide } from '@content/types'
+import { customPuzzleUrl } from '@helpers/custom/published'
+import { fetchCustomSitemap } from '@helpers/serverData'
 import { absoluteUrl } from '@helpers/url'
 
 const CHANGE_FREQUENCY: Partial<Record<RouteKey, MetadataRoute.Sitemap[number]['changeFrequency']>> = {
@@ -16,21 +18,26 @@ const CHANGE_FREQUENCY: Partial<Record<RouteKey, MetadataRoute.Sitemap[number]['
   scanword: 'weekly',
   topics: 'weekly',
   custom: 'weekly',
+  customGallery: 'daily',
   rules: 'monthly',
   faq: 'monthly',
   about: 'yearly',
 }
 
-const PRIORITY: Partial<Record<RouteKey, number>> = { home: 1, daily: 0.9, crossword: 0.9, scanword: 0.9, topics: 0.7, custom: 0.8, faq: 0.6 }
+const PRIORITY: Partial<Record<RouteKey, number>> = { home: 1, daily: 0.9, crossword: 0.9, scanword: 0.9, topics: 0.7, custom: 0.8, customGallery: 0.6, faq: 0.6 }
 
 /**
  * Every public page (`SITEMAP_ROUTES`) × every locale, each entry carrying the full `hreflang` set (and
  * `x-default`) so crawlers see one page in three languages rather than competing
  * near-duplicates. Topic landing pages are included: each has real sample clues on it. Guides
  * exist in some languages only, so each lists just the languages it is written in.
- * `lastModified` is when the copy changed, not the build time.
+ * `lastModified` is when the copy changed, not the build time. Public custom puzzles in the gallery
+ * are listed once each, at their one canonical URL (their language's prefix, or English), with no
+ * `hreflang`: each exists in one language. They change, so the sitemap is read again every hour.
  */
-export default function sitemap(): MetadataRoute.Sitemap {
+export const revalidate = 3600
+
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const entry = (
     path: string,
     changeFrequency: MetadataRoute.Sitemap[number]['changeFrequency'],
@@ -94,5 +101,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...TOPICS.flatMap((topic) => entry(topicPath(topic), 'weekly', 0.6, CONTENT_UPDATED_AT)),
     ...partial(Object.fromEntries(GUIDE_LOCALES.map((locale) => [locale, ROUTES.guides])), 'weekly', 0.6, latestGuide),
     ...guidePages,
+    ...(await fetchCustomSitemap()).map(({ id, lang, updatedAt }) => ({
+      url: customPuzzleUrl(id, lang),
+      lastModified: new Date(updatedAt),
+      changeFrequency: 'monthly' as const,
+      priority: 0.4,
+    })),
   ]
 }

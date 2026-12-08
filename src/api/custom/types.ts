@@ -1,16 +1,20 @@
 import type { BillingStatus } from '@api/billing/types'
 import type { Endpoint } from '@interfaces/api'
 import type {
+  CustomGalleryView,
   CustomGrid,
   CustomItem,
   CustomLayoutView,
+  CustomListingView,
   CustomProjectRecord,
   CustomProjectSaveResult,
   CustomProjectStamp,
   CustomPuzzleView,
+  CustomReportReason,
   CustomResultsView,
+  CustomSitemapEntry,
 } from '@constants/custom'
-import type { PuzzleFormat } from '@constants/puzzle'
+import type { Locale, PuzzleFormat } from '@constants/puzzle'
 
 /** A preview layout of the creator's own words (blank rows left out); free and stateless. */
 export type CustomLayoutPayload = { lang: string; format: PuzzleFormat; seed: number; items: CustomItem[] }
@@ -76,3 +80,18 @@ export type CustomProjectRecordsAPI = Endpoint<{ payload: { ids: string[] }; res
 export type SaveCustomProjectsPayload = { projects: CustomProjectRecord[]; deleted: string[] }
 
 export type SaveCustomProjectsAPI = Endpoint<{ payload: SaveCustomProjectsPayload; response: CustomProjectSaveResult[]; processed: CustomProjectSaveResult[] }>
+
+/** A report of a published page; a note only (and required) for `other`. */
+export type CustomReportPayload = { id: string; reason: CustomReportReason; note?: string }
+
+export type CustomReportAPI = Endpoint<{ payload: CustomReportPayload; response: null; processed: null }>
+
+/** The creator's view of a page's listing. */
+export type CustomListingAPI = Endpoint<{ payload: { id: string }; response: CustomListingView; processed: CustomListingView }>
+
+/** The creator's free toggle: public or not. */
+export type SetCustomPublicAPI = Endpoint<{ payload: { id: string; isPublic: boolean }; response: CustomListingView; processed: CustomListingView }>
+
+export type CustomGalleryAPI = Endpoint<{ payload: { locale: Locale }; response: CustomGalleryView; processed: CustomGalleryView }>
+
+export type CustomSitemapAPI = Endpoint<{ payload: void; response: CustomSitemapEntry[]; processed: CustomSitemapEntry[] }>

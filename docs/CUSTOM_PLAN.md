@@ -175,8 +175,8 @@ commit as the code.
 | 3 | Print: billing reasons, `POST /custom/print`, PDF with answer key and word bank | **Done 2026-12-07** |
 | 4 | Publish: tables, `POST /custom/publish`, `/[lang]/c/<id>`, board for custom puzzles (help toggle, completion message, device keyboard for other scripts), results (names + times), republish | **Done 2026-12-07** |
 | 5 | Accounts: project sync, guest → account handover | **Done 2026-12-08** |
-| 6 | Public: checks, gallery, reports, auto-unlist, admin mail, sitemap | next |
-| 7 | SEO: home retitle, use-case pages, JSON-LD, OG images, llms files, guides, navigation | — |
+| 6 | Public: checks, gallery, reports, auto-unlist, admin mail, sitemap | **Done 2026-12-08** |
+| 7 | SEO: home retitle, use-case pages, JSON-LD, OG images, llms files, guides, navigation | next |
 
 Each phase ends with `pnpm verify` and screenshots (`node scripts/shot.mjs`); billing phases add
 integration tests (charge, insufficient credits, guest `signInRequired`, print receipt retry,
@@ -395,10 +395,51 @@ republish ownership).
   bumped. Tests: `tests/unit/customProject.spec.ts` (record round trip, clamping, visibility, what needs a sync,
   the key and its legacy form).
 
-### Phase 6 — notes for the next session
+### Phase 6 — what was built
 
-- Ownership is now always `user:<id>` for a signed-in creator (guest pages move on sign-in), so "only signed-in
-  creators can tick Public" can read `ownerHolder` directly.
-- The `CustomProject` row carries no `isPublic`: Public belongs to the published page (`CustomPuzzle.isPublic`),
-  set at publish; the editor's toggle needs a new `CustomProject` field only if it should survive between
-  publishes — then add it to `CustomProjectRecord` and the twins.
+- **Public is the creator's own switch, free, separate from publishing.** A published page starts private
+  (unlisted, `noindex`); the published box in the editor shows a "Public" toggle (`GalleryListing`) to a
+  signed-in creator (`POST /custom/puzzles/:id/listing`, `requireAuth`, owner only) and a sign-in link to a guest.
+  It lives on the page (`CustomPuzzle.isPublic`), not on the project, so no sync field was added. Under the toggle
+  one line says what is still missing, in the order the checks read: unlisted after reports, email not
+  verified, fewer than `CUSTOM_LISTING_MIN_WORDS` (10) words, an open report, fewer than
+  `CUSTOM_LISTING_MIN_SOLVES` (3) solves; or "in the gallery" with a link.
+- **The checks** (`services/customListing.ts`, `reviewListing`): public, not `unlistedAt`, the owner's email
+  verified, 10+ words, 3+ `CustomSolve` rows **of the live version** (one per device per version, so distinct
+  devices, and a republish starts the count again), no open report → `indexedAt` set, else cleared. Run after
+  every event that can change them: a toggle, a publish/republish, a solve (`reviewAfterSolve`: only a public page
+  not yet listed), a report, the admin's review. `CustomPuzzleView.listed` (= `indexedAt` and not `unlistedAt`)
+  drives the page's `noIndex`.
+- **Reports** (`CustomReport`, `POST /custom/puzzles/:id/report`, 20/h per IP): reasons are the custom twins'
+  `CUSTOM_REPORT_REASONS` (`offensive`, `spam`, `personal`, `other`; a note required for `other`), one per
+  address (`reporterKey`, the same one-way IP hash as clue reports; a repeat is a no-op). Any open report keeps the
+  page out of the gallery; two (`CUSTOM_UNLIST_REPORTS`), or one `offensive`, set `unlistedAt` (a conditional
+  update, so two reports at once mail once) and mail the admin with the page link, the reports and the review
+  command. The Report button is on every published page (`CustomReportDialog`, reasons shared with
+  `Play.report` where they are the same).
+- **Admin mail:** `deliver`/`attempt` moved from `paymentNotifications.ts` into `services/adminMail.ts`, shared
+  by both. **Review:** `pnpm --filter crossword-server exec tsx prisma/custom-review.ts <id> [--relist|--unlist]`
+  prints the page (answers, clues, extras) and its reports; either decision resolves the open reports, `--relist`
+  clears `unlistedAt` and re-runs the checks.
+- **Gallery** `/[lang]/custom/gallery` (`CustomGallery`, ISR 10 min, `GET /custom/gallery?locale=`, cached
+  5 min): the newest 400 listed pages, split into the page language's (≤ 60; `tagLocale(lang) ?? 'en'`, the
+  same rule as a page's canonical prefix) and other languages' (≤ 24); each card links to the page's canonical
+  URL. Linked from the maker landing. Real pagination, search and sorting wait until there are enough pages
+  to need them.
+- **Sitemap:** `src/app/sitemap.ts` is async now (`revalidate` 1 h): the gallery × 33 with hreflang, and every
+  listed page once at its canonical URL with no hreflang (`GET /custom/sitemap`, newest 5,000), degrading to
+  none when the API is down. `tests/unit/seo/sitemap.spec.ts` mocks `fetchCustomSitemap`.
+- **Copy:** `Custom.report.*`, `Custom.listing.*`, `Custom.gallery.*`, `Seo.customGallery*` and a privacy
+  paragraph (public pages in the gallery and search, private again any time; reports kept with a one-way IP
+  hash) in all 33; `CONTENT_UPDATED_AT` bumped. Tests: integration "the gallery" (checks one by one, toggle
+  ownership, republish resets solves, gallery split, sitemap) and "reports of a published page" (one per address,
+  two unlist, `offensive` unlists at once, the link keeps working, `other` needs a note).
+
+### Phase 7 — notes for the next session
+
+- The gallery has no JSON-LD yet: add `ItemList` (its cards) and, on a listed `/c/<id>`, `CreativeWork`
+  (`listed` is in the view) through `src/linkedDataSchema/`.
+- Per-page link previews (`og/`) for published puzzles: the title over the empty grid, never answers.
+- The header's "Create" link and the home hero link (`ROUTES.custom`'s comment says it waits for this
+  phase); the gallery could join the footer.
+- `llms.txt` / `llms-full.txt` (`helpers/llms.ts`) know nothing of the maker or the gallery yet.

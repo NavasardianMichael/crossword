@@ -98,7 +98,9 @@
     "customTitle": "Crossword maker: make a crossword with your own words",
     "customDescription": "Type your words and clues and get a crossword or a scanword with every word in place, in any language. Free to make and edit.",
     "customEditTitle": "Edit your crossword",
-    "customPuzzleDescription": "A {format, select, scanword {scanword} other {crossword}} of {count, plural, one {# word} other {# words}}, made by its creator. Solve it free online, on a phone or a computer."
+    "customPuzzleDescription": "A {format, select, scanword {scanword} other {crossword}} of {count, plural, one {# word} other {# words}}, made by its creator. Solve it free online, on a phone or a computer.",
+    "customGalleryTitle": "Crosswords made by players — free to solve",
+    "customGalleryDescription": "Public crosswords and scanwords made by players with their own words and clues. Solve them free in your browser, or make your own."
   },
   "Formats": {
     "classic": {
@@ -757,7 +759,8 @@
           "We store the puzzles that are created, so a shared link opens the same grid. When you report a clue we keep the report with a one-way hash of your IP address, only so that one person cannot retire a clue alone. We also count anonymously how puzzles are played (solved, which words were revealed) to tune difficulty.",
           "To give each device its free credits of the month, the site sets a cookie holding a random identifier. With each puzzle paid with free credits we keep that identifier and a one-way hash of your IP address.",
           "When you publish a crossword you made, we store its words, clues, title and other extras so that its link works, with the random identifier of your device (or your account) so that only you can update it and see its results. When you solve a published crossword, we keep your time, whether you revealed letters and, only if you type one, the name you give; its creator sees them. One solve is kept per device, under a one-way hash of the device's identifier.",
-          "When you are signed in, the crosswords you are making are kept in your account too, so they open on each of your devices; deleting one deletes it there as well. Crosswords published from a device before you signed in on it move to your account when you do."
+          "When you are signed in, the crosswords you are making are kept in your account too, so they open on each of your devices; deleting one deletes it there as well. Crosswords published from a device before you signed in on it move to your account when you do.",
+          "If you make a published crossword public, it can appear in our gallery and in search results, with its title and how many times it was solved; you can make it private again at any time, and its link keeps working. When you report a published crossword, we keep the report with a one-way hash of your IP address, and a reported crossword can be taken out of the gallery."
         ]
       },
       {
@@ -1123,6 +1126,38 @@
       "nameSaved": "Done: the creator will see your name and time.",
       "shareText": "Can you solve this crossword?",
       "shareTextTitled": "Can you solve “{title}”?"
+    },
+    "report": {
+      "open": "Report this puzzle",
+      "title": "What's wrong with this puzzle?",
+      "reasons": {
+        "spam": "It's spam or advertising",
+        "personal": "It shares someone's personal details"
+      },
+      "thanks": "Thank you! We'll take a look."
+    },
+    "listing": {
+      "label": "Public",
+      "hint": "Public crosswords can appear in the gallery and in search results. The link works either way.",
+      "signIn": "Want it in the gallery of public crosswords?",
+      "signInCta": "Sign in",
+      "listed": "It's in the gallery.",
+      "galleryLink": "See the gallery",
+      "unlisted": "Taken out of the gallery after reports. The link still works.",
+      "verify": "Confirm your email address and it can join the gallery.",
+      "words": "The gallery takes crosswords of {min} words or more.",
+      "reported": "Someone reported it, so it waits until we've had a look.",
+      "solves": "It joins the gallery once {min, plural, one {# person has} other {# people have}} solved this version (so far: {count})."
+    },
+    "gallery": {
+      "eyebrow": "Gallery",
+      "title": "Crosswords made by players",
+      "intro": "Public crosswords made with our maker, in every language. Pick one and solve it in your browser, free.",
+      "here": "In English",
+      "empty": "No public crosswords in English yet. Make one, make it public, and it could be the first.",
+      "other": "In other languages",
+      "solves": "{count, plural, one {Solved # time} other {Solved # times}}",
+      "cta": "See crosswords others made"
     }
   }
 }

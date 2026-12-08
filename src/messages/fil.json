@@ -98,7 +98,9 @@
     "customTitle": "Gumawa ng krusigrama gamit ang sarili mong mga salita",
     "customDescription": "I-type ang mga salita at pahiwatig mo at makakuha ng krusigrama o skanword na nakalagay ang bawat salita, sa anumang wika. Libreng gawin at baguhin.",
     "customEditTitle": "Baguhin ang krusigrama mo",
-    "customPuzzleDescription": "Isang {format, select, scanword {skanword} other {krusigrama}} na may {count, plural, one {# salita} other {# salita}}, gawa ng lumikha nito. Lutasin nang libre online, sa phone o computer."
+    "customPuzzleDescription": "Isang {format, select, scanword {skanword} other {krusigrama}} na may {count, plural, one {# salita} other {# salita}}, gawa ng lumikha nito. Lutasin nang libre online, sa phone o computer.",
+    "customGalleryTitle": "Mga crossword na gawa ng mga manlalaro — libreng lutasin",
+    "customGalleryDescription": "Mga pampublikong crossword na ginawa ng mga manlalaro gamit ang sarili nilang mga salita at clue. Lutasin nang libre sa browser, o gumawa ng sarili mo."
   },
   "Formats": {
     "classic": {
@@ -757,7 +759,8 @@
           "Iniiimbak namin ang mga ginagawang puzzle upang ang ibinahaging link ay magbukas ng parehong grid. Kapag nag-report ka ng clue, itinatakda namin ang report kasama ang one-way hash ng iyong IP address, upang hindi basta mabura ng isang tao ang clue nang mag-isa. Nagbibilang din kami nang anonymous sa kung paano nilalaro ang mga puzzle (kung na-solve, aling mga salita ang na-reveal) upang i-adjust ang antas ng hirap.",
           "Upang ibigay sa bawat device ang mga libreng credit nito para sa buwan, ang site ay naglalagay ng cookie na may random identifier. Sa bawat puzzle na binayaran ng libreng credit, itinatago namin ang identifier na iyon at ang one-way hash ng iyong IP address.",
           "Kapag ini-publish mo ang puzzle na ginawa mo, itinatago namin ang mga salita, clue, pamagat at iba pang dagdag nito upang gumana ang link nito, kasama ang random identifier ng iyong device (o ang iyong account) upang ikaw lang ang makapag-update nito at makakita ng mga resulta nito. Kapag nilutas mo ang isang na-publish na puzzle, itinatago namin ang iyong oras, kung may ibinunyag kang mga titik at ang pangalang ibibigay mo, kung magta-type ka lang ng isa; nakikita ang mga ito ng gumawa ng puzzle. Isang paglutas lang ang itinatago bawat device, sa ilalim ng one-way hash ng identifier ng device.",
-          "Kapag naka-sign in ka, nakatago rin sa account mo ang mga crossword na ginagawa mo, para mabuksan ang mga ito sa bawat aparato mo; kapag binura mo ang isa, mabubura rin ito roon. Ang mga crossword na nailathala mula sa isang aparato bago ka nag-sign in doon ay malilipat sa account mo pag-sign in mo."
+          "Kapag naka-sign in ka, nakatago rin sa account mo ang mga crossword na ginagawa mo, para mabuksan ang mga ito sa bawat aparato mo; kapag binura mo ang isa, mabubura rin ito roon. Ang mga crossword na nailathala mula sa isang aparato bago ka nag-sign in doon ay malilipat sa account mo pag-sign in mo.",
+          "Kapag ginawa mong pampubliko ang isang na-publish na crossword, puwede itong lumabas sa aming gallery at sa mga resulta ng paghahanap, kasama ang pamagat nito at kung ilang beses na itong nalutas; puwede mo itong gawing pribado ulit kahit kailan, at patuloy na gagana ang link nito. Kapag nag-report ka ng na-publish na crossword, itinatago namin ang report kasama ang one-way hash ng iyong IP address, at puwedeng alisin sa gallery ang na-report na crossword."
         ]
       },
       {
@@ -1123,6 +1126,38 @@
       "nameSaved": "Tapos na: makikita ng gumawa ang pangalan at oras mo.",
       "shareText": "Kaya mo bang lutasin ang krusigramang ito?",
       "shareTextTitled": "Kaya mo bang lutasin ang “{title}”?"
+    },
+    "report": {
+      "open": "I-report ang crossword na ito",
+      "title": "Ano ang mali sa crossword na ito?",
+      "reasons": {
+        "spam": "Spam o patalastas ito",
+        "personal": "May personal na impormasyon ng iba"
+      },
+      "thanks": "Salamat! Titingnan namin ito."
+    },
+    "listing": {
+      "label": "Pampubliko",
+      "hint": "Puwedeng lumabas ang mga pampublikong crossword sa gallery at sa mga resulta ng paghahanap. Gumagana ang link alinman dito.",
+      "signIn": "Gusto mo bang mapasama ito sa gallery ng mga pampublikong crossword?",
+      "signInCta": "Mag-sign in",
+      "listed": "Nasa gallery na ito.",
+      "galleryLink": "Tingnan ang gallery",
+      "unlisted": "Inalis sa gallery dahil sa mga report. Gumagana pa rin ang link.",
+      "verify": "Kumpirmahin ang email address mo para mapasama ito sa gallery.",
+      "words": "Tumatanggap ang gallery ng mga crossword na may {min} salita o higit pa.",
+      "reported": "May nag-report nito, kaya naghihintay ito hanggang matingnan namin.",
+      "solves": "Mapapasama ito sa gallery kapag nalutas na ng {min, plural, other {#}} tao ang bersiyong ito (sa ngayon: {count})."
+    },
+    "gallery": {
+      "eyebrow": "Gallery",
+      "title": "Mga crossword na gawa ng mga manlalaro",
+      "intro": "Mga pampublikong crossword na ginawa sa aming maker, sa lahat ng wika. Pumili ng isa at lutasin sa browser, libre.",
+      "here": "Sa Filipino",
+      "empty": "Wala pang pampublikong crossword sa Filipino. Gumawa ng isa, gawin itong pampubliko — baka ito ang mauna.",
+      "other": "Sa ibang wika",
+      "solves": "{count, plural, one {Nalutas nang # beses} other {Nalutas nang # beses}}",
+      "cta": "Tingnan ang mga crossword ng iba"
     }
   }
 }

@@ -98,7 +98,9 @@
     "customTitle": "Crear un crucigrama con tus propias palabras, gratis",
     "customDescription": "Escribe tus palabras y definiciones y obtén un crucigrama o un autodefinido con todas en su sitio, en cualquier idioma. Crearlo y editarlo es gratis.",
     "customEditTitle": "Editar tu crucigrama",
-    "customPuzzleDescription": "Un {format, select, scanword {autodefinido} other {crucigrama}} de {count, plural, one {# palabra} other {# palabras}}, hecho por su autor. Resuélvelo gratis en línea, en el móvil o en el ordenador."
+    "customPuzzleDescription": "Un {format, select, scanword {autodefinido} other {crucigrama}} de {count, plural, one {# palabra} other {# palabras}}, hecho por su autor. Resuélvelo gratis en línea, en el móvil o en el ordenador.",
+    "customGalleryTitle": "Crucigramas hechos por jugadores, gratis para resolver",
+    "customGalleryDescription": "Crucigramas y autodefinidos públicos que los jugadores crearon con sus propias palabras y pistas. Resuélvelos gratis en el navegador o crea el tuyo."
   },
   "Formats": {
     "classic": {
@@ -758,7 +760,8 @@
           "Guardamos los crucigramas creados para que un enlace compartido abra la misma cuadrícula. Cuando reportas una pista guardamos el reporte con un código único no reversible de tu dirección IP, únicamente para evitar que una sola persona retire una pista por su cuenta. También contamos de forma anónima cómo se juegan los crucigramas (si se resuelven, qué palabras se revelaron) para ajustar la dificultad.",
           "Para dar a cada dispositivo sus créditos gratis del mes, el sitio usa una cookie con un identificador aleatorio. Con cada crucigrama pagado con créditos gratis guardamos ese identificador y un código no reversible de tu IP.",
           "Cuando publicas un crucigrama que has hecho, guardamos sus palabras, pistas, título y demás extras para que su enlace funcione, junto con el identificador aleatorio de tu dispositivo (o tu cuenta), para que solo tú puedas actualizarlo y ver sus resultados. Cuando resuelves un crucigrama publicado, guardamos tu tiempo, si revelaste letras y, solo si lo escribes, el nombre que indiques; su creador los ve. Se guarda una resolución por dispositivo, bajo un código no reversible del identificador del dispositivo.",
-          "Cuando inicias sesión, los crucigramas que estás creando también se guardan en tu cuenta, para que se abran en todos tus dispositivos; si borras uno, se borra también de allí. Los crucigramas publicados desde un dispositivo antes de iniciar sesión en él pasan a tu cuenta cuando inicias sesión."
+          "Cuando inicias sesión, los crucigramas que estás creando también se guardan en tu cuenta, para que se abran en todos tus dispositivos; si borras uno, se borra también de allí. Los crucigramas publicados desde un dispositivo antes de iniciar sesión en él pasan a tu cuenta cuando inicias sesión.",
+          "Si haces público un crucigrama publicado, puede aparecer en nuestra galería y en los buscadores, con su título y las veces que se ha resuelto; puedes volver a hacerlo privado cuando quieras y su enlace seguirá funcionando. Cuando denuncias un crucigrama publicado, guardamos la denuncia con un hash irreversible de tu dirección IP, y un crucigrama denunciado puede retirarse de la galería."
         ]
       },
       {
@@ -1124,6 +1127,38 @@
       "nameSaved": "Listo: quien lo creó verá tu nombre y tu tiempo.",
       "shareText": "¿Puedes resolver este crucigrama?",
       "shareTextTitled": "¿Puedes resolver «{title}»?"
+    },
+    "report": {
+      "open": "Denunciar este crucigrama",
+      "title": "¿Qué pasa con este crucigrama?",
+      "reasons": {
+        "spam": "Es spam o publicidad",
+        "personal": "Muestra datos personales de alguien"
+      },
+      "thanks": "¡Gracias! Lo revisaremos."
+    },
+    "listing": {
+      "label": "Público",
+      "hint": "Los crucigramas públicos pueden aparecer en la galería y en los buscadores. El enlace funciona igual.",
+      "signIn": "¿Quieres que aparezca en la galería de crucigramas públicos?",
+      "signInCta": "Inicia sesión",
+      "listed": "Ya está en la galería.",
+      "galleryLink": "Ver la galería",
+      "unlisted": "Se quitó de la galería tras varias denuncias. El enlace sigue funcionando.",
+      "verify": "Confirma tu correo y podrá entrar en la galería.",
+      "words": "La galería acepta crucigramas de {min} palabras o más.",
+      "reported": "Alguien lo denunció, así que espera hasta que lo revisemos.",
+      "solves": "Entrará en la galería cuando {min, plural, one {# persona haya} other {# personas hayan}} resuelto esta versión (por ahora: {count})."
+    },
+    "gallery": {
+      "eyebrow": "Galería",
+      "title": "Crucigramas hechos por jugadores",
+      "intro": "Crucigramas públicos creados con nuestro editor, en todos los idiomas. Elige uno y resuélvelo en el navegador, gratis.",
+      "here": "En español",
+      "empty": "Todavía no hay crucigramas públicos en español. Crea uno, hazlo público y podría ser el primero.",
+      "other": "En otros idiomas",
+      "solves": "{count, plural, one {Resuelto # vez} other {Resuelto # veces}}",
+      "cta": "Ver crucigramas de otros"
     }
   }
 }

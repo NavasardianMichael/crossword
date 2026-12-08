@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import { PenLine, Play, Share2 } from 'lucide-react'
+import { Flag, PenLine, Play, Share2 } from 'lucide-react'
 import { useLocale, useTranslations } from 'next-intl'
 import { customStartAPI } from '@api/custom/main'
 import { usePlayStoreBase } from '@store/puzzle/play/store'
@@ -17,13 +17,14 @@ import { ButtonLink } from '@components/ui/bare/AppLink'
 import { Button } from '@components/ui/Button'
 import { CustomBoard } from './CustomBoard'
 import { CustomGridPreview } from './CustomGridPreview'
+import { CustomReportDialog } from './CustomReportDialog'
 
 /**
  * `/[lang]/c/<id>`: a published custom puzzle. First its page — title, instructions, the empty
  * grid, the clues (a classic's lists; a scanword's are in its grid), the word bank if the creator
  * turned it on — server-rendered, then **Play** opens the board (`CustomBoard`) at the same URL.
  *
- * Progress is the device's, per version: when the creator has republished since, it starts over
+ * Anyone may report the page (`CustomReportDialog`). Progress is the device's, per version: when the creator has republished since, it starts over
  * and says so. A first start of a version counts as a play on the creator's results.
  */
 const DIRECTIONS: Direction[] = ['across', 'down']
@@ -38,6 +39,7 @@ export const CustomPuzzlePage = ({ puzzle }: { puzzle: CustomPuzzleView }) => {
   const [saved, setSaved] = useState<Saved | null>(null)
   const [playing, setPlaying] = useState(false)
   const [shareOpen, setShareOpen] = useState(false)
+  const [reportOpen, setReportOpen] = useState(false)
 
   // Read after mount: the server render cannot know what this device has played.
   useEffect(() => {
@@ -160,7 +162,14 @@ export const CustomPuzzlePage = ({ puzzle }: { puzzle: CustomPuzzleView }) => {
         </ButtonLink>
       </aside>
 
+      <div className='flex justify-center'>
+        <Button variant='ghost' size='sm' onClick={() => setReportOpen(true)} icon={<Flag aria-hidden className='size-4' />}>
+          {tAll('Custom.report.open')}
+        </Button>
+      </div>
+
       <ShareDialog open={shareOpen} onClose={() => setShareOpen(false)} link={link} />
+      <CustomReportDialog open={reportOpen} onClose={() => setReportOpen(false)} puzzleId={puzzle.id} />
     </div>
   )
 }

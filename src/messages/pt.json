@@ -98,7 +98,9 @@
     "customTitle": "Criar palavras cruzadas personalizadas com suas palavras, grátis",
     "customDescription": "Digite suas palavras e dicas e receba palavras cruzadas ou um autodefinido com todas elas encaixadas, em qualquer idioma. Criar e editar é grátis.",
     "customEditTitle": "Editar suas palavras cruzadas",
-    "customPuzzleDescription": "Uma grade de {format, select, scanword {autodefinido} other {palavras cruzadas}} com {count, plural, one {# palavra} other {# palavras}}, montada por quem a criou. Resolva grátis online, no celular ou no computador."
+    "customPuzzleDescription": "Uma grade de {format, select, scanword {autodefinido} other {palavras cruzadas}} com {count, plural, one {# palavra} other {# palavras}}, montada por quem a criou. Resolva grátis online, no celular ou no computador.",
+    "customGalleryTitle": "Palavras cruzadas feitas por jogadores — grátis para resolver",
+    "customGalleryDescription": "Palavras cruzadas e scanwords públicas, criadas por jogadores com suas próprias palavras e dicas. Resolva grátis no navegador ou crie a sua."
   },
   "Formats": {
     "classic": {
@@ -758,7 +760,8 @@
           "Armazenamos os jogos criados para que um link compartilhado abra a mesma grade. Quando você reporta uma dica, guardamos o relato com um hash anônimo do seu IP, apenas para evitar que uma única pessoa desative uma dica sozinha. Também contamos de forma anônima como os jogos são jogados para ajustar a dificuldade.",
           "Para dar a cada dispositivo os créditos grátis do mês, o site define um cookie com um identificador aleatório. A cada jogo pago com créditos grátis, guardamos esse identificador e um hash unidirecional do seu endereço IP.",
           "Quando você publica um jogo que criou, guardamos as palavras, as dicas, o título e os demais extras dele para que o link funcione, junto com o identificador aleatório do seu dispositivo (ou a sua conta), para que só você possa atualizá-lo e ver os resultados dele. Quando você resolve um jogo publicado, guardamos o seu tempo, se você revelou letras e, só se você digitar um, o nome que informar; quem criou o jogo vê esses dados. Guardamos uma resolução por dispositivo, sob um hash unidirecional do identificador do dispositivo.",
-          "Quando você entra na sua conta, as palavras cruzadas que você está criando também ficam guardadas nela, para abrir em todos os seus aparelhos; apagar uma também a apaga de lá. As publicadas de um aparelho antes de você entrar nele passam para a sua conta quando você entra."
+          "Quando você entra na sua conta, as palavras cruzadas que você está criando também ficam guardadas nela, para abrir em todos os seus aparelhos; apagar uma também a apaga de lá. As publicadas de um aparelho antes de você entrar nele passam para a sua conta quando você entra.",
+          "Se você tornar pública uma grade publicada, ela pode aparecer na nossa galeria e nos resultados de busca, com o título e quantas vezes foi resolvida; você pode torná-la privada de novo quando quiser, e o link continua funcionando. Quando você denuncia uma grade publicada, guardamos a denúncia com um hash irreversível do seu endereço IP, e uma grade denunciada pode ser retirada da galeria."
         ]
       },
       {
@@ -1124,6 +1127,38 @@
       "nameSaved": "Pronto: quem criou vai ver seu nome e seu tempo.",
       "shareText": "Você consegue resolver estas palavras cruzadas?",
       "shareTextTitled": "Você consegue resolver «{title}»?"
+    },
+    "report": {
+      "open": "Denunciar esta grade",
+      "title": "O que há de errado com esta grade?",
+      "reasons": {
+        "spam": "É spam ou propaganda",
+        "personal": "Expõe dados pessoais de alguém"
+      },
+      "thanks": "Obrigado! Vamos dar uma olhada."
+    },
+    "listing": {
+      "label": "Pública",
+      "hint": "Grades públicas podem aparecer na galeria e nos resultados de busca. O link funciona de qualquer jeito.",
+      "signIn": "Quer que ela apareça na galeria de palavras cruzadas públicas?",
+      "signInCta": "Entre na sua conta",
+      "listed": "Ela está na galeria.",
+      "galleryLink": "Ver a galeria",
+      "unlisted": "Retirada da galeria após denúncias. O link continua funcionando.",
+      "verify": "Confirme seu e-mail para que ela possa entrar na galeria.",
+      "words": "A galeria aceita grades com {min} palavras ou mais.",
+      "reported": "Alguém a denunciou, então ela aguarda até darmos uma olhada.",
+      "solves": "Ela entra na galeria quando {min, plural, one {# pessoa resolver} other {# pessoas resolverem}} esta versão (até agora: {count})."
+    },
+    "gallery": {
+      "eyebrow": "Galeria",
+      "title": "Palavras cruzadas feitas por jogadores",
+      "intro": "Grades públicas criadas com o nosso criador, em todos os idiomas. Escolha uma e resolva no navegador, de graça.",
+      "here": "Em português",
+      "empty": "Ainda não há palavras cruzadas públicas em português. Crie uma, deixe-a pública e ela pode ser a primeira.",
+      "other": "Em outros idiomas",
+      "solves": "{count, plural, one {Resolvida # vez} other {Resolvida # vezes}}",
+      "cta": "Ver grades de outros jogadores"
     }
   }
 }

@@ -16,10 +16,11 @@ import {
   type CustomProjectRecord,
   type CustomPublishedRef,
   isCustomProjectId,
+  isCustomReportReason,
 } from '../lib/custom.js'
 import { payerOf } from '../lib/payer.js'
-import { CUSTOM_MAX_WORDS, isFormat } from '../lib/puzzle.js'
-import { asInteger, isPuzzleId } from '../lib/request.js'
+import { CUSTOM_MAX_WORDS, isFormat, isLocale, MAX_REPORT_NOTE } from '../lib/puzzle.js'
+import { asInteger, asTrimmedString, isPuzzleId, reporterKeyFor } from '../lib/request.js'
 import { requireAuth } from '../middleware/auth.js'
 import { asyncHandler } from '../middleware/error.js'
 import { rateLimit } from '../middleware/rateLimit.js'
@@ -35,6 +36,7 @@ import {
   spendPrintReceipt,
   startCustomPuzzle,
 } from '../services/custom.js'
+import { customGallery, customListing, customSitemap, reportCustom, setCustomPublic } from '../services/customListing.js'
 import { projectRecords, projectStamps, saveProjects } from '../services/customProjects.js'
 
 export const customRouter = Router()
@@ -221,6 +223,68 @@ customRouter.get(
     if (!isPuzzleId(req.params.id)) return fail(res, 'Invalid puzzle id', 400, 400)
     res.setHeader('Cache-Control', 'private, no-store')
     return ok(res, await customResults(payerOf(req, res), req.params.id))
+  })
+)
+
+/**
+ * POST /custom/puzzles/:id/report — `{ reason, note? }` (`CUSTOM_REPORT_REASONS`; a note only, and
+ * required, for `other`). One per address per puzzle; enough of them unlist the page.
+ */
+customRouter.post(
+  '/puzzles/:id/report',
+  rateLimit('customReport', { limit: 20, windowMs: 60 * 60 * 1000 }),
+  asyncHandler(async (req, res) => {
+    const { id } = req.params
+    if (!isPuzzleId(id)) return fail(res, 'Invalid puzzle id', 400, 400)
+    const reason: unknown = req.body?.reason
+    if (!isCustomReportReason(reason)) return fail(res, 'Unsupported reason', 400)
+    const note = asTrimmedString(req.body?.note)
+    if (reason === 'other' && (!note || note.length > MAX_REPORT_NOTE)) return fail(res, 'A note is required', 400)
+    if (!(await reportCustom(id, reporterKeyFor(req), reason, reason === 'other' ? note! : null))) return fail(res, 'Puzzle not found', 404, 404)
+    return ok(res, null)
+  })
+)
+
+/** GET /custom/puzzles/:id/listing — public or not, in the gallery or not, and why: its signed-in creator only. */
+customRouter.get(
+  '/puzzles/:id/listing',
+  requireAuth,
+  asyncHandler(async (req, res) => {
+    if (!isPuzzleId(req.params.id)) return fail(res, 'Invalid puzzle id', 400, 400)
+    res.setHeader('Cache-Control', 'private, no-store')
+    return ok(res, await customListing(payerOf(req, res), req.params.id))
+  })
+)
+
+/** POST /custom/puzzles/:id/listing — `{ isPublic }`: the creator's free toggle; answers the listing. */
+customRouter.post(
+  '/puzzles/:id/listing',
+  rateLimit('customListing', { limit: 60, windowMs: 60 * 60 * 1000 }),
+  requireAuth,
+  asyncHandler(async (req, res) => {
+    if (!isPuzzleId(req.params.id)) return fail(res, 'Invalid puzzle id', 400, 400)
+    if (typeof req.body?.isPublic !== 'boolean') return fail(res, 'Invalid listing', 400)
+    return ok(res, await setCustomPublic(payerOf(req, res), req.params.id, req.body.isPublic))
+  })
+)
+
+/** GET /custom/gallery?locale= — listed pages, newest first: that language's, then the others. */
+customRouter.get(
+  '/gallery',
+  asyncHandler(async (req, res) => {
+    const { locale } = req.query
+    if (!isLocale(locale)) return fail(res, 'Unsupported locale', 400)
+    res.setHeader('Cache-Control', 'public, max-age=300')
+    return ok(res, await customGallery(locale))
+  })
+)
+
+/** GET /custom/sitemap — every listed page, newest first, for the web's sitemap. */
+customRouter.get(
+  '/sitemap',
+  asyncHandler(async (_req, res) => {
+    res.setHeader('Cache-Control', 'public, max-age=3600')
+    return ok(res, await customSitemap())
   })
 )
 
