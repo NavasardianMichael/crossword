@@ -488,7 +488,7 @@ A session resuming here writes the next pending group natively (never Gemini): t
 | ar he fa ur | ✓ | ✓ | done |
 | id ms fil vi | ✓ | ✓ | done |
 | ru uk hy pl | ✓ | ✓ | done |
-| hi mr bn ta | — | — | pending |
+| hi mr bn ta | ✓ | ✓ | done (teachers is geography, kids everyday words: a cell is a whole syllable, so most science lists would not cross) |
 | ja zh ko th | ✓ | ✓ | done (ko/zh gifts and zh kids repeat a stem: 生日…, 老虎/小老虎; worth rewording) |
 
 Guides: the four new ones in all 15 guide languages (cs de en es fr hu hy it ja nl pl pt ru sv uk) — done.
