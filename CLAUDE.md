@@ -85,6 +85,9 @@ Per-layer rules: `src/CLAUDE.md` (web) and `server/CLAUDE.md` (API).
   the copy for every language into one JSON file (scratchpad) and apply it with
   `pnpm i18n:sync --from=<file>`; read a key everywhere with `--show=`. Never open or edit the
   catalogues one by one. Copy is never machine-translated: Gemini writes only puzzle words and clues.
+- **All-language work goes group by group.** Copy, samples or guides for every language are written a group of
+  languages at a time; each group is applied, checked, committed and pushed on its own, and the feature's plan
+  records which groups are done and which is next, so another session or machine resumes from there.
 - **Never call Gemini without asking** (the owner's key): the API with its refill job on — start
   it with `POOL_REFILL_ENABLED=false`. A hook asks first (`.claude/hooks/ask-before-gemini.mjs`).
 - **Look at visual changes before calling them done:** `node scripts/shot.mjs <path>` (desktop

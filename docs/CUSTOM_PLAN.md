@@ -180,7 +180,7 @@ commit as the code. Problems found along the way and not fixed in the phase go i
 | 4 | Publish: tables, `POST /custom/publish`, `/[lang]/c/<id>`, board for custom puzzles (help toggle, completion message, device keyboard for other scripts), results (names + times), republish | **Done 2026-12-07** |
 | 5 | Accounts: project sync, guest → account handover | **Done 2026-12-08** |
 | 6 | Public: checks, gallery, reports, auto-unlist, admin mail, sitemap | **Done 2026-12-08** |
-| 7 | SEO: home retitle, use-case pages, JSON-LD, OG images, llms files, guides, navigation | next |
+| 7 | SEO: home retitle, use-case pages, JSON-LD, OG images, llms files, guides, navigation | **Done 2026-12-09** |
 
 Each phase ends with `pnpm verify` and screenshots (`node scripts/shot.mjs`); billing phases add
 integration tests (charge, insufficient credits, guest `signInRequired`, print receipt retry,
@@ -439,11 +439,56 @@ republish ownership).
   ownership, republish resets solves, gallery split, sitemap) and "reports of a published page" (one per address,
   two unlist, `offensive` unlists at once, the link keeps working, `other` needs a note).
 
-### Phase 7 — notes for the next session
+### Phase 7 — what was built
 
-- The gallery has no JSON-LD yet: add `ItemList` (its cards) and, on a listed `/c/<id>`, `CreativeWork`
-  (`listed` is in the view) through `src/linkedDataSchema/`.
-- Per-page link previews (`og/`) for published puzzles: the title over the empty grid, never answers.
-- The header's "Create" link and the home hero link (`ROUTES.custom`'s comment says it waits for this
-  phase); the gallery could join the footer.
-- `llms.txt` / `llms-full.txt` (`helpers/llms.ts`) know nothing of the maker or the gallery yet.
+- **Decided with the owner (2026-12-08):** four new guides per guide language, a hand-written sample per
+  use-case page per language, and the presets as proposed (see Decisions).
+- **Home retitled** in all 33 (`Seo.homeTitle`/`homeDescription`): free AI crosswords and scanwords, no
+  "generator"; the maker owns "make your own crossword" (`Seo.customTitle`, `Custom.hero.title`).
+- **Use-case pages** `/[lang]/custom/{teachers,kids,gifts,learners}` (`CUSTOM_USE_CASES` in
+  `constants/routes.ts`, static, `dynamicParams = false`): hero, the maker opened with the page's preset
+  (`helpers/custom/presets.ts` → `CustomMaker preset`, `startNew(lang, start)`), the sample, why ×3, how,
+  FAQ ×4, links to the other pages and the gallery. Presets: teachers classic + answer key + word bank, help
+  off; kids classic + word bank, help on; gifts help on and the message panel open with a gift placeholder;
+  learners word bank + help and a language hint about learning.
+- **Samples** (`src/content/customSamples/`): `samples/<locale>.ts` hand-written (8–10 words; gifts a
+  scanword with a completion message; learners in Spanish on `en`, in English elsewhere), laid out ahead by
+  `scripts/custom-samples.ts` (server `checkCustomItems` + `layoutCustom`, the most compact of seeds 1–60)
+  into `layouts/<locale>.json`, because the layout lives in the server code and its route is rate-limited.
+  `tests/unit/customSamples.spec.ts` lays each one out again and fails on a `LAYOUT_VERSION` change.
+  `CustomSample` shows the filled grid and clues and "Start with these words" fills the editor.
+- **JSON-LD** (`linkedDataSchema/`): `makerSchema` (WebApplication, free Offer) + `howToSchema` + FAQ +
+  breadcrumb on the maker and use-case pages; `customGallerySchema` (ItemList) on the gallery;
+  `customPuzzleSchema` (CreativeWork, no author) on a listed `/c/<id>`.
+- **Link previews:** `/og/custom/<locale>.png` (the maker's card, every maker page) and
+  `/og/c/<id>-<version>.png` (`CustomPuzzleCard`: the empty grid, the title only in a left-to-right script,
+  never answers; immutable for the live version, 5 min otherwise). `SocialCard` shares `GridFrame` and
+  `CallToAction` between the pool and custom cards.
+- **Navigation:** "Create" in the header and the mobile menu, the gallery in the footer, a maker link under
+  the home form. Sitemap: the use-case pages × 33. `llms.txt` links the use-case pages; `llms-full.txt`
+  has the maker's FAQ.
+- **Guides:** `own-words`, `gift`, `vocabulary`, `any-language` in every guide language; the older
+  make/teachers guides no longer say own words are impossible. A "Making your own crossword" group on the
+  FAQ page.
+
+### Phase 7 — languages (where the copy stands)
+
+Copy (`Seo.home*`, `Seo.custom*`, `Custom.useCases.*`, `CustomUseCases.*`, the FAQ group, the hints) and
+samples are written per language group; each group is committed and pushed with this table updated.
+A session resuming here writes the next pending group natively (never Gemini): the English copy in
+`en.json` is the source of the keys, `pnpm check:messages <locale>` says what is missing, and
+`pnpm exec tsx scripts/custom-samples.ts <locale>` lays out a new sample file.
+
+| Group | Copy in catalogues | Samples + layouts | Status |
+|---|---|---|---|
+| en | ✓ | ✓ | done |
+| fr es it pt | ✓ | ✓ | done |
+| de nl sv cs | ✓ | ✓ | done |
+| hu ro el sw | ✓ | ✓ | done |
+| ar he fa ur | ✓ | ✓ | done |
+| id ms fil vi | ✓ | ✓ | done |
+| ru uk hy pl | ✓ | ✓ | done |
+| hi mr bn ta | — | — | pending |
+| ja zh ko th | — | — | pending |
+
+Guides: the four new ones in all 15 guide languages (cs de en es fr hu hy it ja nl pl pt ru sv uk) — done.

@@ -46,14 +46,14 @@ export const samples: CustomSamples = {
     items: [
       { answer: 'كعكة', clue: 'عليها الشموع' },
       { answer: 'شموع', clue: 'نطفئها بنفخة' },
-      { answer: 'حفلة', clue: 'ألعاب وفرح وأصحاب' },
+      { answer: 'احتفال', clue: 'ألعاب وفرح وأصحاب' },
       { answer: 'بالون', clue: 'ننفخه بالهواء' },
       { answer: 'هدية', clue: 'ملفوفة بشريط' },
       { answer: 'أمنية', clue: 'اطلبيها سرًّا' },
       { answer: 'أصدقاء', clue: 'يأتون للاحتفال' },
       { answer: 'مفاجأة', clue: 'لم تتوقعيها أبدًا' },
       { answer: 'موسيقى', clue: 'نرقص عليها' },
-      { answer: 'بطاقة', clue: 'عليها توقيع الجميع' },
+      { answer: 'ورد', clue: 'باقة أزهار جميلة' },
     ],
   },
   learners: {

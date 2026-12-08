@@ -32,7 +32,9 @@
     "terms": "Mga tuntunin",
     "contact": "Makipag-ugnayan",
     "guides": "Mga gabay",
-    "daily": "Krusigrama ngayong araw"
+    "daily": "Krusigrama ngayong araw",
+    "create": "Gumawa",
+    "gallery": "Galeriya"
   },
   "Errors": {
     "network": "Hindi maabot ang server. Tingnan ang koneksiyon at subukan muli.",
@@ -58,8 +60,8 @@
     "gotIt": "Sige"
   },
   "Seo": {
-    "homeTitle": "Krusigrama online gamit ang AI, libreng subukan | Krusigrama AI",
-    "homeDescription": "Gumawa ng krusigrama (crossword) o skanword online sa 33 wika. Pumili ng paksa at antas, at bagong pahiwatig ang isinusulat ng AI. Libre ang una mo bawat buwan.",
+    "homeTitle": "Libreng Krusigrama at Skanword, Laging Bago | Krusigrama AI",
+    "homeDescription": "Maglaro ng bagong krusigrama at skanword online sa 33 wika. Pumili ng paksa at antas, at bagong pahiwatig ang isinusulat ng AI. May libreng credits bawat buwan.",
     "keywords": "krusigrama, krusigrama sa Filipino, gumawa ng krusigrama, krusigrama online, skanword, krusigrama hayop, krusigrama pagkain, krusigrama heograpiya, krusigrama kasaysayan, krusigrama agham, krusigrama isports",
     "crosswordTitle": "Klasikong krusigrama online, subukan nang libre",
     "crosswordDescription": "Maglaro ng krusigrama online na isinulat ng AI: may bilang na pahiwatig pahalang at patayo, 12 paksa, tatlong antas. Libre ang una mong palaisipan bawat buwan.",
@@ -95,12 +97,14 @@
     "guidesDescription": "Paano gumawa ng krusigrama, lutasin ito nang mas mabilis, maglaro ng skanword at gamitin ito sa klase: mga praktikal na gabay na may halimbawa.",
     "dailyTitle": "Krusigrama Ngayong Araw — Libre, Bago Araw-araw",
     "dailyDescription": "Maglaro ng libreng klasikong krusigrama araw-araw, 00:00 UTC (08:00 sa Pilipinas) at pareho para sa lahat. Walang sign-up. Nasa pahina ang sagot kahapon.",
-    "customTitle": "Gumawa ng krusigrama gamit ang sarili mong mga salita",
-    "customDescription": "I-type ang mga salita at pahiwatig mo at makakuha ng krusigrama o skanword na nakalagay ang bawat salita, sa anumang wika. Libreng gawin at baguhin.",
+    "customTitle": "Gumawa ng Sariling Crossword Puzzle Online nang Libre",
+    "customDescription": "Gumawa ng sariling krusigrama o skanword online nang libre: i-type ang salita at pahiwatig mo sa anumang wika, at pasok lahat sa parilya. I-print o i-share.",
     "customEditTitle": "Baguhin ang krusigrama mo",
     "customPuzzleDescription": "Isang {format, select, scanword {skanword} other {krusigrama}} na may {count, plural, one {# salita} other {# salita}}, gawa ng lumikha nito. Lutasin nang libre online, sa phone o computer.",
     "customGalleryTitle": "Mga crossword na gawa ng mga manlalaro — libreng lutasin",
-    "customGalleryDescription": "Mga pampublikong crossword na ginawa ng mga manlalaro gamit ang sarili nilang mga salita at clue. Lutasin nang libre sa browser, o gumawa ng sarili mo."
+    "customGalleryDescription": "Mga pampublikong crossword na ginawa ng mga manlalaro gamit ang sarili nilang mga salita at clue. Lutasin nang libre sa browser, o gumawa ng sarili mo.",
+    "ogMakerChip": "Sarili mong salita · Anumang wika",
+    "ogMakerAlt": "Krusigrama AI — gumawa ng krusigrama gamit ang sarili mong mga salita"
   },
   "Formats": {
     "classic": {
@@ -255,7 +259,8 @@
     "faq6Answer": "Buksan ang menu na ⋯ sa itaas ng parilya at piliin ang “Iulat ang pahiwatig”. Kapag tatlong magkakaibang manlalaro ang nag-ulat ng parehong pahiwatig, aalisin ito at hindi na lilitaw.",
     "faqMore": "Lahat ng tanong at sagot →",
     "faq7Question": "Puwede ba akong gumawa ng krusigrama gamit ang sarili kong mga salita?",
-    "faq7Answer": "Oo, sa anumang wika: i-type o i-paste ang mga salita at pahiwatig mo, at ilalagay ang bawat salita sa isang klasikong krusigrama o skanword. Libre ang paggawa at pag-edit; 5 credit ang bawat pag-print bilang PDF o paglathala bilang pahinang malulutas ng iba, kaya sapat ang mga libreng credit para sa dalawa bawat buwan. Walang AI na sumusulat ng mga palaisipang ito."
+    "faq7Answer": "Oo, sa anumang wika: i-type o i-paste ang mga salita at pahiwatig mo, at ilalagay ang bawat salita sa isang klasikong krusigrama o skanword. Libre ang paggawa at pag-edit; 5 credit ang bawat pag-print bilang PDF o paglathala bilang pahinang malulutas ng iba, kaya sapat ang mga libreng credit para sa dalawa bawat buwan. Walang AI na sumusulat ng mga palaisipang ito.",
+    "makerLink": "May sarili kang mga salita? Gumawa ng sarili mong krusigrama"
   },
   "CrosswordPage": {
     "hero": {
@@ -701,6 +706,27 @@
         ]
       },
       {
+        "title": "Paggawa ng sariling krusigrama",
+        "items": [
+          {
+            "question": "Puwede ba akong gumawa ng krusigrama gamit ang sarili kong mga salita?",
+            "answer": "Oo, gamit ang crossword maker: i-type o i-paste ang mga salita at pahiwatig mo, sa anumang wika, at ilalagay ang bawat salita sa isang klasikong krusigrama o skanword."
+          },
+          {
+            "question": "Magkano ang paggawa ng sariling krusigrama?",
+            "answer": "Libre ang paggawa, pag-edit at pagbuo ng parilya. 5 credit ang bawat pag-print ng PDF o paglalathala ng pahina, kaya sapat ang 11 libreng credit bawat buwan para sa dalawa."
+          },
+          {
+            "question": "Puwede bang lutasin ng iba ang krusigrama ko online?",
+            "answer": "Oo: ilathala ito at i-share ang link. Malulutas ito ng sinuman sa browser nang walang account. Ikaw ang magpapasya kung puwede silang sumuri at magbunyag ng mga titik (libre para sa kanila), at makikita mo ang mga pangalan at oras nila."
+          },
+          {
+            "question": "Ano ang galeriya?",
+            "answer": "Mga krusigramang piniling gawing pampubliko ng mga gumawa nito. Puwedeng gawing pampubliko ng naka-sign in na gumawa na may verified na email ang inilathala niyang pahina; kapag may 10 salita o higit pa at 3 nang nakalutas, lalabas ito sa galeriya at sa mga resulta ng paghahanap."
+          }
+        ]
+      },
+      {
         "title": "Data at Privacy",
         "items": [
           {
@@ -928,7 +954,7 @@
   "Custom": {
     "hero": {
       "eyebrow": "Gumawa ng krusigrama",
-      "title": "Gumawa ng krusigrama gamit ang <mark>sarili mong mga salita</mark>",
+      "title": "Gumawa ng sariling krusigrama, <mark>libre</mark>",
       "subtitle": "I-type ang mga salita at pahiwatig, at mailalagay ang bawat isa sa parilya, sa anumang wika.",
       "lede": "Para sa klase, kaarawan, pa-quiz ng grupo o wikang pinag-aaralan mo: klasikong krusigrama o skanword, mula sa sarili mong listahan."
     },
@@ -953,7 +979,8 @@
       "paste": "Mag-paste ng listahan",
       "upload": "Mag-upload ng file",
       "new": "Bagong krusigrama",
-      "saved": "Naka-save sa aparatong ito"
+      "saved": "Naka-save sa aparatong ito",
+      "languageHintLearning": "Ang wikang pinag-aaralan mo. Puwedeng nasa sarili mong wika ang mga pahiwatig."
     },
     "issues": {
       "answerMissing": "I-type ang salita para sa pahiwatig na ito.",
@@ -1004,7 +1031,8 @@
       "helpHint": "Libre para sa lulutas. Gagana kapag ibinahagi mo ang palaisipan.",
       "message": "Mensahe kapag nalutas",
       "messagePlaceholder": "Maligayang kaarawan, Ana!",
-      "messageNote": "Mababasa ito ng sinumang titingin sa code ng pahina, kaya huwag maglagay ng sikreto rito."
+      "messageNote": "Mababasa ito ng sinumang titingin sa code ng pahina, kaya huwag maglagay ng sikreto rito.",
+      "messagePlaceholderGift": "Maligayang kaarawan, Ana! Nakatago ang regalo mo sa likod ng sofa."
     },
     "preview": {
       "title": "Ang parilya mo",
@@ -1065,7 +1093,7 @@
     "faq2Question": "Bakit hindi nagkakasya ang isa sa mga salita ko?",
     "faq2Answer": "Kailangang magsalubong ang mga salita sa parilya, kaya kailangan ng bawat isa ng titik na kapareho ng iba. Magdagdag ng salitang magdurugtong, pindutin ang Haluin, o lumipat sa klasikong krusigrama: kailangan din ng skanword ng puwang para sa kahon ng pahiwatig sa unahan ng bawat salita.",
     "faq3Question": "Saan naka-save ang mga krusigrama ko?",
-    "faq3Answer": "Sa browser na ito, sa aparatong ito, habang nagta-type ka. Mabubura ang mga ito kapag binura ang data ng browser, at hindi lalabas sa ibang browser.",
+    "faq3Answer": "Sa browser na ito habang nagta-type ka at, kapag naka-sign in ka, sa account mo rin, kaya lumalabas ang mga ito sa iba mo pang aparato. Mapupunta sa account ang mga krusigramang ginawa bago ka nag-sign in.",
     "faq4Question": "Puwede bang may espasyo o gitling ang sagot?",
     "faq4Answer": "Hindi: isang salitang puro titik ang bawat sagot, dahil isang titik lang ang laman ng bawat kahon. Pagdugtungin ang parirala bilang isang salita (MAGANDANGARAW) o pumili na lang ng iisang salita.",
     "print": {
@@ -1077,7 +1105,7 @@
       "footer": "Gumawa ng sarili mong krusigrama: {url}"
     },
     "faq5Question": "Magkano ang paggawa ng sariling krusigrama?",
-    "faq5Answer": "Libre ang paggawa, pag-edit at pagbuo ng parilya. 5 credit ang bawat pag-print, kaya sapat ang 11 libreng credit mo bawat buwan para sa dalawang pag-print.",
+    "faq5Answer": "Libre ang paggawa, pag-edit at pagbuo ng parilya. 5 credit ang bawat pag-print ng PDF at bawat paglalathala (isang pahinang nilulutas ng iba online), kaya sapat ang 11 libreng credit mo bawat buwan para sa dalawa.",
     "publish": {
       "title": "Ilathala ang palaisipan mo",
       "titleAgain": "I-update ang nailathalang palaisipan mo",
@@ -1158,6 +1186,133 @@
       "other": "Sa ibang wika",
       "solves": "{count, plural, one {Nalutas nang # beses} other {Nalutas nang # beses}}",
       "cta": "Tingnan ang mga crossword ng iba"
+    },
+    "useCases": {
+      "title": "Mga ideyang pagsisimulan",
+      "subtitle": "Iisang maker, nakahanda para sa klase, sa mga bata, sa regalo o sa bagong wika, at may halimbawang pagsisimulan ang bawat isa.",
+      "sampleCta": "Magsimula sa mga salitang ito",
+      "sampleGridLabel": "Halimbawang krusigrama: {title}",
+      "sampleScanwordNote": "Sa skanword, nasa loob ng parilya ang mga pahiwatig: may pahiwatig ang bawat may-kulay na kahon, at itinuturo ng palaso nito ang sagot.",
+      "moreTitle": "Iba pang paraan ng paggamit ng maker",
+      "toMaker": "Buksan ang crossword maker"
+    }
+  },
+  "CustomUseCases": {
+    "teachers": {
+      "metaTitle": "Crossword Maker para sa Guro, Libre, May Susi sa Pagwawasto",
+      "metaDescription": "Gumawa ng krusigrama sa bokabularyo para sa klase mula sa sarili mong listahan: PDF na may susi sa pagwawasto at talaan ng sagot, o link na sasagutan online.",
+      "cardTitle": "Para sa mga guro",
+      "cardText": "Ang bokabularyo ngayong linggo, isang worksheet at susi sa pagwawasto.",
+      "hero": {
+        "eyebrow": "Crossword maker para sa mga guro",
+        "title": "Gawing <mark>krusigrama ng klase</mark> ang mga salita ngayong linggo",
+        "subtitle": "I-paste ang listahan ng bokabularyo na may pahiwatig sa bawat salita, saka mag-print ng worksheet na may susi sa pagwawasto o magpadala ng link.",
+        "lede": "Nagsisimula ito bilang klasikong krusigrama na naka-on ang susi sa pagwawasto at talaan ng mga sagot, at naka-off ang pagsuri para sa lulutas. Puwede mong baguhin ang alinman dito. Kasing-gamit din para sa mga tutor, magulang at sinumang nagpapa-quiz."
+      },
+      "sampleTitle": "Krusigramang gawa para sa aralin",
+      "sampleText": "Sampung salita mula sa aralin sa heograpiya ng Pilipinas, na may pahiwatig na gaya ng isusulat ng guro. Magsimula rito at palitan ng sarili mong mga salita.",
+      "whyTitle": "Bakit ito epektibo sa klase",
+      "why1Title": "Sarili mong salita at pahiwatig",
+      "why1": "Eksaktong mga salitang itinuro mo ang pinagsasanayan ng mga estudyante, ipinaliwanag sa paraang ipinaliwanag mo, hindi isang random na listahan.",
+      "why2Title": "I-print o i-share",
+      "why2": "Isang PDF na may parilya, mga pahiwatig, talaan ng mga sagot at pahina ng susi sa pagwawasto, o link na sasagutan ng bawat estudyante sa phone o computer.",
+      "why3Title": "Anumang asignatura, anumang wika",
+      "why3": "Mga termino sa agham, mga bayani sa kasaysayan, bokabularyo ng ibang wika: gumagana ang anumang wika at alpabeto, 5 hanggang 50 salita.",
+      "faq1Question": "Puwede ba akong mag-print ng krusigrama na may susi sa pagwawasto?",
+      "faq1Answer": "Oo. Nasa PDF ang parilya at mga pahiwatig para sa mga estudyante at, kapag naka-on ang susi sa pagwawasto (naka-on ito sa pahinang ito), may huling pahina na may sagot na parilya. 5 credit ang bawat print; sapat ang 11 libreng credit bawat buwan para sa dalawa.",
+      "faq2Question": "Ilang salita ang bagay sa krusigrama ng klase?",
+      "faq2Answer": "Sa karamihan ng aralin, bagay ang 10 hanggang 20: sapat para magsanay, at maikli para matapos sa loob ng klase. Tumatanggap ang maker ng 5 hanggang 50, at mas madaling magsalubong ang mahahabang salita kaysa sa maiikli.",
+      "faq3Question": "Puwede ba itong sagutan ng mga estudyante online?",
+      "faq3Answer": "Oo: ilathala ito at i-share ang link. Sasagutan ito ng mga estudyante sa browser nang walang account, at makikita mo ang mga pangalan at oras nila. Naka-off sa simula ang pagsuri at pagbunyag sa pahinang ito para sarili nilang gawa ang resulta; puwede mo itong i-on.",
+      "faq4Question": "Magagamit ko ba ulit ang krusigrama sa susunod na taon?",
+      "faq4Answer": "Naka-save ang mga krusigrama mo habang nagta-type ka, sa browser na ito, at sa account mo kapag naka-sign in ka. Buksan ang isa, palitan ang ilang salita, at i-print o ilathala ulit."
+    },
+    "kids": {
+      "metaTitle": "Krusigrama para sa Bata: Madaling Puzzle sa Sariling Salita",
+      "metaDescription": "Gumawa ng madaling krusigrama para sa mga bata gamit ang mga salitang alam nila: pangalan, alaga o spelling words. Libre; i-print o laruin sa phone.",
+      "cardTitle": "Para sa mga bata",
+      "cardText": "Madadaling krusigrama sa mga salitang alam ng bata, may talaan ng mga sagot bilang tulong.",
+      "hero": {
+        "eyebrow": "Krusigrama para sa mga bata",
+        "title": "Madaling krusigrama mula sa <mark>mga salitang alam nila</mark>",
+        "subtitle": "Mga pangalan ng kaibigan nila, ang alagang aso, ang spelling words ngayong linggo: i-type ang mga ito, bawat isa may simpleng pahiwatig.",
+        "lede": "Nagsisimula ito bilang klasikong krusigrama na naka-on ang talaan ng mga sagot, para makapili sa listahan ang mga batang lulutas, at pinapayagan ang pagsuri at pagbunyag. Malugod ding tinatanggap ang matatandang mahilig sa madadaling puzzle."
+      },
+      "sampleTitle": "Krusigrama para sa mga batang lulutas",
+      "sampleText": "Sampung hayop na may pahiwatig na kayang basahin ng bata. Gamitin ang mga ito o palitan ng sarili mong mga salita.",
+      "whyTitle": "Bakit gusto ito ng mga bata",
+      "why1Title": "Mga salita mula sa mundo nila",
+      "why1": "Mas masaya ang puzzle tungkol sa sarili nilang pamilya, klase o mga paborito kaysa sa puzzle tungkol sa mga taong hindi nila kilala.",
+      "why2Title": "Tulong kapag kailangan",
+      "why2": "Nakalista sa talaan ng mga sagot ang bawat sagot, at sa link na ibinahagi, puwede silang sumuri ng titik o magbunyag ng salita nang libre.",
+      "why3Title": "Sa papel o sa tablet",
+      "why3": "I-print para sa biyahe pauwi ng probinsya o sa maulang hapon, o magpadala ng link para laruin sa phone o tablet.",
+      "faq1Question": "Para sa anong edad ito?",
+      "faq1Answer": "Para sa sinumang batang nakakabasa na ng maiikling salita, mga anim na taong gulang pataas. Gumamit ng maiikli at pamilyar na salita at simpleng pahiwatig para sa pinakabata, at magdagdag ng mas mahahabang salita habang lumalaki sila.",
+      "faq2Question": "Paano ito gagawing mas madali?",
+      "faq2Answer": "Mas kaunting salita (8 hanggang 12), maiikling pahiwatig, naka-on ang talaan ng mga sagot, at pinapayagan ang pagsuri at pagbunyag. Mas madaling basahin ang klasikong krusigrama kaysa sa skanword.",
+      "faq3Question": "Kailangan ba ng account ng mga bata para maglaro?",
+      "faq3Answer": "Hindi. Puwede itong laruin ng sinumang may link sa browser, libre, nang walang sign-up.",
+      "faq4Question": "Puwede ko bang ilagay ang pangalan ng anak ko?",
+      "faq4Answer": "Oo, pero mababasa ng sinumang may link ang mga sagot at mensahe, kaya huwag ilagay ang apelyido, address o pangalan ng paaralan sa puzzle na ibabahagi mo."
+    },
+    "gifts": {
+      "metaTitle": "Birthday Crossword Maker: Personal na Regalong Puzzle",
+      "metaDescription": "Gumawa ng personal na krusigrama para sa kaarawan, anibersaryo o handaan, puno ng alaala at inside jokes, at may mensaheng lalabas kapag nalutas na ito.",
+      "cardTitle": "Para sa regalo at handaan",
+      "cardText": "Mga alaala at inside jokes, may mensaheng lalabas kapag nalutas.",
+      "hero": {
+        "eyebrow": "Krusigrama bilang regalo",
+        "title": "Krusigrama tungkol sa <mark>taong mahal mo</mark>",
+        "subtitle": "Punuin ito ng mga pinagsamahan, palayaw at inside jokes, at mag-iwan ng mensaheng lalabas sa sandaling malutas ito.",
+        "lede": "Para sa kaarawan, anibersaryo, kasal, despedida sa opisina o treasure hunt. Bukas na mula sa simula ang lugar para sa mensahe: isulat kung ano ang makikita nila sa dulo."
+      },
+      "sampleTitle": "Krusigrama para sa kaarawan",
+      "sampleText": "Isang birthday skanword na ang mensahe ay magtuturo sa lulutas kung nasaan ang totoong regalo. Magsimula rito at gawin itong tungkol sa taong mahal mo.",
+      "whyTitle": "Bakit magandang regalo ito",
+      "why1Title": "Siya lang ang makakasagot",
+      "why1": "Mga pahiwatig gaya ng “Kung saan tayo unang nagkita” o “Una mong kotse” ang bumubuo ng puzzle na walang ibang makakagawa.",
+      "why2Title": "Sorpresa sa dulo",
+      "why2": "Lalabas ang mensahe kapag naipasok na ang huling titik: isang pagbati, isang bugtong, o kung saan nakatago ang regalo.",
+      "why3Title": "Ibalot o ipadala",
+      "why3": "I-print para sa card o frame, o magpadala ng link na masasagutan niya sa phone, nasaan man siya.",
+      "faq1Question": "Puwede ba akong magdagdag ng mensaheng lalabas kapag nalutas ito?",
+      "faq1Answer": "Oo: isulat ito sa “Mensahe kapag nalutas”. Lalabas ito sa ibinahaging pahina kapag kumpleto na ang puzzle. Kasama ito ng pahina, kaya hindi ito lihim sa sinumang magbabasa ng code ng pahina.",
+      "faq2Question": "Ano ang magagandang pahiwatig para sa personal na krusigrama?",
+      "faq2Answer": "Mga sandaling kayong dalawa lang ang nakakaalam: mga lugar, palayaw, paboritong ulam, pangalan ng alaga. Magsingit ng ilang madali para makapagsimula ang lulutas.",
+      "faq3Question": "Puwede ko ba itong i-print para sa card?",
+      "faq3Answer": "Oo, bilang PDF na may parilya at mga pahiwatig, at may pahina ng susi sa pagwawasto kung gusto mo. 5 credit ang bawat print; sapat ang libreng credits bawat buwan para sa dalawang print o link.",
+      "faq4Question": "Puwede ba itong sagutan ng grupo sa handaan?",
+      "faq4Answer": "I-share ang link at maglalaro ang lahat sa sarili nilang phone, at makikita mo kung sino ang nakatapos at gaano kabilis. O mag-print ng mga kopya at mag-unahan sa papel."
+    },
+    "learners": {
+      "metaTitle": "Vocabulary Crossword Maker para sa Nag-aaral ng Wika",
+      "metaDescription": "Gumawa ng krusigrama sa bokabularyo ng wikang pinag-aaralan mo: sagot sa Ingles, Hapon, Koreano o anumang wika, pahiwatig sa sarili mong wika. Libreng gawin.",
+      "cardTitle": "Para sa nag-aaral ng wika",
+      "cardText": "Mga bagong salita sa wikang pinag-aaralan mo, may pahiwatig sa sarili mong wika.",
+      "hero": {
+        "eyebrow": "Krusigrama sa bokabularyo",
+        "title": "Matuto ng bagong salita sa <mark>krusigramang ikaw ang gumawa</mark>",
+        "subtitle": "Sagot sa wikang pinag-aaralan mo, pahiwatig sa sarili mong wika o sa wikang iyon. Gumagana ang anumang wika at alpabeto.",
+        "lede": "Piliin muna ang wika ng palaisipan: puwedeng anumang wika, hindi lang ang mga wika ng site. Naka-on sa simula ang talaan ng mga sagot at ang pagsuri at pagbunyag, kaya nagiging pagsasanay ang bawat mali. Para sa mga estudyante, guro at nag-aaral nang mag-isa."
+      },
+      "sampleTitle": "Krusigrama sa bokabularyo",
+      "sampleText": "Sampung salitang Ingles tungkol sa pamilya, may pahiwatig sa Filipino. Magsimula rito, o ilagay ang mga salita mula sa sarili mong kurso.",
+      "whyTitle": "Bakit mas tumatatak ang mga salita",
+      "why1Title": "Pag-alala, hindi lang pagkilala",
+      "why1": "Mas tumatatak ang baybay ng salita kapag isinusulat mo ito nang titik-titik mula sa kahulugan kaysa sa pag-tsek lang nito sa listahan.",
+      "why2Title": "Anumang wika, anumang alpabeto",
+      "why2": "May tuldik, Cyrillic, Arabic, Devanagari, Japanese kana: binibilang ang mga titik ayon sa pagkakasulat ng wika.",
+      "why3Title": "Makipagpalitan ng puzzle sa kapartner",
+      "why3": "Gumawa ng krusigrama para sa kaklase o language partner, at lutasin ang gawa niya. I-share ito gamit ang link.",
+      "faq1Question": "Puwede bang nasa ibang wika ang mga pahiwatig kaysa sa mga sagot?",
+      "faq1Answer": "Oo. Dapat nasa wika ng palaisipan ang mga sagot; puwedeng nasa anumang wika ang mga pahiwatig. Klasikong pagsasanay ang pagsasalin mula sa sarili mong wika patungo sa bago.",
+      "faq2Question": "Sa anong mga wika ako puwedeng gumawa ng krusigrama?",
+      "faq2Answer": "Kahit anong wika. Sinusunod ng 33 wika ng site ang sarili nilang tuntunin sa pagbaybay, at ang ibang wika ay hinahati sa mga titik ayon sa pagkakasulat. Piliin ito sa “Wika ng palaisipan”.",
+      "faq3Question": "Paano ako magta-type ng mga titik na wala sa keyboard ko?",
+      "faq3Answer": "Magdagdag ng keyboard para sa wikang iyon sa phone o computer mo. Kapag nilulutas mo ang ibinahaging puzzle sa wikang walang keyboard sa site, may field na magbubukas ng sariling keyboard ng aparato mo.",
+      "faq4Question": "Ano ang dapat ilagay sa krusigrama sa bokabularyo?",
+      "faq4Answer": "Mga salita mula sa iisang aralin o tema, 10 hanggang 20, bawat isa iisang salita na walang espasyo. Paghaluin ang haba: mas madaling magsalubong ang mahahabang salita."
     }
   }
 }

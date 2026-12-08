@@ -32,7 +32,9 @@
     "terms": "Điều khoản",
     "contact": "Liên hệ",
     "guides": "Hướng dẫn",
-    "daily": "Ô chữ hôm nay"
+    "daily": "Ô chữ hôm nay",
+    "create": "Tạo",
+    "gallery": "Thư viện"
   },
   "Errors": {
     "network": "Không tới được máy chủ. Kiểm tra kết nối rồi thử lại.",
@@ -58,8 +60,8 @@
     "gotIt": "Đã hiểu"
   },
   "Seo": {
-    "homeTitle": "Tạo ô chữ online bằng AI, dùng thử miễn phí | Ô chữ AI",
-    "homeDescription": "Tạo ô chữ hoặc ô chữ mũi tên online bằng 33 ngôn ngữ. Chọn chủ đề và độ khó, AI viết gợi ý mới mỗi lần. Ô chữ đầu tiên mỗi tháng được miễn phí.",
+    "homeTitle": "Ô chữ và ô chữ mũi tên AI miễn phí, luôn mới | Ô chữ AI",
+    "homeDescription": "Chơi ô chữ và ô chữ mũi tên mới online bằng 33 ngôn ngữ. Chọn chủ đề và độ khó, AI viết gợi ý mới mỗi lần. Tín dụng miễn phí mỗi tháng.",
     "keywords": "ô chữ, ô chữ online, tạo ô chữ, ô chữ tiếng Việt, trò chơi ô chữ, ô chữ miễn phí, ô chữ mũi tên, ô chữ động vật, ô chữ ẩm thực, ô chữ địa lý, ô chữ lịch sử, ô chữ khoa học, ô chữ thể thao",
     "crosswordTitle": "Ô chữ online, chơi thử miễn phí",
     "crosswordDescription": "Chơi ô chữ online do AI viết: gợi ý đánh số hàng ngang và hàng dọc, 12 chủ đề, ba mức độ. Ô chữ đầu tiên mỗi tháng được miễn phí, không cần đăng ký.",
@@ -95,12 +97,14 @@
     "guidesDescription": "Cách tạo ô chữ, giải nhanh hơn, chơi ô chữ mũi tên và dùng ô chữ trong lớp học: hướng dẫn thực tế kèm ví dụ gợi ý.",
     "dailyTitle": "Ô chữ hôm nay — Miễn phí, mới mỗi ngày",
     "dailyDescription": "Chơi ô chữ cổ điển miễn phí mỗi ngày, ra lúc 00:00 UTC (07:00 giờ Việt Nam), giống nhau cho mọi người. Không cần đăng ký. Đáp án hôm qua có ngay trên trang.",
-    "customTitle": "Tạo ô chữ: làm ô chữ bằng từ của riêng bạn",
-    "customDescription": "Nhập từ và gợi ý, bạn có ngay ô chữ hoặc ô chữ mũi tên chứa đủ mọi từ, bằng bất kỳ ngôn ngữ nào. Tạo và sửa miễn phí.",
+    "customTitle": "Tạo ô chữ online miễn phí bằng từ của bạn",
+    "customDescription": "Tự tạo ô chữ hoặc ô chữ mũi tên online, miễn phí: nhập từ và gợi ý bằng bất kỳ ngôn ngữ nào, mọi từ đều được xếp vào lưới. In ra hoặc chia sẻ đường link.",
     "customEditTitle": "Sửa ô chữ của bạn",
     "customPuzzleDescription": "{format, select, scanword {Ô chữ mũi tên} other {Ô chữ}} gồm {count, plural, other {# từ}} do chính người tạo soạn. Giải miễn phí trực tuyến, trên điện thoại hay máy tính.",
     "customGalleryTitle": "Ô chữ do người chơi tạo — giải miễn phí",
-    "customGalleryDescription": "Ô chữ và scanword công khai do người chơi tạo bằng từ và gợi ý của riêng họ. Giải miễn phí trên trình duyệt hoặc tự tạo ô chữ của bạn."
+    "customGalleryDescription": "Ô chữ và scanword công khai do người chơi tạo bằng từ và gợi ý của riêng họ. Giải miễn phí trên trình duyệt hoặc tự tạo ô chữ của bạn.",
+    "ogMakerChip": "Từ của bạn · Mọi ngôn ngữ",
+    "ogMakerAlt": "Ô chữ AI — tự làm ô chữ bằng từ của riêng bạn"
   },
   "Formats": {
     "classic": {
@@ -255,7 +259,8 @@
     "faq6Answer": "Mở menu ⋯ phía trên lưới và chọn “Báo một gợi ý”. Khi ba người chơi khác nhau báo cùng một gợi ý, gợi ý đó bị rút và không xuất hiện nữa.",
     "faqMore": "Mọi câu hỏi và trả lời →",
     "faq7Question": "Tôi có thể làm ô chữ bằng từ của mình không?",
-    "faq7Answer": "Được, bằng bất kỳ ngôn ngữ nào: nhập hoặc dán từ và gợi ý, công cụ sẽ xếp mọi từ vào một ô chữ cổ điển hoặc ô chữ mũi tên. Tạo và chỉnh sửa miễn phí; mỗi lần in ra PDF hoặc đăng thành trang cho người khác giải tốn 5 tín dụng, nên tín dụng miễn phí đủ cho hai lần mỗi tháng. Không có AI nào viết những ô chữ này."
+    "faq7Answer": "Được, bằng bất kỳ ngôn ngữ nào: nhập hoặc dán từ và gợi ý, công cụ sẽ xếp mọi từ vào một ô chữ cổ điển hoặc ô chữ mũi tên. Tạo và chỉnh sửa miễn phí; mỗi lần in ra PDF hoặc đăng thành trang cho người khác giải tốn 5 tín dụng, nên tín dụng miễn phí đủ cho hai lần mỗi tháng. Không có AI nào viết những ô chữ này.",
+    "makerLink": "Bạn có sẵn từ của mình? Tự làm ô chữ của riêng bạn"
   },
   "CrosswordPage": {
     "hero": {
@@ -701,6 +706,27 @@
         ]
       },
       {
+        "title": "Tự làm ô chữ",
+        "items": [
+          {
+            "question": "Tôi có thể làm ô chữ bằng từ của riêng mình không?",
+            "answer": "Được, với công cụ tạo ô chữ: gõ hoặc dán từ và gợi ý của bạn, bằng bất kỳ ngôn ngữ nào, và mọi từ sẽ được xếp vào một ô chữ cổ điển hoặc ô chữ mũi tên."
+          },
+          {
+            "question": "Tự làm ô chữ tốn bao nhiêu?",
+            "answer": "Tạo, chỉnh sửa và dựng lưới đều miễn phí. Mỗi lần in PDF hoặc đăng một trang tốn 5 tín dụng, nên 11 tín dụng miễn phí mỗi tháng đủ cho hai lần."
+          },
+          {
+            "question": "Người khác có giải ô chữ của tôi online được không?",
+            "answer": "Được: hãy đăng ô chữ và chia sẻ đường link. Ai cũng giải được trên trình duyệt mà không cần tài khoản. Bạn quyết định họ có được kiểm tra và mở chữ hay không (miễn phí với họ), và bạn thấy tên cùng thời gian của họ."
+          },
+          {
+            "question": "Thư viện là gì?",
+            "answer": "Những ô chữ mà người tạo chọn công khai. Người tạo đã đăng nhập, có email đã xác minh, có thể công khai trang đã đăng; khi ô chữ có từ 10 từ trở lên và đã có 3 người giải, nó sẽ xuất hiện trong thư viện và trong kết quả tìm kiếm."
+          }
+        ]
+      },
+      {
         "title": "Quyền riêng tư",
         "items": [
           {
@@ -928,7 +954,7 @@
   "Custom": {
     "hero": {
       "eyebrow": "Tự tạo ô chữ",
-      "title": "Làm ô chữ bằng <mark>từ của riêng bạn</mark>",
+      "title": "Tự tạo ô chữ <mark>miễn phí</mark> bằng từ của bạn",
       "subtitle": "Nhập từ và gợi ý, từng từ một sẽ được xếp vào lưới, bằng bất kỳ ngôn ngữ nào.",
       "lede": "Cho lớp học, sinh nhật, đố vui cả nhóm hay ngôn ngữ bạn đang học: ô chữ cổ điển hoặc ô chữ mũi tên, làm từ danh sách của bạn."
     },
@@ -953,7 +979,8 @@
       "paste": "Dán danh sách",
       "upload": "Tải tệp lên",
       "new": "Ô chữ mới",
-      "saved": "Đã lưu trên thiết bị này"
+      "saved": "Đã lưu trên thiết bị này",
+      "languageHintLearning": "Ngôn ngữ bạn đang học. Gợi ý có thể viết bằng tiếng của bạn."
     },
     "issues": {
       "answerMissing": "Nhập từ cho gợi ý này.",
@@ -1004,7 +1031,8 @@
       "helpHint": "Miễn phí với họ. Có hiệu lực khi bạn chia sẻ ô chữ.",
       "message": "Lời nhắn khi giải xong",
       "messagePlaceholder": "Chúc mừng sinh nhật Lan!",
-      "messageNote": "Ai xem mã nguồn trang cũng đọc được, nên đừng ghi bí mật vào đây."
+      "messageNote": "Ai xem mã nguồn trang cũng đọc được, nên đừng ghi bí mật vào đây.",
+      "messagePlaceholderGift": "Chúc mừng sinh nhật Lan! Quà của bạn đang giấu sau ghế sofa."
     },
     "preview": {
       "title": "Lưới của bạn",
@@ -1065,7 +1093,7 @@
     "faq2Question": "Vì sao một từ của tôi không xếp vừa?",
     "faq2Answer": "Các từ trong lưới phải cắt nhau, nên mỗi từ cần có chữ chung với một từ khác. Thêm một từ nối nó vào, bấm Xáo trộn, hoặc chuyển sang ô chữ cổ điển: ô chữ mũi tên còn cần chỗ cho một ô gợi ý trước mỗi từ.",
     "faq3Question": "Ô chữ của tôi được lưu ở đâu?",
-    "faq3Answer": "Trong trình duyệt này, trên thiết bị này, ngay khi bạn gõ. Xóa dữ liệu trình duyệt sẽ xóa luôn chúng, và chúng không hiện ở trình duyệt khác.",
+    "faq3Answer": "Trong trình duyệt này ngay khi bạn gõ, và khi đã đăng nhập thì cả trong tài khoản, nên ô chữ hiện trên các thiết bị khác của bạn. Ô chữ làm trước khi đăng nhập sẽ được chuyển vào tài khoản.",
     "faq4Question": "Đáp án có được chứa dấu cách hay gạch nối không?",
     "faq4Answer": "Không: mỗi đáp án là một từ chỉ gồm chữ cái, vì mỗi ô chứa một chữ. Hãy viết liền cụm từ thành một từ (ÁODÀI) hoặc chọn một từ đơn.",
     "print": {
@@ -1077,7 +1105,7 @@
       "footer": "Tự làm ô chữ của riêng bạn: {url}"
     },
     "faq5Question": "Tự tạo ô chữ tốn bao nhiêu?",
-    "faq5Answer": "Tạo, chỉnh sửa và dựng lưới đều miễn phí. Mỗi lần in tốn 5 tín dụng, nên 11 tín dụng miễn phí mỗi tháng đủ cho hai lần in.",
+    "faq5Answer": "Tạo, chỉnh sửa và dựng lưới đều miễn phí. Mỗi lần in PDF và mỗi lần đăng (một trang để người khác giải online) tốn 5 tín dụng, nên 11 tín dụng miễn phí mỗi tháng đủ cho hai lần.",
     "publish": {
       "title": "Đăng ô chữ của bạn",
       "titleAgain": "Cập nhật ô chữ đã đăng",
@@ -1158,6 +1186,133 @@
       "other": "Bằng các ngôn ngữ khác",
       "solves": "{count, plural, other {Đã được giải # lần}}",
       "cta": "Xem ô chữ của người khác"
+    },
+    "useCases": {
+      "title": "Ý tưởng để bắt đầu",
+      "subtitle": "Vẫn công cụ ấy, đã chỉnh sẵn cho lớp học, cho trẻ em, làm quà hay học ngôn ngữ mới, kèm một mẫu để bắt đầu.",
+      "sampleCta": "Bắt đầu với các từ này",
+      "sampleGridLabel": "Ô chữ mẫu: {title}",
+      "sampleScanwordNote": "Trong ô chữ mũi tên, gợi ý nằm ngay trong lưới: mỗi ô tô màu chứa một gợi ý, và mũi tên chỉ tới đáp án.",
+      "moreTitle": "Những cách dùng khác",
+      "toMaker": "Mở công cụ tạo ô chữ"
+    }
+  },
+  "CustomUseCases": {
+    "teachers": {
+      "metaTitle": "Tạo ô chữ cho giáo viên: miễn phí, kèm đáp án",
+      "metaDescription": "Làm ô chữ từ vựng cho lớp học từ danh sách từ của bạn: tệp PDF để in kèm đáp án và bảng từ, hoặc đường link để học sinh giải online.",
+      "cardTitle": "Cho giáo viên",
+      "cardText": "Từ vựng tuần này, một phiếu in sẵn và đáp án.",
+      "hero": {
+        "eyebrow": "Tạo ô chữ cho giáo viên",
+        "title": "Biến từ vựng tuần này thành <mark>ô chữ cho cả lớp</mark>",
+        "subtitle": "Dán danh sách từ vựng kèm gợi ý cho từng từ, rồi in phiếu bài tập có đáp án hoặc gửi đường link.",
+        "lede": "Trang này bắt đầu với ô chữ cổ điển, bật sẵn đáp án và bảng từ, tắt chức năng kiểm tra cho người giải. Bạn đổi được mọi thứ. Cũng tiện cho gia sư, phụ huynh và bất kỳ ai tổ chức đố vui."
+      },
+      "sampleTitle": "Ô chữ làm cho một bài học",
+      "sampleText": "Mười từ trong bài Khoa học, với gợi ý như giáo viên vẫn viết. Bắt đầu từ đây rồi thay bằng từ của bạn.",
+      "whyTitle": "Vì sao hiệu quả trên lớp",
+      "why1Title": "Từ của bạn, gợi ý của bạn",
+      "why1": "Học sinh luyện đúng những từ bạn đã dạy, được giải thích theo cách bạn giảng, chứ không phải một danh sách ngẫu nhiên.",
+      "why2Title": "In ra hoặc chia sẻ",
+      "why2": "Tệp PDF có lưới, gợi ý, bảng từ và trang đáp án, hoặc đường link để từng học sinh giải trên điện thoại hay máy tính.",
+      "why3Title": "Môn nào, ngôn ngữ nào cũng được",
+      "why3": "Thuật ngữ khoa học, nhân vật lịch sử, từ vựng ngoại ngữ: mọi ngôn ngữ và bảng chữ đều dùng được, từ 5 đến 50 từ.",
+      "faq1Question": "Tôi có in được ô chữ kèm đáp án không?",
+      "faq1Answer": "Có. Tệp PDF có lưới và gợi ý cho học sinh, và khi bật đáp án (trang này bật sẵn), trang cuối là lưới đã điền đủ. Mỗi lần in tốn 5 tín dụng; 11 tín dụng miễn phí mỗi tháng đủ cho hai lần.",
+      "faq2Question": "Ô chữ cho lớp học nên có bao nhiêu từ?",
+      "faq2Answer": "Từ 10 đến 20 từ hợp với phần lớn bài học: đủ để luyện tập, đủ ngắn để làm xong trong giờ. Công cụ nhận từ 5 đến 50 từ, và từ dài dễ giao nhau hơn từ ngắn.",
+      "faq3Question": "Học sinh có giải online được không?",
+      "faq3Answer": "Được: hãy đăng ô chữ và chia sẻ đường link. Học sinh giải ngay trên trình duyệt, không cần tài khoản, và bạn thấy tên cùng thời gian của các em. Trên trang này, kiểm tra và mở chữ tắt sẵn để bài làm là của các em; bạn có thể bật lên.",
+      "faq4Question": "Năm sau tôi dùng lại ô chữ được không?",
+      "faq4Answer": "Ô chữ của bạn được lưu ngay khi gõ, trong trình duyệt này, và trong tài khoản khi bạn đăng nhập. Mở một ô chữ, thay vài từ, rồi in hoặc đăng lại."
+    },
+    "kids": {
+      "metaTitle": "Tạo ô chữ cho bé: ô chữ dễ bằng từ của bạn",
+      "metaDescription": "Làm ô chữ dễ cho trẻ em bằng những từ bé đã biết: tên người thân, thú cưng, con vật yêu thích hay từ tập đánh vần. Miễn phí; in ra hoặc chơi trên điện thoại.",
+      "cardTitle": "Cho trẻ em",
+      "cardText": "Ô chữ dễ với những từ bé đã biết, có bảng từ để trợ giúp.",
+      "hero": {
+        "eyebrow": "Ô chữ cho trẻ em",
+        "title": "Ô chữ dễ từ <mark>những từ bé đã biết</mark>",
+        "subtitle": "Tên bạn bè, chú mèo trong nhà, các từ tập viết tuần này: nhập vào, mỗi từ kèm một gợi ý đơn giản.",
+        "lede": "Trang này bắt đầu với ô chữ cổ điển, bật sẵn bảng từ để các bạn nhỏ chọn từ trong danh sách, và cho phép kiểm tra, mở chữ. Người lớn thích ô chữ nhẹ nhàng cũng rất được chào đón."
+      },
+      "sampleTitle": "Ô chữ cho các bạn nhỏ",
+      "sampleText": "Mười con vật với gợi ý mà trẻ tự đọc được. Dùng nguyên như vậy, hoặc thay bằng từ của bạn.",
+      "whyTitle": "Vì sao trẻ thích",
+      "why1Title": "Từ trong thế giới của bé",
+      "why1": "Ô chữ về gia đình, lớp học hay những thứ bé yêu thích vui hơn nhiều so với ô chữ về người xa lạ.",
+      "why2Title": "Có trợ giúp khi cần",
+      "why2": "Bảng từ liệt kê mọi đáp án, và qua đường link chia sẻ, bé có thể kiểm tra một chữ hay mở một từ, miễn phí.",
+      "why3Title": "Trên giấy hay trên máy tính bảng",
+      "why3": "In ra cho chuyến về quê hay một buổi chiều mưa, hoặc gửi đường link để chơi trên điện thoại hay máy tính bảng.",
+      "faq1Question": "Phù hợp với độ tuổi nào?",
+      "faq1Answer": "Mọi bé đã đọc được từ ngắn, khoảng từ sáu tuổi. Dùng từ ngắn, quen thuộc và gợi ý đơn giản cho bé nhỏ nhất, rồi thêm từ dài hơn khi bé lớn dần.",
+      "faq2Question": "Làm sao cho ô chữ dễ hơn?",
+      "faq2Answer": "Ít từ hơn (8 đến 12), gợi ý ngắn, bật bảng từ, và cho phép kiểm tra, mở chữ. Ô chữ cổ điển dễ đọc hơn ô chữ mũi tên.",
+      "faq3Question": "Trẻ có cần tài khoản để chơi không?",
+      "faq3Answer": "Không. Ai có đường link đều chơi được trên trình duyệt, miễn phí, không cần đăng ký.",
+      "faq4Question": "Tôi có thể đưa tên con vào ô chữ không?",
+      "faq4Answer": "Có, nhưng ai có đường link cũng đọc được đáp án và lời nhắn, nên đừng đưa họ tên đầy đủ, địa chỉ hay tên trường vào ô chữ bạn chia sẻ."
+    },
+    "gifts": {
+      "metaTitle": "Tạo ô chữ sinh nhật: món quà mang dấu ấn riêng",
+      "metaDescription": "Làm ô chữ riêng cho sinh nhật, kỷ niệm hay bữa tiệc, đầy kỷ niệm và những câu đùa chỉ hai người hiểu, kèm lời nhắn hiện ra khi giải xong.",
+      "cardTitle": "Làm quà và cho bữa tiệc",
+      "cardText": "Kỷ niệm và chuyện riêng, kèm lời nhắn hiện ra khi giải xong.",
+      "hero": {
+        "eyebrow": "Ô chữ làm quà tặng",
+        "title": "Ô chữ về <mark>người bạn thương</mark>",
+        "subtitle": "Điền vào đó những kỷ niệm chung, biệt danh và chuyện đùa riêng, rồi để lại lời nhắn hiện ra ngay khi giải xong.",
+        "lede": "Cho sinh nhật, ngày kỷ niệm, đám cưới, buổi chia tay đồng nghiệp hay trò truy tìm kho báu. Ô lời nhắn mở sẵn từ đầu: hãy viết điều người ấy sẽ thấy ở cuối."
+      },
+      "sampleTitle": "Ô chữ sinh nhật",
+      "sampleText": "Một ô chữ mũi tên mừng sinh nhật, lời nhắn cuối dẫn người giải đến món quà thật. Bắt đầu từ đây và viết lại cho người của bạn.",
+      "whyTitle": "Vì sao là món quà ý nghĩa",
+      "why1Title": "Chỉ người ấy mới giải được",
+      "why1": "Những gợi ý như “Nơi mình gặp nhau lần đầu” hay “Chiếc xe máy đầu tiên của em” tạo nên ô chữ không ai khác làm được.",
+      "why2Title": "Bất ngờ ở cuối",
+      "why2": "Lời nhắn hiện ra khi chữ cuối cùng được điền: một lời chúc, một câu đố, hay nơi giấu món quà.",
+      "why3Title": "Gói lại hoặc gửi đi",
+      "why3": "In ra để kèm thiệp hay đóng khung, hoặc gửi đường link để người ấy giải trên điện thoại, dù đang ở đâu.",
+      "faq1Question": "Tôi có thêm được lời nhắn hiện ra khi giải xong không?",
+      "faq1Answer": "Được: viết vào mục “Lời nhắn khi giải xong”. Lời nhắn hiện trên trang chia sẻ khi ô chữ được điền đủ. Nó đi cùng trang, nên không phải bí mật với ai đọc mã nguồn của trang.",
+      "faq2Question": "Gợi ý thế nào thì hay cho một ô chữ riêng?",
+      "faq2Answer": "Những khoảnh khắc chỉ hai người biết: địa điểm, biệt danh, món ăn yêu thích, tên thú cưng. Xen vài gợi ý dễ để người giải có đà bắt đầu.",
+      "faq3Question": "Tôi có in ra để kèm thiệp được không?",
+      "faq3Answer": "Được, dưới dạng PDF có lưới và gợi ý, thêm trang đáp án nếu muốn. Mỗi lần in tốn 5 tín dụng; tín dụng miễn phí mỗi tháng đủ cho hai lần in hoặc hai đường link.",
+      "faq4Question": "Cả nhóm có giải cùng lúc trong bữa tiệc được không?",
+      "faq4Answer": "Chia sẻ đường link, mọi người chơi trên điện thoại của mình, và bạn thấy ai xong trước, nhanh đến đâu. Hoặc in vài bản và thi nhau trên giấy."
+    },
+    "learners": {
+      "metaTitle": "Tạo ô chữ từ vựng cho người học ngoại ngữ",
+      "metaDescription": "Làm ô chữ từ vựng bằng ngôn ngữ bạn đang học: đáp án tiếng Anh, tiếng Hàn, tiếng Nhật hay bất kỳ tiếng nào, gợi ý bằng tiếng Việt. Tạo miễn phí.",
+      "cardTitle": "Cho người học ngoại ngữ",
+      "cardText": "Từ mới của ngôn ngữ bạn đang học, với gợi ý bằng tiếng của bạn.",
+      "hero": {
+        "eyebrow": "Ô chữ từ vựng",
+        "title": "Học từ mới với <mark>ô chữ tự tay bạn làm</mark>",
+        "subtitle": "Đáp án bằng ngôn ngữ bạn đang học, gợi ý bằng tiếng của bạn hoặc chính ngôn ngữ đó. Mọi ngôn ngữ và bảng chữ đều dùng được.",
+        "lede": "Chọn ngôn ngữ ô chữ trước: ngôn ngữ nào cũng được, không chỉ các ngôn ngữ của trang. Bảng từ, kiểm tra và mở chữ được bật sẵn, nên mỗi lỗi sai đều thành bài luyện. Dành cho học sinh, giáo viên và người tự học."
+      },
+      "sampleTitle": "Ô chữ từ vựng",
+      "sampleText": "Mười từ tiếng Anh về màu sắc, gợi ý bằng tiếng Việt. Bắt đầu từ đây, hoặc đưa vào từ vựng trong khóa học của bạn.",
+      "whyTitle": "Vì sao từ nhớ lâu hơn",
+      "why1Title": "Nhớ lại, không chỉ nhận ra",
+      "why1": "Tự viết từng chữ cái của một từ từ nghĩa của nó giúp nhớ chính tả tốt hơn nhiều so với đánh dấu trong danh sách.",
+      "why2Title": "Mọi ngôn ngữ, mọi bảng chữ",
+      "why2": "Chữ có dấu, Kirin, Ả Rập, Devanagari, kana tiếng Nhật: chữ cái được đếm đúng như cách ngôn ngữ ấy viết.",
+      "why3Title": "Đổi ô chữ với bạn học",
+      "why3": "Làm ô chữ cho bạn cùng lớp hay bạn học ngoại ngữ, rồi giải ô chữ của họ. Chia sẻ bằng đường link.",
+      "faq1Question": "Gợi ý có thể khác ngôn ngữ với đáp án không?",
+      "faq1Answer": "Có. Đáp án phải bằng ngôn ngữ ô chữ; gợi ý viết bằng tiếng nào cũng được. Dịch từ tiếng mẹ đẻ sang ngôn ngữ mới là bài tập kinh điển.",
+      "faq2Question": "Tôi có thể làm ô chữ bằng những ngôn ngữ nào?",
+      "faq2Answer": "Bất kỳ ngôn ngữ nào. 33 ngôn ngữ của trang giữ quy tắc chính tả riêng, còn ngôn ngữ khác được tách thành chữ cái đúng như cách viết. Chọn ở mục “Ngôn ngữ ô chữ”.",
+      "faq3Question": "Làm sao gõ những chữ mà bàn phím tôi không có?",
+      "faq3Answer": "Thêm bàn phím cho ngôn ngữ đó trên điện thoại hoặc máy tính. Khi bạn giải một ô chữ được chia sẻ bằng ngôn ngữ mà trang không có bàn phím riêng, một ô nhập sẽ mở bàn phím của chính thiết bị.",
+      "faq4Question": "Nên đưa gì vào ô chữ từ vựng?",
+      "faq4Answer": "Các từ của một bài hay một chủ đề, khoảng 10 đến 20 từ, mỗi từ viết liền, không có dấu cách. Trộn từ dài và ngắn: từ dài dễ giao nhau hơn."
     }
   }
 }

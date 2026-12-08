@@ -21,7 +21,7 @@ export const kreuzwortraetselFuerSchueler: Guide = {
     'kreuzworträtsel lehrer',
   ],
   published: '2026-11-23',
-  updated: '2026-11-29',
+  updated: '2026-12-08',
   intro: [
     'Ein Kreuzworträtsel für Schüler ist eines der dankbarsten Werkzeuge im Unterricht. Es wiederholt Wortschatz, ohne nach Abfrage auszusehen, es beschäftigt eine Klasse für eine klar begrenzte Zeit, und es macht den meisten Kindern schlicht Spaß. Wer schon einmal erlebt hat, wie still eine fünfte Klasse über einem Rätsel werden kann, weiß, wovon die Rede ist.',
     'Dieser Ratgeber richtet sich an Lehrkräfte, Eltern und alle, die mit Kindern oder Sprachlernenden arbeiten. Er zeigt, welche Größe und Schwierigkeit für welches Alter passen, wie aus einem Online-Rätsel ein Arbeitsblatt mit Lösungsblatt wird und wie du Kreuzworträtsel im Fremdsprachenunterricht einsetzt.',
@@ -82,7 +82,7 @@ export const kreuzwortraetselFuerSchueler: Guide = {
         },
         {
           kind: 'p',
-          text: 'Eine ehrliche Einschränkung: Eine eigene Wortliste, etwa die Vokabeln einer bestimmten Lektion, kannst du nicht eingeben. Die Wörter werden zum gewählten Thema geschrieben. Dafür kommen in jedem neuen Rätsel neue Wörter, weil sich dein Gerät merkt, welche es schon gezeigt hat. Für die Wiederholung über mehrere Wochen ist das ein echter Vorteil.',
+          text: 'Gut zu wissen: Bei diesen Themenrätseln werden Wörter und Fragen zum gewählten Thema und zur Schwierigkeit geschrieben. Das macht sie ideal für Wiederholung, Stundeneinstieg und allgemeinen Wortschatz. Willst du dagegen eine bestimmte Wortliste abfragen, etwa die Vokabeln einer Lektion, bringt der [Generator für Lehrkräfte](/custom/teachers) deine eigenen Wörter und Fragen ins Gitter, mit Wortliste und Lösungsseite: siehe [Vokabel-Kreuzworträtsel](/guides/vokabel-kreuzwortraetsel). Bei den Themenrätseln kommen in jedem neuen Rätsel neue Wörter, weil sich dein Gerät merkt, welche es schon gezeigt hat. Für die Wiederholung über mehrere Wochen ist das ein echter Vorteil.',
         },
         {
           kind: 'clues',
@@ -168,7 +168,7 @@ export const kreuzwortraetselFuerSchueler: Guide = {
     {
       question: 'Kann ich meine eigenen Vokabeln eingeben?',
       answer:
-        'Nein, eine eigene Wortliste ist derzeit nicht möglich. Du wählst ein Thema, eine Größe und eine Schwierigkeit, Wörter und Fragen werden passend dazu geschrieben.',
+        'Ja, mit dem [Generator für Lehrkräfte](/custom/teachers): Tipp deine Wörter mit je einer Frage ein oder füg die Liste ein, und jedes Wort bekommt seinen Platz im Gitter, auf Wunsch mit Lösungsseite und Wortliste. Die Themenrätsel auf dieser Seite werden für dich geschrieben und eignen sich für Wiederholung und allgemeinen Wortschatz.',
     },
     {
       question: 'Brauchen meine Schüler ein Konto?',

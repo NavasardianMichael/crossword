@@ -32,7 +32,9 @@
     "terms": "Nutzungsbedingungen",
     "contact": "Kontakt",
     "guides": "Ratgeber",
-    "daily": "Tägliches Rätsel"
+    "daily": "Tägliches Rätsel",
+    "create": "Selbst erstellen",
+    "gallery": "Galerie"
   },
   "Errors": {
     "network": "Der Server ist nicht erreichbar. Prüfe die Verbindung und versuch es noch einmal.",
@@ -58,8 +60,8 @@
     "gotIt": "Alles klar"
   },
   "Seo": {
-    "homeTitle": "Kreuzworträtsel erstellen, kostenlos testen | Kreuzworträtsel KI",
-    "homeDescription": "Erstelle Kreuzworträtsel und Schwedenrätsel in 33 Sprachen: Thema und Stufe wählen, die KI schreibt stets neue Fragen. Das erste Rätsel im Monat ist gratis.",
+    "homeTitle": "Kreuzwort- und Schwedenrätsel gratis | Kreuzworträtsel KI",
+    "homeDescription": "Löse immer neue Kreuzworträtsel und Schwedenrätsel online, in 33 Sprachen. Thema und Stufe wählen, die KI schreibt frische Fragen. Gratis-Punkte jeden Monat.",
     "keywords": "Kreuzworträtsel, Kreuzworträtsel erstellen, Kreuzworträtsel machen, Kreuzworträtsel online, Kreuzworträtsel kostenlos, Kreuzworträtsel Generator, Schwedenrätsel, Kreuzworträtsel Tiere, Kreuzworträtsel Essen, Kreuzworträtsel Geografie, Kreuzworträtsel Geschichte, Kreuzworträtsel Wissenschaft, Kreuzworträtsel Sport",
     "crosswordTitle": "Kreuzworträtsel online kostenlos testen",
     "crosswordDescription": "Löse KI-Kreuzworträtsel online: nummerierte Fragen waagerecht und senkrecht, 12 Themen, drei Schwierigkeitsstufen. Das erste Rätsel im Monat ist kostenlos.",
@@ -95,12 +97,14 @@
     "guidesDescription": "So erstellst du ein Kreuzworträtsel, löst es schneller, spielst Schwedenrätsel und nutzt Rätsel im Unterricht – praktische Ratgeber mit Beispielen.",
     "dailyTitle": "Kreuzworträtsel heute – kostenlos, täglich neu",
     "dailyDescription": "Jeden Tag ein neues Kreuzworträtsel, kostenlos, ohne Anmeldung und für alle dasselbe. Neu um 00:00 UTC. Die Lösungen von gestern stehen auf derselben Seite.",
-    "customTitle": "Kreuzworträtsel selbst erstellen – mit deinen eigenen Wörtern",
-    "customDescription": "Gib deine Wörter und Fragen ein und bekomm ein Kreuzworträtsel oder Schwedenrätsel, in dem jedes Wort seinen Platz hat – in jeder Sprache. Erstellen und Bearbeiten kostenlos.",
+    "customTitle": "Kreuzworträtsel erstellen mit eigenen Wörtern – kostenlos",
+    "customDescription": "Erstelle kostenlos dein eigenes Kreuzworträtsel oder Schwedenrätsel: Wörter und Fragen eintippen, in jeder Sprache, und jedes Wort findet seinen Platz. Drucken oder als Link teilen.",
     "customEditTitle": "Dein Kreuzworträtsel bearbeiten",
     "customPuzzleDescription": "Ein selbst gemachtes {format, select, scanword {Schwedenrätsel} other {Kreuzworträtsel}} mit {count, plural, one {# Wort} other {# Wörtern}}. Löse es kostenlos online, auf dem Handy oder am Computer.",
     "customGalleryTitle": "Kreuzworträtsel von Spielern – kostenlos lösen",
-    "customGalleryDescription": "Öffentliche Kreuzworträtsel und Schwedenrätsel, von Spielern mit eigenen Wörtern und Hinweisen erstellt. Kostenlos im Browser lösen oder selbst eins machen."
+    "customGalleryDescription": "Öffentliche Kreuzworträtsel und Schwedenrätsel, von Spielern mit eigenen Wörtern und Hinweisen erstellt. Kostenlos im Browser lösen oder selbst eins machen.",
+    "ogMakerChip": "Deine Wörter · Jede Sprache",
+    "ogMakerAlt": "Kreuzworträtsel KI – erstelle ein Kreuzworträtsel aus deinen eigenen Wörtern"
   },
   "Formats": {
     "classic": {
@@ -255,7 +259,8 @@
     "faq6Answer": "Öffne das Menü ⋯ über dem Gitter und wähle «Frage melden». Melden drei verschiedene Spieler dieselbe Frage, wird sie ausgemustert und kommt nicht wieder.",
     "faqMore": "Alle Fragen und Antworten →",
     "faq7Question": "Kann ich ein Kreuzworträtsel aus meinen eigenen Wörtern machen?",
-    "faq7Answer": "Ja, in jeder Sprache: Tipp deine Wörter und Fragen ein oder füg sie ein, und der Generator bringt jedes Wort in einem klassischen Kreuzworträtsel oder einem Schwedenrätsel unter. Erstellen und Bearbeiten sind kostenlos; als PDF drucken oder als Seite zum Lösen veröffentlichen kostet jedes Mal 5 Guthabenpunkte – die Gratis-Punkte reichen also für zwei im Monat. Diese Rätsel schreibt keine KI."
+    "faq7Answer": "Ja, in jeder Sprache: Tipp deine Wörter und Fragen ein oder füg sie ein, und der Generator bringt jedes Wort in einem klassischen Kreuzworträtsel oder einem Schwedenrätsel unter. Erstellen und Bearbeiten sind kostenlos; als PDF drucken oder als Seite zum Lösen veröffentlichen kostet jedes Mal 5 Guthabenpunkte – die Gratis-Punkte reichen also für zwei im Monat. Diese Rätsel schreibt keine KI.",
+    "makerLink": "Eigene Wörter im Kopf? Erstell dein eigenes Kreuzworträtsel"
   },
   "CrosswordPage": {
     "hero": {
@@ -702,6 +707,27 @@
         ]
       },
       {
+        "title": "Eigene Kreuzworträtsel erstellen",
+        "items": [
+          {
+            "question": "Kann ich ein Kreuzworträtsel mit eigenen Wörtern erstellen?",
+            "answer": "Ja, mit dem Kreuzworträtsel-Editor: Tipp deine Wörter und Fragen ein oder füg sie ein, in jeder Sprache, und jedes Wort bekommt seinen Platz in einem klassischen Kreuzworträtsel oder einem Schwedenrätsel."
+          },
+          {
+            "question": "Was kostet ein eigenes Kreuzworträtsel?",
+            "answer": "Erstellen, Bearbeiten und das Bauen des Gitters sind kostenlos. Ein PDF-Ausdruck oder eine veröffentlichte Seite kostet jedes Mal 5 Guthabenpunkte – die 11 Gratis-Punkte im Monat reichen also für zwei."
+          },
+          {
+            "question": "Können andere mein Kreuzworträtsel online lösen?",
+            "answer": "Ja: Veröffentliche es und teile den Link. Gelöst wird im Browser, ohne Konto. Du entscheidest, ob Buchstaben geprüft und aufgedeckt werden dürfen (für die Lösenden kostenlos), und du siehst Namen und Zeiten."
+          },
+          {
+            "question": "Was ist die Galerie?",
+            "answer": "Kreuzworträtsel, die ihre Ersteller öffentlich gemacht haben. Wer angemeldet ist und eine bestätigte E-Mail-Adresse hat, kann eine veröffentlichte Seite öffentlich machen; sobald sie 10 oder mehr Wörter und 3 Lösende hat, erscheint sie in der Galerie und in Suchergebnissen."
+          }
+        ]
+      },
+      {
         "title": "Datenschutz",
         "items": [
           {
@@ -929,7 +955,7 @@
   "Custom": {
     "hero": {
       "eyebrow": "Kreuzworträtsel-Generator",
-      "title": "Ein Kreuzworträtsel aus <mark>deinen eigenen Wörtern</mark>",
+      "title": "Kreuzworträtsel mit eigenen Wörtern erstellen – <mark>kostenlos</mark>",
       "subtitle": "Gib deine Wörter und Fragen ein – jedes einzelne bekommt seinen Platz im Gitter, in jeder Sprache.",
       "lede": "Für den Unterricht, einen Geburtstag, ein Teamquiz oder die Sprache, die du gerade lernst: ein klassisches Kreuzworträtsel oder ein Schwedenrätsel aus deiner Liste."
     },
@@ -954,7 +980,8 @@
       "paste": "Liste einfügen",
       "upload": "Datei hochladen",
       "new": "Neues Kreuzworträtsel",
-      "saved": "Auf diesem Gerät gespeichert"
+      "saved": "Auf diesem Gerät gespeichert",
+      "languageHintLearning": "Die Sprache, die du lernst. Die Fragen dürfen in deiner stehen."
     },
     "issues": {
       "answerMissing": "Gib das Wort zu dieser Frage ein.",
@@ -1005,7 +1032,8 @@
       "helpHint": "Für die Lösenden kostenlos. Gilt, sobald du das Rätsel teilst.",
       "message": "Nachricht nach dem Lösen",
       "messagePlaceholder": "Alles Gute zum Geburtstag, Anna!",
-      "messageNote": "Wer sich den Code der Seite ansieht, kann sie lesen – schreib also keine Geheimnisse hinein."
+      "messageNote": "Wer sich den Code der Seite ansieht, kann sie lesen – schreib also keine Geheimnisse hinein.",
+      "messagePlaceholderGift": "Alles Gute zum Geburtstag, Anna! Dein Geschenk wartet hinter dem Sofa."
     },
     "preview": {
       "title": "Dein Gitter",
@@ -1066,7 +1094,7 @@
     "faq2Question": "Warum passt eines meiner Wörter nicht?",
     "faq2Answer": "Wörter im Gitter müssen sich kreuzen, also braucht jedes einen gemeinsamen Buchstaben mit einem anderen. Füg ein verbindendes Wort hinzu, tippe auf Mischen oder wechsle zum klassischen Kreuzworträtsel: Ein Schwedenrätsel braucht außerdem vor jedem Wort Platz für ein Fragefeld.",
     "faq3Question": "Wo werden meine Kreuzworträtsel gespeichert?",
-    "faq3Answer": "In diesem Browser auf diesem Gerät, schon während du tippst. Wenn du die Browserdaten löschst, sind sie weg, und in einem anderen Browser tauchen sie nicht auf.",
+    "faq3Answer": "Schon während du tippst in diesem Browser und, sobald du angemeldet bist, auch in deinem Konto – so findest du sie auf deinen anderen Geräten wieder. Rätsel, die du vor der Anmeldung gemacht hast, wandern mit ins Konto.",
     "faq4Question": "Darf eine Antwort ein Leerzeichen oder einen Bindestrich enthalten?",
     "faq4Answer": "Nein: Jede Antwort ist ein Wort aus Buchstaben, denn in jedes Feld kommt genau ein Buchstabe. Schreib eine Wendung zusammen (GUTENMORGEN) oder nimm stattdessen ein einzelnes Wort.",
     "print": {
@@ -1078,7 +1106,7 @@
       "footer": "Erstell dein eigenes Kreuzworträtsel: {url}"
     },
     "faq5Question": "Was kostet der Kreuzworträtsel-Generator?",
-    "faq5Answer": "Erstellen, Bearbeiten und das Bauen des Gitters sind kostenlos. Ein Ausdruck kostet 5 Guthabenpunkte – mit den 11 Gratis-Punkten, die du jeden Monat bekommst, kannst du also zweimal drucken.",
+    "faq5Answer": "Erstellen, Bearbeiten und das Bauen des Gitters sind kostenlos. Jeder PDF-Ausdruck und jede Veröffentlichung (eine Seite, die andere online lösen) kostet 5 Guthabenpunkte – die 11 Gratis-Punkte, die du jeden Monat bekommst, reichen also für zwei.",
     "publish": {
       "title": "Dein Rätsel veröffentlichen",
       "titleAgain": "Dein veröffentlichtes Rätsel aktualisieren",
@@ -1159,6 +1187,133 @@
       "other": "In anderen Sprachen",
       "solves": "{count, plural, one {# Mal gelöst} other {# Mal gelöst}}",
       "cta": "Rätsel von anderen ansehen"
+    },
+    "useCases": {
+      "title": "Ideen für den Anfang",
+      "subtitle": "Derselbe Editor, eingerichtet für die Klasse, für Kinder, als Geschenk oder für eine neue Sprache – jeweils mit einem Beispiel zum Loslegen.",
+      "sampleCta": "Mit diesen Wörtern anfangen",
+      "sampleGridLabel": "Beispielrätsel: {title}",
+      "sampleScanwordNote": "Im Schwedenrätsel stehen die Fragen im Gitter: Jedes graue Feld enthält eine Frage, und sein Pfeil zeigt auf die Antwort.",
+      "moreTitle": "Weitere Ideen für den Editor",
+      "toMaker": "Zum Kreuzworträtsel-Editor"
+    }
+  },
+  "CustomUseCases": {
+    "teachers": {
+      "metaTitle": "Kreuzworträtsel für den Unterricht erstellen, mit Lösung",
+      "metaDescription": "Erstelle aus deiner Vokabelliste ein Kreuzworträtsel für die Klasse: ein Arbeitsblatt als PDF mit Lösungsseite und Wortliste oder ein Link zum Lösen am Handy.",
+      "cardTitle": "Für Lehrkräfte",
+      "cardText": "Der Wortschatz der Woche, ein Arbeitsblatt zum Drucken und die Lösung dazu.",
+      "hero": {
+        "eyebrow": "Kreuzworträtsel für Lehrkräfte",
+        "title": "Aus den Wörtern dieser Woche wird ein <mark>Rätsel für die Klasse</mark>",
+        "subtitle": "Füg deine Vokabelliste mit einer Frage pro Wort ein und druck ein Arbeitsblatt mit Lösungsseite – oder verschick einen Link.",
+        "lede": "Los geht es mit einem klassischen Kreuzworträtsel: Lösungsseite und Wortliste sind an, Prüfen ist für die Lösenden aus. Du kannst alles ändern. Genauso praktisch für Nachhilfe, Eltern und alle, die ein Quiz vorbereiten."
+      },
+      "sampleTitle": "Ein Kreuzworträtsel für die Sachkundestunde",
+      "sampleText": "Zehn Begriffe rund ums Sonnensystem, mit Fragen, wie eine Lehrerin sie stellen würde. Fang damit an und tausch sie gegen deine eigenen.",
+      "whyTitle": "Warum es im Unterricht funktioniert",
+      "why1Title": "Deine Wörter, deine Fragen",
+      "why1": "Die Klasse übt genau die Wörter, die du durchgenommen hast, so erklärt, wie du sie erklärt hast – keine zufällige Liste.",
+      "why2Title": "Drucken oder teilen",
+      "why2": "Ein PDF mit Gitter, Fragen, Wortliste und Lösungsseite – oder ein Link, den jedes Kind am Handy oder Computer löst.",
+      "why3Title": "Jedes Fach, jede Sprache",
+      "why3": "Fachbegriffe aus Bio, Namen aus Geschichte, Vokabeln in einer Fremdsprache: Jede Sprache und jedes Alphabet geht, mit 5 bis 50 Wörtern.",
+      "faq1Question": "Kann ich ein Kreuzworträtsel mit Lösung ausdrucken?",
+      "faq1Answer": "Ja. Das PDF enthält Gitter und Fragen für die Klasse und, wenn die Lösungsseite an ist (auf dieser Seite ist sie es), eine letzte Seite mit dem gelösten Gitter. Ein Ausdruck kostet 5 Guthabenpunkte; die 11 Gratis-Punkte im Monat reichen für zwei.",
+      "faq2Question": "Wie viele Wörter sollte ein Klassenrätsel haben?",
+      "faq2Answer": "10 bis 20 passen für die meisten Stunden: genug zum Üben und kurz genug, um im Unterricht fertig zu werden. Der Editor nimmt 5 bis 50, und lange Wörter kreuzen sich leichter als kurze.",
+      "faq3Question": "Können die Schülerinnen und Schüler online lösen?",
+      "faq3Answer": "Ja: Veröffentliche das Rätsel und teile den Link. Gelöst wird im Browser, ohne Konto, und du siehst Namen und Zeiten. Prüfen und Aufdecken sind auf dieser Seite zunächst aus, damit die Leistung wirklich ihre ist – du kannst beides einschalten.",
+      "faq4Question": "Kann ich ein Rätsel nächstes Jahr wiederverwenden?",
+      "faq4Answer": "Deine Rätsel werden beim Tippen gespeichert, in diesem Browser und nach der Anmeldung auch in deinem Konto. Öffne eins, tausch ein paar Wörter aus und druck oder veröffentliche es neu."
+    },
+    "kids": {
+      "metaTitle": "Kreuzworträtsel für Kinder erstellen: leicht, eigene Wörter",
+      "metaDescription": "Erstelle ein leichtes Kreuzworträtsel für Kinder mit Wörtern, die sie kennen: Namen, Haustiere oder Lernwörter. Kostenlos; drucken oder am Handy spielen.",
+      "cardTitle": "Für Kinder",
+      "cardText": "Leichte Rätsel mit Wörtern, die Kinder kennen, und eine Wortliste als Hilfe.",
+      "hero": {
+        "eyebrow": "Kreuzworträtsel für Kinder",
+        "title": "Ein leichtes Rätsel aus <mark>Wörtern, die sie kennen</mark>",
+        "subtitle": "Die Namen der Freunde, das Haustier, die Lernwörter der Woche: Tipp sie ein, jedes mit einer einfachen Frage.",
+        "lede": "Los geht es mit einem klassischen Kreuzworträtsel mit Wortliste, aus der kleine Rätselfans wählen können, und mit Prüfen und Aufdecken. Erwachsene, die es gern leicht mögen, sind genauso willkommen."
+      },
+      "sampleTitle": "Ein Rätsel für kleine Rätselfans",
+      "sampleText": "Zehn Tiere vom Bauernhof mit Fragen, die ein Kind selbst lesen kann. Nimm sie so, wie sie sind, oder setz deine eigenen ein.",
+      "whyTitle": "Warum Kinder es mögen",
+      "why1Title": "Wörter aus ihrer Welt",
+      "why1": "Ein Rätsel über die eigene Familie, die Klasse oder die Lieblingssachen macht viel mehr Spaß als eins über Fremde.",
+      "why2Title": "Hilfe, wenn sie nötig ist",
+      "why2": "Die Wortliste zeigt alle Antworten, und über einen geteilten Link können sie einen Buchstaben prüfen oder ein Wort aufdecken, kostenlos.",
+      "why3Title": "Auf Papier oder am Tablet",
+      "why3": "Druck es für die Autofahrt oder einen verregneten Nachmittag aus oder schick einen Link zum Spielen am Handy oder Tablet.",
+      "faq1Question": "Für welches Alter ist das gedacht?",
+      "faq1Answer": "Für jedes Kind, das kurze Wörter lesen kann, also etwa ab sechs. Für die Kleinsten kurze, vertraute Wörter und einfache Fragen, später dann längere Wörter.",
+      "faq2Question": "Wie mache ich es leichter?",
+      "faq2Answer": "Weniger Wörter (8 bis 12), kurze Fragen, die Wortliste an, Prüfen und Aufdecken erlaubt. Ein klassisches Kreuzworträtsel ist leichter zu lesen als ein Schwedenrätsel.",
+      "faq3Question": "Brauchen Kinder ein Konto zum Spielen?",
+      "faq3Answer": "Nein. Wer den Link hat, spielt kostenlos im Browser, ganz ohne Anmeldung.",
+      "faq4Question": "Darf der Name meines Kindes vorkommen?",
+      "faq4Answer": "Ja, aber Antworten und Nachrichten kann jeder lesen, der den Link hat. Lass Nachnamen, Adressen und den Namen der Schule aus einem geteilten Rätsel heraus."
+    },
+    "gifts": {
+      "metaTitle": "Geburtstagsrätsel erstellen: ein persönliches Geschenk",
+      "metaDescription": "Erstelle ein persönliches Kreuzworträtsel zum Geburtstag oder Jahrestag, voller Erinnerungen und Insider, mit einer Nachricht, die nach dem Lösen erscheint.",
+      "cardTitle": "Für Geschenke und Feiern",
+      "cardText": "Erinnerungen und Insider, mit einer Nachricht, die nach dem Lösen erscheint.",
+      "hero": {
+        "eyebrow": "Ein Kreuzworträtsel als Geschenk",
+        "title": "Ein Kreuzworträtsel über <mark>einen lieben Menschen</mark>",
+        "subtitle": "Füll es mit gemeinsamen Erinnerungen, Spitznamen und Insidern und hinterlass eine Nachricht, die erscheint, sobald es gelöst ist.",
+        "lede": "Für Geburtstage, Jahrestage, Hochzeiten, den Abschied im Büro oder eine Schatzsuche. Das Feld für die Nachricht ist von Anfang an offen: Schreib hinein, was am Ende zu lesen sein soll."
+      },
+      "sampleTitle": "Ein Geburtstagsrätsel",
+      "sampleText": "Ein Schwedenrätsel zum Geburtstag, dessen Nachricht zum echten Geschenk führt. Fang damit an und mach es zu einem Rätsel über deinen Menschen.",
+      "whyTitle": "Warum es ein gutes Geschenk ist",
+      "why1Title": "Nur sie können es lösen",
+      "why1": "Fragen wie „Wo wir uns kennengelernt haben“ oder „Dein erstes Auto“ ergeben ein Rätsel, das sonst niemand hätte machen können.",
+      "why2Title": "Eine Überraschung am Schluss",
+      "why2": "Die Nachricht erscheint, sobald der letzte Buchstabe sitzt: ein Glückwunsch, ein Rätsel oder das Versteck des Geschenks.",
+      "why3Title": "Einpacken oder verschicken",
+      "why3": "Druck es für eine Karte oder einen Rahmen aus oder schick einen Link, den sie am Handy lösen, egal wo sie gerade sind.",
+      "faq1Question": "Kann ich eine Nachricht hinzufügen, die nach dem Lösen erscheint?",
+      "faq1Answer": "Ja: Schreib sie unter „Nachricht nach dem Lösen“. Sie erscheint auf der geteilten Seite, sobald das Rätsel komplett ist. Sie steckt in der Seite selbst, ist also kein Geheimnis für alle, die sich den Code der Seite ansehen.",
+      "faq2Question": "Was sind gute Fragen für ein persönliches Rätsel?",
+      "faq2Answer": "Momente, die nur ihr beide kennt: Orte, Spitznamen, ein Lieblingsessen, der Name eines Haustiers. Misch ein paar leichte darunter, damit der Einstieg gelingt.",
+      "faq3Question": "Kann ich es für eine Karte ausdrucken?",
+      "faq3Answer": "Ja, als PDF mit Gitter und Fragen und auf Wunsch mit Lösungsseite. Ein Ausdruck kostet 5 Guthabenpunkte; die Gratis-Punkte jeden Monat reichen für zwei Ausdrucke oder Links.",
+      "faq4Question": "Kann eine Gruppe es auf einer Party lösen?",
+      "faq4Answer": "Teil den Link, dann spielt jeder am eigenen Handy, und du siehst, wer fertig ist und wie schnell. Oder druck Kopien aus und macht ein Wettrennen auf Papier."
+    },
+    "learners": {
+      "metaTitle": "Vokabel-Kreuzworträtsel erstellen für Sprachenlernende",
+      "metaDescription": "Erstelle ein Vokabelrätsel in der Sprache, die du lernst: Antworten auf Englisch, Spanisch, Japanisch oder in jeder anderen Sprache, Fragen auf Deutsch.",
+      "cardTitle": "Zum Sprachenlernen",
+      "cardText": "Neue Wörter in der Sprache, die du lernst, mit Fragen in deiner eigenen.",
+      "hero": {
+        "eyebrow": "Vokabel-Kreuzworträtsel",
+        "title": "Neue Wörter lernen mit einem <mark>selbst gemachten Rätsel</mark>",
+        "subtitle": "Antworten in der Sprache, die du lernst, Fragen in deiner oder in der neuen. Jede Sprache und jedes Alphabet geht.",
+        "lede": "Wähl zuerst die Sprache des Rätsels: Es kann jede Sprache sein, nicht nur die der Website. Wortliste sowie Prüfen und Aufdecken sind von Anfang an an, so wird jeder Fehler zur Übung. Für Schüler, Lehrkräfte und alle, die allein lernen."
+      },
+      "sampleTitle": "Ein Vokabelrätsel",
+      "sampleText": "Zehn englische Wörter rund ums Haus mit deutschen Fragen. Fang damit an oder setz die Vokabeln aus deinem eigenen Kurs ein.",
+      "whyTitle": "Warum Wörter so hängen bleiben",
+      "why1Title": "Abrufen statt nur Wiedererkennen",
+      "why1": "Ein Wort aus seiner Bedeutung Buchstabe für Buchstabe zu schreiben, prägt die Schreibweise viel besser ein als das Abhaken einer Liste.",
+      "why2Title": "Jede Sprache, jedes Alphabet",
+      "why2": "Akzente, Kyrillisch, Arabisch, Devanagari, japanische Kana: Buchstaben werden so gezählt, wie die Sprache sie schreibt.",
+      "why3Title": "Rätsel mit anderen tauschen",
+      "why3": "Mach ein Rätsel für jemanden aus deinem Kurs oder für deinen Tandempartner und löse dafür seins. Geteilt wird per Link.",
+      "faq1Question": "Dürfen die Fragen in einer anderen Sprache sein als die Antworten?",
+      "faq1Answer": "Ja. Die Antworten müssen in der Sprache des Rätsels sein, die Fragen in jeder beliebigen. Aus der eigenen Sprache in die neue zu übersetzen, ist eine klassische Übung.",
+      "faq2Question": "In welchen Sprachen kann ich ein Kreuzworträtsel erstellen?",
+      "faq2Answer": "In jeder. Die 33 Sprachen der Website behalten ihre Rechtschreibregeln, und jede andere Sprache wird so in Buchstaben zerlegt, wie sie geschrieben wird. Wähl sie unter „Sprache des Rätsels“.",
+      "faq3Question": "Wie tippe ich Buchstaben, die meine Tastatur nicht hat?",
+      "faq3Answer": "Füg auf deinem Handy oder Computer eine Tastatur für diese Sprache hinzu. Löst du ein geteiltes Rätsel in einer Sprache, für die die Website keine Tastatur hat, öffnet ein Eingabefeld die Tastatur deines Geräts.",
+      "faq4Question": "Was gehört in ein Vokabelrätsel?",
+      "faq4Answer": "Wörter aus einer Lektion oder zu einem Thema, 10 bis 20 Stück, jedes ein einzelnes Wort ohne Leerzeichen. Misch die Längen: Lange Wörter kreuzen sich leichter."
     }
   }
 }

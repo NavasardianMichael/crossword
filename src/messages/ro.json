@@ -32,7 +32,9 @@
     "terms": "Termeni",
     "contact": "Contact",
     "guides": "Ghiduri",
-    "daily": "Rebusul zilei"
+    "daily": "Rebusul zilei",
+    "create": "Creează",
+    "gallery": "Galerie"
   },
   "Errors": {
     "network": "Serverul nu răspunde. Verifică legătura și încearcă din nou.",
@@ -58,8 +60,8 @@
     "gotIt": "Am înțeles"
   },
   "Seo": {
-    "homeTitle": "Generator de cuvinte încrucișate, gratuit de încercat | Rebus AI",
-    "homeDescription": "Fă un rebus sau cuvinte încrucișate online în 33 de limbi. Alegi tema și dificultatea, iar AI scrie mereu definiții noi. Primul careu al lunii e gratuit.",
+    "homeTitle": "Cuvinte încrucișate și rebusuri gratis, mereu noi | Rebus AI",
+    "homeDescription": "Rezolvă online cuvinte încrucișate și rebusuri scandinave noi, în 33 de limbi. Alegi tema și dificultatea, iar AI scrie definiții noi. Credite gratuite lunar.",
     "keywords": "cuvinte încrucișate, rebus, fă un rebus, rebus în română, cuvinte încrucișate online, rebus scandinav, rebus animale, rebus mâncare, rebus geografie, rebus istorie, rebus știință, rebus sport",
     "crosswordTitle": "Cuvinte încrucișate online, gratuit de încercat",
     "crosswordDescription": "Joacă cuvinte încrucișate online, scrise de AI: definiții numerotate pe orizontală și verticală, 12 teme, trei niveluri. Primul careu al lunii e gratuit.",
@@ -95,12 +97,14 @@
     "guidesDescription": "Cum faci un rebus, cum îl rezolvi mai repede, cum joci rebus scandinav și cum folosești careurile la clasă: ghiduri practice, cu exemple.",
     "dailyTitle": "Cuvinte încrucișate de azi: gratis, noi în fiecare zi",
     "dailyDescription": "În fiecare zi, un nou careu clasic de cuvinte încrucișate, gratuit, fără cont și la fel pentru toți. Apare la 00:00 UTC. Răspunsurile de ieri, aici.",
-    "customTitle": "Fă un rebus online din propriile cuvinte",
-    "customDescription": "Scrie-ți cuvintele și definițiile și primești cuvinte încrucișate sau un rebus scandinav cu fiecare cuvânt la locul lui, în orice limbă. Îl faci și îl modifici gratuit.",
+    "customTitle": "Creează un rebus online gratuit, cu cuvintele tale",
+    "customDescription": "Fă-ți gratuit cuvinte încrucișate sau un rebus scandinav: scrii cuvintele și definițiile în orice limbă și fiecare intră în careu. Tipărește-l sau trimite-l.",
     "customEditTitle": "Editează-ți rebusul",
     "customPuzzleDescription": "{format, select, scanword {Un rebus scandinav} other {Un rebus}} cu {count, plural, one {# cuvânt} few {# cuvinte} other {# de cuvinte}}, făcut de autorul lui. Rezolvă-l gratuit online, pe telefon sau pe calculator.",
     "customGalleryTitle": "Rebusuri făcute de jucători — rezolvă-le gratuit",
-    "customGalleryDescription": "Rebusuri și careuri publice făcute de jucători cu propriile cuvinte și definiții. Rezolvă-le gratuit în browser sau fă-ți propriul rebus."
+    "customGalleryDescription": "Rebusuri și careuri publice făcute de jucători cu propriile cuvinte și definiții. Rezolvă-le gratuit în browser sau fă-ți propriul rebus.",
+    "ogMakerChip": "Cuvintele tale · Orice limbă",
+    "ogMakerAlt": "Rebus AI — fă-ți propriul rebus din cuvintele tale"
   },
   "Formats": {
     "classic": {
@@ -255,7 +259,8 @@
     "faq6Answer": "Deschide meniul ⋯ de deasupra careului și alege „Raportează definiția”. Când trei jucători diferiți raportează aceeași definiție, ea iese și nu mai apare.",
     "faqMore": "Toate întrebările și răspunsurile →",
     "faq7Question": "Pot face un rebus cu propriile cuvinte?",
-    "faq7Answer": "Da, în orice limbă: scrie sau lipește cuvintele și definițiile, iar creatorul așază fiecare cuvânt într-un rebus clasic sau într-un rebus scandinav. Crearea și editarea sunt gratuite; tipărirea ca PDF sau publicarea ca pagină pe care s-o rezolve alții costă de fiecare dată 5 credite, așa că creditele gratuite ajung pentru două pe lună. Aceste rebusuri nu sunt scrise de inteligența artificială."
+    "faq7Answer": "Da, în orice limbă: scrie sau lipește cuvintele și definițiile, iar creatorul așază fiecare cuvânt într-un rebus clasic sau într-un rebus scandinav. Crearea și editarea sunt gratuite; tipărirea ca PDF sau publicarea ca pagină pe care s-o rezolve alții costă de fiecare dată 5 credite, așa că creditele gratuite ajung pentru două pe lună. Aceste rebusuri nu sunt scrise de inteligența artificială.",
+    "makerLink": "Ai cuvintele tale? Fă-ți propriul rebus"
   },
   "CrosswordPage": {
     "hero": {
@@ -702,6 +707,27 @@
         ]
       },
       {
+        "title": "Propriul tău rebus",
+        "items": [
+          {
+            "question": "Pot face un rebus cu cuvintele mele?",
+            "answer": "Da, cu creatorul de rebusuri: scrii sau lipești cuvintele și definițiile, în orice limbă, iar fiecare cuvânt își găsește locul într-un careu clasic de cuvinte încrucișate sau într-un rebus scandinav."
+          },
+          {
+            "question": "Cât costă să-mi fac propriul rebus?",
+            "answer": "Crearea, editarea și construirea careului sunt gratuite. O tipărire în PDF sau o pagină publicată costă de fiecare dată 5 credite, așa că cele 11 credite gratuite din fiecare lună ajung pentru două."
+          },
+          {
+            "question": "Pot alții să-mi rezolve rebusul online?",
+            "answer": "Da: publică-l și trimite linkul. Oricine îl rezolvă în browser, fără cont. Tu decizi dacă pot verifica și dezvălui litere (gratuit pentru ei) și le vezi numele și timpii."
+          },
+          {
+            "question": "Ce este galeria?",
+            "answer": "Rebusuri pe care autorii lor au ales să le facă publice. Un autor autentificat, cu adresa de e-mail confirmată, poate face publică o pagină publicată; când are cel puțin 10 cuvinte și 3 dezlegători, apare în galerie și în rezultatele căutărilor."
+          }
+        ]
+      },
+      {
         "title": "Confidențialitate",
         "items": [
           {
@@ -929,7 +955,7 @@
   "Custom": {
     "hero": {
       "eyebrow": "Creator de rebusuri",
-      "title": "Fă un rebus din <mark>cuvintele tale</mark>",
+      "title": "Fă-ți propriul rebus, <mark>gratuit</mark>",
       "subtitle": "Scrie cuvintele și definițiile, iar fiecare își găsește locul în careu, în orice limbă.",
       "lede": "Pentru o oră de curs, o zi de naștere, un concurs pe echipe sau limba pe care o înveți: cuvinte încrucișate clasice sau rebus scandinav, din lista ta."
     },
@@ -954,7 +980,8 @@
       "paste": "Lipește o listă",
       "upload": "Încarcă un fișier",
       "new": "Rebus nou",
-      "saved": "Salvat pe acest aparat"
+      "saved": "Salvat pe acest aparat",
+      "languageHintLearning": "Limba pe care o înveți. Definițiile pot fi în limba ta."
     },
     "issues": {
       "answerMissing": "Scrie cuvântul pentru această definiție.",
@@ -1005,7 +1032,8 @@
       "helpHint": "Gratuit pentru cei care îl rezolvă. Se aplică atunci când distribui rebusul.",
       "message": "Mesaj la final",
       "messagePlaceholder": "La mulți ani, Ana!",
-      "messageNote": "Oricine se uită în codul paginii îl poate citi, așa că nu pune secrete în el."
+      "messageNote": "Oricine se uită în codul paginii îl poate citi, așa că nu pune secrete în el.",
+      "messagePlaceholderGift": "La mulți ani, Ana! Cadoul tău e ascuns după canapea."
     },
     "preview": {
       "title": "Careul tău",
@@ -1066,7 +1094,7 @@
     "faq2Question": "De ce nu încape unul dintre cuvintele mele?",
     "faq2Answer": "Cuvintele dintr-un careu trebuie să se încrucișeze, deci fiecare are nevoie de o literă comună cu altul. Adaugă un cuvânt de legătură, apasă „Amestecă” sau treci la cuvinte încrucișate clasice: rebusul scandinav mai are nevoie și de loc pentru o căsuță cu definiție în fața fiecărui cuvânt.",
     "faq3Question": "Unde se salvează rebusurile mele?",
-    "faq3Answer": "În acest browser, pe acest aparat, pe măsură ce scrii. Dacă ștergi datele browserului, dispar, iar în alt browser nu apar.",
+    "faq3Answer": "În acest browser, pe măsură ce scrii, iar după ce te autentifici și în contul tău, așa că le găsești și pe celelalte dispozitive. Rebusurile făcute înainte de autentificare trec în cont.",
     "faq4Question": "Poate un răspuns să aibă spațiu sau cratimă?",
     "faq4Answer": "Nu: fiecare răspuns e un singur cuvânt din litere, pentru că fiecare căsuță ține o literă. Lipește expresia într-un singur cuvânt (CALEFERATĂ) sau alege în locul ei un singur cuvânt.",
     "print": {
@@ -1078,7 +1106,7 @@
       "footer": "Fă-ți propriul rebus: {url}"
     },
     "faq5Question": "Cât costă creatorul?",
-    "faq5Answer": "Crearea, editarea și construirea careului sunt gratuite. O tipărire costă 5 credite, așa că cele 11 credite gratuite pe care le primești în fiecare lună ajung pentru două tipăriri.",
+    "faq5Answer": "Crearea, editarea și construirea careului sunt gratuite. Fiecare tipărire în PDF și fiecare publicare (o pagină pe care alții o rezolvă online) costă 5 credite, așa că cele 11 credite gratuite din fiecare lună ajung pentru două.",
     "publish": {
       "title": "Publică rebusul",
       "titleAgain": "Actualizează rebusul publicat",
@@ -1159,6 +1187,133 @@
       "other": "În alte limbi",
       "solves": "{count, plural, one {Rezolvat o dată} few {Rezolvat de # ori} other {Rezolvat de # de ori}}",
       "cta": "Vezi rebusurile altora"
+    },
+    "useCases": {
+      "title": "Idei de pornire",
+      "subtitle": "Același creator, pregătit pentru o clasă, pentru copii, pentru un cadou sau pentru o limbă nouă, fiecare cu un exemplu de la care să pornești.",
+      "sampleCta": "Pornește de la aceste cuvinte",
+      "sampleGridLabel": "Rebus model: {title}",
+      "sampleScanwordNote": "Într-un rebus scandinav definițiile stau în careu: fiecare căsuță colorată are o definiție, iar săgeata ei arată spre răspuns.",
+      "moreTitle": "Alte feluri de a folosi creatorul",
+      "toMaker": "Deschide creatorul de rebusuri"
+    }
+  },
+  "CustomUseCases": {
+    "teachers": {
+      "metaTitle": "Rebusuri pentru profesori, gratuit, cu dezlegare",
+      "metaDescription": "Fă un rebus pentru clasă din lista ta de cuvinte: un PDF de tipărit, cu dezlegare și lista cuvintelor, sau un link pe care elevii îl rezolvă online.",
+      "cardTitle": "Pentru profesori",
+      "cardText": "Vocabularul săptămânii, o fișă de tipărit și dezlegarea.",
+      "hero": {
+        "eyebrow": "Creator de rebusuri pentru profesori",
+        "title": "Cuvintele săptămânii, într-un <mark>rebus pentru clasă</mark>",
+        "subtitle": "Lipește lista de vocabular, cu câte o definiție pentru fiecare cuvânt, apoi tipărește o fișă cu dezlegare sau trimite un link.",
+        "lede": "Pornește ca un careu clasic de cuvinte încrucișate, cu dezlegarea și lista de cuvinte activate și cu verificarea oprită pentru elevi. Poți schimba orice. La fel de util pentru meditatori, părinți și oricine organizează un concurs."
+      },
+      "sampleTitle": "Un rebus făcut pentru o lecție",
+      "sampleText": "Zece cuvinte dintr-o lecție de științe, cu definițiile pe care le-ar scrie un profesor. Pornește de la ele și pune-le pe ale tale.",
+      "whyTitle": "De ce merge la clasă",
+      "why1Title": "Cuvintele tale, definițiile tale",
+      "why1": "Elevii exersează exact cuvintele pe care le-ai predat, definite cum le-ai explicat, nu o listă luată la întâmplare.",
+      "why2Title": "Tipărit sau trimis",
+      "why2": "Un PDF cu careul, definițiile, lista de cuvinte și o pagină cu dezlegarea, sau un link pe care fiecare elev îl rezolvă pe telefon ori pe calculator.",
+      "why3Title": "Orice materie, orice limbă",
+      "why3": "Termeni de științe, personaje istorice, vocabularul unei limbi străine: merge orice limbă și orice alfabet, între 5 și 50 de cuvinte.",
+      "faq1Question": "Pot tipări rebusul cu dezlegare?",
+      "faq1Answer": "Da. PDF-ul are careul și definițiile pentru elevi și, cu dezlegarea activată (pe această pagină este), o ultimă pagină cu careul rezolvat. O tipărire costă 5 credite; cele 11 credite gratuite din fiecare lună ajung pentru două.",
+      "faq2Question": "Câte cuvinte să aibă un rebus pentru clasă?",
+      "faq2Answer": "Între 10 și 20 se potrivesc pentru cele mai multe lecții: destule ca să exersezi, puține cât să termini în oră. Creatorul primește între 5 și 50, iar cuvintele lungi se încrucișează mai ușor decât cele scurte.",
+      "faq3Question": "Pot elevii să-l rezolve online?",
+      "faq3Answer": "Da: publică-l și trimite linkul. Elevii îl rezolvă în browser, fără cont, iar tu le vezi numele și timpii. Pe această pagină verificarea și dezvăluirea pornesc oprite, ca munca să fie a lor; le poți activa.",
+      "faq4Question": "Pot refolosi rebusul la anul?",
+      "faq4Answer": "Rebusurile se salvează pe măsură ce scrii, în acest browser, iar după autentificare și în contul tău. Deschide unul, schimbă câteva cuvinte și tipărește-l sau publică-l din nou."
+    },
+    "kids": {
+      "metaTitle": "Rebusuri pentru copii: careuri ușoare din cuvintele tale",
+      "metaDescription": "Fă un rebus ușor pentru copii, cu cuvinte pe care le știu: nume, animalul casei, animale preferate sau cuvinte de la dictare. Gratuit; tipărit sau pe telefon.",
+      "cardTitle": "Pentru copii",
+      "cardText": "Rebusuri ușoare cu cuvinte cunoscute și o listă de cuvinte ca ajutor.",
+      "hero": {
+        "eyebrow": "Rebusuri pentru copii",
+        "title": "Un rebus ușor, din <mark>cuvinte pe care le știu</mark>",
+        "subtitle": "Numele prietenilor, cățelul familiei, cuvintele de la dictarea săptămânii: scrie-le, fiecare cu o definiție simplă.",
+        "lede": "Pornește ca un careu clasic, cu lista de cuvinte activată, ca cei mici să aleagă din ea, și cu verificarea și dezvăluirea permise. Și adulții care preferă un rebus ușor sunt bineveniți."
+      },
+      "sampleTitle": "Un rebus pentru dezlegători mici",
+      "sampleText": "Zece animale, cu definiții pe care un copil le poate citi. Folosește-le așa cum sunt sau pune-le pe ale tale.",
+      "whyTitle": "De ce le place copiilor",
+      "why1Title": "Cuvinte din lumea lor",
+      "why1": "Un rebus despre familia lor, despre clasa lor sau despre lucrurile lor preferate e mult mai distractiv decât unul despre necunoscuți.",
+      "why2Title": "Ajutor când au nevoie",
+      "why2": "Lista de cuvinte arată toate răspunsurile, iar pe un link primit pot verifica o literă sau dezvălui un cuvânt, gratuit.",
+      "why3Title": "Pe hârtie sau pe tabletă",
+      "why3": "Tipărește-l pentru un drum cu mașina sau o după-amiază ploioasă, ori trimite un link ca să-l rezolve pe telefon sau pe tabletă.",
+      "faq1Question": "Pentru ce vârstă e potrivit?",
+      "faq1Answer": "Pentru orice copil care citește cuvinte scurte, cam de la șase ani. Pentru cei mai mici, alege cuvinte scurte și cunoscute și definiții simple, apoi adaugă cuvinte mai lungi pe măsură ce cresc.",
+      "faq2Question": "Cum îl fac mai ușor?",
+      "faq2Answer": "Mai puține cuvinte (între 8 și 12), definiții scurte, lista de cuvinte activată și verificarea și dezvăluirea permise. Un careu clasic se citește mai ușor decât un rebus scandinav.",
+      "faq3Question": "Au nevoie copiii de cont ca să joace?",
+      "faq3Answer": "Nu. Oricine are linkul îl rezolvă în browser, gratuit, fără înregistrare.",
+      "faq4Question": "Pot pune numele copilului meu în rebus?",
+      "faq4Answer": "Da, dar răspunsurile și mesajele pot fi citite de oricine are linkul, așa că nu pune nume de familie, adrese sau numele școlii într-un rebus pe care îl trimiți."
+    },
+    "gifts": {
+      "metaTitle": "Rebus de ziua de naștere: un cadou personalizat",
+      "metaDescription": "Fă un rebus personalizat pentru o zi de naștere, o aniversare sau o petrecere, plin de amintiri și glume știute doar de voi, cu un mesaj care apare la final.",
+      "cardTitle": "Pentru cadouri și petreceri",
+      "cardText": "Amintiri și glume de-ale voastre, cu un mesaj care apare la final.",
+      "hero": {
+        "eyebrow": "Un rebus cadou",
+        "title": "Un rebus despre <mark>cineva drag</mark>",
+        "subtitle": "Umple-l cu amintiri comune, porecle și glume de-ale voastre și lasă un mesaj care apare în clipa în care e rezolvat.",
+        "lede": "Pentru zile de naștere, aniversări, nunți, o despărțire de colegi sau o vânătoare de comori. Câmpul pentru mesaj e deschis de la început: scrie ce va vedea la final."
+      },
+      "sampleTitle": "Un rebus de ziua de naștere",
+      "sampleText": "Un rebus scandinav de ziua de naștere, al cărui mesaj îl trimite pe dezlegător la cadoul adevărat. Pornește de la el și fă-l despre omul tău.",
+      "whyTitle": "De ce e un cadou bun",
+      "why1Title": "Doar el sau ea îl poate rezolva",
+      "why1": "Definiții ca „Unde ne-am cunoscut” sau „Prima ta mașină” fac un rebus pe care nimeni altcineva nu l-ar fi putut face.",
+      "why2Title": "O surpriză la final",
+      "why2": "Mesajul apare când intră ultima literă: o urare, o ghicitoare sau locul unde e ascuns cadoul.",
+      "why3Title": "Împachetat sau trimis",
+      "why3": "Tipărește-l pentru o felicitare sau o ramă, ori trimite un link pe care îl rezolvă pe telefon, oriunde ar fi.",
+      "faq1Question": "Pot adăuga un mesaj care apare când e rezolvat?",
+      "faq1Answer": "Da: scrie-l la „Mesaj la final”. Apare pe pagina trimisă când rebusul e complet. Călătorește odată cu pagina, deci nu e un secret pentru cine se uită în codul ei.",
+      "faq2Question": "Ce definiții merg într-un rebus personalizat?",
+      "faq2Answer": "Momente pe care le știți doar voi doi: locuri, porecle, mâncarea preferată, numele unui animal de companie. Pune și câteva ușoare, ca dezlegătorul să prindă avânt.",
+      "faq3Question": "Îl pot tipări pentru o felicitare?",
+      "faq3Answer": "Da, ca PDF cu careul și definițiile și, dacă vrei, o pagină cu dezlegarea. O tipărire costă 5 credite; creditele gratuite din fiecare lună ajung pentru două tipăriri sau linkuri.",
+      "faq4Question": "Îl poate rezolva un grup la o petrecere?",
+      "faq4Answer": "Trimite linkul și fiecare joacă pe telefonul lui, iar tu vezi cine a terminat și cât de repede. Sau tipărește mai multe exemplare și faceți întrecere pe hârtie."
+    },
+    "learners": {
+      "metaTitle": "Rebusuri de vocabular pentru cei care învață o limbă",
+      "metaDescription": "Fă un rebus de vocabular în limba pe care o înveți: răspunsuri în engleză, franceză, japoneză sau orice altă limbă, definiții în română. Gratuit.",
+      "cardTitle": "Pentru cei care învață o limbă",
+      "cardText": "Cuvinte noi în limba pe care o înveți, cu definiții în limba ta.",
+      "hero": {
+        "eyebrow": "Rebusuri de vocabular",
+        "title": "Învață cuvinte noi cu un <mark>rebus făcut de tine</mark>",
+        "subtitle": "Răspunsurile în limba pe care o înveți, definițiile în limba ta sau în aceea. Merge orice limbă și orice alfabet.",
+        "lede": "Alege mai întâi limba rebusului: poate fi orice limbă, nu doar cele ale site-ului. Lista de cuvinte, verificarea și dezvăluirea pornesc activate, așa că fiecare greșeală devine exercițiu. Pentru elevi, profesori și autodidacți deopotrivă."
+      },
+      "sampleTitle": "Un rebus de vocabular",
+      "sampleText": "Zece cuvinte englezești despre animale, cu definiții în română. Pornește de la ele sau pune cuvintele din cursul tău.",
+      "whyTitle": "De ce se fixează cuvintele",
+      "why1Title": "Amintire, nu doar recunoaștere",
+      "why1": "Când scrii un cuvânt literă cu literă pornind de la sens, îi reții ortografia mult mai bine decât dacă îl bifezi pe o listă.",
+      "why2Title": "Orice limbă, orice alfabet",
+      "why2": "Diacritice, chirilice, arabă, devanagari, kana japoneză: literele sunt numărate așa cum le scrie limba respectivă.",
+      "why3Title": "Faceți schimb de rebusuri",
+      "why3": "Fă un rebus pentru un coleg sau un partener de conversație și rezolvă-l pe al lui. Trimite-l printr-un link.",
+      "faq1Question": "Pot fi definițiile în altă limbă decât răspunsurile?",
+      "faq1Answer": "Da. Răspunsurile trebuie să fie în limba rebusului; definițiile pot fi în orice limbă. Traducerea din limba ta în cea nouă e un exercițiu clasic.",
+      "faq2Question": "În ce limbi pot face un rebus?",
+      "faq2Answer": "În oricare. Cele 33 de limbi ale site-ului își păstrează regulile de scriere, iar orice altă limbă e împărțită în litere așa cum se scrie. Alege-o la „Limba rebusului”.",
+      "faq3Question": "Cum scriu litere pe care tastatura mea nu le are?",
+      "faq3Answer": "Adaugă o tastatură pentru limba respectivă pe telefon sau pe calculator. Când rezolvi un rebus primit într-o limbă pentru care site-ul nu are tastatură, un câmp deschide tastatura dispozitivului tău.",
+      "faq4Question": "Ce să pun într-un rebus de vocabular?",
+      "faq4Answer": "Cuvintele unei lecții sau ale unei teme, între 10 și 20, fiecare un singur cuvânt, fără spații. Amestecă lungimile: cuvintele lungi se încrucișează mai ușor."
     }
   }
 }

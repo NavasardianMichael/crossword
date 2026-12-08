@@ -32,7 +32,9 @@
     "terms": "Syarat",
     "contact": "Hubungi",
     "guides": "Panduan",
-    "daily": "Teka silang kata harian"
+    "daily": "Teka silang kata harian",
+    "create": "Cipta",
+    "gallery": "Galeri"
   },
   "Errors": {
     "network": "Pelayan tidak dapat dihubungi. Semak sambungan anda dan cuba lagi.",
@@ -58,8 +60,8 @@
     "gotIt": "Faham"
   },
   "Seo": {
-    "homeTitle": "Penjana Teka Silang Kata AI, Percuma Dicuba | Silang Kata AI",
-    "homeDescription": "Buat teka silang kata atau teka petak dalam 33 bahasa. Pilih topik dan tahap, AI menulis petunjuk baharu setiap kali. Teka pertama setiap bulan percuma.",
+    "homeTitle": "Silang Kata & Teka Petak Baharu, Percuma | Silang Kata AI",
+    "homeDescription": "Main teka silang kata dan teka petak dalam talian dalam 33 bahasa. Pilih topik dan tahap, AI menulis petunjuk baharu setiap kali. Kredit percuma setiap bulan.",
     "keywords": "teka silang kata, buat teka silang kata, teka silang kata melayu, silang kata bahasa melayu, teka silang kata percuma, silang kata dalam talian, haiwan, makanan, geografi, sejarah, sains, sukan, silang kata haiwan, silang kata makanan, silang kata geografi, silang kata sejarah, silang kata sains, silang kata sukan",
     "crosswordTitle": "Teka Silang Kata dalam Talian, Percuma Dicuba",
     "crosswordDescription": "Main teka silang kata dalam talian yang ditulis AI: petunjuk bernombor melintang dan menegak, 12 topik, tiga tahap. Teka pertama setiap bulan percuma.",
@@ -95,12 +97,14 @@
     "guidesDescription": "Cara membuat teka silang kata, menyelesaikannya lebih pantas, bermain teka petak dan menggunakannya di dalam kelas: panduan praktikal dengan contoh.",
     "dailyTitle": "Teka Silang Kata Harian — Percuma, Baharu Setiap Hari",
     "dailyDescription": "Main teka silang kata klasik percuma setiap hari, terbit 00:00 UTC (08:00 waktu Malaysia) dan sama untuk semua. Tanpa daftar. Jawapan semalam di laman ini.",
-    "customTitle": "Pembuat teka silang kata: cipta teka dengan perkataan anda sendiri",
-    "customDescription": "Taip perkataan dan petunjuk anda, dan dapatkan teka silang kata atau teka petak dengan setiap perkataan di tempatnya, dalam apa-apa bahasa. Percuma untuk dicipta dan disunting.",
+    "customTitle": "Cipta Teka Silang Kata Sendiri dalam Talian, Percuma",
+    "customDescription": "Cipta teka silang kata atau teka petak sendiri, percuma: tulis perkataan dan petunjuk dalam apa-apa bahasa, semuanya dimuatkan ke kekisi. Cetak atau kongsi.",
     "customEditTitle": "Sunting teka silang kata anda",
     "customPuzzleDescription": "{format, select, scanword {Teka petak} other {Teka silang kata}} dengan {count, plural, other {# perkataan}}, dicipta sendiri oleh penciptanya. Selesaikan secara percuma dalam talian, pada telefon atau komputer.",
     "customGalleryTitle": "Silang kata buatan pemain — selesaikan secara percuma",
-    "customGalleryDescription": "Silang kata awam yang dicipta pemain dengan perkataan dan petunjuk mereka sendiri. Selesaikan secara percuma dalam pelayar, atau cipta sendiri."
+    "customGalleryDescription": "Silang kata awam yang dicipta pemain dengan perkataan dan petunjuk mereka sendiri. Selesaikan secara percuma dalam pelayar, atau cipta sendiri.",
+    "ogMakerChip": "Perkataan anda · Apa-apa bahasa",
+    "ogMakerAlt": "Silang Kata AI — cipta teka silang kata dengan perkataan anda sendiri"
   },
   "Formats": {
     "classic": {
@@ -255,7 +259,8 @@
     "faq6Answer": "Buka menu ⋯ di atas kekisi dan pilih “Laporkan petunjuk”. Apabila tiga pemain berbeza melaporkan petunjuk yang sama, ia ditamatkan dan tidak muncul lagi.",
     "faqMore": "Lihat semua soalan dan jawapan →",
     "faq7Question": "Bolehkah saya mencipta teka silang kata dengan perkataan saya sendiri?",
-    "faq7Answer": "Boleh, dalam apa-apa bahasa: taip atau tampal perkataan dan petunjuk anda, dan setiap perkataan akan dimuatkan ke dalam teka silang kata klasik atau teka petak. Membuat dan mengedit adalah percuma; mencetaknya sebagai PDF atau menerbitkannya sebagai halaman untuk diselesaikan orang lain memerlukan 5 kredit setiap kali, jadi kredit percuma cukup untuk dua kali sebulan. Tiada AI yang menulis teka-teka ini."
+    "faq7Answer": "Boleh, dalam apa-apa bahasa: taip atau tampal perkataan dan petunjuk anda, dan setiap perkataan akan dimuatkan ke dalam teka silang kata klasik atau teka petak. Membuat dan mengedit adalah percuma; mencetaknya sebagai PDF atau menerbitkannya sebagai halaman untuk diselesaikan orang lain memerlukan 5 kredit setiap kali, jadi kredit percuma cukup untuk dua kali sebulan. Tiada AI yang menulis teka-teka ini.",
+    "makerLink": "Ada perkataan sendiri? Cipta teka silang kata anda sendiri"
   },
   "CrosswordPage": {
     "hero": {
@@ -701,6 +706,27 @@
         ]
       },
       {
+        "title": "Mencipta teka silang kata sendiri",
+        "items": [
+          {
+            "question": "Bolehkah saya mencipta teka silang kata dengan perkataan sendiri?",
+            "answer": "Boleh, dengan pembuat teka silang kata: taip atau tampal perkataan dan petunjuk anda, dalam apa-apa bahasa, dan setiap perkataan dimuatkan ke dalam teka silang kata klasik atau teka petak."
+          },
+          {
+            "question": "Berapakah kos mencipta teka silang kata sendiri?",
+            "answer": "Membuat, mengedit dan membina kekisi adalah percuma. Setiap cetakan PDF atau halaman yang diterbitkan memerlukan 5 kredit, jadi 11 kredit percuma setiap bulan cukup untuk dua kali."
+          },
+          {
+            "question": "Bolehkah orang lain menyelesaikan teka silang kata saya dalam talian?",
+            "answer": "Boleh: terbitkan dan kongsi pautannya. Sesiapa sahaja boleh menyelesaikannya dalam pelayar tanpa akaun. Anda yang menentukan sama ada mereka boleh menyemak dan mendedahkan huruf (percuma bagi mereka), dan anda melihat nama serta masa mereka."
+          },
+          {
+            "question": "Apakah galeri?",
+            "answer": "Teka silang kata yang dijadikan awam oleh penciptanya. Pencipta yang log masuk dengan e-mel yang disahkan boleh menjadikan halaman terbitannya awam; sebaik ia mempunyai 10 perkataan atau lebih dan 3 orang telah menyelesaikannya, ia muncul dalam galeri dan hasil carian."
+          }
+        ]
+      },
+      {
         "title": "Privasi",
         "items": [
           {
@@ -928,7 +954,7 @@
   "Custom": {
     "hero": {
       "eyebrow": "Pembuat teka silang kata",
-      "title": "Cipta teka silang kata dengan <mark>perkataan anda sendiri</mark>",
+      "title": "Cipta teka silang kata sendiri, <mark>percuma</mark>",
       "subtitle": "Taip perkataan dan petunjuk, dan setiap satunya dimuatkan ke dalam kekisi, dalam apa-apa bahasa.",
       "lede": "Untuk kelas, hari jadi, kuiz berpasukan atau bahasa yang sedang anda pelajari: teka silang kata klasik atau teka petak, daripada senarai anda."
     },
@@ -953,7 +979,8 @@
       "paste": "Tampal senarai",
       "upload": "Muat naik fail",
       "new": "Teka silang kata baharu",
-      "saved": "Disimpan pada peranti ini"
+      "saved": "Disimpan pada peranti ini",
+      "languageHintLearning": "Bahasa yang sedang anda pelajari. Petunjuknya boleh dalam bahasa anda."
     },
     "issues": {
       "answerMissing": "Taip perkataan bagi petunjuk ini.",
@@ -1004,7 +1031,8 @@
       "helpHint": "Percuma untuk mereka. Berkuat kuasa apabila anda berkongsi teka ini.",
       "message": "Mesej apabila selesai",
       "messagePlaceholder": "Selamat hari jadi, Aisyah!",
-      "messageNote": "Sesiapa yang melihat kod halaman boleh membacanya, jadi jangan tulis rahsia di sini."
+      "messageNote": "Sesiapa yang melihat kod halaman boleh membacanya, jadi jangan tulis rahsia di sini.",
+      "messagePlaceholderGift": "Selamat hari jadi, Aisyah! Hadiahmu disorok di belakang sofa."
     },
     "preview": {
       "title": "Kekisi anda",
@@ -1065,7 +1093,7 @@
     "faq2Question": "Kenapa salah satu perkataan saya tidak muat?",
     "faq2Answer": "Perkataan dalam kekisi mesti bersilang, jadi setiap satu memerlukan huruf yang sama dengan perkataan lain. Tambah perkataan yang menghubungkannya, tekan Susun semula, atau tukar kepada teka silang kata klasik: teka petak juga memerlukan ruang untuk petak petunjuk di hadapan setiap perkataan.",
     "faq3Question": "Di mana teka silang kata saya disimpan?",
-    "faq3Answer": "Dalam pelayar ini, pada peranti ini, semasa anda menaip. Mengosongkan data pelayar akan memadamkannya, dan ia tidak muncul dalam pelayar lain.",
+    "faq3Answer": "Dalam pelayar ini semasa anda menaip dan, sebaik anda log masuk, dalam akaun anda juga, jadi ia muncul pada peranti anda yang lain. Teka yang dicipta sebelum log masuk akan disertakan ke dalam akaun.",
     "faq4Question": "Bolehkah jawapan mengandungi jarak atau tanda sempang?",
     "faq4Answer": "Tidak: setiap jawapan ialah satu perkataan yang terdiri daripada huruf, kerana setiap petak memuatkan satu huruf. Cantumkan frasa menjadi satu perkataan (KUALALUMPUR) atau pilih satu perkataan sahaja.",
     "print": {
@@ -1077,7 +1105,7 @@
       "footer": "Cipta teka silang kata anda sendiri: {url}"
     },
     "faq5Question": "Berapakah kos membuat teka silang kata sendiri?",
-    "faq5Answer": "Membuat, mengedit dan membina kekisi adalah percuma. Setiap cetakan memerlukan 5 kredit, jadi 11 kredit percuma yang anda terima setiap bulan cukup untuk dua cetakan.",
+    "faq5Answer": "Membuat, mengedit dan membina kekisi adalah percuma. Setiap cetakan PDF dan setiap penerbitan (halaman yang diselesaikan orang lain dalam talian) memerlukan 5 kredit, jadi 11 kredit percuma yang anda terima setiap bulan cukup untuk dua kali.",
     "publish": {
       "title": "Terbitkan teka anda",
       "titleAgain": "Kemas kini teka yang telah diterbitkan",
@@ -1158,6 +1186,133 @@
       "other": "Dalam bahasa lain",
       "solves": "{count, plural, other {Diselesaikan # kali}}",
       "cta": "Lihat silang kata buatan orang lain"
+    },
+    "useCases": {
+      "title": "Idea untuk bermula",
+      "subtitle": "Alat yang sama, disediakan untuk kelas, kanak-kanak, hadiah atau bahasa baharu, masing-masing dengan contoh untuk dimulakan.",
+      "sampleCta": "Mula dengan perkataan ini",
+      "sampleGridLabel": "Contoh teka silang kata: {title}",
+      "sampleScanwordNote": "Dalam teka petak, petunjuk berada di dalam kekisi: setiap petak berlorek memuatkan petunjuk, dan anak panahnya menunjuk ke jawapan.",
+      "moreTitle": "Cara lain menggunakan pembuat teka",
+      "toMaker": "Buka pembuat teka silang kata"
+    }
+  },
+  "CustomUseCases": {
+    "teachers": {
+      "metaTitle": "Pembuat Teka Silang Kata untuk Guru, dengan Skema Jawapan",
+      "metaDescription": "Cipta teka silang kata kosa kata untuk kelas anda daripada senarai sendiri: PDF sedia cetak dengan skema jawapan dan bank kata, atau pautan untuk murid.",
+      "cardTitle": "Untuk guru",
+      "cardText": "Kosa kata minggu ini, lembaran sedia cetak dan skema jawapan.",
+      "hero": {
+        "eyebrow": "Pembuat teka silang kata untuk guru",
+        "title": "Jadikan perkataan minggu ini <mark>teka silang kata kelas</mark>",
+        "subtitle": "Tampal senarai kosa kata anda dengan petunjuk untuk setiap perkataan, kemudian cetak lembaran kerja berserta skema jawapan atau hantar pautan.",
+        "lede": "Halaman ini bermula dengan teka silang kata klasik, skema jawapan dan bank kata dihidupkan, dan semakan dimatikan untuk pemain. Semuanya boleh diubah. Sama berguna untuk guru tuisyen, ibu bapa dan sesiapa yang mengendalikan kuiz."
+      },
+      "sampleTitle": "Teka silang kata untuk pelajaran",
+      "sampleText": "Sepuluh perkataan daripada pelajaran Sains, dengan petunjuk seperti yang ditulis guru. Mulakan dengannya dan gantikan dengan perkataan anda.",
+      "whyTitle": "Mengapa ia berkesan di kelas",
+      "why1Title": "Perkataan anda, petunjuk anda",
+      "why1": "Murid berlatih tepat dengan perkataan yang anda ajar, ditakrifkan seperti cara anda menerangkannya, bukan senarai rawak.",
+      "why2Title": "Cetak atau kongsi",
+      "why2": "PDF dengan kekisi, petunjuk, bank kata dan halaman skema jawapan, atau pautan yang diselesaikan setiap murid di telefon atau komputer.",
+      "why3Title": "Apa-apa subjek, apa-apa bahasa",
+      "why3": "Istilah sains, tokoh sejarah, kosa kata bahasa asing: apa-apa bahasa dan tulisan boleh digunakan, dengan 5 hingga 50 perkataan.",
+      "faq1Question": "Bolehkah saya mencetak teka silang kata dengan skema jawapan?",
+      "faq1Answer": "Boleh. PDF memuatkan kekisi dan petunjuk untuk murid dan, jika skema jawapan dihidupkan (di halaman ini ia sudah hidup), halaman terakhir dengan kekisi yang sudah lengkap. Setiap cetakan memerlukan 5 kredit; 11 kredit percuma setiap bulan cukup untuk dua.",
+      "faq2Question": "Berapa banyak perkataan sesuai untuk teka silang kata kelas?",
+      "faq2Answer": "Antara 10 hingga 20 sesuai untuk kebanyakan pelajaran: cukup untuk berlatih, cukup pendek untuk siap dalam kelas. Alat ini menerima 5 hingga 50 perkataan, dan perkataan panjang lebih mudah bersilang berbanding yang pendek.",
+      "faq3Question": "Bolehkah murid menyelesaikannya dalam talian?",
+      "faq3Answer": "Boleh: terbitkan dan kongsi pautannya. Murid menyelesaikannya dalam pelayar tanpa akaun, dan anda melihat nama serta masa mereka. Menyemak dan mendedahkan dimatikan pada mulanya di halaman ini supaya hasilnya usaha mereka sendiri; anda boleh menghidupkannya.",
+      "faq4Question": "Bolehkah saya guna semula teka silang kata tahun depan?",
+      "faq4Answer": "Teka anda disimpan semasa anda menaip, dalam pelayar ini, dan dalam akaun anda sebaik anda log masuk. Buka satu, tukar beberapa perkataan, kemudian cetak atau terbitkan semula."
+    },
+    "kids": {
+      "metaTitle": "Pembuat Teka Silang Kata Kanak-kanak: Mudah dan Seronok",
+      "metaDescription": "Cipta teka silang kata mudah untuk kanak-kanak dengan perkataan yang mereka kenal: nama, haiwan peliharaan atau perkataan ejaan. Cetak atau main di telefon.",
+      "cardTitle": "Untuk kanak-kanak",
+      "cardText": "Teka silang kata mudah dengan perkataan yang dikenali kanak-kanak, dan bank kata untuk membantu.",
+      "hero": {
+        "eyebrow": "Teka silang kata untuk kanak-kanak",
+        "title": "Teka silang kata mudah daripada <mark>perkataan yang mereka kenal</mark>",
+        "subtitle": "Nama kawan-kawan, kucing di rumah, perkataan ejaan minggu ini: taip semuanya dengan petunjuk ringkas bagi setiap satu.",
+        "lede": "Halaman ini bermula dengan teka silang kata klasik dan bank kata dihidupkan, supaya pemain cilik boleh memilih daripada senarai, serta menyemak dan mendedahkan dibenarkan. Orang dewasa yang gemar teka mudah juga dialu-alukan."
+      },
+      "sampleTitle": "Teka silang kata untuk pemain cilik",
+      "sampleText": "Sepuluh haiwan dengan petunjuk yang boleh dibaca kanak-kanak. Gunakan begitu sahaja, atau gantikan dengan perkataan anda.",
+      "whyTitle": "Mengapa kanak-kanak suka",
+      "why1Title": "Perkataan dari dunia mereka",
+      "why1": "Teka tentang keluarga, kelas atau benda kegemaran mereka sendiri jauh lebih seronok daripada tentang orang yang tidak dikenali.",
+      "why2Title": "Bantuan bila perlu",
+      "why2": "Bank kata menyenaraikan setiap jawapan, dan melalui pautan yang dikongsi mereka boleh menyemak huruf atau mendedahkan perkataan, percuma.",
+      "why3Title": "Di atas kertas atau di tablet",
+      "why3": "Cetak untuk perjalanan balik kampung atau petang yang hujan, atau hantar pautan untuk dimainkan di telefon atau tablet.",
+      "faq1Question": "Untuk umur berapa?",
+      "faq1Answer": "Mana-mana kanak-kanak yang boleh membaca perkataan pendek, kira-kira dari umur enam tahun. Gunakan perkataan pendek yang biasa dan petunjuk ringkas untuk yang paling kecil, dan tambah perkataan lebih panjang apabila mereka membesar.",
+      "faq2Question": "Bagaimana hendak menjadikannya lebih mudah?",
+      "faq2Answer": "Kurangkan perkataan (8 hingga 12), petunjuk pendek, bank kata dihidupkan, serta menyemak dan mendedahkan dibenarkan. Teka silang kata klasik lebih mudah dibaca berbanding teka petak.",
+      "faq3Question": "Adakah kanak-kanak perlukan akaun untuk bermain?",
+      "faq3Answer": "Tidak. Sesiapa yang ada pautannya boleh bermain dalam pelayar, percuma, tanpa mendaftar.",
+      "faq4Question": "Bolehkah saya masukkan nama anak saya?",
+      "faq4Answer": "Boleh, tetapi jawapan dan mesej boleh dibaca oleh sesiapa yang ada pautannya, jadi jangan masukkan nama penuh, alamat atau nama sekolah ke dalam teka yang anda kongsi."
+    },
+    "gifts": {
+      "metaTitle": "Teka Silang Kata Hari Jadi: Hadiah Teka yang Peribadi",
+      "metaDescription": "Cipta teka silang kata peribadi untuk hari jadi, ulang tahun atau majlis, penuh kenangan dan gurauan bersama, dengan mesej yang muncul apabila selesai.",
+      "cardTitle": "Untuk hadiah dan majlis",
+      "cardText": "Kenangan dan gurauan bersama, dengan mesej yang muncul apabila selesai.",
+      "hero": {
+        "eyebrow": "Teka silang kata sebagai hadiah",
+        "title": "Teka silang kata tentang <mark>insan tersayang</mark>",
+        "subtitle": "Isikan dengan kenangan bersama, nama timangan dan gurauan anda berdua, dan tinggalkan mesej yang muncul sebaik teka diselesaikan.",
+        "lede": "Untuk hari jadi, ulang tahun perkahwinan, majlis kahwin, majlis perpisahan di pejabat atau pencarian harta karun. Ruangan mesej terbuka dari awal: tulis apa yang mereka akan lihat di penghujungnya."
+      },
+      "sampleTitle": "Teka silang kata hari jadi",
+      "sampleText": "Teka petak hari jadi yang mesejnya membawa pemain ke hadiah sebenar. Mulakan dengannya dan jadikan ia tentang orang anda.",
+      "whyTitle": "Mengapa ia hadiah yang baik",
+      "why1Title": "Hanya dia yang boleh menjawabnya",
+      "why1": "Petunjuk seperti “Tempat kita mula berjumpa” atau “Kereta pertamamu” menjadikan teka yang tiada orang lain boleh cipta.",
+      "why2Title": "Kejutan di penghujung",
+      "why2": "Mesej muncul apabila huruf terakhir diisi: ucapan hari jadi, teka-teki, atau tempat hadiah disorok.",
+      "why3Title": "Balut atau hantar",
+      "why3": "Cetak untuk kad atau bingkai, atau hantar pautan yang boleh diselesaikan di telefonnya, di mana jua dia berada.",
+      "faq1Question": "Bolehkah saya tambah mesej yang muncul apabila teka selesai?",
+      "faq1Answer": "Boleh: tulis di bawah “Mesej apabila selesai”. Ia muncul pada halaman yang dikongsi apabila teka lengkap. Mesej itu ikut bersama halaman, jadi ia bukan rahsia bagi sesiapa yang membaca kod halaman.",
+      "faq2Question": "Apakah petunjuk yang baik untuk teka silang kata peribadi?",
+      "faq2Answer": "Detik yang hanya anda berdua tahu: tempat, nama timangan, makanan kegemaran, nama haiwan peliharaan. Selitkan beberapa yang mudah supaya pemain dapat bermula.",
+      "faq3Question": "Bolehkah saya mencetaknya untuk kad?",
+      "faq3Answer": "Boleh, sebagai PDF dengan kekisi dan petunjuk, serta halaman skema jawapan jika mahu. Setiap cetakan memerlukan 5 kredit; kredit percuma setiap bulan cukup untuk dua cetakan atau pautan.",
+      "faq4Question": "Bolehkah sekumpulan orang menyelesaikannya di majlis?",
+      "faq4Answer": "Kongsi pautannya dan semua orang bermain di telefon masing-masing, dan anda melihat siapa yang siap dan berapa pantas. Atau cetak beberapa salinan dan berlumba di atas kertas."
+    },
+    "learners": {
+      "metaTitle": "Pembuat Teka Silang Kata Kosa Kata untuk Pelajar Bahasa",
+      "metaDescription": "Cipta teka silang kata kosa kata dalam bahasa yang anda pelajari: jawapan dalam bahasa Inggeris, Arab, Jepun atau lain-lain, petunjuk dalam bahasa anda.",
+      "cardTitle": "Untuk pelajar bahasa",
+      "cardText": "Perkataan baharu dalam bahasa yang anda pelajari, dengan petunjuk dalam bahasa anda.",
+      "hero": {
+        "eyebrow": "Teka silang kata kosa kata",
+        "title": "Hafal perkataan baharu dengan <mark>teka ciptaan sendiri</mark>",
+        "subtitle": "Jawapan dalam bahasa yang anda pelajari, petunjuk dalam bahasa anda atau bahasa itu. Apa-apa bahasa dan tulisan boleh digunakan.",
+        "lede": "Pilih bahasa teka dahulu: boleh apa-apa bahasa, bukan sahaja bahasa laman ini. Bank kata serta menyemak dan mendedahkan dihidupkan dari awal, jadi setiap kesilapan menjadi latihan. Untuk pelajar, guru dan mereka yang belajar sendiri."
+      },
+      "sampleTitle": "Teka silang kata kosa kata",
+      "sampleText": "Sepuluh perkataan bahasa Inggeris tentang barang di rumah, dengan petunjuk dalam bahasa Melayu. Mulakan dengannya, atau masukkan perkataan daripada kursus anda sendiri.",
+      "whyTitle": "Mengapa perkataan lebih melekat",
+      "why1Title": "Mengingat, bukan sekadar mengenal",
+      "why1": "Menulis perkataan huruf demi huruf daripada maknanya mengukuhkan ejaannya jauh lebih baik daripada menandanya dalam senarai.",
+      "why2Title": "Apa-apa bahasa, apa-apa tulisan",
+      "why2": "Huruf beraksen, Cyril, Jawi dan Arab, Devanagari, kana Jepun: huruf dikira mengikut cara bahasa itu ditulis.",
+      "why3Title": "Bertukar teka dengan rakan",
+      "why3": "Cipta teka silang kata untuk rakan sekelas atau rakan belajar bahasa, dan selesaikan teka mereka. Kongsi melalui pautan.",
+      "faq1Question": "Bolehkah petunjuk dalam bahasa yang berbeza daripada jawapan?",
+      "faq1Answer": "Boleh. Jawapan mesti dalam bahasa teka; petunjuk boleh dalam apa-apa bahasa. Menterjemah daripada bahasa anda ke bahasa baharu ialah latihan klasik.",
+      "faq2Question": "Dalam bahasa apa saya boleh mencipta teka silang kata?",
+      "faq2Answer": "Apa-apa bahasa. 33 bahasa laman ini mengekalkan peraturan ejaan masing-masing, dan bahasa lain dipecahkan kepada huruf sebagaimana ia ditulis. Pilih di bawah “Bahasa teka”.",
+      "faq3Question": "Bagaimana menaip huruf yang tiada pada papan kekunci saya?",
+      "faq3Answer": "Tambah papan kekunci untuk bahasa itu pada telefon atau komputer anda. Apabila anda menyelesaikan teka yang dikongsi dalam bahasa yang tiada papan kekunci di laman ini, satu ruangan membuka papan kekunci peranti anda sendiri.",
+      "faq4Question": "Apa yang patut dimasukkan dalam teka silang kata kosa kata?",
+      "faq4Answer": "Perkataan daripada satu pelajaran atau tema, 10 hingga 20 perkataan, setiap satu satu perkataan tanpa jarak. Campurkan panjangnya: perkataan panjang lebih mudah bersilang."
     }
   }
 }

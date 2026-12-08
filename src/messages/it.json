@@ -32,7 +32,9 @@
     "terms": "Condizioni",
     "contact": "Contatti",
     "guides": "Guide",
-    "daily": "Cruciverba del giorno"
+    "daily": "Cruciverba del giorno",
+    "create": "Crea",
+    "gallery": "Galleria"
   },
   "Errors": {
     "network": "Il server non risponde. Controlla la connessione e riprova.",
@@ -58,8 +60,8 @@
     "gotIt": "Capito"
   },
   "Seo": {
-    "homeTitle": "Cruciverba online: crealo con l’IA, prova gratis | Cruciverba IA",
-    "homeDescription": "Crea un cruciverba o uno schema svedese online in 33 lingue. Scegli tema e difficoltà: l’IA scrive sempre definizioni nuove. Il primo schema del mese è gratis.",
+    "homeTitle": "Cruciverba e schemi svedesi nuovi, gratis | Cruciverba IA",
+    "homeDescription": "Gioca a cruciverba e schemi svedesi online in 33 lingue. Scegli tema e difficoltà: l’IA scrive ogni volta definizioni nuove. Crediti gratis ogni mese.",
     "keywords": "cruciverba, cruciverba online, crea un cruciverba, cruciverba italiano, parole crociate, generatore di cruciverba, cruciverba gratis, schema svedese, cruciverba animali, cruciverba cibo, cruciverba geografia, cruciverba storia, cruciverba scienza, cruciverba sport",
     "crosswordTitle": "Cruciverba online, prova gratis",
     "crosswordDescription": "Gioca a cruciverba online scritti dall’IA: definizioni numerate in orizzontale e verticale, 12 temi, tre livelli. Il primo schema di ogni mese è gratis.",
@@ -95,12 +97,14 @@
     "guidesDescription": "Come creare un cruciverba, risolverlo più in fretta, giocare agli schemi svedesi e usarlo in classe: guide pratiche con esempi di definizioni.",
     "dailyTitle": "Cruciverba del giorno: gratis e nuovo ogni giorno",
     "dailyDescription": "Ogni giorno un nuovo cruciverba classico, gratis, senza registrazione e uguale per tutti. Esce alle 00:00 UTC. Le soluzioni di ieri sono nella stessa pagina.",
-    "customTitle": "Crea un cruciverba personalizzato con le tue parole, gratis",
-    "customDescription": "Scrivi le tue parole e le definizioni e ottieni un cruciverba o uno schema svedese con ogni parola al suo posto, in qualsiasi lingua. Crearlo e modificarlo è gratis.",
+    "customTitle": "Crea un cruciverba online gratis con le tue parole",
+    "customDescription": "Crea il tuo cruciverba o schema svedese online, gratis: scrivi parole e definizioni in qualsiasi lingua e ognuna trova posto nella griglia. Stampalo o condividi il link.",
     "customEditTitle": "Modifica il tuo cruciverba",
     "customPuzzleDescription": "Un {format, select, scanword {schema svedese} other {cruciverba}} di {count, plural, one {# parola} other {# parole}}, creato dal suo autore. Risolvilo gratis online, dal telefono o dal computer.",
     "customGalleryTitle": "Cruciverba creati dai giocatori, da risolvere gratis",
-    "customGalleryDescription": "Cruciverba e scanword pubblici creati dai giocatori con parole e definizioni proprie. Risolvili gratis nel browser o creane uno tuo."
+    "customGalleryDescription": "Cruciverba e scanword pubblici creati dai giocatori con parole e definizioni proprie. Risolvili gratis nel browser o creane uno tuo.",
+    "ogMakerChip": "Le tue parole · Qualsiasi lingua",
+    "ogMakerAlt": "Cruciverba IA: crea un cruciverba con le tue parole"
   },
   "Formats": {
     "classic": {
@@ -255,7 +259,8 @@
     "faq6Answer": "Apri il menu ⋯ sopra la griglia e scegli «Segnala una definizione». Quando tre giocatori diversi segnalano la stessa, viene ritirata e non compare più.",
     "faqMore": "Tutte le domande e le risposte →",
     "faq7Question": "Posso creare un cruciverba con le mie parole?",
-    "faq7Answer": "Sì, in qualsiasi lingua: scrivi o incolla le tue parole e definizioni, e ognuna trova posto in un cruciverba classico o in uno schema svedese. Creare e modificare è gratis; stamparlo in PDF o pubblicarlo come pagina da far risolvere ad altri costa 5 crediti ogni volta, quindi i crediti gratuiti ne coprono due al mese. Questi schemi non li scrive nessuna IA."
+    "faq7Answer": "Sì, in qualsiasi lingua: scrivi o incolla le tue parole e definizioni, e ognuna trova posto in un cruciverba classico o in uno schema svedese. Creare e modificare è gratis; stamparlo in PDF o pubblicarlo come pagina da far risolvere ad altri costa 5 crediti ogni volta, quindi i crediti gratuiti ne coprono due al mese. Questi schemi non li scrive nessuna IA.",
+    "makerLink": "Hai già le tue parole? Crea il tuo cruciverba"
   },
   "CrosswordPage": {
     "hero": {
@@ -701,6 +706,27 @@
         ]
       },
       {
+        "title": "Creare il tuo cruciverba",
+        "items": [
+          {
+            "question": "Posso fare un cruciverba con le mie parole?",
+            "answer": "Sì, con lo strumento per creare cruciverba: scrivi o incolla parole e definizioni, in qualsiasi lingua, e ogni parola trova posto in un cruciverba classico o in uno schema svedese."
+          },
+          {
+            "question": "Quanto costa creare il mio cruciverba?",
+            "answer": "Creare, modificare e costruire la griglia è gratis. Ogni stampa in PDF o pagina pubblicata costa 5 crediti, quindi gli 11 crediti gratuiti di ogni mese ne coprono due."
+          },
+          {
+            "question": "Altre persone possono risolvere il mio cruciverba online?",
+            "answer": "Sì: pubblicalo e condividi il link. Chiunque lo risolve nel browser senza account. Decidi tu se si possono controllare e rivelare le lettere (gratis per chi gioca), e vedi nomi e tempi."
+          },
+          {
+            "question": "Cos’è la galleria?",
+            "answer": "Cruciverba che i loro autori hanno scelto di rendere pubblici. Chi ha fatto l’accesso e ha verificato l’email può rendere pubblica una pagina pubblicata; quando ha almeno 10 parole e 3 persone l’hanno risolta, compare nella galleria e nei risultati di ricerca."
+          }
+        ]
+      },
+      {
         "title": "Privacy",
         "items": [
           {
@@ -928,7 +954,7 @@
   "Custom": {
     "hero": {
       "eyebrow": "Crea il tuo cruciverba",
-      "title": "Un cruciverba fatto con <mark>le tue parole</mark>",
+      "title": "Crea il tuo cruciverba con le tue parole, <mark>gratis</mark>",
       "subtitle": "Scrivi le tue parole e le definizioni: ognuna trova posto nella griglia, in qualsiasi lingua.",
       "lede": "Per la classe, un compleanno, un quiz di squadra o la lingua che stai imparando: un cruciverba classico o uno schema svedese, creato dalla tua lista."
     },
@@ -953,7 +979,8 @@
       "paste": "Incolla un elenco",
       "upload": "Carica un file",
       "new": "Nuovo cruciverba",
-      "saved": "Salvato su questo dispositivo"
+      "saved": "Salvato su questo dispositivo",
+      "languageHintLearning": "La lingua che stai imparando. Le definizioni possono essere nella tua."
     },
     "issues": {
       "answerMissing": "Scrivi la parola per questa definizione.",
@@ -1004,7 +1031,8 @@
       "helpHint": "Gratis per chi gioca. Vale quando condividi lo schema.",
       "message": "Messaggio a schema risolto",
       "messagePlaceholder": "Buon compleanno, Anna!",
-      "messageNote": "Chiunque guardi il codice della pagina può leggerlo, quindi niente segreti."
+      "messageNote": "Chiunque guardi il codice della pagina può leggerlo, quindi niente segreti.",
+      "messagePlaceholderGift": "Buon compleanno, Giulia! Il tuo regalo è nascosto dietro il divano."
     },
     "preview": {
       "title": "La tua griglia",
@@ -1065,7 +1093,7 @@
     "faq2Question": "Perché una delle mie parole non entra?",
     "faq2Answer": "In una griglia le parole devono incrociarsi, quindi ognuna ha bisogno di una lettera in comune con un’altra. Aggiungi una parola che faccia da ponte, premi Mescola o passa al cruciverba classico: lo schema svedese ha bisogno anche dello spazio per una casella con la definizione davanti a ogni parola.",
     "faq3Question": "Dove vengono salvati i miei cruciverba?",
-    "faq3Answer": "In questo browser, su questo dispositivo, mentre scrivi. Se cancelli i dati del browser vengono eliminati, e in un altro browser non compaiono.",
+    "faq3Answer": "In questo browser, mentre scrivi, e anche nel tuo account dopo l’accesso, così li ritrovi sugli altri dispositivi. I cruciverba creati prima di accedere passano all’account.",
     "faq4Question": "Una soluzione può contenere uno spazio o un trattino?",
     "faq4Answer": "No: ogni soluzione è una sola parola fatta di lettere, perché ogni casella contiene una lettera. Unisci l’espressione in una sola parola (FERRODASTIRO) oppure scegli una parola singola.",
     "print": {
@@ -1077,7 +1105,7 @@
       "footer": "Crea il tuo cruciverba: {url}"
     },
     "faq5Question": "Quanto costa il creatore di cruciverba?",
-    "faq5Answer": "Creare, modificare e costruire la griglia è gratis. La stampa costa 5 crediti, quindi gli 11 crediti gratuiti che ricevi ogni mese bastano per due stampe.",
+    "faq5Answer": "Creare, modificare e costruire la griglia è gratis. Ogni stampa in PDF e ogni pubblicazione (una pagina che altri risolvono online) costa 5 crediti, quindi gli 11 crediti gratuiti di ogni mese ne coprono due.",
     "publish": {
       "title": "Pubblica il tuo cruciverba",
       "titleAgain": "Aggiorna il cruciverba pubblicato",
@@ -1158,6 +1186,133 @@
       "other": "In altre lingue",
       "solves": "{count, plural, one {Risolto # volta} other {Risolto # volte}}",
       "cta": "Guarda i cruciverba degli altri"
+    },
+    "useCases": {
+      "title": "Idee per cominciare",
+      "subtitle": "Lo stesso strumento, già impostato per una classe, per i bambini, per un regalo o per una nuova lingua, ognuno con un esempio da cui partire.",
+      "sampleCta": "Parti da queste parole",
+      "sampleGridLabel": "Cruciverba di esempio: {title}",
+      "sampleScanwordNote": "Nello schema svedese le definizioni stanno dentro la griglia: ogni casella colorata contiene una definizione, e la sua freccia indica la risposta.",
+      "moreTitle": "Altri modi di usare lo strumento",
+      "toMaker": "Apri lo strumento per creare cruciverba"
+    }
+  },
+  "CustomUseCases": {
+    "teachers": {
+      "metaTitle": "Cruciverba per insegnanti, gratis e con soluzioni",
+      "metaDescription": "Crea un cruciverba di vocabolario per la tua classe con le tue parole: un PDF da stampare con soluzioni ed elenco delle parole, o un link da risolvere online.",
+      "cardTitle": "Per insegnanti",
+      "cardText": "Il lessico della settimana, una scheda da stampare e le soluzioni.",
+      "hero": {
+        "eyebrow": "Cruciverba per insegnanti",
+        "title": "Trasforma le parole della settimana in un <mark>cruciverba per la classe</mark>",
+        "subtitle": "Incolla il tuo elenco di vocaboli con una definizione per ciascuno, poi stampa una scheda con le soluzioni o invia un link.",
+        "lede": "Parte come cruciverba classico, con pagina delle soluzioni ed elenco delle parole attivi e controllo disattivato per chi risolve. Puoi cambiare tutto. Altrettanto utile per ripetizioni, genitori e chiunque organizzi un quiz."
+      },
+      "sampleTitle": "Un cruciverba pensato per una lezione",
+      "sampleText": "Dieci parole di una lezione di scienze, con le definizioni che scriverebbe un insegnante. Parti da queste e sostituiscile con le tue.",
+      "whyTitle": "Perché funziona in classe",
+      "why1Title": "Le tue parole, le tue definizioni",
+      "why1": "Gli alunni ripassano proprio le parole che hai spiegato, definite come le hai spiegate tu, non un elenco qualsiasi.",
+      "why2Title": "Da stampare o da condividere",
+      "why2": "Un PDF con la griglia, le definizioni, l’elenco delle parole e una pagina di soluzioni, oppure un link che ogni studente risolve da telefono o computer.",
+      "why3Title": "Ogni materia, ogni lingua",
+      "why3": "Termini scientifici, personaggi storici, il lessico di una lingua straniera: va bene qualsiasi lingua e alfabeto, da 5 a 50 parole.",
+      "faq1Question": "Posso stampare un cruciverba con le soluzioni?",
+      "faq1Answer": "Sì. Il PDF ha la griglia e le definizioni per gli alunni e, con le soluzioni attive (in questa pagina lo sono), un’ultima pagina con la griglia risolta. Una stampa costa 5 crediti; gli 11 crediti gratuiti di ogni mese ne coprono due.",
+      "faq2Question": "Quante parole deve avere un cruciverba per la classe?",
+      "faq2Answer": "Tra 10 e 20 va bene per la maggior parte delle lezioni: abbastanza per esercitarsi, poche quanto basta per finire in classe. Lo strumento ne accetta da 5 a 50, e le parole lunghe si incrociano più facilmente di quelle corte.",
+      "faq3Question": "Gli studenti possono risolverlo online?",
+      "faq3Answer": "Sì: pubblicalo e condividi il link. Gli studenti lo risolvono nel browser senza account, e tu vedi nomi e tempi. In questa pagina controllo e rivela partono disattivati, così il lavoro è tutto loro; puoi attivarli.",
+      "faq4Question": "Posso riusare un cruciverba l’anno prossimo?",
+      "faq4Answer": "I tuoi cruciverba si salvano mentre scrivi, in questo browser, e nel tuo account dopo l’accesso. Aprine uno, cambia qualche parola e stampalo o pubblicalo di nuovo."
+    },
+    "kids": {
+      "metaTitle": "Cruciverba per bambini facili, con le tue parole",
+      "metaDescription": "Crea un cruciverba facile per bambini con parole che conoscono: nomi, animali, le parole del dettato. Crearlo è gratis; stampalo o giocalo sul telefono.",
+      "cardTitle": "Per bambini",
+      "cardText": "Cruciverba facili con parole che conoscono, e l’elenco delle parole come aiuto.",
+      "hero": {
+        "eyebrow": "Cruciverba per bambini",
+        "title": "Un cruciverba facile con <mark>parole che conoscono</mark>",
+        "subtitle": "I nomi degli amici, il cane di casa, le parole del dettato: scrivile con una definizione semplice per ognuna.",
+        "lede": "Parte come cruciverba classico con l’elenco delle parole attivo, così i più piccoli possono scegliere dalla lista, e con controllo e rivela consentiti. Anche i grandi a cui piace un gioco facile sono i benvenuti."
+      },
+      "sampleTitle": "Un cruciverba per i più piccoli",
+      "sampleText": "Dieci animali con definizioni che un bambino sa leggere. Usale così come sono o sostituiscile con le tue.",
+      "whyTitle": "Perché piace ai bambini",
+      "why1Title": "Parole del loro mondo",
+      "why1": "Un cruciverba sulla loro famiglia, la loro classe o le loro cose preferite è molto più divertente di uno su sconosciuti.",
+      "why2Title": "Un aiuto quando serve",
+      "why2": "L’elenco delle parole mostra tutte le soluzioni e, con un link condiviso, possono controllare una lettera o rivelare una parola gratis.",
+      "why3Title": "Su carta o sul tablet",
+      "why3": "Stampalo per un viaggio in macchina o un pomeriggio di pioggia, oppure manda un link per giocare su telefono o tablet.",
+      "faq1Question": "Per che età è?",
+      "faq1Answer": "Per qualsiasi bambino che sappia leggere parole brevi, più o meno dai sei anni. Usa parole brevi e familiari e definizioni semplici per i più piccoli, e aggiungi parole più lunghe man mano che crescono.",
+      "faq2Question": "Come lo rendo più facile?",
+      "faq2Answer": "Meno parole (da 8 a 12), definizioni brevi, elenco delle parole attivo, controllo e rivela consentiti. Un cruciverba classico si legge più facilmente di uno schema svedese.",
+      "faq3Question": "I bambini hanno bisogno di un account per giocare?",
+      "faq3Answer": "No. Chiunque abbia il link gioca nel browser, gratis e senza registrarsi.",
+      "faq4Question": "Posso metterci il nome di mio figlio?",
+      "faq4Answer": "Sì, ma soluzioni e messaggi può leggerli chiunque abbia il link: lascia fuori cognomi, indirizzi e nomi della scuola da un cruciverba che condividi."
+    },
+    "gifts": {
+      "metaTitle": "Cruciverba personalizzato per un regalo di compleanno",
+      "metaDescription": "Crea un cruciverba personalizzato per un compleanno, un anniversario o una festa, pieno di ricordi e battute vostre, con un messaggio che appare alla fine.",
+      "cardTitle": "Per regali e feste",
+      "cardText": "Ricordi e battute vostre, con un messaggio che appare a schema risolto.",
+      "hero": {
+        "eyebrow": "Un cruciverba in regalo",
+        "title": "Un cruciverba su <mark>una persona che ami</mark>",
+        "subtitle": "Riempilo di ricordi, soprannomi e battute che capite solo voi, e lascia un messaggio che appare appena è risolto.",
+        "lede": "Per compleanni, anniversari, matrimoni, una festa d’addio in ufficio o una caccia al tesoro. Il campo del messaggio è già aperto: scrivi quello che leggerà alla fine."
+      },
+      "sampleTitle": "Un cruciverba di compleanno",
+      "sampleText": "Uno schema svedese di compleanno il cui messaggio porta al vero regalo. Parti da questo e adattalo alla tua persona.",
+      "whyTitle": "Perché è un bel regalo",
+      "why1Title": "Solo quella persona può risolverlo",
+      "why1": "Definizioni come «Dove ci siamo conosciuti» o «La tua prima auto» danno un cruciverba che nessun altro avrebbe potuto creare.",
+      "why2Title": "Una sorpresa alla fine",
+      "why2": "Il messaggio appare quando entra l’ultima lettera: un augurio, un indovinello o il nascondiglio del regalo.",
+      "why3Title": "Da incartare o da inviare",
+      "why3": "Stampalo per un biglietto o una cornice, oppure manda un link da risolvere sul telefono, ovunque sia.",
+      "faq1Question": "Posso aggiungere un messaggio che appare a schema risolto?",
+      "faq1Answer": "Sì: scrivilo in «Messaggio a schema risolto». Appare sulla pagina condivisa quando il cruciverba è completo. Viaggia insieme alla pagina, quindi non è un segreto per chi legge il codice della pagina.",
+      "faq2Question": "Quali definizioni funzionano in un cruciverba personalizzato?",
+      "faq2Answer": "Momenti che conoscete solo voi due: luoghi, soprannomi, un piatto preferito, il nome di un animale. Aggiungine qualcuna facile per far partire chi risolve.",
+      "faq3Question": "Posso stamparlo per un biglietto?",
+      "faq3Answer": "Sì, in PDF con la griglia e le definizioni, e una pagina di soluzioni se vuoi. Una stampa costa 5 crediti; i crediti gratuiti di ogni mese coprono due stampe o link.",
+      "faq4Question": "Un gruppo può risolverlo a una festa?",
+      "faq4Answer": "Condividi il link e ognuno gioca sul proprio telefono, e tu vedi chi ha finito e in quanto tempo. Oppure stampa delle copie e fate una gara su carta."
+    },
+    "learners": {
+      "metaTitle": "Cruciverba di vocabolario per imparare le lingue",
+      "metaDescription": "Crea un cruciverba di vocabolario nella lingua che studi: soluzioni in inglese, spagnolo, giapponese o qualsiasi altra lingua, definizioni nella tua. Gratis.",
+      "cardTitle": "Per chi studia una lingua",
+      "cardText": "Parole nuove nella lingua che studi, con definizioni nella tua.",
+      "hero": {
+        "eyebrow": "Cruciverba di vocabolario",
+        "title": "Impara parole nuove con un <mark>cruciverba creato da te</mark>",
+        "subtitle": "Soluzioni nella lingua che stai imparando, definizioni nella tua o in quella stessa. Va bene qualsiasi lingua e alfabeto.",
+        "lede": "Scegli prima la lingua dello schema: può essere qualsiasi lingua, non solo quelle del sito. Elenco delle parole, controllo e rivela partono attivi, così ogni errore diventa esercizio. Per studenti, insegnanti e autodidatti."
+      },
+      "sampleTitle": "Un cruciverba di vocabolario",
+      "sampleText": "Dieci parole inglesi sul cibo con definizioni in italiano. Parti da queste o inserisci le parole del tuo corso.",
+      "whyTitle": "Perché le parole restano in mente",
+      "why1Title": "Ricordare, non solo riconoscere",
+      "why1": "Scrivere una parola lettera per lettera partendo dal significato ne fissa l’ortografia molto meglio che spuntarla da un elenco.",
+      "why2Title": "Ogni lingua, ogni alfabeto",
+      "why2": "Accenti, cirillico, arabo, devanagari, kana giapponesi: le lettere si contano come le scrive ogni lingua.",
+      "why3Title": "Scambia cruciverba",
+      "why3": "Crea un cruciverba per un compagno di corso o un partner di tandem linguistico, e risolvi il suo. Condividilo con un link.",
+      "faq1Question": "Le definizioni possono essere in una lingua diversa dalle soluzioni?",
+      "faq1Answer": "Sì. Le soluzioni devono essere nella lingua dello schema; le definizioni possono essere in qualsiasi lingua. Tradurre dalla propria lingua a quella nuova è un esercizio classico.",
+      "faq2Question": "In quali lingue posso creare un cruciverba?",
+      "faq2Answer": "In tutte. Le 33 lingue del sito mantengono le loro regole di scrittura, e ogni altra lingua viene divisa in lettere così come si scrive. Sceglila in «Lingua dello schema».",
+      "faq3Question": "Come scrivo le lettere che la mia tastiera non ha?",
+      "faq3Answer": "Aggiungi una tastiera per quella lingua sul telefono o sul computer. Quando risolvi un cruciverba condiviso in una lingua per cui il sito non ha una tastiera, un campo apre la tastiera del tuo dispositivo.",
+      "faq4Question": "Cosa mettere in un cruciverba di vocabolario?",
+      "faq4Answer": "Parole di una stessa lezione o di uno stesso tema, da 10 a 20, ognuna di una sola parola senza spazi. Alterna le lunghezze: le parole lunghe si incrociano più facilmente."
     }
   }
 }

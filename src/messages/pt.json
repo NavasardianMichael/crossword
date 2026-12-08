@@ -32,7 +32,9 @@
     "terms": "Termos",
     "contact": "Contato",
     "guides": "Guias",
-    "daily": "Palavras cruzadas do dia"
+    "daily": "Palavras cruzadas do dia",
+    "create": "Criar",
+    "gallery": "Galeria"
   },
   "Errors": {
     "network": "Não dá para alcançar o servidor. Confira a conexão e tente de novo.",
@@ -58,8 +60,8 @@
     "gotIt": "Entendi"
   },
   "Seo": {
-    "homeTitle": "Palavras cruzadas com IA, teste grátis | Palavras Cruzadas IA",
-    "homeDescription": "Crie palavras cruzadas ou autodefinidos online em 33 idiomas. Escolha tema e dificuldade, e a IA escreve dicas novas toda vez. O primeiro jogo do mês é grátis.",
+    "homeTitle": "Palavras cruzadas novas e grátis | Palavras Cruzadas IA",
+    "homeDescription": "Jogue palavras cruzadas e autodefinidos online em 33 idiomas. Escolha tema e dificuldade, e a IA escreve dicas novas toda vez. Créditos grátis todo mês.",
     "keywords": "palavras cruzadas, fazer palavras cruzadas, criar palavras cruzadas, palavras cruzadas online, palavras cruzadas grátis, gerador de palavras cruzadas, autodefinido, palavras cruzadas suecas, palavras cruzadas de animais, palavras cruzadas de comida, palavras cruzadas de geografia, palavras cruzadas de história, palavras cruzadas de ciência, palavras cruzadas de esporte",
     "crosswordTitle": "Palavras cruzadas online, grátis para testar",
     "crosswordDescription": "Resolva palavras cruzadas online feitas por IA: dicas numeradas na horizontal e na vertical, 12 temas e três níveis. A primeira grade de cada mês é grátis.",
@@ -95,12 +97,14 @@
     "guidesDescription": "Como fazer palavras cruzadas, resolver mais rápido, jogar autodefinidos e usar o jogo em sala de aula: guias práticos com exemplos de dicas.",
     "dailyTitle": "Palavras cruzadas do dia: grátis, novas todo dia",
     "dailyDescription": "Todo dia um novo jogo de palavras cruzadas clássico, grátis, sem cadastro e igual para todos. Sai às 00:00 UTC. As respostas de ontem ficam na mesma página.",
-    "customTitle": "Criar palavras cruzadas personalizadas com suas palavras, grátis",
-    "customDescription": "Digite suas palavras e dicas e receba palavras cruzadas ou um autodefinido com todas elas encaixadas, em qualquer idioma. Criar e editar é grátis.",
+    "customTitle": "Criar palavras cruzadas online grátis com suas palavras",
+    "customDescription": "Monte suas palavras cruzadas ou um autodefinido online, grátis: digite suas palavras e dicas em qualquer idioma, e cada uma se encaixa na grade. Imprima ou mande o link.",
     "customEditTitle": "Editar suas palavras cruzadas",
     "customPuzzleDescription": "Uma grade de {format, select, scanword {autodefinido} other {palavras cruzadas}} com {count, plural, one {# palavra} other {# palavras}}, montada por quem a criou. Resolva grátis online, no celular ou no computador.",
     "customGalleryTitle": "Palavras cruzadas feitas por jogadores — grátis para resolver",
-    "customGalleryDescription": "Palavras cruzadas e scanwords públicas, criadas por jogadores com suas próprias palavras e dicas. Resolva grátis no navegador ou crie a sua."
+    "customGalleryDescription": "Palavras cruzadas e scanwords públicas, criadas por jogadores com suas próprias palavras e dicas. Resolva grátis no navegador ou crie a sua.",
+    "ogMakerChip": "Suas palavras · Qualquer idioma",
+    "ogMakerAlt": "Palavras Cruzadas IA: monte palavras cruzadas com as suas palavras"
   },
   "Formats": {
     "classic": {
@@ -255,7 +259,8 @@
     "faq6Answer": "Abra o menu ⋯ acima da grade e escolha «Informar uma dica». Quando três jogadores diferentes informam a mesma, ela sai de circulação e não volta.",
     "faqMore": "Ver todas as perguntas e respostas →",
     "faq7Question": "Posso criar palavras cruzadas com as minhas próprias palavras?",
-    "faq7Answer": "Sim, em qualquer idioma: digite ou cole suas palavras e dicas, e o criador encaixa todas elas numa grade de palavras cruzadas clássica ou num autodefinido. Criar e editar é grátis; imprimir em PDF ou publicar como página para outras pessoas resolverem custa 5 créditos cada vez, então os créditos grátis dão para duas por mês. Nenhuma inteligência artificial escreve esses jogos."
+    "faq7Answer": "Sim, em qualquer idioma: digite ou cole suas palavras e dicas, e o criador encaixa todas elas numa grade de palavras cruzadas clássica ou num autodefinido. Criar e editar é grátis; imprimir em PDF ou publicar como página para outras pessoas resolverem custa 5 créditos cada vez, então os créditos grátis dão para duas por mês. Nenhuma inteligência artificial escreve esses jogos.",
+    "makerLink": "Tem suas próprias palavras? Monte suas palavras cruzadas"
   },
   "CrosswordPage": {
     "hero": {
@@ -702,6 +707,27 @@
         ]
       },
       {
+        "title": "Montar suas próprias palavras cruzadas",
+        "items": [
+          {
+            "question": "Posso fazer palavras cruzadas com as minhas próprias palavras?",
+            "answer": "Pode, com o criador de palavras cruzadas: digite ou cole suas palavras e dicas, em qualquer idioma, e cada palavra se encaixa em palavras cruzadas clássicas ou num autodefinido."
+          },
+          {
+            "question": "Quanto custa montar minhas próprias palavras cruzadas?",
+            "answer": "Criar, editar e montar a grade é grátis. Cada impressão em PDF ou página publicada custa 5 créditos, então os 11 créditos grátis de todo mês dão para duas."
+          },
+          {
+            "question": "Outras pessoas podem resolver minhas cruzadas online?",
+            "answer": "Sim: publique e compartilhe o link. Qualquer pessoa resolve no navegador, sem conta. Você decide se elas podem conferir e revelar letras (grátis para elas) e vê os nomes e os tempos de cada uma."
+          },
+          {
+            "question": "O que é a galeria?",
+            "answer": "Grades que os autores escolheram deixar públicas. Quem entrou na conta e confirmou o e-mail pode deixar pública uma página publicada; quando ela tem 10 palavras ou mais e 3 pessoas já resolveram, aparece na galeria e nos resultados de busca."
+          }
+        ]
+      },
+      {
         "title": "Privacidade",
         "items": [
           {
@@ -929,7 +955,7 @@
   "Custom": {
     "hero": {
       "eyebrow": "Criador de palavras cruzadas",
-      "title": "Crie palavras cruzadas com <mark>as suas próprias palavras</mark>",
+      "title": "Monte suas próprias palavras cruzadas, <mark>grátis</mark>",
       "subtitle": "Digite suas palavras e dicas, e cada uma delas ganha um lugar na grade, em qualquer idioma.",
       "lede": "Para uma aula, um aniversário, um quiz em equipe ou o idioma que você está aprendendo: palavras cruzadas clássicas ou um autodefinido, feitos com a sua lista."
     },
@@ -954,7 +980,8 @@
       "paste": "Colar uma lista",
       "upload": "Enviar um arquivo",
       "new": "Nova grade",
-      "saved": "Salvo neste aparelho"
+      "saved": "Salvo neste aparelho",
+      "languageHintLearning": "O idioma que você está aprendendo. As dicas podem ficar no seu."
     },
     "issues": {
       "answerMissing": "Digite a palavra desta dica.",
@@ -1005,7 +1032,8 @@
       "helpHint": "Grátis para quem joga. Vale quando você compartilha a grade.",
       "message": "Mensagem ao terminar",
       "messagePlaceholder": "Feliz aniversário, Ana!",
-      "messageNote": "Qualquer pessoa que olhar o código da página consegue ler, então não coloque segredos aqui."
+      "messageNote": "Qualquer pessoa que olhar o código da página consegue ler, então não coloque segredos aqui.",
+      "messagePlaceholderGift": "Feliz aniversário, Júlia! Seu presente está escondido atrás do sofá."
     },
     "preview": {
       "title": "Sua grade",
@@ -1066,7 +1094,7 @@
     "faq2Question": "Por que uma das minhas palavras não cabe?",
     "faq2Answer": "Numa grade, as palavras precisam se cruzar, então cada uma precisa de uma letra em comum com outra. Adicione uma palavra que faça a ligação, toque em Embaralhar ou mude para as palavras cruzadas clássicas: o autodefinido também precisa de espaço para uma casa de dica antes de cada palavra.",
     "faq3Question": "Onde minhas grades ficam salvas?",
-    "faq3Answer": "Neste navegador, neste aparelho, enquanto você digita. Limpar os dados do navegador apaga as grades, e elas não aparecem em outro navegador.",
+    "faq3Answer": "Neste navegador, enquanto você digita, e também na sua conta depois que você entra, então elas aparecem nos seus outros aparelhos. As grades criadas antes de entrar passam para a conta.",
     "faq4Question": "Uma resposta pode ter espaço ou hífen?",
     "faq4Answer": "Não: cada resposta é uma palavra só, feita de letras, porque cada casa leva uma letra. Junte a expressão numa palavra só (BOANOITE) ou escolha uma palavra única.",
     "print": {
@@ -1078,7 +1106,7 @@
       "footer": "Crie suas próprias palavras cruzadas: {url}"
     },
     "faq5Question": "Quanto custa o criador?",
-    "faq5Answer": "Criar, editar e montar a grade é grátis. Imprimir custa 5 créditos, então os 11 créditos grátis que você ganha todo mês dão para duas impressões.",
+    "faq5Answer": "Criar, editar e montar a grade é grátis. Cada impressão em PDF e cada publicação (uma página que outras pessoas resolvem online) custa 5 créditos, então os 11 créditos grátis de todo mês dão para duas.",
     "publish": {
       "title": "Publique sua grade",
       "titleAgain": "Atualize sua grade publicada",
@@ -1159,6 +1187,133 @@
       "other": "Em outros idiomas",
       "solves": "{count, plural, one {Resolvida # vez} other {Resolvida # vezes}}",
       "cta": "Ver grades de outros jogadores"
+    },
+    "useCases": {
+      "title": "Ideias para começar",
+      "subtitle": "O mesmo criador, já preparado para uma turma, para crianças, para um presente ou para um idioma novo, cada um com um exemplo para começar.",
+      "sampleCta": "Começar com estas palavras",
+      "sampleGridLabel": "Palavras cruzadas de exemplo: {title}",
+      "sampleScanwordNote": "No autodefinido as dicas ficam dentro da grade: cada casa sombreada traz uma dica, e a seta aponta para a resposta.",
+      "moreTitle": "Outros jeitos de usar o criador",
+      "toMaker": "Abrir o criador de palavras cruzadas"
+    }
+  },
+  "CustomUseCases": {
+    "teachers": {
+      "metaTitle": "Palavras cruzadas para professores, grátis e com gabarito",
+      "metaDescription": "Monte palavras cruzadas de vocabulário para a sua turma com a sua lista: um PDF para imprimir com gabarito e banco de palavras, ou um link para resolver online.",
+      "cardTitle": "Para professores",
+      "cardText": "O vocabulário da semana, uma folha para imprimir e o gabarito.",
+      "hero": {
+        "eyebrow": "Criador de palavras cruzadas para professores",
+        "title": "Transforme as palavras da semana em <mark>cruzadas para a turma</mark>",
+        "subtitle": "Cole sua lista de vocabulário com uma dica para cada palavra e imprima uma atividade com gabarito, ou mande um link.",
+        "lede": "Começa como palavras cruzadas clássicas, com gabarito e banco de palavras ligados e sem conferência para quem resolve. Mude o que quiser. Serve igualmente para professores particulares, pais e quem organiza um quiz."
+      },
+      "sampleTitle": "Palavras cruzadas feitas para uma aula",
+      "sampleText": "Dez palavras de uma aula de ciências, com as dicas que um professor escreveria. Comece com elas e troque pelas suas.",
+      "whyTitle": "Por que funciona em sala de aula",
+      "why1Title": "Suas palavras, suas dicas",
+      "why1": "Os alunos praticam exatamente as palavras que você ensinou, definidas do jeito que você explicou, e não uma lista qualquer.",
+      "why2Title": "Imprima ou compartilhe",
+      "why2": "Um PDF com a grade, as dicas, um banco de palavras e uma página de gabarito, ou um link que cada aluno resolve no celular ou no computador.",
+      "why3Title": "Qualquer matéria, qualquer idioma",
+      "why3": "Termos de ciências, personagens históricos, vocabulário de uma língua estrangeira: funciona com qualquer idioma e alfabeto, de 5 a 50 palavras.",
+      "faq1Question": "Dá para imprimir palavras cruzadas com gabarito?",
+      "faq1Answer": "Sim. O PDF traz a grade e as dicas para os alunos e, com o gabarito ligado (nesta página ele já vem ligado), uma última página com a grade resolvida. Cada impressão custa 5 créditos; os 11 créditos grátis de todo mês dão para duas.",
+      "faq2Question": "Quantas palavras devem ter as cruzadas de uma aula?",
+      "faq2Answer": "Entre 10 e 20 funciona para a maioria das aulas: o bastante para praticar e curto o suficiente para terminar em sala. O criador aceita de 5 a 50, e palavras longas se cruzam com mais facilidade que as curtas.",
+      "faq3Question": "Os alunos podem resolver online?",
+      "faq3Answer": "Sim: publique e compartilhe o link. Os alunos resolvem no navegador, sem conta, e você vê os nomes e os tempos deles. Nesta página, conferir e revelar começam desligados, para que o trabalho seja deles; você pode ligar.",
+      "faq4Question": "Posso reaproveitar as cruzadas no ano que vem?",
+      "faq4Answer": "Suas grades ficam salvas enquanto você digita, neste navegador, e na sua conta depois que você entra. Abra uma, troque algumas palavras e imprima ou publique de novo."
+    },
+    "kids": {
+      "metaTitle": "Palavras cruzadas infantis fáceis com as suas palavras",
+      "metaDescription": "Monte palavras cruzadas fáceis para crianças com palavras que elas conhecem: nomes, bichinhos de casa, animais preferidos. Grátis; imprima ou jogue no celular.",
+      "cardTitle": "Para crianças",
+      "cardText": "Cruzadas fáceis com palavras que a criança conhece, e um banco de palavras para ajudar.",
+      "hero": {
+        "eyebrow": "Palavras cruzadas infantis",
+        "title": "Palavras cruzadas fáceis com <mark>palavras que elas conhecem</mark>",
+        "subtitle": "O nome dos amigos, o bichinho da família, as palavras do ditado da semana: digite cada uma com uma dica simples.",
+        "lede": "Começa como palavras cruzadas clássicas com o banco de palavras ligado, para os pequenos escolherem da lista, e com conferir e revelar liberados. Adultos que curtem um passatempo fácil também são bem-vindos."
+      },
+      "sampleTitle": "Palavras cruzadas para os pequenos",
+      "sampleText": "Dez animais com dicas que uma criança consegue ler. Use do jeito que estão ou troque pelas suas.",
+      "whyTitle": "Por que as crianças gostam",
+      "why1Title": "Palavras do mundo delas",
+      "why1": "Cruzadas sobre a própria família, a turma ou as coisas preferidas são muito mais divertidas do que sobre desconhecidos.",
+      "why2Title": "Ajuda na hora certa",
+      "why2": "O banco de palavras mostra todas as respostas e, no link compartilhado, dá para conferir uma letra ou revelar uma palavra, de graça.",
+      "why3Title": "No papel ou no tablet",
+      "why3": "Imprima para uma viagem de carro ou uma tarde de chuva, ou mande um link para jogar no celular ou no tablet.",
+      "faq1Question": "Para que idade é?",
+      "faq1Answer": "Para qualquer criança que já leia palavras curtas, mais ou menos a partir dos seis anos. Use palavras curtas e conhecidas e dicas simples para os menores, e acrescente palavras mais longas conforme eles crescem.",
+      "faq2Question": "Como deixo mais fácil?",
+      "faq2Answer": "Menos palavras (de 8 a 12), dicas curtas, banco de palavras ligado e conferir e revelar liberados. Palavras cruzadas clássicas são mais fáceis de ler que um autodefinido.",
+      "faq3Question": "As crianças precisam de conta para jogar?",
+      "faq3Answer": "Não. Qualquer pessoa com o link joga no navegador, de graça, sem cadastro.",
+      "faq4Question": "Posso colocar o nome do meu filho?",
+      "faq4Answer": "Pode, mas respostas e mensagens podem ser lidas por qualquer pessoa com o link, então deixe de fora sobrenomes, endereços e nomes de escola nas cruzadas que você compartilha."
+    },
+    "gifts": {
+      "metaTitle": "Palavras cruzadas personalizadas de presente de aniversário",
+      "metaDescription": "Monte palavras cruzadas personalizadas para um aniversário, bodas ou festa, cheias de lembranças e piadas internas, com uma mensagem que aparece no final.",
+      "cardTitle": "Para presentes e festas",
+      "cardText": "Lembranças e piadas internas, com uma mensagem que aparece no final.",
+      "hero": {
+        "eyebrow": "Palavras cruzadas de presente",
+        "title": "Palavras cruzadas sobre <mark>alguém que você ama</mark>",
+        "subtitle": "Encha de lembranças, apelidos e piadas internas, e deixe uma mensagem que aparece assim que tudo estiver resolvido.",
+        "lede": "Para aniversários, bodas, casamentos, uma despedida no trabalho ou uma caça ao tesouro. O campo da mensagem já vem aberto: escreva o que a pessoa vai ver no final."
+      },
+      "sampleTitle": "Palavras cruzadas de aniversário",
+      "sampleText": "Um autodefinido de aniversário cuja mensagem leva quem resolve até o presente de verdade. Comece com ele e adapte para a sua pessoa.",
+      "whyTitle": "Por que é um bom presente",
+      "why1Title": "Só essa pessoa consegue resolver",
+      "why1": "Dicas como «Onde a gente se conheceu» ou «Seu primeiro carro» fazem cruzadas que ninguém mais poderia ter feito.",
+      "why2Title": "Uma surpresa no final",
+      "why2": "A mensagem aparece quando a última letra entra: um parabéns, uma charada ou o lugar onde o presente está escondido.",
+      "why3Title": "Embrulhe ou mande",
+      "why3": "Imprima para um cartão ou um quadro, ou mande um link para resolver no celular, onde a pessoa estiver.",
+      "faq1Question": "Posso colocar uma mensagem que aparece no final?",
+      "faq1Answer": "Pode: escreva em «Mensagem ao terminar». Ela aparece na página compartilhada quando a grade fica completa. Ela vai junto com a página, então não é segredo para quem ler o código da página.",
+      "faq2Question": "Que dicas funcionam em palavras cruzadas personalizadas?",
+      "faq2Answer": "Momentos que só vocês dois conhecem: lugares, apelidos, um prato preferido, o nome de um bichinho. Misture algumas fáceis para a pessoa pegar o embalo.",
+      "faq3Question": "Posso imprimir para colocar num cartão?",
+      "faq3Answer": "Pode, em PDF com a grade e as dicas, e uma página de gabarito se quiser. Cada impressão custa 5 créditos; os créditos grátis de todo mês dão para duas impressões ou links.",
+      "faq4Question": "Um grupo pode resolver numa festa?",
+      "faq4Answer": "Compartilhe o link e cada um joga no próprio celular, e você vê quem terminou e em quanto tempo. Ou imprima cópias e façam uma corrida no papel."
+    },
+    "learners": {
+      "metaTitle": "Palavras cruzadas de vocabulário para aprender idiomas",
+      "metaDescription": "Monte palavras cruzadas de vocabulário no idioma que você aprende: respostas em inglês, espanhol, japonês ou qualquer outro idioma, dicas no seu. Grátis.",
+      "cardTitle": "Para quem aprende idiomas",
+      "cardText": "Palavras novas no idioma que você aprende, com dicas no seu.",
+      "hero": {
+        "eyebrow": "Cruzadas de vocabulário",
+        "title": "Aprenda palavras novas com <mark>cruzadas feitas por você</mark>",
+        "subtitle": "Respostas no idioma que você está aprendendo, dicas no seu ou nesse mesmo idioma. Funciona com qualquer idioma e alfabeto.",
+        "lede": "Escolha primeiro o idioma da grade: pode ser qualquer um, não só os do site. O banco de palavras e conferir e revelar começam ligados, para cada erro virar prática. Para estudantes, professores e autodidatas."
+      },
+      "sampleTitle": "Palavras cruzadas de vocabulário",
+      "sampleText": "Dez palavras de comida em inglês com dicas em português. Comece com elas ou coloque as palavras do seu curso.",
+      "whyTitle": "Por que as palavras ficam na memória",
+      "why1Title": "Lembrar, não só reconhecer",
+      "why1": "Escrever uma palavra letra por letra a partir do significado fixa a grafia muito melhor do que marcá-la numa lista.",
+      "why2Title": "Qualquer idioma, qualquer alfabeto",
+      "why2": "Acentos, cirílico, árabe, devanágari, kana japonês: as letras são contadas do jeito que cada idioma escreve.",
+      "why3Title": "Troque cruzadas com alguém",
+      "why3": "Monte uma grade para um colega de turma ou parceiro de conversação e resolva a dele. Compartilhe com um link.",
+      "faq1Question": "As dicas podem estar em outro idioma que não o das respostas?",
+      "faq1Answer": "Sim. As respostas precisam estar no idioma da grade; as dicas podem estar em qualquer idioma. Traduzir do seu idioma para o novo é um exercício clássico.",
+      "faq2Question": "Em que idiomas posso montar palavras cruzadas?",
+      "faq2Answer": "Em qualquer um. Os 33 idiomas do site mantêm as próprias regras de escrita, e qualquer outro idioma é dividido em letras do jeito que se escreve. Escolha em «Idioma da grade».",
+      "faq3Question": "Como digito letras que meu teclado não tem?",
+      "faq3Answer": "Adicione um teclado desse idioma no celular ou no computador. Ao resolver uma grade compartilhada num idioma que não tem teclado no site, um campo abre o teclado do seu próprio aparelho.",
+      "faq4Question": "O que colocar em cruzadas de vocabulário?",
+      "faq4Answer": "Palavras de uma mesma lição ou tema, de 10 a 20, cada uma de uma palavra só, sem espaços. Misture os tamanhos: palavras longas se cruzam com mais facilidade."
     }
   }
 }

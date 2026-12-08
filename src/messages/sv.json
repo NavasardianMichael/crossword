@@ -32,7 +32,9 @@
     "terms": "Villkor",
     "contact": "Kontakt",
     "guides": "Guider",
-    "daily": "Dagens korsord"
+    "daily": "Dagens korsord",
+    "create": "Gör eget",
+    "gallery": "Galleri"
   },
   "Errors": {
     "network": "Servern svarar inte. Kontrollera anslutningen och försök igen.",
@@ -58,8 +60,8 @@
     "gotIt": "Jag förstår"
   },
   "Seo": {
-    "homeTitle": "Skapa korsord online med AI, gratis att testa | Korsord AI",
-    "homeDescription": "Gör ett korsord eller rutkorsord online på 33 språk. Välj ämne och svårighet, så skriver AI nya ledtrådar varje gång. Ditt första pussel varje månad är gratis.",
+    "homeTitle": "Gratis korsord och rutkorsord, alltid nya | Korsord AI",
+    "homeDescription": "Lös nya korsord och rutkorsord online på 33 språk. Välj ämne och svårighet, så skriver AI färska ledtrådar varje gång. Gratiskrediter varje månad.",
     "keywords": "korsord, svenskt korsord, göra ett korsord, korsord online gratis, rutkorsord, korsord djur, korsord mat, korsord geografi, korsord historia, korsord vetenskap, korsord sport",
     "crosswordTitle": "Klassiska korsord online, gratis att testa",
     "crosswordDescription": "Lös klassiska korsord online, skrivna av AI: numrerade ledtrådar vågrätt och lodrätt, 12 ämnen, tre svårighetsgrader. Ditt första korsord varje månad är gratis.",
@@ -95,12 +97,14 @@
     "guidesDescription": "Så gör du ett korsord, löser det snabbare, spelar rutkorsord och använder korsord i undervisningen: praktiska guider med exempel.",
     "dailyTitle": "Dagens korsord – gratis, nytt varje dag",
     "dailyDescription": "Lös ett nytt korsord varje dag, gratis, utan konto och samma för alla. Det kommer klockan 00:00 UTC. Gårdagens svar finns på samma sida.",
-    "customTitle": "Skapa eget korsord med dina egna ord – gratis",
-    "customDescription": "Skriv dina ord och ledtrådar och få ett korsord eller rutkorsord där varje ord får plats, på vilket språk som helst. Gratis att skapa och redigera.",
+    "customTitle": "Skapa eget korsord gratis online – med dina ord",
+    "customDescription": "Gör ditt eget korsord eller rutkorsord gratis: skriv dina ord och ledtrådar på vilket språk som helst, så får varje ord plats i rutnätet. Skriv ut det eller dela en länk.",
     "customEditTitle": "Redigera ditt korsord",
     "customPuzzleDescription": "Ett hemmagjort {format, select, scanword {rutkorsord} other {korsord}} med {count, plural, one {# ord} other {# ord}}. Lös det gratis på nätet, på telefon eller dator.",
     "customGalleryTitle": "Korsord gjorda av spelare – lös dem gratis",
-    "customGalleryDescription": "Offentliga korsord gjorda av spelare med egna ord och ledtrådar. Lös dem gratis i webbläsaren eller gör ett eget."
+    "customGalleryDescription": "Offentliga korsord gjorda av spelare med egna ord och ledtrådar. Lös dem gratis i webbläsaren eller gör ett eget.",
+    "ogMakerChip": "Dina ord · Alla språk",
+    "ogMakerAlt": "Korsord AI – gör ett eget korsord av dina ord"
   },
   "Formats": {
     "classic": {
@@ -255,7 +259,8 @@
     "faq6Answer": "Öppna menyn ⋯ ovanför rutnätet och välj ”Rapportera en ledtråd”. När tre olika spelare rapporterar samma ledtråd tas den ur bruk.",
     "faqMore": "Alla frågor och svar →",
     "faq7Question": "Kan jag göra ett korsord med mina egna ord?",
-    "faq7Answer": "Ja, på vilket språk som helst: skriv eller klistra in dina ord och ledtrådar, så får varje ord plats i ett klassiskt korsord eller ett rutkorsord. Att göra och redigera är gratis; att skriva ut det som PDF eller publicera det som en sida som andra kan lösa kostar 5 krediter varje gång, så gratiskrediterna räcker till två i månaden. Ingen AI skriver de här korsorden."
+    "faq7Answer": "Ja, på vilket språk som helst: skriv eller klistra in dina ord och ledtrådar, så får varje ord plats i ett klassiskt korsord eller ett rutkorsord. Att göra och redigera är gratis; att skriva ut det som PDF eller publicera det som en sida som andra kan lösa kostar 5 krediter varje gång, så gratiskrediterna räcker till två i månaden. Ingen AI skriver de här korsorden.",
+    "makerLink": "Har du egna ord? Gör ditt eget korsord"
   },
   "CrosswordPage": {
     "hero": {
@@ -701,6 +706,27 @@
         ]
       },
       {
+        "title": "Gör ditt eget korsord",
+        "items": [
+          {
+            "question": "Kan jag göra ett korsord med mina egna ord?",
+            "answer": "Ja, med korsordsverktyget: skriv in eller klistra in dina ord och ledtrådar, på vilket språk som helst, så får varje ord plats i ett klassiskt korsord eller ett rutkorsord."
+          },
+          {
+            "question": "Vad kostar det att göra ett eget korsord?",
+            "answer": "Att göra, redigera och bygga rutnätet är gratis. En pdf-utskrift eller en publicerad sida kostar 5 krediter varje gång, så de 11 gratiskrediterna varje månad räcker till två."
+          },
+          {
+            "question": "Kan andra lösa mitt korsord på nätet?",
+            "answer": "Ja: publicera det och dela länken. Vem som helst löser det i webbläsaren utan konto. Du bestämmer om de får kontrollera och avslöja bokstäver (gratis för dem), och du ser deras namn och tider."
+          },
+          {
+            "question": "Vad är galleriet?",
+            "answer": "Korsord som skaparna har valt att göra offentliga. Den som är inloggad och har en bekräftad e-postadress kan göra en publicerad sida offentlig; när den har 10 eller fler ord och 3 lösare visas den i galleriet och i sökresultat."
+          }
+        ]
+      },
+      {
         "title": "Integritet",
         "items": [
           {
@@ -928,7 +954,7 @@
   "Custom": {
     "hero": {
       "eyebrow": "Gör ditt eget korsord",
-      "title": "Gör ett korsord av <mark>dina egna ord</mark>",
+      "title": "Skapa ett eget korsord, <mark>gratis</mark>",
       "subtitle": "Skriv dina ord och ledtrådar, så får vart och ett sin plats i rutnätet – på vilket språk som helst.",
       "lede": "Till lektionen, ett födelsedagskalas, en lagtävling eller språket du håller på att lära dig: ett klassiskt korsord eller ett rutkorsord, gjort av din lista."
     },
@@ -953,7 +979,8 @@
       "paste": "Klistra in en lista",
       "upload": "Ladda upp en fil",
       "new": "Nytt korsord",
-      "saved": "Sparat på den här enheten"
+      "saved": "Sparat på den här enheten",
+      "languageHintLearning": "Språket du lär dig. Ledtrådarna kan vara på ditt eget."
     },
     "issues": {
       "answerMissing": "Skriv ordet till den här ledtråden.",
@@ -1004,7 +1031,8 @@
       "helpHint": "Gratis för dem. Gäller när du delar korsordet.",
       "message": "Meddelande när det är löst",
       "messagePlaceholder": "Grattis på födelsedagen, Anna!",
-      "messageNote": "Alla som tittar i sidans kod kan läsa det, så skriv inga hemligheter här."
+      "messageNote": "Alla som tittar i sidans kod kan läsa det, så skriv inga hemligheter här.",
+      "messagePlaceholderGift": "Grattis på födelsedagen, Anna! Presenten ligger bakom soffan."
     },
     "preview": {
       "title": "Ditt rutnät",
@@ -1065,7 +1093,7 @@
     "faq2Question": "Varför får ett av mina ord inte plats?",
     "faq2Answer": "Orden i ett rutnät måste korsa varandra, så varje ord behöver en bokstav gemensam med ett annat. Lägg till ett ord som binder ihop dem, tryck på Blanda eller byt till klassiskt korsord: ett rutkorsord behöver dessutom plats för en ledtrådsruta framför varje ord.",
     "faq3Question": "Var sparas mina korsord?",
-    "faq3Answer": "I den här webbläsaren, på den här enheten, medan du skriver. Rensar du webbläsarens data försvinner de, och de syns inte i en annan webbläsare.",
+    "faq3Answer": "I den här webbläsaren medan du skriver och, när du har loggat in, även i ditt konto, så att de syns på dina andra enheter. Korsord du gjorde innan du loggade in följer med till kontot.",
     "faq4Question": "Kan ett svar innehålla mellanslag eller bindestreck?",
     "faq4Answer": "Nej: varje svar är ett ord av bokstäver, eftersom varje ruta rymmer en bokstav. Skriv ihop uttrycket till ett ord (GOTTNYTTÅR) eller välj ett enda ord i stället.",
     "print": {
@@ -1077,7 +1105,7 @@
       "footer": "Gör ditt eget korsord: {url}"
     },
     "faq5Question": "Vad kostar korsordsverktyget?",
-    "faq5Answer": "Att göra, redigera och bygga rutnätet är gratis. En utskrift kostar 5 krediter, så de 11 gratiskrediter du får varje månad räcker till två utskrifter.",
+    "faq5Answer": "Att göra, redigera och bygga rutnätet är gratis. Varje pdf-utskrift och varje publicering (en sida som andra löser på nätet) kostar 5 krediter, så de 11 gratiskrediter du får varje månad räcker till två.",
     "publish": {
       "title": "Publicera ditt korsord",
       "titleAgain": "Uppdatera ditt publicerade korsord",
@@ -1158,6 +1186,133 @@
       "other": "På andra språk",
       "solves": "{count, plural, one {Löst # gång} other {Löst # gånger}}",
       "cta": "Se korsord som andra gjort"
+    },
+    "useCases": {
+      "title": "Idéer att börja med",
+      "subtitle": "Samma verktyg, inställt för en klass, för barn, som present eller för ett nytt språk, och vart och ett med ett exempel att börja från.",
+      "sampleCta": "Börja med de här orden",
+      "sampleGridLabel": "Exempelkorsord: {title}",
+      "sampleScanwordNote": "I ett rutkorsord står ledtrådarna i rutnätet: varje grå ruta har en ledtråd, och pilen visar var svaret ska stå.",
+      "moreTitle": "Fler sätt att använda verktyget",
+      "toMaker": "Öppna korsordsverktyget"
+    }
+  },
+  "CustomUseCases": {
+    "teachers": {
+      "metaTitle": "Gör korsord till lektionen – gratis, med facit",
+      "metaDescription": "Gör ett korsord till klassen av din egen glos- eller begreppslista: en pdf att skriva ut med facit och ordlista, eller en länk som eleverna löser på nätet.",
+      "cardTitle": "För lärare",
+      "cardText": "Veckans ord, ett arbetsblad att skriva ut och ett facit.",
+      "hero": {
+        "eyebrow": "Korsord för lärare",
+        "title": "Gör veckans ord till ett <mark>korsord för klassen</mark>",
+        "subtitle": "Klistra in din ordlista med en ledtråd till varje ord och skriv ut ett arbetsblad med facit, eller skicka en länk.",
+        "lede": "Du börjar med ett klassiskt korsord med facit och ordlista påslagna och kontroll för den som löser avstängd. Ändra vad du vill. Lika praktiskt för privatlärare, föräldrar och alla som håller i en frågesport."
+      },
+      "sampleTitle": "Ett korsord gjort för en lektion",
+      "sampleText": "Tio ord från en historielektion om vikingatiden, med ledtrådar som en lärare skulle skriva dem. Börja med dem och byt till dina egna.",
+      "whyTitle": "Därför fungerar det i klassrummet",
+      "why1Title": "Dina ord, dina ledtrådar",
+      "why1": "Eleverna övar precis de ord du har gått igenom, förklarade som du förklarade dem, inte en slumpad lista.",
+      "why2Title": "Skriv ut eller dela",
+      "why2": "En pdf med rutnät, ledtrådar, ordlista och en facitsida, eller en länk som varje elev löser på mobil eller dator.",
+      "why3Title": "Alla ämnen, alla språk",
+      "why3": "Begrepp i NO, personer i historia, glosor i ett främmande språk: alla språk och alfabet fungerar, med 5 till 50 ord.",
+      "faq1Question": "Kan jag skriva ut ett korsord med facit?",
+      "faq1Answer": "Ja. Pdf:en har rutnätet och ledtrådarna till eleverna och, när facit är påslaget (det är det på den här sidan), en sista sida med det lösta rutnätet. En utskrift kostar 5 krediter; de 11 gratiskrediterna varje månad räcker till två.",
+      "faq2Question": "Hur många ord ska ett korsord till klassen ha?",
+      "faq2Answer": "Mellan 10 och 20 passar de flesta lektioner: tillräckligt för att öva, kort nog att hinna klart på lektionen. Verktyget tar 5 till 50, och långa ord korsar lättare än korta.",
+      "faq3Question": "Kan eleverna lösa det på nätet?",
+      "faq3Answer": "Ja: publicera det och dela länken. Eleverna löser det i webbläsaren utan konto, och du ser deras namn och tider. Kontroll och avslöjande är avstängda från början på den här sidan, så att arbetet är deras eget; du kan slå på dem.",
+      "faq4Question": "Kan jag använda ett korsord igen nästa år?",
+      "faq4Answer": "Dina korsord sparas medan du skriver, i den här webbläsaren och i ditt konto när du har loggat in. Öppna ett, byt några ord och skriv ut eller publicera det igen."
+    },
+    "kids": {
+      "metaTitle": "Gör korsord för barn – enkla korsord med egna ord",
+      "metaDescription": "Gör ett enkelt korsord för barn med ord de kan: namn, husdjur, favoritdjur eller veckans stavningsord. Gratis att göra; skriv ut det eller spela på mobilen.",
+      "cardTitle": "För barn",
+      "cardText": "Enkla korsord med ord som barn kan, och en ordlista som hjälp.",
+      "hero": {
+        "eyebrow": "Korsord för barn",
+        "title": "Ett enkelt korsord med <mark>ord de redan kan</mark>",
+        "subtitle": "Kompisarnas namn, familjens husdjur, veckans stavningsord: skriv in dem med en enkel ledtråd till vart och ett.",
+        "lede": "Du börjar med ett klassiskt korsord med ordlistan påslagen, så att unga lösare kan välja från listan, och med kontroll och avslöjande tillåtna. Vuxna som gillar ett lätt korsord är lika välkomna."
+      },
+      "sampleTitle": "Ett korsord för unga lösare",
+      "sampleText": "Tio ord från skogen med ledtrådar som ett barn kan läsa själv. Använd dem som de är, eller byt till dina egna.",
+      "whyTitle": "Därför gillar barn det",
+      "why1Title": "Ord från deras egen värld",
+      "why1": "Ett korsord om den egna familjen, klassen eller favoritsakerna är mycket roligare än ett om främlingar.",
+      "why2Title": "Hjälp när de behöver den",
+      "why2": "Ordlistan visar alla svar, och via en delad länk kan de kontrollera en bokstav eller avslöja ett ord, gratis.",
+      "why3Title": "På papper eller surfplatta",
+      "why3": "Skriv ut det till bilresan eller en regnig eftermiddag, eller skicka en länk att spela på mobil eller surfplatta.",
+      "faq1Question": "Vilken ålder passar det för?",
+      "faq1Answer": "Alla barn som kan läsa korta ord, ungefär från sex år. Ta korta, välbekanta ord och enkla ledtrådar till de yngsta, och lägg till längre ord när de växer.",
+      "faq2Question": "Hur gör jag det lättare?",
+      "faq2Answer": "Färre ord (8 till 12), korta ledtrådar, ordlistan påslagen och kontroll och avslöjande tillåtna. Ett klassiskt korsord är lättare att läsa än ett rutkorsord.",
+      "faq3Question": "Behöver barnen ett konto för att spela?",
+      "faq3Answer": "Nej. Alla med länken spelar i webbläsaren, gratis och utan att registrera sig.",
+      "faq4Question": "Kan jag ha med mitt barns namn?",
+      "faq4Answer": "Ja, men svar och meddelanden kan läsas av alla som har länken, så håll efternamn, adresser och skolans namn borta från ett korsord du delar."
+    },
+    "gifts": {
+      "metaTitle": "Gör ett födelsedagskorsord – en personlig present",
+      "metaDescription": "Gör ett personligt korsord till en födelsedag, en årsdag eller ett kalas, fullt av minnen och interna skämt, med ett meddelande som visas när det är löst.",
+      "cardTitle": "För presenter och fester",
+      "cardText": "Minnen och interna skämt, med ett meddelande som visas när det är löst.",
+      "hero": {
+        "eyebrow": "Ett korsord i present",
+        "title": "Ett korsord om <mark>någon du tycker om</mark>",
+        "subtitle": "Fyll det med gemensamma minnen, smeknamn och interna skämt, och lämna ett meddelande som visas så fort det är löst.",
+        "lede": "Till födelsedagar, årsdagar, bröllop, ett avtackningskalas på jobbet eller en skattjakt. Meddelandefältet är öppet från början: skriv det de ska få läsa till sist."
+      },
+      "sampleTitle": "Ett födelsedagskorsord",
+      "sampleText": "Ett rutkorsord till en födelsedag, vars meddelande leder till den riktiga presenten. Börja med det och gör det om din person.",
+      "whyTitle": "Därför blir det en fin present",
+      "why1Title": "Bara de kan lösa det",
+      "why1": "Ledtrådar som ”Där vi träffades” eller ”Din första bil” ger ett korsord som ingen annan hade kunnat göra.",
+      "why2Title": "En överraskning på slutet",
+      "why2": "Meddelandet visas när den sista bokstaven är på plats: en hälsning, en gåta eller var presenten är gömd.",
+      "why3Title": "Slå in eller skicka",
+      "why3": "Skriv ut det till ett kort eller en ram, eller skicka en länk som de löser på mobilen, var de än är.",
+      "faq1Question": "Kan jag lägga till ett meddelande som visas när korsordet är löst?",
+      "faq1Answer": "Ja: skriv det under ”Meddelande när det är löst”. Det visas på den delade sidan när korsordet är klart. Det följer med sidan, så det är ingen hemlighet för den som läser sidans kod.",
+      "faq2Question": "Vad är bra ledtrådar till ett personligt korsord?",
+      "faq2Answer": "Stunder som bara ni två känner till: platser, smeknamn, en favoriträtt, namnet på ett husdjur. Blanda in några lätta så att den som löser kommer i gång.",
+      "faq3Question": "Kan jag skriva ut det till ett kort?",
+      "faq3Answer": "Ja, som pdf med rutnät och ledtrådar, och en facitsida om du vill. En utskrift kostar 5 krediter; gratiskrediterna varje månad räcker till två utskrifter eller länkar.",
+      "faq4Question": "Kan ett gäng lösa det tillsammans på en fest?",
+      "faq4Answer": "Dela länken så spelar alla på sin egen mobil, och du ser vem som blev klar och hur snabbt. Eller skriv ut kopior och tävla på papper."
+    },
+    "learners": {
+      "metaTitle": "Gör glosor till korsord – för dig som lär dig språk",
+      "metaDescription": "Gör ett gloskorsord på språket du lär dig: svar på engelska, spanska, japanska eller vilket språk som helst, ledtrådar på svenska. Gratis att göra.",
+      "cardTitle": "För dig som lär dig språk",
+      "cardText": "Nya ord på språket du lär dig, med ledtrådar på ditt eget.",
+      "hero": {
+        "eyebrow": "Glosor som korsord",
+        "title": "Lär dig nya ord med ett <mark>korsord du gjort själv</mark>",
+        "subtitle": "Svaren på språket du lär dig, ledtrådarna på ditt eget eller på det nya. Alla språk och alfabet fungerar.",
+        "lede": "Välj först korsordets språk: det kan vara vilket som helst, inte bara webbplatsens. Ordlistan och kontroll och avslöjande är påslagna från början, så varje misstag blir övning. För elever, lärare och dig som pluggar på egen hand."
+      },
+      "sampleTitle": "Ett gloskorsord",
+      "sampleText": "Tio engelska ord för kläder, med svenska ledtrådar. Börja med dem, eller skriv in glosorna från din egen kurs.",
+      "whyTitle": "Därför fastnar orden",
+      "why1Title": "Plocka fram, inte bara känna igen",
+      "why1": "Att skriva ett ord bokstav för bokstav utifrån betydelsen befäster stavningen mycket bättre än att bocka av en lista.",
+      "why2Title": "Alla språk, alla alfabet",
+      "why2": "Accenter, kyrilliska, arabiska, devanagari, japansk kana: bokstäverna räknas som språket skriver dem.",
+      "why3Title": "Byt korsord med en kompis",
+      "why3": "Gör ett korsord till en klasskamrat eller språkkompis och lös deras. Dela det med en länk.",
+      "faq1Question": "Kan ledtrådarna vara på ett annat språk än svaren?",
+      "faq1Answer": "Ja. Svaren måste vara på korsordets språk; ledtrådarna kan vara på vilket språk som helst. Att översätta från sitt eget språk till det nya är en klassisk övning.",
+      "faq2Question": "Vilka språk kan jag göra korsord på?",
+      "faq2Answer": "Vilket som helst. Webbplatsens 33 språk behåller sina stavningsregler, och alla andra språk delas upp i bokstäver som de skrivs. Välj språket under ”Korsordets språk”.",
+      "faq3Question": "Hur skriver jag bokstäver som mitt tangentbord saknar?",
+      "faq3Answer": "Lägg till ett tangentbord för språket på din mobil eller dator. När du löser ett delat korsord på ett språk som webbplatsen saknar tangentbord för, öppnar ett inmatningsfält enhetens eget tangentbord.",
+      "faq4Question": "Vad ska ett gloskorsord innehålla?",
+      "faq4Answer": "Ord från en lektion eller ett tema, 10 till 20 stycken, vart och ett ett enda ord utan mellanslag. Blanda längderna: långa ord korsar lättare."
     }
   }
 }

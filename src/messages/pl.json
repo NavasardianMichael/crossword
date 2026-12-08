@@ -32,7 +32,9 @@
     "terms": "Zasady",
     "contact": "Kontakt",
     "guides": "Poradniki",
-    "daily": "Krzyżówka dnia"
+    "daily": "Krzyżówka dnia",
+    "create": "Utwórz",
+    "gallery": "Galeria"
   },
   "Errors": {
     "network": "Nie ma połączenia z serwerem. Sprawdź sieć i spróbuj ponownie.",
@@ -58,8 +60,8 @@
     "gotIt": "Rozumiem"
   },
   "Seo": {
-    "homeTitle": "Generator krzyżówek AI — wypróbuj za darmo | Krzyżówki AI",
-    "homeDescription": "Stwórz krzyżówkę albo krzyżówkę szwedzką online w 33 językach. Wybierz temat i poziom, a AI za każdym razem napisze nowe hasła. Pierwsza w miesiącu za darmo.",
+    "homeTitle": "Nowe krzyżówki i szwedzkie z AI, za darmo | Krzyżówki AI",
+    "homeDescription": "Rozwiązuj nowe krzyżówki klasyczne i szwedzkie w 33 językach. Wybierz temat i poziom, a AI za każdym razem napisze nowe hasła. Co miesiąc darmowe kredyty.",
     "keywords": "krzyżówka, krzyżówki online, stwórz krzyżówkę, krzyżówka polska, generator krzyżówek, krzyżówka za darmo, krzyżówka szwedzka, krzyżówka zwierzęta, krzyżówka jedzenie, krzyżówka geografia, krzyżówka historia, krzyżówka nauka, krzyżówka sport",
     "crosswordTitle": "Krzyżówki online — wypróbuj za darmo",
     "crosswordDescription": "Rozwiązuj krzyżówki online pisane przez AI: numerowane hasła poziomo i pionowo, 12 tematów, trzy poziomy trudności. Pierwsza krzyżówka w miesiącu za darmo.",
@@ -95,12 +97,14 @@
     "guidesDescription": "Jak ułożyć krzyżówkę, rozwiązywać ją szybciej, grać w krzyżówki szwedzkie i używać ich na lekcjach: praktyczne poradniki z przykładami haseł.",
     "dailyTitle": "Krzyżówka na dziś – za darmo, nowa codziennie",
     "dailyDescription": "Codziennie nowa krzyżówka, za darmo, bez rejestracji i taka sama dla wszystkich. Nowa o 00:00 UTC. Odpowiedzi do wczorajszej są na tej samej stronie.",
-    "customTitle": "Generator krzyżówek: stwórz krzyżówkę z własnych słów",
-    "customDescription": "Wpisz swoje słowa i hasła, a dostaniesz krzyżówkę lub krzyżówkę szwedzką, w której zmieści się każde słowo, w dowolnym języku. Tworzenie i edycja za darmo.",
+    "customTitle": "Generator krzyżówek: zrób własną krzyżówkę za darmo",
+    "customDescription": "Własna krzyżówka lub szwedzka online za darmo: wpisz słowa i hasła w dowolnym języku, a każde słowo trafi do diagramu. Wydrukuj ją albo udostępnij link.",
     "customEditTitle": "Edytuj swoją krzyżówkę",
     "customPuzzleDescription": "{format, select, scanword {Krzyżówka szwedzka} other {Krzyżówka}} z {count, plural, one {# słowa} few {# słów} many {# słów} other {# słowa}}, ułożona przez autora. Rozwiąż ją za darmo online, na telefonie lub komputerze.",
     "customGalleryTitle": "Krzyżówki ułożone przez graczy — rozwiązuj za darmo",
-    "customGalleryDescription": "Publiczne krzyżówki i panoramy ułożone przez graczy z własnych słów i haseł. Rozwiązuj za darmo w przeglądarce albo ułóż własną."
+    "customGalleryDescription": "Publiczne krzyżówki i panoramy ułożone przez graczy z własnych słów i haseł. Rozwiązuj za darmo w przeglądarce albo ułóż własną.",
+    "ogMakerChip": "Twoje słowa · Dowolny język",
+    "ogMakerAlt": "Krzyżówki AI — ułóż krzyżówkę z własnych słów"
   },
   "Formats": {
     "classic": {
@@ -255,7 +259,8 @@
     "faq6Answer": "Otwórz menu ⋯ nad diagramem i wybierz „Zgłoś hasło”. Gdy trzech różnych graczy zgłosi to samo, zostaje wycofane i już nie wraca.",
     "faqMore": "Wszystkie pytania i odpowiedzi →",
     "faq7Question": "Czy mogę ułożyć krzyżówkę z własnych słów?",
-    "faq7Answer": "Tak, w dowolnym języku: wpisz lub wklej słowa i hasła, a kreator zmieści każde słowo w klasycznej krzyżówce lub krzyżówce szwedzkiej. Układanie i edycja są darmowe; wydruk do PDF albo publikacja jako strona do rozwiązania przez innych kosztuje za każdym razem 5 kredytów, więc darmowe kredyty wystarczą na dwa razy w miesiącu. Tych krzyżówek nie pisze AI."
+    "faq7Answer": "Tak, w dowolnym języku: wpisz lub wklej słowa i hasła, a kreator zmieści każde słowo w klasycznej krzyżówce lub krzyżówce szwedzkiej. Układanie i edycja są darmowe; wydruk do PDF albo publikacja jako strona do rozwiązania przez innych kosztuje za każdym razem 5 kredytów, więc darmowe kredyty wystarczą na dwa razy w miesiącu. Tych krzyżówek nie pisze AI.",
+    "makerLink": "Masz własne słowa? Ułóż własną krzyżówkę"
   },
   "CrosswordPage": {
     "hero": {
@@ -701,6 +706,27 @@
         ]
       },
       {
+        "title": "Własna krzyżówka",
+        "items": [
+          {
+            "question": "Czy mogę ułożyć krzyżówkę z własnych słów?",
+            "answer": "Tak, w kreatorze krzyżówek: wpisz lub wklej słowa i hasła w dowolnym języku, a każde słowo trafi do klasycznej krzyżówki albo szwedzkiej."
+          },
+          {
+            "question": "Ile kosztuje ułożenie własnej krzyżówki?",
+            "answer": "Układanie, edycja i budowanie diagramu są darmowe. Wydruk do PDF albo opublikowana strona kosztuje za każdym razem 5 kredytów, więc 11 darmowych kredytów co miesiąc wystarcza na dwa razy."
+          },
+          {
+            "question": "Czy inni mogą rozwiązać moją krzyżówkę online?",
+            "answer": "Tak: opublikuj ją i udostępnij link. Każdy rozwiąże ją w przeglądarce bez konta. Ty decydujesz, czy można sprawdzać i odkrywać litery (dla nich za darmo), i widzisz ich imiona i czasy."
+          },
+          {
+            "question": "Czym jest galeria?",
+            "answer": "To krzyżówki, które ich autorzy postanowili upublicznić. Zalogowany autor z potwierdzonym adresem e-mail może upublicznić opublikowaną stronę; gdy ma ona co najmniej 10 słów i 3 osoby, które ją rozwiązały, trafia do galerii i wyników wyszukiwania."
+          }
+        ]
+      },
+      {
         "title": "Prywatność",
         "items": [
           {
@@ -928,7 +954,7 @@
   "Custom": {
     "hero": {
       "eyebrow": "Kreator krzyżówek",
-      "title": "Ułóż krzyżówkę z <mark>własnych słów</mark>",
+      "title": "Zrób własną krzyżówkę <mark>za darmo</mark>",
       "subtitle": "Wpisz słowa i hasła, a każde z nich znajdzie miejsce w diagramie, w dowolnym języku.",
       "lede": "Na lekcję, urodziny, quiz drużynowy albo do nauki języka: klasyczna krzyżówka lub szwedzka z twojej listy."
     },
@@ -953,7 +979,8 @@
       "paste": "Wklej listę",
       "upload": "Wgraj plik",
       "new": "Nowa krzyżówka",
-      "saved": "Zapisano na tym urządzeniu"
+      "saved": "Zapisano na tym urządzeniu",
+      "languageHintLearning": "Język, którego się uczysz. Hasła mogą być w twoim."
     },
     "issues": {
       "answerMissing": "Wpisz słowo do tego hasła.",
@@ -1004,7 +1031,8 @@
       "helpHint": "Dla rozwiązujących za darmo. Działa, gdy udostępnisz krzyżówkę.",
       "message": "Wiadomość po rozwiązaniu",
       "messagePlaceholder": "Wszystkiego najlepszego, Aniu!",
-      "messageNote": "Każdy, kto zajrzy do kodu strony, może ją przeczytać, więc nie zdradzaj tu sekretów."
+      "messageNote": "Każdy, kto zajrzy do kodu strony, może ją przeczytać, więc nie zdradzaj tu sekretów.",
+      "messagePlaceholderGift": "Wszystkiego najlepszego, Aniu! Prezent czeka za kanapą."
     },
     "preview": {
       "title": "Twój diagram",
@@ -1065,7 +1093,7 @@
     "faq2Question": "Dlaczego jedno z moich słów się nie mieści?",
     "faq2Answer": "Słowa w diagramie muszą się krzyżować, więc każde potrzebuje litery wspólnej z innym. Dodaj słowo, które je połączy, naciśnij „Przetasuj” albo przełącz na klasyczną krzyżówkę: szwedzka potrzebuje jeszcze miejsca na pole z hasłem przed każdym słowem.",
     "faq3Question": "Gdzie zapisują się moje krzyżówki?",
-    "faq3Answer": "W tej przeglądarce, na tym urządzeniu, na bieżąco podczas pisania. Wyczyszczenie danych przeglądarki je usuwa, a w innej przeglądarce ich nie zobaczysz.",
+    "faq3Answer": "W tej przeglądarce, na bieżąco podczas pisania, a po zalogowaniu także na twoim koncie, więc zobaczysz je na innych urządzeniach. Krzyżówki ułożone przed zalogowaniem trafiają na konto.",
     "faq4Question": "Czy odpowiedź może mieć spację albo łącznik?",
     "faq4Answer": "Nie: każda odpowiedź to jedno słowo z liter, bo w każdym polu mieści się jedna litera. Połącz wyrażenie w jedno słowo (BIAŁYKRUK) albo wybierz zamiast niego pojedyncze słowo.",
     "print": {
@@ -1077,7 +1105,7 @@
       "footer": "Ułóż własną krzyżówkę: {url}"
     },
     "faq5Question": "Ile kosztuje kreator?",
-    "faq5Answer": "Układanie, edycja i budowanie diagramu są darmowe. Wydruk kosztuje 5 kredytów, więc 11 darmowych kredytów, które dostajesz co miesiąc, wystarczy na dwa wydruki.",
+    "faq5Answer": "Układanie, edycja i budowanie diagramu są darmowe. Każdy wydruk do PDF i każda publikacja (strona, którą inni rozwiązują online) kosztuje 5 kredytów, więc 11 darmowych kredytów, które dostajesz co miesiąc, wystarczy na dwa razy.",
     "publish": {
       "title": "Opublikuj krzyżówkę",
       "titleAgain": "Zaktualizuj opublikowaną krzyżówkę",
@@ -1158,6 +1186,133 @@
       "other": "W innych językach",
       "solves": "{count, plural, one {Rozwiązana # raz} few {Rozwiązana # razy} many {Rozwiązana # razy} other {Rozwiązana # razy}}",
       "cta": "Zobacz krzyżówki innych"
+    },
+    "useCases": {
+      "title": "Pomysły na start",
+      "subtitle": "Ten sam kreator, ustawiony pod lekcję, dla dzieci, na prezent albo do nauki języka, a do każdego gotowy przykład.",
+      "sampleCta": "Zacznij od tych słów",
+      "sampleGridLabel": "Przykładowa krzyżówka: {title}",
+      "sampleScanwordNote": "W krzyżówce szwedzkiej hasła są w samym diagramie: w każdym zacieniowanym polu stoi hasło, a strzałka wskazuje, gdzie wpisać odpowiedź.",
+      "moreTitle": "Inne zastosowania kreatora",
+      "toMaker": "Otwórz kreator krzyżówek"
+    }
+  },
+  "CustomUseCases": {
+    "teachers": {
+      "metaTitle": "Generator krzyżówek dla nauczyciela, z rozwiązaniem",
+      "metaDescription": "Ułóż krzyżówkę ze słówek z lekcji z własnej listy: PDF do druku z rozwiązaniem i listą słów albo link, przez który uczniowie rozwiążą ją online.",
+      "cardTitle": "Dla nauczycieli",
+      "cardText": "Słówka z tego tygodnia, karta pracy i rozwiązanie.",
+      "hero": {
+        "eyebrow": "Kreator krzyżówek dla nauczycieli",
+        "title": "Słówka z tego tygodnia w <mark>krzyżówce dla klasy</mark>",
+        "subtitle": "Wklej listę słów z hasłem do każdego, a potem wydrukuj kartę pracy z rozwiązaniem albo wyślij link.",
+        "lede": "Na start jest klasyczna krzyżówka z włączonym rozwiązaniem i listą słów, a sprawdzanie dla uczniów jest wyłączone. Wszystko możesz zmienić. Przyda się też korepetytorom, rodzicom i każdemu, kto prowadzi quiz."
+      },
+      "sampleTitle": "Krzyżówka na lekcję",
+      "sampleText": "Dziesięć słów z lekcji przyrody o kosmosie, z hasłami, jakie napisałby nauczyciel. Zacznij od nich i podmień na swoje.",
+      "whyTitle": "Dlaczego to działa na lekcji",
+      "why1Title": "Twoje słowa, twoje hasła",
+      "why1": "Uczniowie ćwiczą dokładnie te słowa, które były na lekcji, opisane tak, jak je tłumaczono, a nie przypadkową listę.",
+      "why2Title": "Wydrukuj albo udostępnij",
+      "why2": "PDF z diagramem, hasłami, listą słów i stroną z rozwiązaniem albo link, który każdy uczeń rozwiąże na telefonie lub komputerze.",
+      "why3Title": "Każdy przedmiot, każdy język",
+      "why3": "Pojęcia z biologii, postaci historyczne, słówka z języka obcego: zadziała każdy język i alfabet, od 5 do 50 słów.",
+      "faq1Question": "Czy mogę wydrukować krzyżówkę z rozwiązaniem?",
+      "faq1Answer": "Tak. PDF zawiera diagram i hasła dla uczniów, a przy włączonym rozwiązaniu (na tej stronie jest włączone) także ostatnią stronę z rozwiązanym diagramem. Wydruk kosztuje 5 kredytów; 11 darmowych kredytów co miesiąc wystarcza na dwa.",
+      "faq2Question": "Ile słów powinna mieć krzyżówka na lekcję?",
+      "faq2Answer": "Na większość lekcji wystarczy od 10 do 20: dość, żeby poćwiczyć, i nie za dużo, żeby zdążyć na lekcji. Kreator przyjmuje od 5 do 50 słów, a długie słowa krzyżują się łatwiej niż krótkie.",
+      "faq3Question": "Czy uczniowie mogą rozwiązywać online?",
+      "faq3Answer": "Tak: opublikuj krzyżówkę i wyślij link. Uczniowie rozwiązują ją w przeglądarce bez konta, a ty widzisz ich imiona i czasy. Sprawdzanie i odkrywanie są na tej stronie na start wyłączone, żeby praca była samodzielna; możesz je włączyć.",
+      "faq4Question": "Czy mogę użyć krzyżówki w przyszłym roku?",
+      "faq4Answer": "Krzyżówki zapisują się na bieżąco podczas pisania, w tej przeglądarce, a po zalogowaniu także na koncie. Otwórz jedną, zmień kilka słów i znowu ją wydrukuj albo opublikuj."
+    },
+    "kids": {
+      "metaTitle": "Krzyżówki dla dzieci: łatwe, z twoich słów, za darmo",
+      "metaDescription": "Ułóż łatwą krzyżówkę dla dziecka ze słów, które zna: imiona, zwierzaki, ulubione zwierzęta albo słówka z ortografii. Za darmo; wydrukuj lub graj na telefonie.",
+      "cardTitle": "Dla dzieci",
+      "cardText": "Łatwe krzyżówki ze słów, które dziecko zna, i lista słów do pomocy.",
+      "hero": {
+        "eyebrow": "Krzyżówki dla dzieci",
+        "title": "Łatwa krzyżówka ze <mark>znanych słów</mark>",
+        "subtitle": "Imiona przyjaciół, imię domowego zwierzaka, słówka z ortografii z tego tygodnia: wpisz je, każde z prostym hasłem.",
+        "lede": "Na start jest klasyczna krzyżówka z włączoną listą słów, żeby młodzi gracze mogli wybierać z listy, oraz z dozwolonym sprawdzaniem i odkrywaniem. Dorośli, którzy lubią łatwe łamigłówki, też są mile widziani."
+      },
+      "sampleTitle": "Krzyżówka dla najmłodszych",
+      "sampleText": "Dziesięć zwierząt z hasłami, które dziecko samo przeczyta. Zostaw je albo podmień na swoje.",
+      "whyTitle": "Dlaczego dzieci to lubią",
+      "why1Title": "Słowa z ich świata",
+      "why1": "Krzyżówka o własnej rodzinie, klasie czy ulubionych rzeczach to dużo więcej frajdy niż o obcych ludziach.",
+      "why2Title": "Pomoc, kiedy trzeba",
+      "why2": "Lista słów zawiera wszystkie odpowiedzi, a przez link można za darmo sprawdzić literę lub odkryć słowo.",
+      "why3Title": "Na papierze albo na tablecie",
+      "why3": "Wydrukuj na podróż autem albo deszczowe popołudnie albo wyślij link do gry na telefonie lub tablecie.",
+      "faq1Question": "Dla dzieci w jakim wieku?",
+      "faq1Answer": "Dla każdego dziecka, które czyta krótkie słowa, mniej więcej od szóstego roku życia. Najmłodszym daj krótkie, znane słowa i proste hasła, a z czasem dodawaj dłuższe.",
+      "faq2Question": "Jak ułatwić krzyżówkę?",
+      "faq2Answer": "Mniej słów (od 8 do 12), krótkie hasła, włączona lista słów, dozwolone sprawdzanie i odkrywanie. Klasyczną krzyżówkę czyta się łatwiej niż szwedzką.",
+      "faq3Question": "Czy dzieci potrzebują konta, żeby grać?",
+      "faq3Answer": "Nie. Każdy, kto ma link, gra w przeglądarce za darmo i bez rejestracji.",
+      "faq4Question": "Czy mogę wpisać imię mojego dziecka?",
+      "faq4Answer": "Tak, ale odpowiedzi i wiadomości może przeczytać każdy, kto ma link, więc nie wpisuj nazwisk, adresów ani nazwy szkoły do krzyżówki, którą udostępniasz."
+    },
+    "gifts": {
+      "metaTitle": "Krzyżówka na urodziny: osobisty prezent z własnych słów",
+      "metaDescription": "Ułóż osobistą krzyżówkę na urodziny, rocznicę albo imprezę, pełną wspomnień i wspólnych żartów, z wiadomością, która pojawi się po rozwiązaniu.",
+      "cardTitle": "Na prezent i imprezę",
+      "cardText": "Wspomnienia i wspólne żarty, a na końcu wiadomość.",
+      "hero": {
+        "eyebrow": "Krzyżówka na prezent",
+        "title": "Krzyżówka o <mark>bliskiej osobie</mark>",
+        "subtitle": "Wypełnij ją wspólnymi wspomnieniami, przezwiskami i żartami zrozumiałymi tylko dla was i zostaw wiadomość, która pojawi się w chwili rozwiązania.",
+        "lede": "Na urodziny, imieniny, rocznicę, wesele, pożegnanie w pracy albo podchody. Pole wiadomości jest otwarte od początku: napisz, co ta osoba zobaczy na końcu."
+      },
+      "sampleTitle": "Krzyżówka urodzinowa",
+      "sampleText": "Urodzinowa krzyżówka szwedzka, której wiadomość prowadzi do prawdziwego prezentu. Zacznij od niej i dopasuj ją do swojej osoby.",
+      "whyTitle": "Dlaczego to dobry prezent",
+      "why1Title": "Nikt inny takiej nie ma",
+      "why1": "Hasła w stylu „Gdzie się poznaliśmy” albo „Twój pierwszy samochód” tworzą krzyżówkę, której nikt inny by nie ułożył.",
+      "why2Title": "Niespodzianka na koniec",
+      "why2": "Wiadomość pojawia się po wpisaniu ostatniej litery: życzenia, zagadka albo miejsce, gdzie ukryty jest prezent.",
+      "why3Title": "Zapakuj albo wyślij",
+      "why3": "Wydrukuj do kartki lub ramki albo wyślij link, który rozwiąże się na telefonie, gdziekolwiek ta osoba jest.",
+      "faq1Question": "Czy mogę dodać wiadomość, która pojawi się po rozwiązaniu?",
+      "faq1Answer": "Tak: wpisz ją w polu „Wiadomość po rozwiązaniu”. Pojawi się na udostępnionej stronie, gdy krzyżówka będzie rozwiązana. Wiadomość jest częścią strony, więc nie jest tajemnicą dla nikogo, kto zajrzy w jej kod.",
+      "faq2Question": "Jakie hasła sprawdzą się w osobistej krzyżówce?",
+      "faq2Answer": "Chwile, o których wiecie tylko wy dwoje: miejsca, przezwiska, ulubione danie, imię zwierzaka. Dodaj też kilka łatwych, żeby było od czego zacząć.",
+      "faq3Question": "Czy mogę ją wydrukować do kartki?",
+      "faq3Answer": "Tak, jako PDF z diagramem i hasłami, a jeśli chcesz, także ze stroną rozwiązania. Wydruk kosztuje 5 kredytów; darmowe kredyty co miesiąc wystarczą na dwa wydruki lub linki.",
+      "faq4Question": "Czy na imprezie może ją rozwiązywać grupa?",
+      "faq4Answer": "Udostępnij link, a każdy zagra na swoim telefonie, ty zaś zobaczysz, kto skończył i w jakim czasie. Albo wydrukuj kopie i ścigajcie się na papierze."
+    },
+    "learners": {
+      "metaTitle": "Krzyżówka do nauki słówek: angielski i inne języki",
+      "metaDescription": "Ułóż krzyżówkę ze słówek języka, którego się uczysz: odpowiedzi po angielsku, hiszpańsku, japońsku albo w innym języku, hasła po polsku. Za darmo.",
+      "cardTitle": "Dla uczących się języków",
+      "cardText": "Nowe słówka w języku, którego się uczysz, z hasłami w twoim.",
+      "hero": {
+        "eyebrow": "Krzyżówki do nauki słówek",
+        "title": "Ucz się słówek z <mark>własną krzyżówką</mark>",
+        "subtitle": "Odpowiedzi w języku, którego się uczysz, hasła w twoim albo w tamtym. Zadziała każdy język i alfabet.",
+        "lede": "Najpierw wybierz język krzyżówki: może to być dowolny język, nie tylko języki strony. Lista słów, sprawdzanie i odkrywanie są włączone od początku, więc każdy błąd staje się ćwiczeniem. Dla uczniów, nauczycieli i samouków."
+      },
+      "sampleTitle": "Krzyżówka ze słówkami",
+      "sampleText": "Dziesięć angielskich nazw zwierząt z hasłami po polsku. Zacznij od nich albo wpisz słówka z własnego podręcznika.",
+      "whyTitle": "Dlaczego słówka lepiej zostają w głowie",
+      "why1Title": "Przypomnieć, a nie rozpoznać",
+      "why1": "Wpisanie słowa litera po literze na podstawie znaczenia utrwala pisownię dużo lepiej niż odhaczanie go na liście.",
+      "why2Title": "Każdy język, każdy alfabet",
+      "why2": "Znaki diakrytyczne, cyrylica, pismo arabskie, dewanagari, japońska kana: litery liczą się tak, jak zapisuje je dany język.",
+      "why3Title": "Wymieniaj się krzyżówkami",
+      "why3": "Ułóż krzyżówkę dla kogoś z kursu albo partnera językowego i rozwiąż tę, którą ułożył dla ciebie. Udostępniaj linkiem.",
+      "faq1Question": "Czy hasła mogą być w innym języku niż odpowiedzi?",
+      "faq1Answer": "Tak. Odpowiedzi muszą być w języku krzyżówki, a hasła w dowolnym. Tłumaczenie z własnego języka na nowy to klasyczne ćwiczenie.",
+      "faq2Question": "W jakich językach mogę ułożyć krzyżówkę?",
+      "faq2Answer": "W każdym. 33 języki strony zachowują swoje zasady pisowni, a każdy inny język dzieli się na litery tak, jak się go zapisuje. Wybierz go w polu „Język krzyżówki”.",
+      "faq3Question": "Jak wpisać litery, których nie ma na mojej klawiaturze?",
+      "faq3Answer": "Dodaj klawiaturę tego języka w telefonie lub komputerze. Gdy rozwiązujesz udostępnioną krzyżówkę w języku, dla którego strona nie ma klawiatury, pole otworzy klawiaturę twojego urządzenia.",
+      "faq4Question": "Co wpisać do krzyżówki ze słówkami?",
+      "faq4Answer": "Słowa z jednej lekcji lub tematu, od 10 do 20, każde jako jedno słowo bez spacji. Mieszaj długości: długie słowa łatwiej się krzyżują."
     }
   }
 }

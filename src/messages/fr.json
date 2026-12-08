@@ -32,7 +32,9 @@
     "terms": "Conditions",
     "contact": "Contact",
     "guides": "Guides",
-    "daily": "Mots croisés du jour"
+    "daily": "Mots croisés du jour",
+    "create": "Créer",
+    "gallery": "Galerie"
   },
   "Errors": {
     "network": "Impossible de joindre le serveur. Vérifiez la connexion et réessayez.",
@@ -58,8 +60,8 @@
     "gotIt": "Compris"
   },
   "Seo": {
-    "homeTitle": "Générateur de mots croisés, essai gratuit | Mots croisés IA",
-    "homeDescription": "Créez des mots croisés ou fléchés en ligne, en 33 langues. Choisissez thème et niveau : l'IA écrit des définitions inédites. Première grille du mois offerte.",
+    "homeTitle": "Mots croisés et fléchés gratuits, inédits | Mots croisés IA",
+    "homeDescription": "Jouez à des mots croisés et fléchés en ligne, en 33 langues. Choisissez thème et niveau : l'IA écrit des définitions inédites. Crédits offerts chaque mois.",
     "keywords": "mots croisés, faire des mots croisés, créer des mots croisés, mots croisés en ligne, mots croisés gratuits, générateur de mots croisés, mots fléchés, mots croisés animaux, mots croisés nourriture, mots croisés géographie, mots croisés histoire, mots croisés sciences, mots croisés sport",
     "crosswordTitle": "Mots croisés en ligne, à essayer gratuitement",
     "crosswordDescription": "Jouez aux mots croisés en ligne écrits par l'IA : définitions numérotées horizontales et verticales, 12 thèmes, trois niveaux. Première grille du mois offerte.",
@@ -95,12 +97,14 @@
     "guidesDescription": "Comment créer une grille de mots croisés, la résoudre plus vite, jouer aux mots fléchés et s'en servir en classe : guides pratiques et exemples.",
     "dailyTitle": "Mots croisés du jour : gratuits, nouveaux chaque jour",
     "dailyDescription": "Chaque jour, une nouvelle grille de mots croisés classique, gratuite, sans inscription et identique pour tous. Sortie à 00:00 UTC. Réponses d'hier sur la page.",
-    "customTitle": "Créer des mots croisés personnalisés avec vos propres mots",
-    "customDescription": "Saisissez vos mots et vos définitions, et obtenez des mots croisés ou des mots fléchés où chaque mot trouve sa place, dans n'importe quelle langue. Création et modification gratuites.",
+    "customTitle": "Créer des mots croisés gratuits avec vos propres mots",
+    "customDescription": "Créez vos mots croisés ou mots fléchés en ligne, gratuitement : saisissez vos mots et définitions dans n'importe quelle langue, chacun trouve sa place. Imprimez ou partagez.",
     "customEditTitle": "Modifier votre grille",
     "customPuzzleDescription": "Des {format, select, scanword {mots fléchés} other {mots croisés}} de {count, plural, one {# mot} other {# mots}}, créés par leur auteur. À résoudre gratuitement en ligne, sur téléphone ou sur ordinateur.",
     "customGalleryTitle": "Mots croisés créés par les joueurs — à résoudre gratuitement",
-    "customGalleryDescription": "Des mots croisés et mots fléchés publics, créés par des joueurs avec leurs propres mots et définitions. Résolvez-les gratuitement dans le navigateur ou créez les vôtres."
+    "customGalleryDescription": "Des mots croisés et mots fléchés publics, créés par des joueurs avec leurs propres mots et définitions. Résolvez-les gratuitement dans le navigateur ou créez les vôtres.",
+    "ogMakerChip": "Vos mots · Toutes les langues",
+    "ogMakerAlt": "Mots croisés IA : créez des mots croisés avec vos propres mots"
   },
   "Formats": {
     "classic": {
@@ -255,7 +259,8 @@
     "faq6Answer": "Ouvrez le menu ⋯ au-dessus de la grille et choisissez « Signaler une définition ». Quand trois joueurs différents signalent la même, elle est retirée et ne revient plus.",
     "faqMore": "Voir toutes les questions et réponses →",
     "faq7Question": "Puis-je créer des mots croisés avec mes propres mots ?",
-    "faq7Answer": "Oui, dans n'importe quelle langue : tapez ou collez vos mots et vos définitions, et le créateur place chaque mot dans des mots croisés classiques ou des mots fléchés. Créer et modifier est gratuit ; imprimer la grille en PDF ou la publier en ligne pour que d'autres la résolvent coûte 5 crédits à chaque fois : les crédits gratuits en couvrent donc deux par mois. Aucune intelligence artificielle n'écrit ces grilles."
+    "faq7Answer": "Oui, dans n'importe quelle langue : tapez ou collez vos mots et vos définitions, et le créateur place chaque mot dans des mots croisés classiques ou des mots fléchés. Créer et modifier est gratuit ; imprimer la grille en PDF ou la publier en ligne pour que d'autres la résolvent coûte 5 crédits à chaque fois : les crédits gratuits en couvrent donc deux par mois. Aucune intelligence artificielle n'écrit ces grilles.",
+    "makerLink": "Vous avez vos propres mots ? Créez vos mots croisés"
   },
   "CrosswordPage": {
     "hero": {
@@ -702,6 +707,27 @@
         ]
       },
       {
+        "title": "Créer vos propres mots croisés",
+        "items": [
+          {
+            "question": "Puis-je créer des mots croisés avec mes propres mots ?",
+            "answer": "Oui, avec le créateur de mots croisés : tapez ou collez vos mots et vos définitions, dans n'importe quelle langue, et chaque mot trouve sa place dans des mots croisés classiques ou des mots fléchés."
+          },
+          {
+            "question": "Combien coûte la création de mes propres mots croisés ?",
+            "answer": "Créer, modifier et construire la grille ne coûte rien. Chaque impression PDF ou page publiée coûte 5 crédits : les 11 crédits gratuits de chaque mois en couvrent deux."
+          },
+          {
+            "question": "D'autres personnes peuvent-elles résoudre ma grille en ligne ?",
+            "answer": "Oui : publiez-la et partagez le lien. N'importe qui la résout dans le navigateur, sans compte. Vous décidez si les joueurs peuvent vérifier et révéler des lettres (gratuit pour eux), et vous voyez leurs noms et leurs temps."
+          },
+          {
+            "question": "Qu'est-ce que la galerie ?",
+            "answer": "Des grilles que leurs auteurs ont choisi de rendre publiques. Un créateur connecté dont l'e-mail est vérifié peut rendre publique une page publiée ; dès qu'elle compte 10 mots ou plus et 3 joueurs l'ayant résolue, elle apparaît dans la galerie et dans les moteurs de recherche."
+          }
+        ]
+      },
+      {
         "title": "Confidentialité",
         "items": [
           {
@@ -929,7 +955,7 @@
   "Custom": {
     "hero": {
       "eyebrow": "Créateur de mots croisés",
-      "title": "Des mots croisés faits avec <mark>vos propres mots</mark>",
+      "title": "Créez vos propres mots croisés, <mark>gratuitement</mark>",
       "subtitle": "Saisissez vos mots et vos définitions : chacun trouve sa place dans la grille, dans n'importe quelle langue.",
       "lede": "Pour la classe, un anniversaire, un quiz entre collègues ou la langue que vous apprenez : des mots croisés classiques ou des mots fléchés, créés à partir de votre liste."
     },
@@ -954,7 +980,8 @@
       "paste": "Coller une liste",
       "upload": "Importer un fichier",
       "new": "Nouvelle grille",
-      "saved": "Enregistré sur cet appareil"
+      "saved": "Enregistré sur cet appareil",
+      "languageHintLearning": "La langue que vous apprenez. Les définitions peuvent être dans la vôtre."
     },
     "issues": {
       "answerMissing": "Saisissez le mot de cette définition.",
@@ -1005,7 +1032,8 @@
       "helpHint": "Gratuit pour les joueurs. S'applique quand vous partagez la grille.",
       "message": "Message de fin",
       "messagePlaceholder": "Joyeux anniversaire, Anna !",
-      "messageNote": "Toute personne qui regarde le code de la page peut le lire : n'y mettez aucun secret."
+      "messageNote": "Toute personne qui regarde le code de la page peut le lire : n'y mettez aucun secret.",
+      "messagePlaceholderGift": "Joyeux anniversaire, Chloé ! Ton cadeau est caché derrière le canapé."
     },
     "preview": {
       "title": "Votre grille",
@@ -1066,7 +1094,7 @@
     "faq2Question": "Pourquoi l'un de mes mots ne trouve-t-il pas sa place ?",
     "faq2Answer": "Dans une grille, les mots doivent se croiser : chacun a besoin d'une lettre en commun avec un autre. Ajoutez un mot qui fait le lien, appuyez sur Mélanger ou passez aux mots croisés classiques : les mots fléchés demandent en plus la place d'une case de définition devant chaque mot.",
     "faq3Question": "Où mes grilles sont-elles enregistrées ?",
-    "faq3Answer": "Dans ce navigateur, sur cet appareil, au fil de la saisie. Effacer les données du navigateur les supprime, et elles n'apparaissent pas dans un autre navigateur.",
+    "faq3Answer": "Dans ce navigateur, au fil de la saisie, et aussi dans votre compte dès que vous êtes connecté : elles apparaissent alors sur vos autres appareils. Les grilles créées avant la connexion rejoignent le compte.",
     "faq4Question": "Une réponse peut-elle contenir une espace ou un trait d'union ?",
     "faq4Answer": "Non : chaque réponse est un seul mot fait de lettres, car chaque case contient une lettre. Soudez l'expression en un seul mot (POMMEDETERRE) ou choisissez plutôt un mot simple.",
     "print": {
@@ -1078,7 +1106,7 @@
       "footer": "Créez vos propres mots croisés : {url}"
     },
     "faq5Question": "Combien coûte le créateur ?",
-    "faq5Answer": "Créer, modifier et construire la grille ne coûte rien. L'impression coûte 5 crédits : les 11 crédits gratuits que vous recevez chaque mois suffisent donc pour deux impressions.",
+    "faq5Answer": "Créer, modifier et construire la grille ne coûte rien. Chaque impression PDF et chaque publication (une page que d'autres résolvent en ligne) coûte 5 crédits : les 11 crédits gratuits de chaque mois en couvrent donc deux.",
     "publish": {
       "title": "Publier votre grille",
       "titleAgain": "Mettre à jour votre grille publiée",
@@ -1159,6 +1187,133 @@
       "other": "Dans d'autres langues",
       "solves": "{count, plural, one {Résolue # fois} other {Résolue # fois}}",
       "cta": "Voir les grilles des autres"
+    },
+    "useCases": {
+      "title": "Des idées pour commencer",
+      "subtitle": "Le même outil, réglé pour une classe, pour les enfants, pour un cadeau ou pour une nouvelle langue, chaque fois avec un exemple pour démarrer.",
+      "sampleCta": "Partir de ces mots",
+      "sampleGridLabel": "Grille d'exemple : {title}",
+      "sampleScanwordNote": "Dans des mots fléchés, les définitions sont dans la grille : chaque case grisée contient une définition, et sa flèche indique où écrire la réponse.",
+      "moreTitle": "D'autres façons d'utiliser l'outil",
+      "toMaker": "Ouvrir le créateur de mots croisés"
+    }
+  },
+  "CustomUseCases": {
+    "teachers": {
+      "metaTitle": "Mots croisés pour enseignants : gratuits, avec corrigé",
+      "metaDescription": "Créez des mots croisés de vocabulaire pour votre classe avec votre liste : un PDF à imprimer avec corrigé et liste des mots, ou un lien à résoudre en ligne.",
+      "cardTitle": "Pour les enseignants",
+      "cardText": "Le vocabulaire de la semaine, une fiche à imprimer et son corrigé.",
+      "hero": {
+        "eyebrow": "Mots croisés pour enseignants",
+        "title": "Transformez le vocabulaire de la semaine en <mark>mots croisés pour la classe</mark>",
+        "subtitle": "Collez votre liste de vocabulaire avec une définition par mot, puis imprimez une fiche avec son corrigé ou envoyez un lien.",
+        "lede": "La grille démarre en mots croisés classiques, corrigé et liste des mots activés, vérification désactivée pour les élèves. Tout se modifie. Tout aussi pratique pour le soutien scolaire, les parents ou l'animation d'un quiz."
+      },
+      "sampleTitle": "Des mots croisés pensés pour un cours",
+      "sampleText": "Dix mots d'un cours de sciences, avec les définitions qu'écrirait un enseignant. Partez de là et remplacez-les par les vôtres.",
+      "whyTitle": "Pourquoi ça marche en classe",
+      "why1Title": "Vos mots, vos définitions",
+      "why1": "Les élèves révisent exactement les mots vus en cours, définis comme vous les avez expliqués, pas une liste prise au hasard.",
+      "why2Title": "À imprimer ou à partager",
+      "why2": "Un PDF avec la grille, les définitions, la liste des mots et une page de corrigé, ou un lien que chaque élève résout sur téléphone ou sur ordinateur.",
+      "why3Title": "Toutes les matières, toutes les langues",
+      "why3": "Termes scientifiques, personnages historiques, vocabulaire d'une langue étrangère : toutes les langues et tous les alphabets fonctionnent, de 5 à 50 mots.",
+      "faq1Question": "Peut-on imprimer des mots croisés avec le corrigé ?",
+      "faq1Answer": "Oui. Le PDF contient la grille et les définitions pour les élèves et, si le corrigé est activé (il l'est sur cette page), une dernière page avec la grille remplie. Une impression coûte 5 crédits ; les 11 crédits gratuits de chaque mois en couvrent deux.",
+      "faq2Question": "Combien de mots mettre dans une grille pour la classe ?",
+      "faq2Answer": "Entre 10 et 20 convient à la plupart des séances : assez pour s'entraîner, assez peu pour finir en classe. L'outil accepte de 5 à 50 mots, et les mots longs se croisent plus facilement que les courts.",
+      "faq3Question": "Les élèves peuvent-ils la résoudre en ligne ?",
+      "faq3Answer": "Oui : publiez la grille et partagez le lien. Les élèves la résolvent dans le navigateur, sans compte, et vous voyez leurs noms et leurs temps. Sur cette page, vérifier et révéler sont désactivés au départ pour que le travail vienne d'eux ; vous pouvez les activer.",
+      "faq4Question": "Puis-je réutiliser une grille l'année suivante ?",
+      "faq4Answer": "Vos grilles sont enregistrées au fil de la saisie, dans ce navigateur, et dans votre compte une fois connecté. Ouvrez-en une, changez quelques mots, puis imprimez-la ou publiez-la à nouveau."
+    },
+    "kids": {
+      "metaTitle": "Mots croisés pour enfants : grilles faciles avec vos mots",
+      "metaDescription": "Créez des mots croisés faciles pour enfants avec des mots qu'ils connaissent : prénoms, animaux, mots de la dictée. Gratuit ; à imprimer ou sur tablette.",
+      "cardTitle": "Pour les enfants",
+      "cardText": "Des grilles faciles avec des mots qu'ils connaissent, et la liste des mots pour les aider.",
+      "hero": {
+        "eyebrow": "Mots croisés pour enfants",
+        "title": "Des mots croisés faciles avec <mark>des mots qu'ils connaissent</mark>",
+        "subtitle": "Les prénoms des copains, le chat de la maison, les mots de la dictée : tapez-les avec une définition toute simple.",
+        "lede": "La grille démarre en mots croisés classiques avec la liste des mots, pour que les plus jeunes puissent choisir, et avec vérifier et révéler autorisés. Les grands qui aiment les grilles faciles sont aussi les bienvenus."
+      },
+      "sampleTitle": "Une grille pour les petits",
+      "sampleText": "Dix animaux avec des définitions qu'un enfant peut lire. Gardez-les telles quelles ou remplacez-les par les vôtres.",
+      "whyTitle": "Pourquoi les enfants adorent",
+      "why1Title": "Des mots de leur monde",
+      "why1": "Une grille sur leur famille, leur classe ou leurs choses préférées est bien plus amusante qu'une grille sur des inconnus.",
+      "why2Title": "De l'aide au bon moment",
+      "why2": "La liste des mots affiche toutes les réponses et, avec un lien partagé, ils peuvent vérifier une lettre ou révéler un mot, gratuitement.",
+      "why3Title": "Sur papier ou sur tablette",
+      "why3": "Imprimez-la pour un trajet en voiture ou un après-midi pluvieux, ou envoyez un lien pour jouer sur téléphone ou tablette.",
+      "faq1Question": "Pour quel âge ?",
+      "faq1Answer": "Pour tout enfant qui sait lire des mots courts, à partir de six ans environ. Choisissez des mots courts et familiers et des définitions simples pour les plus petits, puis ajoutez des mots plus longs en grandissant.",
+      "faq2Question": "Comment la rendre plus facile ?",
+      "faq2Answer": "Moins de mots (8 à 12), des définitions courtes, la liste des mots activée, et vérifier et révéler autorisés. Des mots croisés classiques se lisent plus facilement que des mots fléchés.",
+      "faq3Question": "Les enfants ont-ils besoin d'un compte pour jouer ?",
+      "faq3Answer": "Non. Toute personne qui a le lien joue dans le navigateur, gratuitement, sans inscription.",
+      "faq4Question": "Puis-je y mettre le prénom de mon enfant ?",
+      "faq4Answer": "Oui, mais les réponses et les messages sont lisibles par toute personne qui a le lien : n'y mettez ni nom de famille, ni adresse, ni nom d'école si vous la partagez."
+    },
+    "gifts": {
+      "metaTitle": "Mots croisés personnalisés : un cadeau d'anniversaire",
+      "metaDescription": "Créez des mots croisés personnalisés pour un anniversaire, une fête ou un mariage, pleins de souvenirs et de clins d'œil, avec un message final.",
+      "cardTitle": "Pour les cadeaux et les fêtes",
+      "cardText": "Souvenirs et clins d'œil, avec un message qui s'affiche une fois la grille finie.",
+      "hero": {
+        "eyebrow": "Des mots croisés en cadeau",
+        "title": "Des mots croisés sur <mark>quelqu'un que vous aimez</mark>",
+        "subtitle": "Remplissez la grille de souvenirs, de surnoms et de blagues entre vous, et laissez un message qui s'affiche dès qu'elle est résolue.",
+        "lede": "Pour un anniversaire, des noces, un mariage, un pot de départ ou une chasse au trésor. Le champ du message est ouvert d'emblée : écrivez ce que la personne lira à la fin."
+      },
+      "sampleTitle": "Une grille d'anniversaire",
+      "sampleText": "Des mots fléchés d'anniversaire dont le message mène au vrai cadeau. Partez de là et adaptez-les à la personne.",
+      "whyTitle": "Pourquoi c'est un beau cadeau",
+      "why1Title": "Elle seule peut la résoudre",
+      "why1": "Des définitions comme « Là où on s'est rencontrés » ou « Ta première voiture » donnent une grille que personne d'autre n'aurait pu faire.",
+      "why2Title": "Une surprise à la fin",
+      "why2": "Le message s'affiche quand la dernière lettre est posée : des vœux, une devinette ou la cachette du cadeau.",
+      "why3Title": "À offrir ou à envoyer",
+      "why3": "Imprimez-la pour une carte ou un cadre, ou envoyez un lien à résoudre sur téléphone, où que la personne soit.",
+      "faq1Question": "Puis-je ajouter un message qui s'affiche une fois la grille résolue ?",
+      "faq1Answer": "Oui : écrivez-le dans « Message de fin ». Il s'affiche sur la page partagée quand la grille est complète. Il voyage avec la page : ce n'est donc pas un secret pour qui lit le code de la page.",
+      "faq2Question": "Quelles définitions pour des mots croisés personnalisés ?",
+      "faq2Answer": "Des moments que vous seuls connaissez : des lieux, des surnoms, un plat préféré, le nom d'un animal. Glissez-en quelques faciles pour lancer la personne.",
+      "faq3Question": "Puis-je l'imprimer pour une carte ?",
+      "faq3Answer": "Oui, en PDF avec la grille et les définitions, et une page de corrigé si vous voulez. Une impression coûte 5 crédits ; les crédits gratuits de chaque mois couvrent deux impressions ou liens.",
+      "faq4Question": "Un groupe peut-il la résoudre pendant une fête ?",
+      "faq4Answer": "Partagez le lien : chacun joue sur son téléphone, et vous voyez qui a fini et en combien de temps. Ou imprimez des copies et faites la course sur papier."
+    },
+    "learners": {
+      "metaTitle": "Mots croisés de vocabulaire pour apprendre une langue",
+      "metaDescription": "Créez des mots croisés de vocabulaire dans la langue que vous apprenez : réponses en anglais, espagnol, japonais ou toute autre langue, définitions en français.",
+      "cardTitle": "Pour apprendre une langue",
+      "cardText": "Des mots nouveaux dans la langue que vous apprenez, avec des définitions dans la vôtre.",
+      "hero": {
+        "eyebrow": "Mots croisés de vocabulaire",
+        "title": "Apprenez de nouveaux mots avec <mark>vos propres mots croisés</mark>",
+        "subtitle": "Les réponses dans la langue que vous apprenez, les définitions dans la vôtre ou dans celle-là. Toutes les langues et tous les alphabets fonctionnent.",
+        "lede": "Choisissez d'abord la langue de la grille : n'importe laquelle, pas seulement celles du site. La liste des mots, vérifier et révéler sont activés au départ, pour que chaque erreur devienne un exercice. Pour les élèves, les enseignants et les autodidactes."
+      },
+      "sampleTitle": "Une grille de vocabulaire",
+      "sampleText": "Dix mots anglais pour parler de nourriture, avec des définitions en français. Partez de là, ou mettez les mots de votre propre cours.",
+      "whyTitle": "Pourquoi les mots restent",
+      "why1Title": "Retrouver, pas seulement reconnaître",
+      "why1": "Écrire un mot lettre par lettre à partir de son sens fixe son orthographe bien mieux que le cocher dans une liste.",
+      "why2Title": "Toutes les langues, tous les alphabets",
+      "why2": "Accents, cyrillique, arabe, devanagari, kana japonais : les lettres sont comptées comme chaque langue les écrit.",
+      "why3Title": "Échangez des grilles",
+      "why3": "Créez une grille pour un camarade ou un partenaire d'échange linguistique, et résolvez la sienne. Partagez-la avec un lien.",
+      "faq1Question": "Les définitions peuvent-elles être dans une autre langue que les réponses ?",
+      "faq1Answer": "Oui. Les réponses doivent être dans la langue de la grille ; les définitions peuvent être dans n'importe quelle langue. Traduire de sa langue vers la nouvelle est un exercice classique.",
+      "faq2Question": "Dans quelles langues puis-je créer des mots croisés ?",
+      "faq2Answer": "Dans toutes. Les 33 langues du site gardent leurs règles d'orthographe, et toute autre langue est découpée en lettres telle qu'elle s'écrit. Choisissez-la sous « Langue de la grille ».",
+      "faq3Question": "Comment taper des lettres absentes de mon clavier ?",
+      "faq3Answer": "Ajoutez un clavier pour cette langue sur votre téléphone ou votre ordinateur. Quand vous résolvez une grille partagée dans une langue pour laquelle le site n'a pas de clavier, un champ ouvre le clavier de votre appareil.",
+      "faq4Question": "Que mettre dans des mots croisés de vocabulaire ?",
+      "faq4Answer": "Les mots d'une même leçon ou d'un même thème, de 10 à 20, chacun en un seul mot, sans espace. Variez les longueurs : les mots longs se croisent plus facilement."
     }
   }
 }

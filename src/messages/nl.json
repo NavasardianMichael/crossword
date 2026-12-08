@@ -32,7 +32,9 @@
     "terms": "Voorwaarden",
     "contact": "Contact",
     "guides": "Gidsen",
-    "daily": "Kruiswoord van de dag"
+    "daily": "Kruiswoord van de dag",
+    "create": "Zelf maken",
+    "gallery": "Galerij"
   },
   "Errors": {
     "network": "De server is niet bereikbaar. Controleer je verbinding en probeer het opnieuw.",
@@ -58,8 +60,8 @@
     "gotIt": "Begrepen"
   },
   "Seo": {
-    "homeTitle": "Kruiswoordpuzzel maken, gratis te proberen | Kruiswoord AI",
-    "homeDescription": "Maak online een kruiswoordpuzzel of Zweedse puzzel in 33 talen. Kies onderwerp en niveau; AI schrijft steeds nieuwe hints. Je eerste puzzel per maand is gratis.",
+    "homeTitle": "Kruiswoordpuzzels en Zweedse puzzels gratis | Kruiswoord AI",
+    "homeDescription": "Speel steeds nieuwe kruiswoordpuzzels en Zweedse puzzels online, in 33 talen. Kies onderwerp en niveau; AI schrijft verse hints. Elke maand gratis credits.",
     "keywords": "kruiswoordpuzzel, kruiswoordpuzzel maken, Nederlandse kruiswoordpuzzel, kruiswoordraadsel, gratis kruiswoordpuzzel, Zweedse puzzel, kruiswoordpuzzel dieren, kruiswoordpuzzel eten, kruiswoordpuzzel aardrijkskunde, kruiswoordpuzzel geschiedenis, kruiswoordpuzzel wetenschap, kruiswoordpuzzel sport",
     "crosswordTitle": "Kruiswoordpuzzel online, gratis te proberen",
     "crosswordDescription": "Speel AI-kruiswoordpuzzels online: genummerde hints horizontaal en verticaal, 12 onderwerpen, drie niveaus. Je eerste puzzel per maand is gratis.",
@@ -95,12 +97,14 @@
     "guidesDescription": "Zo maak je een kruiswoordpuzzel, los je hem sneller op, speel je Zweedse puzzels en gebruik je puzzels in de les: praktische gidsen met voorbeelden.",
     "dailyTitle": "Kruiswoordpuzzel van vandaag: gratis, elke dag nieuw",
     "dailyDescription": "Elke dag een nieuwe klassieke kruiswoordpuzzel, gratis, zonder account, voor iedereen dezelfde. Nieuw om 00:00 UTC. Antwoorden van gisteren op dezelfde pagina.",
-    "customTitle": "Zelf een kruiswoordpuzzel maken met je eigen woorden",
-    "customDescription": "Typ je woorden en hints en krijg een kruiswoordpuzzel of Zweedse puzzel waarin elk woord een plek heeft, in elke taal. Gratis maken en aanpassen.",
+    "customTitle": "Zelf een kruiswoordpuzzel maken – gratis, met eigen woorden",
+    "customDescription": "Maak gratis online je eigen kruiswoordpuzzel of Zweedse puzzel: typ je woorden en hints in elke taal, en elk woord krijgt een plek in het raster. Print hem of deel een link.",
     "customEditTitle": "Je kruiswoordpuzzel aanpassen",
     "customPuzzleDescription": "Een zelfgemaakte {format, select, scanword {Zweedse puzzel} other {kruiswoordpuzzel}} met {count, plural, one {# woord} other {# woorden}}. Los hem gratis online op, op je telefoon of computer.",
     "customGalleryTitle": "Puzzels gemaakt door spelers — gratis oplossen",
-    "customGalleryDescription": "Openbare kruiswoordpuzzels en zweedse puzzels, gemaakt door spelers met hun eigen woorden en omschrijvingen. Los ze gratis op in je browser of maak er zelf een."
+    "customGalleryDescription": "Openbare kruiswoordpuzzels en zweedse puzzels, gemaakt door spelers met hun eigen woorden en omschrijvingen. Los ze gratis op in je browser of maak er zelf een.",
+    "ogMakerChip": "Jouw woorden · Elke taal",
+    "ogMakerAlt": "Kruiswoord AI — maak een kruiswoordpuzzel met je eigen woorden"
   },
   "Formats": {
     "classic": {
@@ -255,7 +259,8 @@
     "faq6Answer": "Open het menu ⋯ boven het raster en kies “Meld een hint”. Als drie verschillende spelers dezelfde hint melden, gaat hij met pensioen en komt hij niet terug.",
     "faqMore": "Alle vragen en antwoorden →",
     "faq7Question": "Kan ik een kruiswoordpuzzel maken met mijn eigen woorden?",
-    "faq7Answer": "Ja, in elke taal: typ of plak je woorden en hints, en elk woord krijgt een plek in een klassieke kruiswoordpuzzel of een Zweedse puzzel. Maken en bewerken is gratis; afdrukken als pdf of publiceren als pagina die anderen kunnen oplossen kost elke keer 5 credits, dus de gratis credits zijn genoeg voor twee per maand. Deze puzzels worden niet door AI geschreven."
+    "faq7Answer": "Ja, in elke taal: typ of plak je woorden en hints, en elk woord krijgt een plek in een klassieke kruiswoordpuzzel of een Zweedse puzzel. Maken en bewerken is gratis; afdrukken als pdf of publiceren als pagina die anderen kunnen oplossen kost elke keer 5 credits, dus de gratis credits zijn genoeg voor twee per maand. Deze puzzels worden niet door AI geschreven.",
+    "makerLink": "Heb je zelf woorden in gedachten? Maak je eigen kruiswoordpuzzel"
   },
   "CrosswordPage": {
     "hero": {
@@ -702,6 +707,27 @@
         ]
       },
       {
+        "title": "Je eigen kruiswoordpuzzel maken",
+        "items": [
+          {
+            "question": "Kan ik een kruiswoordpuzzel maken met mijn eigen woorden?",
+            "answer": "Ja, met de puzzelmaker: typ of plak je woorden en hints, in elke taal, en elk woord krijgt een plek in een klassieke kruiswoordpuzzel of een Zweedse puzzel."
+          },
+          {
+            "question": "Wat kost het om zelf een kruiswoordpuzzel te maken?",
+            "answer": "Maken, bewerken en het raster bouwen zijn gratis. Een pdf-afdruk of een gepubliceerde pagina kost elke keer 5 credits, dus de 11 gratis credits per maand zijn goed voor twee."
+          },
+          {
+            "question": "Kunnen anderen mijn kruiswoordpuzzel online oplossen?",
+            "answer": "Ja: publiceer hem en deel de link. Iedereen lost hem op in de browser zonder account. Jij bepaalt of ze letters mogen controleren en tonen (gratis voor hen), en je ziet hun namen en tijden."
+          },
+          {
+            "question": "Wat is de galerij?",
+            "answer": "Kruiswoordpuzzels die hun makers openbaar hebben gemaakt. Wie ingelogd is met een bevestigd e-mailadres, kan een gepubliceerde pagina openbaar maken; zodra die 10 of meer woorden en 3 oplossers heeft, verschijnt hij in de galerij en in zoekresultaten."
+          }
+        ]
+      },
+      {
         "title": "Privacy",
         "items": [
           {
@@ -929,7 +955,7 @@
   "Custom": {
     "hero": {
       "eyebrow": "Kruiswoordpuzzel maken",
-      "title": "Maak een kruiswoordpuzzel met <mark>je eigen woorden</mark>",
+      "title": "Zelf een kruiswoordpuzzel maken, <mark>gratis</mark>",
       "subtitle": "Typ je woorden en hints, en elk woord krijgt een plek in het raster, in welke taal dan ook.",
       "lede": "Voor de klas, een verjaardag, een teamquiz of de taal die je aan het leren bent: een klassieke kruiswoordpuzzel of een Zweedse puzzel, gemaakt van jouw lijst."
     },
@@ -954,7 +980,8 @@
       "paste": "Lijst plakken",
       "upload": "Bestand uploaden",
       "new": "Nieuwe puzzel",
-      "saved": "Bewaard op dit apparaat"
+      "saved": "Bewaard op dit apparaat",
+      "languageHintLearning": "De taal die je leert. De hints mogen in je eigen taal."
     },
     "issues": {
       "answerMissing": "Typ het woord bij deze hint.",
@@ -1005,7 +1032,8 @@
       "helpHint": "Gratis voor hen. Geldt zodra je de puzzel deelt.",
       "message": "Bericht na het oplossen",
       "messagePlaceholder": "Gefeliciteerd, Anna!",
-      "messageNote": "Wie de code van de pagina bekijkt, kan het lezen, dus zet er geen geheimen in."
+      "messageNote": "Wie de code van de pagina bekijkt, kan het lezen, dus zet er geen geheimen in.",
+      "messagePlaceholderGift": "Gefeliciteerd, Anna! Je cadeautje ligt achter de bank."
     },
     "preview": {
       "title": "Je raster",
@@ -1066,7 +1094,7 @@
     "faq2Question": "Waarom past een van mijn woorden niet?",
     "faq2Answer": "Woorden in een raster moeten elkaar kruisen, dus elk woord heeft een letter nodig die het met een ander deelt. Voeg een woord toe dat de verbinding legt, druk op Husselen of kies de klassieke kruiswoordpuzzel: een Zweedse puzzel heeft voor elk woord ook ruimte nodig voor een hintvakje.",
     "faq3Question": "Waar worden mijn kruiswoordpuzzels bewaard?",
-    "faq3Answer": "In deze browser, op dit apparaat, terwijl je typt. Als je de browsergegevens wist, zijn ze weg, en in een andere browser verschijnen ze niet.",
+    "faq3Answer": "In deze browser, terwijl je typt, en zodra je inlogt ook in je account, zodat ze op je andere apparaten verschijnen. Puzzels die je maakte voordat je inlogde, gaan mee naar je account.",
     "faq4Question": "Mag een antwoord een spatie of een streepje bevatten?",
     "faq4Answer": "Nee: elk antwoord is één woord van letters, want elk vakje bevat één letter. Schrijf een uitdrukking aan elkaar (TOTZIENS) of kies een los woord.",
     "print": {
@@ -1078,7 +1106,7 @@
       "footer": "Maak je eigen kruiswoordpuzzel: {url}"
     },
     "faq5Question": "Wat kost de puzzelmaker?",
-    "faq5Answer": "Maken, bewerken en het raster bouwen zijn gratis. Afdrukken kost 5 credits, dus met de 11 gratis credits die je elke maand krijgt, kun je twee keer afdrukken.",
+    "faq5Answer": "Maken, bewerken en het raster bouwen zijn gratis. Elke pdf-afdruk en elke publicatie (een pagina die anderen online oplossen) kost 5 credits, dus de 11 gratis credits die je elke maand krijgt, zijn goed voor twee.",
     "publish": {
       "title": "Je puzzel publiceren",
       "titleAgain": "Je gepubliceerde puzzel bijwerken",
@@ -1159,6 +1187,133 @@
       "other": "In andere talen",
       "solves": "{count, plural, one {# keer opgelost} other {# keer opgelost}}",
       "cta": "Puzzels van anderen bekijken"
+    },
+    "useCases": {
+      "title": "Ideeën om mee te beginnen",
+      "subtitle": "Dezelfde maker, ingesteld voor de klas, voor kinderen, als cadeau of voor een nieuwe taal, elk met een voorbeeld om mee te starten.",
+      "sampleCta": "Begin met deze woorden",
+      "sampleGridLabel": "Voorbeeldpuzzel: {title}",
+      "sampleScanwordNote": "In een Zweedse puzzel staan de hints in het raster: elk grijs vakje bevat een hint, en het pijltje wijst naar het antwoord.",
+      "moreTitle": "Meer manieren om de maker te gebruiken",
+      "toMaker": "Naar de puzzelmaker"
+    }
+  },
+  "CustomUseCases": {
+    "teachers": {
+      "metaTitle": "Kruiswoordpuzzel maken voor de klas, met oplossingen",
+      "metaDescription": "Maak van je woordenlijst een kruiswoordpuzzel voor je klas: een pdf-werkblad met oplossingen en woordenlijst, of een link die leerlingen online oplossen.",
+      "cardTitle": "Voor leerkrachten",
+      "cardText": "De woorden van deze week, een werkblad om te printen en de oplossingen erbij.",
+      "hero": {
+        "eyebrow": "Kruiswoordpuzzels voor leerkrachten",
+        "title": "Maak van de woorden van deze week een <mark>puzzel voor de klas</mark>",
+        "subtitle": "Plak je woordenlijst met een hint per woord en print een werkblad met oplossingen, of stuur een link.",
+        "lede": "Je begint met een klassieke kruiswoordpuzzel, met oplossingen en woordenlijst aan en controleren voor puzzelaars uit. Pas alles aan zoals je wilt. Net zo handig voor bijlesdocenten, ouders en iedereen die een quiz organiseert."
+      },
+      "sampleTitle": "Een kruiswoordpuzzel voor de les",
+      "sampleText": "Tien woorden uit een aardrijkskundeles over water, met de hints die een leerkracht zou geven. Begin ermee en zet je eigen woorden erin.",
+      "whyTitle": "Waarom het werkt in de klas",
+      "why1Title": "Jouw woorden, jouw hints",
+      "why1": "Leerlingen oefenen precies de woorden die jij hebt behandeld, uitgelegd zoals jij ze uitlegde, geen willekeurige lijst.",
+      "why2Title": "Printen of delen",
+      "why2": "Een pdf met het raster, de hints, een woordenlijst en een pagina met oplossingen, of een link die elke leerling op telefoon of computer oplost.",
+      "why3Title": "Elk vak, elke taal",
+      "why3": "Begrippen uit biologie, figuren uit de geschiedenis, woordjes in een vreemde taal: elke taal en elk alfabet werkt, met 5 tot 50 woorden.",
+      "faq1Question": "Kan ik een kruiswoordpuzzel met oplossingen printen?",
+      "faq1Answer": "Ja. De pdf bevat het raster en de hints voor leerlingen en, als de oplossingen aan staan (op deze pagina is dat zo), een laatste pagina met het ingevulde raster. Printen kost 5 credits; de 11 gratis credits per maand zijn goed voor twee keer.",
+      "faq2Question": "Hoeveel woorden moet een klassenpuzzel hebben?",
+      "faq2Answer": "Tussen de 10 en 20 past bij de meeste lessen: genoeg om te oefenen en kort genoeg om in de les af te maken. De maker neemt er 5 tot 50, en lange woorden kruisen makkelijker dan korte.",
+      "faq3Question": "Kunnen leerlingen de puzzel online oplossen?",
+      "faq3Answer": "Ja: publiceer hem en deel de link. Leerlingen lossen hem op in de browser zonder account, en jij ziet hun namen en tijden. Controleren en tonen staan op deze pagina eerst uit, zodat het werk echt van hen is; je kunt ze aanzetten.",
+      "faq4Question": "Kan ik een puzzel volgend jaar opnieuw gebruiken?",
+      "faq4Answer": "Je puzzels worden bewaard terwijl je typt, in deze browser en, zodra je inlogt, in je account. Open er een, verander een paar woorden en print of publiceer hem opnieuw."
+    },
+    "kids": {
+      "metaTitle": "Kruiswoordpuzzel voor kinderen maken, met eigen woorden",
+      "metaDescription": "Maak een makkelijke kruiswoordpuzzel voor kinderen met woorden die ze kennen: namen, huisdieren of spellingwoorden. Gratis; print hem of speel op een tablet.",
+      "cardTitle": "Voor kinderen",
+      "cardText": "Makkelijke puzzels met woorden die een kind kent, en een woordenlijst als hulp.",
+      "hero": {
+        "eyebrow": "Kruiswoordpuzzels voor kinderen",
+        "title": "Een makkelijke puzzel met <mark>woorden die ze kennen</mark>",
+        "subtitle": "De namen van vriendjes, het huisdier, de spellingwoorden van deze week: typ ze in met een simpele hint per woord.",
+        "lede": "Je begint met een klassieke kruiswoordpuzzel met de woordenlijst aan, zodat jonge puzzelaars uit de lijst kunnen kiezen, en met controleren en tonen toegestaan. Volwassenen die van een makkelijke puzzel houden, zijn ook welkom."
+      },
+      "sampleTitle": "Een puzzel voor jonge puzzelaars",
+      "sampleText": "Tien soorten fruit met hints die een kind zelf kan lezen. Gebruik ze zoals ze zijn of zet je eigen woorden erin.",
+      "whyTitle": "Waarom kinderen het leuk vinden",
+      "why1Title": "Woorden uit hun eigen wereld",
+      "why1": "Een puzzel over hun eigen familie, klas of lievelingsdingen is veel leuker dan een over onbekenden.",
+      "why2Title": "Hulp als het nodig is",
+      "why2": "De woordenlijst toont alle antwoorden, en via een gedeelde link kunnen ze gratis een letter controleren of een woord tonen.",
+      "why3Title": "Op papier of op een tablet",
+      "why3": "Print hem voor een lange autorit of een regenachtige middag, of stuur een link om op een telefoon of tablet te spelen.",
+      "faq1Question": "Voor welke leeftijd is dit?",
+      "faq1Answer": "Voor elk kind dat korte woorden kan lezen, ongeveer vanaf zes jaar. Kies voor de jongsten korte, bekende woorden en simpele hints, en voeg langere woorden toe naarmate ze groter worden.",
+      "faq2Question": "Hoe maak ik hem makkelijker?",
+      "faq2Answer": "Minder woorden (8 tot 12), korte hints, de woordenlijst aan, en controleren en tonen toegestaan. Een klassieke kruiswoordpuzzel leest makkelijker dan een Zweedse puzzel.",
+      "faq3Question": "Hebben kinderen een account nodig om te spelen?",
+      "faq3Answer": "Nee. Iedereen met de link speelt gratis in de browser, zonder aanmelden.",
+      "faq4Question": "Kan ik de naam van mijn kind erin zetten?",
+      "faq4Answer": "Ja, maar antwoorden en berichten zijn te lezen voor iedereen met de link, dus laat achternamen, adressen en de naam van de school weg uit een puzzel die je deelt."
+    },
+    "gifts": {
+      "metaTitle": "Verjaardagspuzzel maken: een persoonlijk cadeau",
+      "metaDescription": "Maak een persoonlijke kruiswoordpuzzel voor een verjaardag of jubileum, vol herinneringen en onderonsjes, met een bericht dat verschijnt als hij is opgelost.",
+      "cardTitle": "Voor cadeaus en feestjes",
+      "cardText": "Herinneringen en onderonsjes, met een bericht dat verschijnt als hij is opgelost.",
+      "hero": {
+        "eyebrow": "Een kruiswoordpuzzel als cadeau",
+        "title": "Een kruiswoordpuzzel over <mark>iemand van wie je houdt</mark>",
+        "subtitle": "Vul hem met gedeelde herinneringen, bijnamen en grapjes die alleen jullie snappen, en laat een bericht achter dat verschijnt zodra hij is opgelost.",
+        "lede": "Voor verjaardagen, jubilea, bruiloften, een afscheid op het werk of een speurtocht. Het berichtveld staat meteen open: schrijf wat ze aan het eind te zien krijgen."
+      },
+      "sampleTitle": "Een verjaardagspuzzel",
+      "sampleText": "Een Zweedse puzzel voor een verjaardag, met een bericht dat de puzzelaar naar het echte cadeau stuurt. Begin ermee en maak hem over jouw persoon.",
+      "whyTitle": "Waarom het een mooi cadeau is",
+      "why1Title": "Alleen zij kunnen hem oplossen",
+      "why1": "Hints als “Waar we elkaar ontmoetten” of “Je eerste auto” maken een puzzel die niemand anders had kunnen maken.",
+      "why2Title": "Een verrassing aan het eind",
+      "why2": "Het bericht verschijnt zodra de laatste letter staat: een felicitatie, een raadsel of de plek waar het cadeau verstopt ligt.",
+      "why3Title": "Inpakken of versturen",
+      "why3": "Print hem voor een kaart of een lijstje, of stuur een link die ze op hun telefoon oplossen, waar ze ook zijn.",
+      "faq1Question": "Kan ik een bericht toevoegen dat verschijnt als hij is opgelost?",
+      "faq1Answer": "Ja: schrijf het bij “Bericht na het oplossen”. Het verschijnt op de gedeelde pagina zodra de puzzel af is. Het zit in de pagina zelf, dus het is geen geheim voor wie de code van de pagina bekijkt.",
+      "faq2Question": "Wat zijn goede hints voor een persoonlijke puzzel?",
+      "faq2Answer": "Momenten die alleen jullie tweeën kennen: plekken, bijnamen, een lievelingsgerecht, de naam van een huisdier. Doe er een paar makkelijke tussen, zodat de puzzelaar op gang komt.",
+      "faq3Question": "Kan ik hem printen voor in een kaart?",
+      "faq3Answer": "Ja, als pdf met het raster en de hints, en als je wilt een pagina met oplossingen. Printen kost 5 credits; de gratis credits van elke maand zijn goed voor twee afdrukken of links.",
+      "faq4Question": "Kan een groep hem samen oplossen op een feestje?",
+      "faq4Answer": "Deel de link, dan speelt iedereen op zijn eigen telefoon en zie jij wie klaar is en hoe snel. Of print kopieën en houd een wedstrijdje op papier."
+    },
+    "learners": {
+      "metaTitle": "Woordjes leren met een zelfgemaakte kruiswoordpuzzel",
+      "metaDescription": "Maak een kruiswoordpuzzel in de taal die je leert: antwoorden in het Engels, Frans, Japans of welke taal ook, hints in het Nederlands. Gratis te maken.",
+      "cardTitle": "Voor taalleerders",
+      "cardText": "Nieuwe woorden in de taal die je leert, met hints in je eigen taal.",
+      "hero": {
+        "eyebrow": "Kruiswoordpuzzels om woordjes te leren",
+        "title": "Leer nieuwe woorden met een <mark>puzzel die je zelf maakte</mark>",
+        "subtitle": "Antwoorden in de taal die je leert, hints in je eigen taal of in die nieuwe. Elke taal en elk alfabet werkt.",
+        "lede": "Kies eerst de taal van de puzzel: dat kan elke taal zijn, niet alleen die van de site. De woordenlijst en controleren en tonen staan meteen aan, zodat elke fout oefening wordt. Voor leerlingen, docenten en zelfstudie."
+      },
+      "sampleTitle": "Een woordjespuzzel",
+      "sampleText": "Tien Engelse woorden over het weer, met Nederlandse hints. Begin ermee of zet de woorden uit je eigen lesboek erin.",
+      "whyTitle": "Waarom woorden zo blijven hangen",
+      "why1Title": "Ophalen, niet alleen herkennen",
+      "why1": "Een woord letter voor letter opschrijven vanuit de betekenis prent de spelling veel beter in dan het afvinken van een lijstje.",
+      "why2Title": "Elke taal, elk alfabet",
+      "why2": "Accenten, cyrillisch, Arabisch, devanagari, Japanse kana: letters worden geteld zoals de taal ze schrijft.",
+      "why3Title": "Ruil puzzels met een maatje",
+      "why3": "Maak een puzzel voor een klasgenoot of taalmaatje en los die van hem of haar op. Delen gaat met een link.",
+      "faq1Question": "Mogen de hints in een andere taal zijn dan de antwoorden?",
+      "faq1Answer": "Ja. De antwoorden moeten in de taal van de puzzel zijn; de hints mogen in elke taal. Vertalen van je eigen taal naar de nieuwe is een klassieke oefening.",
+      "faq2Question": "In welke talen kan ik een kruiswoordpuzzel maken?",
+      "faq2Answer": "In elke taal. De 33 talen van de site houden hun spellingsregels, en elke andere taal wordt in letters verdeeld zoals hij geschreven wordt. Kies hem bij “Taal van de puzzel”.",
+      "faq3Question": "Hoe typ ik letters die niet op mijn toetsenbord staan?",
+      "faq3Answer": "Voeg op je telefoon of computer een toetsenbord voor die taal toe. Los je een gedeelde puzzel op in een taal waarvoor de site geen toetsenbord heeft, dan opent een invoerveld het toetsenbord van je eigen apparaat.",
+      "faq4Question": "Wat zet je in een woordjespuzzel?",
+      "faq4Answer": "Woorden uit één les of thema, 10 tot 20 stuks, elk één woord zonder spaties. Wissel de lengtes af: lange woorden kruisen makkelijker."
     }
   }
 }

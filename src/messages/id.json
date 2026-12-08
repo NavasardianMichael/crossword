@@ -32,7 +32,9 @@
     "terms": "Ketentuan",
     "contact": "Kontak",
     "guides": "Panduan",
-    "daily": "TTS harian"
+    "daily": "TTS harian",
+    "create": "Buat",
+    "gallery": "Galeri"
   },
   "Errors": {
     "network": "Server tidak terjangkau. Periksa koneksi lalu coba lagi.",
@@ -58,8 +60,8 @@
     "gotIt": "Mengerti"
   },
   "Seo": {
-    "homeTitle": "Buat teka-teki silang online, gratis dicoba | Teka-Teki Silang AI",
-    "homeDescription": "Buat teka-teki silang atau silang Swedia online dalam 33 bahasa. Pilih topik dan tingkat, AI menulis petunjuk baru setiap kali. TTS pertama tiap bulan gratis.",
+    "homeTitle": "TTS & Silang Swedia Gratis Selalu Baru | Teka-Teki Silang AI",
+    "homeDescription": "Main teka-teki silang dan silang Swedia online dalam 33 bahasa. Pilih topik dan tingkat, AI menulis petunjuk baru setiap kali. Kredit gratis tiap bulan.",
     "keywords": "teka teki silang, teka-teki silang, buat teka teki silang, membuat teka-teki silang, TTS online, TTS gratis, generator teka teki silang, silang Swedia, teka teki silang hewan, teka teki silang makanan, teka teki silang geografi, teka teki silang sejarah, teka teki silang sains, teka teki silang olahraga",
     "crosswordTitle": "Teka-teki silang online, gratis dicoba",
     "crosswordDescription": "Main teka-teki silang online buatan AI: petunjuk bernomor mendatar dan menurun, 12 topik, tiga tingkat kesulitan. TTS pertama setiap bulan gratis.",
@@ -95,12 +97,14 @@
     "guidesDescription": "Cara membuat teka-teki silang, mengisinya lebih cepat, bermain silang Swedia, dan memakainya di kelas: panduan praktis dengan contoh petunjuk.",
     "dailyTitle": "TTS Harian — Teka-Teki Silang Gratis, Baru Tiap Hari",
     "dailyDescription": "Mainkan teka-teki silang klasik gratis setiap hari, terbit pukul 00:00 UTC dan sama untuk semua orang. Tanpa daftar. Jawaban kemarin ada di halaman yang sama.",
-    "customTitle": "Buat TTS sendiri dari kata-katamu, gratis",
-    "customDescription": "Ketik kata dan petunjukmu, lalu dapatkan teka-teki silang atau silang Swedia dengan semua kata terpasang, dalam bahasa apa pun. Gratis dibuat dan diedit.",
+    "customTitle": "Buat Teka-Teki Silang Sendiri Online, Gratis",
+    "customDescription": "Buat TTS atau silang Swedia sendiri secara online, gratis: ketik kata dan petunjukmu dalam bahasa apa pun, semua kata masuk ke kisi. Cetak atau bagikan tautan.",
     "customEditTitle": "Edit teka-teki silangmu",
     "customPuzzleDescription": "{format, select, scanword {Silang Swedia} other {Teka-teki silang}} berisi {count, plural, other {# kata}}, dibuat sendiri oleh pembuatnya. Selesaikan gratis secara online, di ponsel atau komputer.",
     "customGalleryTitle": "Teka-teki silang buatan pemain — gratis dimainkan",
-    "customGalleryDescription": "Teka-teki silang dan scanword publik buatan pemain dengan kata dan petunjuk mereka sendiri. Mainkan gratis di peramban, atau buat sendiri."
+    "customGalleryDescription": "Teka-teki silang dan scanword publik buatan pemain dengan kata dan petunjuk mereka sendiri. Mainkan gratis di peramban, atau buat sendiri.",
+    "ogMakerChip": "Kata-katamu · Bahasa apa pun",
+    "ogMakerAlt": "Teka-Teki Silang AI — buat teka-teki silang dari kata-katamu sendiri"
   },
   "Formats": {
     "classic": {
@@ -255,7 +259,8 @@
     "faq6Answer": "Buka menu ⋯ di atas kisi dan pilih «Laporkan petunjuk». Setelah tiga pemain berbeda melaporkan petunjuk yang sama, petunjuk itu dipensiunkan dan tidak muncul lagi.",
     "faqMore": "Lihat semua pertanyaan dan jawaban →",
     "faq7Question": "Bisakah aku membuat teka-teki silang dari kata-kataku sendiri?",
-    "faq7Answer": "Bisa, dalam bahasa apa pun: ketik atau tempel kata dan petunjukmu, lalu pembuat TTS memasang setiap kata ke dalam teka-teki silang klasik atau silang Swedia. Membuat dan mengedit itu gratis; mencetaknya sebagai PDF atau menerbitkannya sebagai halaman untuk diselesaikan orang lain memakai 5 kredit setiap kali, jadi kredit gratis cukup untuk dua kali sebulan. Teka-teki ini tidak ditulis oleh kecerdasan buatan."
+    "faq7Answer": "Bisa, dalam bahasa apa pun: ketik atau tempel kata dan petunjukmu, lalu pembuat TTS memasang setiap kata ke dalam teka-teki silang klasik atau silang Swedia. Membuat dan mengedit itu gratis; mencetaknya sebagai PDF atau menerbitkannya sebagai halaman untuk diselesaikan orang lain memakai 5 kredit setiap kali, jadi kredit gratis cukup untuk dua kali sebulan. Teka-teki ini tidak ditulis oleh kecerdasan buatan.",
+    "makerLink": "Punya kata-kata sendiri? Buat teka-teki silangmu sendiri"
   },
   "CrosswordPage": {
     "hero": {
@@ -702,6 +707,27 @@
         ]
       },
       {
+        "title": "Membuat teka-teki silang sendiri",
+        "items": [
+          {
+            "question": "Bisakah aku membuat teka-teki silang dari kata-kataku sendiri?",
+            "answer": "Bisa, dengan pembuat teka-teki silang: ketik atau tempel kata dan petunjukmu, dalam bahasa apa pun, dan setiap kata dipasang ke teka-teki silang klasik atau silang Swedia."
+          },
+          {
+            "question": "Berapa biaya membuat teka-teki silang sendiri?",
+            "answer": "Membuat, mengubah, dan menyusun kisi itu gratis. Setiap cetak PDF atau halaman yang diterbitkan butuh 5 kredit, jadi 11 kredit gratis tiap bulan cukup untuk dua kali."
+          },
+          {
+            "question": "Bisakah orang lain mengisi teka-teki silangku secara online?",
+            "answer": "Bisa: terbitkan lalu bagikan tautannya. Siapa pun bisa mengisinya di peramban tanpa akun. Kamu yang menentukan apakah mereka boleh memeriksa dan membuka huruf (gratis bagi mereka), dan kamu melihat nama serta waktu mereka."
+          },
+          {
+            "question": "Apa itu galeri?",
+            "answer": "Teka-teki silang yang dijadikan publik oleh pembuatnya. Pembuat yang sudah masuk dengan email terverifikasi bisa menjadikan halaman terbitannya publik; begitu berisi 10 kata atau lebih dan sudah diisi 3 orang, teka-teki itu muncul di galeri dan di hasil pencarian."
+          }
+        ]
+      },
+      {
         "title": "Privasi",
         "items": [
           {
@@ -929,7 +955,7 @@
   "Custom": {
     "hero": {
       "eyebrow": "Pembuat teka-teki silang",
-      "title": "Buat teka-teki silang dari <mark>kata-katamu sendiri</mark>",
+      "title": "Buat <mark>teka-teki silang sendiri</mark>, gratis",
       "subtitle": "Ketik kata dan petunjukmu, dan setiap kata mendapat tempat di kisi, dalam bahasa apa pun.",
       "lede": "Untuk kelas, ulang tahun, kuis tim, atau bahasa yang sedang kamu pelajari: teka-teki silang klasik atau silang Swedia, dibuat dari daftarmu."
     },
@@ -954,7 +980,8 @@
       "paste": "Tempel daftar",
       "upload": "Unggah file",
       "new": "Teka-teki baru",
-      "saved": "Tersimpan di perangkat ini"
+      "saved": "Tersimpan di perangkat ini",
+      "languageHintLearning": "Bahasa yang sedang kamu pelajari. Petunjuknya boleh dalam bahasamu."
     },
     "issues": {
       "answerMissing": "Ketik kata untuk petunjuk ini.",
@@ -1005,7 +1032,8 @@
       "helpHint": "Gratis bagi mereka. Berlaku saat kamu membagikan teka-tekinya.",
       "message": "Pesan setelah selesai",
       "messagePlaceholder": "Selamat ulang tahun, Ani!",
-      "messageNote": "Siapa pun yang melihat kode halaman bisa membacanya, jadi jangan tulis rahasia di sini."
+      "messageNote": "Siapa pun yang melihat kode halaman bisa membacanya, jadi jangan tulis rahasia di sini.",
+      "messagePlaceholderGift": "Selamat ulang tahun, Ani! Kadomu disembunyikan di balik sofa."
     },
     "preview": {
       "title": "Kisimu",
@@ -1066,7 +1094,7 @@
     "faq2Question": "Kenapa salah satu kataku tidak muat?",
     "faq2Answer": "Kata-kata di kisi harus saling bersilangan, jadi setiap kata perlu satu huruf yang sama dengan kata lain. Tambah kata penghubung, tekan Acak, atau beralih ke teka-teki silang klasik: silang Swedia juga butuh ruang untuk kotak petunjuk di depan setiap kata.",
     "faq3Question": "Di mana teka-teki silangku disimpan?",
-    "faq3Answer": "Di peramban ini, di perangkat ini, langsung saat kamu mengetik. Menghapus data peramban akan ikut menghapusnya, dan teka-teki itu tidak muncul di peramban lain.",
+    "faq3Answer": "Di peramban ini selagi kamu mengetik, dan setelah kamu masuk, juga di akunmu, sehingga muncul di perangkatmu yang lain. Teka-teki yang dibuat sebelum masuk ikut pindah ke akun.",
     "faq4Question": "Bolehkah jawaban berisi spasi atau tanda hubung?",
     "faq4Answer": "Tidak: setiap jawaban adalah satu kata yang terdiri dari huruf, karena setiap kotak berisi satu huruf. Gabungkan frasa menjadi satu kata (RUMAHSAKIT) atau pilih satu kata saja.",
     "print": {
@@ -1078,7 +1106,7 @@
       "footer": "Buat teka-teki silangmu sendiri: {url}"
     },
     "faq5Question": "Berapa biaya pembuat TTS?",
-    "faq5Answer": "Membuat, mengubah, dan menyusun kisi itu gratis. Mencetak butuh 5 kredit, jadi 11 kredit gratis yang kamu dapat setiap bulan cukup untuk dua kali cetak.",
+    "faq5Answer": "Membuat, mengubah, dan menyusun kisi itu gratis. Setiap cetak PDF dan setiap terbit (halaman yang diisi orang lain secara online) butuh 5 kredit, jadi 11 kredit gratis yang kamu dapat tiap bulan cukup untuk dua kali.",
     "publish": {
       "title": "Terbitkan teka-tekimu",
       "titleAgain": "Perbarui teka-teki yang sudah terbit",
@@ -1159,6 +1187,133 @@
       "other": "Dalam bahasa lain",
       "solves": "{count, plural, other {Diselesaikan # kali}}",
       "cta": "Lihat teka-teki buatan orang lain"
+    },
+    "useCases": {
+      "title": "Ide untuk memulai",
+      "subtitle": "Pembuat yang sama, sudah disiapkan untuk kelas, anak-anak, kado, atau bahasa baru, masing-masing dengan contoh untuk memulai.",
+      "sampleCta": "Mulai dengan kata-kata ini",
+      "sampleGridLabel": "Contoh teka-teki silang: {title}",
+      "sampleScanwordNote": "Di silang Swedia, petunjuk ada di dalam kisi: setiap kotak berarsir berisi petunjuk, dan panahnya menunjuk ke jawaban.",
+      "moreTitle": "Cara lain memakai pembuat TTS",
+      "toMaker": "Buka pembuat teka-teki silang"
+    }
+  },
+  "CustomUseCases": {
+    "teachers": {
+      "metaTitle": "Pembuat TTS untuk Guru, Gratis, dengan Kunci Jawaban",
+      "metaDescription": "Buat TTS kosakata untuk kelasmu dari daftar katamu sendiri: PDF siap cetak dengan kunci jawaban dan bank kata, atau tautan yang diisi siswa secara online.",
+      "cardTitle": "Untuk guru",
+      "cardText": "Kosakata minggu ini, lembar siap cetak, dan kunci jawaban.",
+      "hero": {
+        "eyebrow": "Pembuat teka-teki silang untuk guru",
+        "title": "Jadikan kosakata minggu ini <mark>TTS untuk kelas</mark>",
+        "subtitle": "Tempel daftar kosakatamu beserta petunjuk untuk tiap kata, lalu cetak lembar kerja dengan kunci jawaban atau kirim tautannya.",
+        "lede": "Di halaman ini kamu mulai dengan teka-teki silang klasik, kunci jawaban dan bank kata menyala, dan fitur periksa dimatikan untuk pemain. Semuanya bisa diubah. Sama praktisnya untuk guru les, orang tua, dan siapa pun yang mengadakan kuis."
+      },
+      "sampleTitle": "Teka-teki silang untuk pelajaran",
+      "sampleText": "Sepuluh kata dari pelajaran IPA, dengan petunjuk seperti yang ditulis guru. Mulai dari sini, lalu ganti dengan kata-katamu.",
+      "whyTitle": "Kenapa cocok untuk kelas",
+      "why1Title": "Kata-katamu, petunjukmu",
+      "why1": "Siswa berlatih tepat dengan kata yang kamu ajarkan, dijelaskan dengan caramu menjelaskannya, bukan daftar acak.",
+      "why2Title": "Cetak atau bagikan",
+      "why2": "PDF berisi kisi, petunjuk, bank kata, dan halaman kunci jawaban, atau tautan yang diisi tiap siswa di ponsel atau komputer.",
+      "why3Title": "Mata pelajaran apa pun, bahasa apa pun",
+      "why3": "Istilah IPA, tokoh sejarah, kosakata bahasa asing: bahasa dan aksara apa pun bisa, dengan 5 sampai 50 kata.",
+      "faq1Question": "Bisakah aku mencetak TTS dengan kunci jawaban?",
+      "faq1Answer": "Bisa. PDF-nya berisi kisi dan petunjuk untuk siswa, dan kalau kunci jawaban menyala (di halaman ini sudah menyala), halaman terakhirnya berisi kisi yang sudah terisi. Sekali cetak butuh 5 kredit; 11 kredit gratis tiap bulan cukup untuk dua kali.",
+      "faq2Question": "Berapa banyak kata yang pas untuk TTS di kelas?",
+      "faq2Answer": "Antara 10 dan 20 cocok untuk kebanyakan pelajaran: cukup untuk berlatih, cukup singkat untuk selesai di kelas. Pembuat ini menerima 5 sampai 50 kata, dan kata panjang lebih mudah bersilangan daripada kata pendek.",
+      "faq3Question": "Bisakah siswa mengerjakannya online?",
+      "faq3Answer": "Bisa: terbitkan lalu bagikan tautannya. Siswa mengisinya di peramban tanpa akun, dan kamu melihat nama serta waktu mereka. Di halaman ini periksa dan buka dimatikan sejak awal, supaya hasilnya murni kerja mereka; kamu bisa menyalakannya.",
+      "faq4Question": "Bisakah TTS ini dipakai lagi tahun depan?",
+      "faq4Answer": "Teka-teki silangmu tersimpan selagi kamu mengetik, di peramban ini, dan di akunmu setelah kamu masuk. Buka salah satunya, ganti beberapa kata, lalu cetak atau terbitkan lagi."
+    },
+    "kids": {
+      "metaTitle": "Pembuat TTS Anak: Teka-Teki Mudah dari Kata-katamu",
+      "metaDescription": "Buat TTS mudah untuk anak dengan kata yang mereka kenal: nama, hewan kesayangan, atau kata latihan mengeja. Gratis dibuat; cetak atau main di HP.",
+      "cardTitle": "Untuk anak-anak",
+      "cardText": "TTS mudah dengan kata yang dikenal anak, plus bank kata sebagai bantuan.",
+      "hero": {
+        "eyebrow": "Teka-teki silang untuk anak",
+        "title": "TTS mudah dari <mark>kata yang mereka kenal</mark>",
+        "subtitle": "Nama teman-temannya, kucing di rumah, kata latihan mengeja minggu ini: ketik semuanya, masing-masing dengan petunjuk sederhana.",
+        "lede": "Di halaman ini kamu mulai dengan teka-teki silang klasik dan bank kata menyala, jadi pemain cilik bisa memilih dari daftar, serta periksa dan buka diizinkan. Orang dewasa yang suka teka-teki ringan juga dipersilakan."
+      },
+      "sampleTitle": "Teka-teki silang untuk pemain cilik",
+      "sampleText": "Sepuluh hewan dengan petunjuk yang bisa dibaca anak. Pakai apa adanya, atau ganti dengan kata-katamu.",
+      "whyTitle": "Kenapa anak-anak suka",
+      "why1Title": "Kata dari dunia mereka",
+      "why1": "Teka-teki tentang keluarga, kelas, atau hal kesukaan mereka sendiri jauh lebih seru daripada tentang orang yang tak dikenal.",
+      "why2Title": "Bantuan saat dibutuhkan",
+      "why2": "Bank kata memuat semua jawaban, dan lewat tautan yang dibagikan mereka bisa memeriksa huruf atau membuka kata, gratis.",
+      "why3Title": "Di kertas atau di tablet",
+      "why3": "Cetak untuk perjalanan mudik atau sore yang hujan, atau kirim tautan untuk dimainkan di ponsel atau tablet.",
+      "faq1Question": "Untuk usia berapa?",
+      "faq1Answer": "Untuk anak yang sudah bisa membaca kata-kata pendek, kira-kira mulai usia enam tahun. Pakai kata pendek yang akrab dan petunjuk sederhana untuk yang paling kecil, lalu tambahkan kata yang lebih panjang seiring mereka besar.",
+      "faq2Question": "Bagaimana supaya lebih mudah?",
+      "faq2Answer": "Lebih sedikit kata (8 sampai 12), petunjuk singkat, bank kata menyala, serta periksa dan buka diizinkan. Teka-teki silang klasik lebih mudah dibaca daripada silang Swedia.",
+      "faq3Question": "Apakah anak perlu akun untuk bermain?",
+      "faq3Answer": "Tidak. Siapa pun yang punya tautannya bisa memainkannya di peramban, gratis, tanpa mendaftar.",
+      "faq4Question": "Bolehkah aku memasukkan nama anakku?",
+      "faq4Answer": "Boleh, tetapi jawaban dan pesan bisa dibaca siapa pun yang punya tautannya, jadi jangan masukkan nama keluarga, alamat, atau nama sekolah ke teka-teki yang kamu bagikan."
+    },
+    "gifts": {
+      "metaTitle": "Buat TTS Ulang Tahun: Kado Teka-Teki yang Personal",
+      "metaDescription": "Buat teka-teki silang pribadi untuk ulang tahun, hari jadi, atau pesta, penuh kenangan dan lelucon kalian, dengan pesan yang muncul saat teka-tekinya selesai.",
+      "cardTitle": "Untuk kado dan pesta",
+      "cardText": "Kenangan dan lelucon kalian, dengan pesan yang muncul saat selesai.",
+      "hero": {
+        "eyebrow": "Teka-teki silang sebagai kado",
+        "title": "Teka-teki silang tentang <mark>orang yang kamu sayangi</mark>",
+        "subtitle": "Isi dengan kenangan bersama, nama panggilan, dan lelucon kalian, lalu tinggalkan pesan yang muncul begitu teka-tekinya terpecahkan.",
+        "lede": "Untuk ulang tahun, hari jadi, pernikahan, perpisahan di kantor, atau perburuan harta karun. Kolom pesan sudah terbuka sejak awal: tulis apa yang akan mereka lihat di akhir."
+      },
+      "sampleTitle": "Teka-teki silang ulang tahun",
+      "sampleText": "Silang Swedia ulang tahun yang pesannya mengantar pemain ke kado sungguhan. Mulai dari sini dan sesuaikan dengan orang istimewamu.",
+      "whyTitle": "Kenapa jadi kado yang bagus",
+      "why1Title": "Hanya dia yang bisa menjawab",
+      "why1": "Petunjuk seperti «Tempat kita pertama bertemu» atau «Motor pertamamu» menghasilkan teka-teki yang tak bisa dibuat orang lain.",
+      "why2Title": "Kejutan di akhir",
+      "why2": "Pesan muncul saat huruf terakhir terisi: ucapan ulang tahun, teka-teki, atau tempat kado disembunyikan.",
+      "why3Title": "Bungkus atau kirim",
+      "why3": "Cetak untuk kartu atau bingkai, atau kirim tautan yang bisa dia isi di ponsel, di mana pun dia berada.",
+      "faq1Question": "Bisakah aku menambahkan pesan yang muncul saat teka-teki selesai?",
+      "faq1Answer": "Bisa: tulis di «Pesan setelah selesai». Pesan itu muncul di halaman yang dibagikan begitu teka-tekinya lengkap. Pesan ikut bersama halaman, jadi bukan rahasia bagi siapa pun yang membaca kode halaman.",
+      "faq2Question": "Petunjuk seperti apa yang bagus untuk TTS pribadi?",
+      "faq2Answer": "Momen yang hanya kalian berdua tahu: tempat, nama panggilan, makanan favorit, nama hewan peliharaan. Selipkan beberapa yang mudah supaya pemain bisa mulai.",
+      "faq3Question": "Bisakah aku mencetaknya untuk kartu?",
+      "faq3Answer": "Bisa, sebagai PDF dengan kisi dan petunjuk, plus halaman kunci jawaban kalau mau. Sekali cetak butuh 5 kredit; kredit gratis tiap bulan cukup untuk dua cetakan atau tautan.",
+      "faq4Question": "Bisakah teka-teki ini diisi beramai-ramai di pesta?",
+      "faq4Answer": "Bagikan tautannya dan semua orang bermain di ponsel masing-masing, dan kamu melihat siapa yang selesai dan seberapa cepat. Atau cetak beberapa lembar dan berlomba di atas kertas."
+    },
+    "learners": {
+      "metaTitle": "Pembuat TTS Kosakata untuk Belajar Bahasa Asing",
+      "metaDescription": "Buat TTS kosakata dalam bahasa yang sedang kamu pelajari: jawaban dalam bahasa Inggris, Jepang, Arab, atau bahasa lain, petunjuk dalam bahasamu. Gratis dibuat.",
+      "cardTitle": "Untuk pelajar bahasa",
+      "cardText": "Kata baru dalam bahasa yang kamu pelajari, dengan petunjuk dalam bahasamu.",
+      "hero": {
+        "eyebrow": "Teka-teki silang kosakata",
+        "title": "Hafalkan kata baru lewat <mark>TTS buatanmu sendiri</mark>",
+        "subtitle": "Jawaban dalam bahasa yang kamu pelajari, petunjuk dalam bahasamu atau bahasa itu. Bahasa dan aksara apa pun bisa.",
+        "lede": "Pilih dulu bahasa teka-tekinya: boleh bahasa apa saja, tidak hanya bahasa situs ini. Bank kata serta periksa dan buka menyala sejak awal, jadi setiap kesalahan menjadi latihan. Untuk siswa, guru, dan yang belajar sendiri."
+      },
+      "sampleTitle": "Teka-teki silang kosakata",
+      "sampleText": "Sepuluh kata bahasa Inggris tentang makanan, dengan petunjuk berbahasa Indonesia. Mulai dari sini, atau masukkan kata dari kursusmu sendiri.",
+      "whyTitle": "Kenapa kata jadi lebih melekat",
+      "why1Title": "Mengingat, bukan sekadar mengenali",
+      "why1": "Menulis kata huruf demi huruf dari artinya menanamkan ejaannya jauh lebih kuat daripada mencentangnya di daftar.",
+      "why2Title": "Bahasa apa pun, aksara apa pun",
+      "why2": "Huruf beraksen, Kiril, Arab, Dewanagari, kana Jepang: huruf dihitung sesuai cara bahasa itu menulisnya.",
+      "why3Title": "Bertukar teka-teki dengan teman",
+      "why3": "Buat teka-teki silang untuk teman sekelas atau teman belajar bahasa, lalu isi buatannya. Bagikan lewat tautan.",
+      "faq1Question": "Bolehkah petunjuknya dalam bahasa yang berbeda dari jawabannya?",
+      "faq1Answer": "Boleh. Jawaban harus dalam bahasa teka-tekinya; petunjuk boleh dalam bahasa apa pun. Menerjemahkan dari bahasamu ke bahasa baru adalah latihan klasik.",
+      "faq2Question": "Dalam bahasa apa saja aku bisa membuat TTS?",
+      "faq2Answer": "Bahasa apa pun. Ke-33 bahasa situs ini tetap memakai aturan ejaannya, dan bahasa lain dipecah menjadi huruf persis seperti tulisannya. Pilih di «Bahasa teka-teki».",
+      "faq3Question": "Bagaimana mengetik huruf yang tidak ada di papan ketikku?",
+      "faq3Answer": "Tambahkan papan ketik untuk bahasa itu di ponsel atau komputermu. Saat kamu mengisi teka-teki yang dibagikan dalam bahasa yang tidak punya papan ketik di situs ini, sebuah kolom membuka papan ketik bawaan perangkatmu.",
+      "faq4Question": "Apa yang sebaiknya dimasukkan ke TTS kosakata?",
+      "faq4Answer": "Kata dari satu pelajaran atau tema, 10 sampai 20 kata, masing-masing satu kata tanpa spasi. Campur panjangnya: kata panjang lebih mudah bersilangan."
     }
   }
 }

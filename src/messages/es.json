@@ -32,7 +32,9 @@
     "terms": "Condiciones",
     "contact": "Contacto",
     "guides": "Guías",
-    "daily": "Crucigrama del día"
+    "daily": "Crucigrama del día",
+    "create": "Crear",
+    "gallery": "Galería"
   },
   "Errors": {
     "network": "No se puede contactar con el servidor. Revisa tu conexión e inténtalo de nuevo.",
@@ -58,8 +60,8 @@
     "gotIt": "Entendido"
   },
   "Seo": {
-    "homeTitle": "Crea crucigramas con IA, pruébalo gratis | Crucigramas IA",
-    "homeDescription": "Crea un crucigrama o un autodefinido online en 33 idiomas. Elige tema y dificultad, y la IA escribe definiciones nuevas cada vez. El primero del mes es gratis.",
+    "homeTitle": "Crucigramas y autodefinidos gratis y nuevos | Crucigramas IA",
+    "homeDescription": "Juega crucigramas y autodefinidos online en 33 idiomas. Elige tema y dificultad, y la IA escribe definiciones nuevas cada vez. Créditos gratis cada mes.",
     "keywords": "crucigrama, crucigramas, hacer un crucigrama, hacer crucigramas, crear un crucigrama, crear crucigrama, crucigrama online, crucigrama gratis, generador de crucigramas, autodefinido, crucigrama de animales, crucigrama de comida, crucigrama de geografía, crucigrama de historia, crucigrama de ciencia, crucigrama de deportes",
     "crosswordTitle": "Crucigramas online para resolver: pruébalos gratis",
     "crosswordDescription": "Resuelve crucigramas online escritos por IA: definiciones numeradas en horizontal y vertical, 12 temas y tres niveles. El primero de cada mes es gratis.",
@@ -95,12 +97,14 @@
     "guidesDescription": "Cómo hacer un crucigrama, resolverlo más rápido, jugar autodefinidos y usarlos en clase: guías prácticas con ejemplos de definiciones.",
     "dailyTitle": "Crucigrama del día: gratis y nuevo cada día",
     "dailyDescription": "Cada día un crucigrama clásico nuevo, gratis, sin registro y el mismo para todos. Sale a las 00:00 UTC. Las respuestas de ayer, en esta misma página.",
-    "customTitle": "Crear un crucigrama con tus propias palabras, gratis",
-    "customDescription": "Escribe tus palabras y definiciones y obtén un crucigrama o un autodefinido con todas en su sitio, en cualquier idioma. Crearlo y editarlo es gratis.",
+    "customTitle": "Crear un crucigrama online gratis con tus palabras",
+    "customDescription": "Crea tu propio crucigrama o autodefinido online, gratis: escribe tus palabras y definiciones en cualquier idioma y cada una encaja en la cuadrícula. Imprímelo o compártelo.",
     "customEditTitle": "Editar tu crucigrama",
     "customPuzzleDescription": "Un {format, select, scanword {autodefinido} other {crucigrama}} de {count, plural, one {# palabra} other {# palabras}}, hecho por su autor. Resuélvelo gratis en línea, en el móvil o en el ordenador.",
     "customGalleryTitle": "Crucigramas hechos por jugadores, gratis para resolver",
-    "customGalleryDescription": "Crucigramas y autodefinidos públicos que los jugadores crearon con sus propias palabras y pistas. Resuélvelos gratis en el navegador o crea el tuyo."
+    "customGalleryDescription": "Crucigramas y autodefinidos públicos que los jugadores crearon con sus propias palabras y pistas. Resuélvelos gratis en el navegador o crea el tuyo.",
+    "ogMakerChip": "Tus palabras · Cualquier idioma",
+    "ogMakerAlt": "Crucigramas IA: crea un crucigrama con tus propias palabras"
   },
   "Formats": {
     "classic": {
@@ -255,7 +259,8 @@
     "faq6Answer": "Abre el menú ⋯ sobre la cuadrícula y elige «Informar de una definición». Cuando tres jugadores distintos informan la misma, se retira y no vuelve a aparecer.",
     "faqMore": "Ver todas las preguntas y respuestas →",
     "faq7Question": "¿Puedo crear un crucigrama con mis propias palabras?",
-    "faq7Answer": "Sí, en cualquier idioma: escribe o pega tus palabras y definiciones, y el creador coloca cada una en un crucigrama clásico o en un autodefinido. Crearlo y editarlo es gratis; imprimirlo en PDF o publicarlo como página para que otros lo resuelvan cuesta 5 créditos cada vez, así que los créditos gratis alcanzan para dos al mes. Estos crucigramas no los escribe ninguna inteligencia artificial."
+    "faq7Answer": "Sí, en cualquier idioma: escribe o pega tus palabras y definiciones, y el creador coloca cada una en un crucigrama clásico o en un autodefinido. Crearlo y editarlo es gratis; imprimirlo en PDF o publicarlo como página para que otros lo resuelvan cuesta 5 créditos cada vez, así que los créditos gratis alcanzan para dos al mes. Estos crucigramas no los escribe ninguna inteligencia artificial.",
+    "makerLink": "¿Tienes tus propias palabras? Crea tu propio crucigrama"
   },
   "CrosswordPage": {
     "hero": {
@@ -702,6 +707,27 @@
         ]
       },
       {
+        "title": "Crear tu propio crucigrama",
+        "items": [
+          {
+            "question": "¿Puedo hacer un crucigrama con mis propias palabras?",
+            "answer": "Sí, con el creador de crucigramas: escribe o pega tus palabras y definiciones, en cualquier idioma, y cada palabra encaja en un crucigrama clásico o en un autodefinido."
+          },
+          {
+            "question": "¿Cuánto cuesta crear mi propio crucigrama?",
+            "answer": "Crear, editar y armar la cuadrícula es gratis. Cada impresión en PDF o cada página publicada cuesta 5 créditos, así que los 11 créditos gratis de cada mes alcanzan para dos."
+          },
+          {
+            "question": "¿Pueden otras personas resolver mi crucigrama online?",
+            "answer": "Sí: publícalo y comparte el enlace. Cualquiera lo resuelve en el navegador sin cuenta. Tú decides si pueden comprobar y revelar letras (gratis para ellos), y ves sus nombres y sus tiempos."
+          },
+          {
+            "question": "¿Qué es la galería?",
+            "answer": "Crucigramas que sus autores decidieron hacer públicos. Quien haya iniciado sesión y confirmado su correo puede hacer pública una página publicada; cuando tiene 10 palabras o más y 3 personas lo han resuelto, aparece en la galería y en los buscadores."
+          }
+        ]
+      },
+      {
         "title": "Privacidad",
         "items": [
           {
@@ -929,7 +955,7 @@
   "Custom": {
     "hero": {
       "eyebrow": "Creador de crucigramas",
-      "title": "Crea un crucigrama con <mark>tus propias palabras</mark>",
+      "title": "Crea tu propio crucigrama <mark>gratis</mark>, con tus palabras",
       "subtitle": "Escribe tus palabras y definiciones, y cada una encuentra su lugar en la cuadrícula, en cualquier idioma.",
       "lede": "Para una clase, un cumpleaños, un concurso en equipo o el idioma que estás aprendiendo: un crucigrama clásico o un autodefinido hecho con tu lista."
     },
@@ -954,7 +980,8 @@
       "paste": "Pegar una lista",
       "upload": "Subir un archivo",
       "new": "Nuevo crucigrama",
-      "saved": "Guardado en este dispositivo"
+      "saved": "Guardado en este dispositivo",
+      "languageHintLearning": "El idioma que estás aprendiendo. Las definiciones pueden ir en el tuyo."
     },
     "issues": {
       "answerMissing": "Escribe la palabra de esta definición.",
@@ -1005,7 +1032,8 @@
       "helpHint": "Gratis para quien lo resuelva. Se aplica cuando compartes el crucigrama.",
       "message": "Mensaje al terminar",
       "messagePlaceholder": "¡Feliz cumpleaños, Ana!",
-      "messageNote": "Cualquiera que mire el código de la página puede leerlo, así que no pongas secretos."
+      "messageNote": "Cualquiera que mire el código de la página puede leerlo, así que no pongas secretos.",
+      "messagePlaceholderGift": "¡Feliz cumpleaños, Lucía! Tu regalo está escondido detrás del sofá."
     },
     "preview": {
       "title": "Tu cuadrícula",
@@ -1066,7 +1094,7 @@
     "faq2Question": "¿Por qué no cabe una de mis palabras?",
     "faq2Answer": "En una cuadrícula las palabras tienen que cruzarse, así que cada una necesita una letra en común con otra. Añade una palabra que la conecte, pulsa Mezclar o pasa al crucigrama clásico: un autodefinido además necesita sitio para una casilla de definición delante de cada palabra.",
     "faq3Question": "¿Dónde se guardan mis crucigramas?",
-    "faq3Answer": "En este navegador, en este dispositivo, mientras escribes. Si borras los datos del navegador, se eliminan, y no aparecen en otros navegadores.",
+    "faq3Answer": "En este navegador, mientras escribes, y en tu cuenta en cuanto inicias sesión, así que aparecen también en tus otros dispositivos. Los crucigramas que hiciste antes de iniciar sesión pasan a tu cuenta.",
     "faq4Question": "¿Puede una respuesta llevar un espacio o un guion?",
     "faq4Answer": "No: cada respuesta es una sola palabra hecha de letras, porque cada casilla lleva una letra. Junta la expresión en una sola palabra (BUENOSAIRES) o elige una palabra suelta.",
     "print": {
@@ -1078,7 +1106,7 @@
       "footer": "Crea tu propio crucigrama: {url}"
     },
     "faq5Question": "¿Cuánto cuesta el creador?",
-    "faq5Answer": "Crear, editar y armar la cuadrícula es gratis. Imprimir cuesta 5 créditos, así que los 11 créditos gratis que recibes cada mes alcanzan para dos impresiones.",
+    "faq5Answer": "Crear, editar y armar la cuadrícula es gratis. Cada impresión en PDF y cada publicación (una página que otros resuelven online) cuesta 5 créditos, así que los 11 créditos gratis de cada mes alcanzan para dos.",
     "publish": {
       "title": "Publica tu crucigrama",
       "titleAgain": "Actualiza tu crucigrama publicado",
@@ -1159,6 +1187,133 @@
       "other": "En otros idiomas",
       "solves": "{count, plural, one {Resuelto # vez} other {Resuelto # veces}}",
       "cta": "Ver crucigramas de otros"
+    },
+    "useCases": {
+      "title": "Ideas para empezar",
+      "subtitle": "El mismo creador, preparado para una clase, para niños, para un regalo o para un idioma nuevo, cada uno con un ejemplo para arrancar.",
+      "sampleCta": "Empezar con estas palabras",
+      "sampleGridLabel": "Crucigrama de ejemplo: {title}",
+      "sampleScanwordNote": "En un autodefinido las definiciones van dentro de la cuadrícula: cada casilla sombreada lleva una definición y su flecha señala la respuesta.",
+      "moreTitle": "Otras formas de usar el creador",
+      "toMaker": "Abrir el creador de crucigramas"
+    }
+  },
+  "CustomUseCases": {
+    "teachers": {
+      "metaTitle": "Crucigramas para profesores, gratis y con solucionario",
+      "metaDescription": "Crea un crucigrama de vocabulario para tu clase con tu lista de palabras: un PDF imprimible con solucionario y banco de palabras, o un enlace para jugar online.",
+      "cardTitle": "Para docentes",
+      "cardText": "El vocabulario de la semana, una ficha para imprimir y su solucionario.",
+      "hero": {
+        "eyebrow": "Creador de crucigramas para docentes",
+        "title": "Convierte el vocabulario de la semana en un <mark>crucigrama para tu clase</mark>",
+        "subtitle": "Pega tu lista de vocabulario con una definición para cada palabra, y luego imprime una ficha con solucionario o envía un enlace.",
+        "lede": "Empieza como crucigrama clásico, con el solucionario y el banco de palabras activados y sin comprobar para quien lo resuelve. Puedes cambiar cualquier cosa. Igual de útil para academias, familias o cualquiera que prepare un concurso."
+      },
+      "sampleTitle": "Un crucigrama hecho para una clase",
+      "sampleText": "Diez palabras de una clase de ciencias, con las definiciones que escribiría un profesor. Empieza con ellas y cámbialas por las tuyas.",
+      "whyTitle": "Por qué funciona en clase",
+      "why1Title": "Tus palabras, tus definiciones",
+      "why1": "El alumnado repasa justo las palabras que explicaste, definidas como tú las explicaste, no una lista al azar.",
+      "why2Title": "Imprímelo o compártelo",
+      "why2": "Un PDF con la cuadrícula, las definiciones, un banco de palabras y una página de solucionario, o un enlace que cada estudiante resuelve en el móvil o en el ordenador.",
+      "why3Title": "Cualquier asignatura, cualquier idioma",
+      "why3": "Términos de ciencias, personajes históricos, vocabulario de una lengua extranjera: sirve cualquier idioma y alfabeto, con 5 a 50 palabras.",
+      "faq1Question": "¿Puedo imprimir un crucigrama con solucionario?",
+      "faq1Answer": "Sí. El PDF trae la cuadrícula y las definiciones para el alumnado y, con el solucionario activado (en esta página lo está), una última página con la cuadrícula resuelta. Imprimir cuesta 5 créditos; los 11 créditos gratis de cada mes alcanzan para dos.",
+      "faq2Question": "¿Cuántas palabras debe tener un crucigrama para clase?",
+      "faq2Answer": "Entre 10 y 20 va bien para la mayoría de las clases: suficientes para practicar y pocas para terminarlo en la sesión. El creador admite de 5 a 50, y las palabras largas se cruzan con más facilidad que las cortas.",
+      "faq3Question": "¿Pueden resolverlo los alumnos online?",
+      "faq3Answer": "Sí: publícalo y comparte el enlace. Lo resuelven en el navegador sin cuenta, y tú ves sus nombres y sus tiempos. En esta página comprobar y revelar empiezan desactivados, para que el trabajo sea suyo; puedes activarlos.",
+      "faq4Question": "¿Puedo reutilizar un crucigrama el curso que viene?",
+      "faq4Answer": "Tus crucigramas se guardan mientras escribes, en este navegador, y en tu cuenta en cuanto inicias sesión. Abre uno, cambia unas cuantas palabras y vuelve a imprimirlo o publicarlo."
+    },
+    "kids": {
+      "metaTitle": "Crucigramas para niños fáciles con tus propias palabras",
+      "metaDescription": "Crea un crucigrama fácil para niños con palabras que conocen: nombres, mascotas, animales favoritos u ortografía. Gratis; imprímelo o juega en el móvil.",
+      "cardTitle": "Para niños",
+      "cardText": "Crucigramas fáciles con palabras que conocen, y un banco de palabras para ayudarles.",
+      "hero": {
+        "eyebrow": "Crucigramas para niños",
+        "title": "Un crucigrama fácil con <mark>palabras que ya conocen</mark>",
+        "subtitle": "Los nombres de sus amigos, la mascota de casa, las palabras de ortografía de la semana: escríbelas con una definición sencilla cada una.",
+        "lede": "Empieza como crucigrama clásico con el banco de palabras activado, para que los más pequeños elijan de la lista, y con comprobar y revelar permitidos. Los mayores a quienes les gusta un pasatiempo fácil también son bienvenidos."
+      },
+      "sampleTitle": "Un crucigrama para los más pequeños",
+      "sampleText": "Diez animales con definiciones que un niño puede leer. Úsalas tal cual o cámbialas por las tuyas.",
+      "whyTitle": "Por qué les encanta",
+      "why1Title": "Palabras de su mundo",
+      "why1": "Un crucigrama sobre su familia, su clase o sus cosas favoritas es mucho más divertido que uno sobre desconocidos.",
+      "why2Title": "Ayuda cuando la necesitan",
+      "why2": "El banco de palabras muestra todas las respuestas y, con un enlace compartido, pueden comprobar una letra o revelar una palabra gratis.",
+      "why3Title": "En papel o en la tableta",
+      "why3": "Imprímelo para un viaje en coche o una tarde de lluvia, o envía un enlace para jugar en el móvil o en la tableta.",
+      "faq1Question": "¿Para qué edad es?",
+      "faq1Answer": "Para cualquier niño que ya lea palabras cortas, más o menos desde los seis años. Usa palabras cortas y conocidas y definiciones sencillas para los más pequeños, y añade palabras más largas a medida que crecen.",
+      "faq2Question": "¿Cómo lo hago más fácil?",
+      "faq2Answer": "Menos palabras (de 8 a 12), definiciones cortas, el banco de palabras activado y comprobar y revelar permitidos. Un crucigrama clásico se lee mejor que un autodefinido.",
+      "faq3Question": "¿Los niños necesitan una cuenta para jugar?",
+      "faq3Answer": "No. Cualquiera con el enlace juega en el navegador, gratis y sin registrarse.",
+      "faq4Question": "¿Puedo poner el nombre de mi hijo?",
+      "faq4Answer": "Sí, pero las respuestas y los mensajes los puede leer cualquiera que tenga el enlace, así que deja fuera apellidos, direcciones y nombres de colegios en un crucigrama que compartas."
+    },
+    "gifts": {
+      "metaTitle": "Crucigrama de cumpleaños personalizado para regalar",
+      "metaDescription": "Crea un crucigrama personalizado para un cumpleaños, un aniversario o una fiesta, con recuerdos y bromas compartidas y un mensaje que aparece al resolverlo.",
+      "cardTitle": "Para regalos y fiestas",
+      "cardText": "Recuerdos y bromas compartidas, con un mensaje que aparece al resolverlo.",
+      "hero": {
+        "eyebrow": "Un crucigrama de regalo",
+        "title": "Un crucigrama sobre <mark>alguien a quien quieres</mark>",
+        "subtitle": "Llénalo de recuerdos, apodos y bromas que solo entendéis vosotros, y deja un mensaje que aparece en cuanto se resuelve.",
+        "lede": "Para cumpleaños, aniversarios, bodas, una despedida en el trabajo o una búsqueda del tesoro. El campo del mensaje está abierto desde el principio: escribe lo que verá al final."
+      },
+      "sampleTitle": "Un crucigrama de cumpleaños",
+      "sampleText": "Un autodefinido de cumpleaños cuyo mensaje lleva a quien lo resuelve hasta el regalo de verdad. Empieza con él y hazlo sobre tu persona.",
+      "whyTitle": "Por qué es un buen regalo",
+      "why1Title": "Solo esa persona puede resolverlo",
+      "why1": "Definiciones como «Donde nos conocimos» o «Tu primer coche» hacen un crucigrama que nadie más podría haber escrito.",
+      "why2Title": "Una sorpresa al final",
+      "why2": "El mensaje aparece al poner la última letra: una felicitación, un acertijo o el lugar donde está escondido el regalo.",
+      "why3Title": "Envuélvelo o envíalo",
+      "why3": "Imprímelo para una tarjeta o un marco, o envía un enlace para resolverlo en el móvil, esté donde esté.",
+      "faq1Question": "¿Puedo añadir un mensaje que aparezca al resolverlo?",
+      "faq1Answer": "Sí: escríbelo en «Mensaje al terminar». Aparece en la página compartida cuando el crucigrama está completo. Viaja con la página, así que no es ningún secreto para quien lea el código de la página.",
+      "faq2Question": "¿Qué definiciones funcionan en un crucigrama personalizado?",
+      "faq2Answer": "Momentos que solo conocéis vosotros dos: lugares, apodos, un plato favorito, el nombre de una mascota. Mezcla algunas fáciles para que quien lo resuelva arranque.",
+      "faq3Question": "¿Puedo imprimirlo para una tarjeta?",
+      "faq3Answer": "Sí, como PDF con la cuadrícula y las definiciones, y una página de solucionario si quieres. Imprimir cuesta 5 créditos; los créditos gratis de cada mes alcanzan para dos impresiones o enlaces.",
+      "faq4Question": "¿Puede resolverlo un grupo en una fiesta?",
+      "faq4Answer": "Comparte el enlace y cada uno juega en su móvil, y tú ves quién terminó y en cuánto tiempo. O imprime copias y haced una carrera en papel."
+    },
+    "learners": {
+      "metaTitle": "Crucigramas de vocabulario para aprender idiomas",
+      "metaDescription": "Crea un crucigrama de vocabulario en el idioma que aprendes: respuestas en inglés, francés, japonés o cualquier otro idioma, y definiciones en el tuyo. Gratis.",
+      "cardTitle": "Para aprender idiomas",
+      "cardText": "Palabras nuevas en el idioma que aprendes, con definiciones en el tuyo.",
+      "hero": {
+        "eyebrow": "Crucigramas de vocabulario",
+        "title": "Aprende palabras nuevas con un <mark>crucigrama hecho por ti</mark>",
+        "subtitle": "Respuestas en el idioma que aprendes y definiciones en el tuyo o en ese mismo. Sirve cualquier idioma y alfabeto.",
+        "lede": "Elige primero el idioma del crucigrama: puede ser cualquiera, no solo los del sitio. El banco de palabras y comprobar y revelar empiezan activados, para que cada error se convierta en práctica. Para estudiantes, profesores y autodidactas por igual."
+      },
+      "sampleTitle": "Un crucigrama de vocabulario",
+      "sampleText": "Diez palabras de comida en inglés con definiciones en español. Empieza con ellas o pon las palabras de tu propio curso.",
+      "whyTitle": "Por qué las palabras se quedan",
+      "why1Title": "Recordar, no solo reconocer",
+      "why1": "Escribir una palabra letra a letra a partir de su significado fija su ortografía mucho mejor que marcarla en una lista.",
+      "why2Title": "Cualquier idioma, cualquier alfabeto",
+      "why2": "Tildes, cirílico, árabe, devanagari, kana japonés: las letras se cuentan como las escribe cada idioma.",
+      "why3Title": "Intercambia crucigramas",
+      "why3": "Haz un crucigrama para un compañero de clase o de intercambio de idiomas y resuelve el suyo. Compártelo con un enlace.",
+      "faq1Question": "¿Pueden ir las definiciones en otro idioma que las respuestas?",
+      "faq1Answer": "Sí. Las respuestas tienen que estar en el idioma del crucigrama; las definiciones pueden ir en cualquier idioma. Traducir de tu idioma al nuevo es un ejercicio clásico.",
+      "faq2Question": "¿En qué idiomas puedo hacer un crucigrama?",
+      "faq2Answer": "En cualquiera. Los 33 idiomas del sitio mantienen sus reglas de escritura, y cualquier otro idioma se divide en letras tal como se escribe. Elígelo en «Idioma del crucigrama».",
+      "faq3Question": "¿Cómo escribo letras que mi teclado no tiene?",
+      "faq3Answer": "Añade un teclado de ese idioma en tu móvil u ordenador. Cuando resuelves un crucigrama compartido en un idioma para el que el sitio no tiene teclado, un campo abre el teclado de tu propio dispositivo.",
+      "faq4Question": "¿Qué palabras poner en un crucigrama de vocabulario?",
+      "faq4Answer": "Palabras de una misma lección o tema, entre 10 y 20, cada una de una sola palabra y sin espacios. Mezcla longitudes: las palabras largas se cruzan con más facilidad."
     }
   }
 }

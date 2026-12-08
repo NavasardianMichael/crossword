@@ -32,7 +32,9 @@
     "terms": "Feltételek",
     "contact": "Kapcsolat",
     "guides": "Útmutatók",
-    "daily": "Napi rejtvény"
+    "daily": "Napi rejtvény",
+    "create": "Készítés",
+    "gallery": "Galéria"
   },
   "Errors": {
     "network": "A szerver nem válaszol. Ellenőrizd a kapcsolatot, és próbáld újra.",
@@ -58,8 +60,8 @@
     "gotIt": "Értem"
   },
   "Seo": {
-    "homeTitle": "Keresztrejtvény-készítő, próbáld ki ingyen | Keresztrejtvény AI",
-    "homeDescription": "Készíts keresztrejtvényt vagy skandináv rejtvényt online, 33 nyelven. Válassz témát és nehézséget, az AI mindig új meghatározást ír. Havonta az első ingyenes.",
+    "homeTitle": "Új keresztrejtvény és skandináv, ingyen | Keresztrejtvény AI",
+    "homeDescription": "Fejts új keresztrejtvényt és skandináv rejtvényt online, 33 nyelven. Válassz témát és nehézséget, az AI mindig friss meghatározást ír. Havonta ingyenes kredit.",
     "keywords": "keresztrejtvény, magyar keresztrejtvény, keresztrejtvény készítése, keresztrejtvény online ingyen, skandináv rejtvény, keresztrejtvény állatok, keresztrejtvény étel, keresztrejtvény földrajz, keresztrejtvény történelem, keresztrejtvény tudomány, keresztrejtvény sport",
     "crosswordTitle": "Keresztrejtvények online, ingyen kipróbálható",
     "crosswordDescription": "Fejts online keresztrejtvényt, amelyet az AI ír: számozott meghatározások vízszintesen és függőlegesen, 12 téma, három nehézség. Havonta az első ingyenes.",
@@ -95,12 +97,14 @@
     "guidesDescription": "Hogyan készíts keresztrejtvényt, fejtsd gyorsabban, játssz skandinávval, és használd a rejtvényt órán: gyakorlati útmutatók példákkal.",
     "dailyTitle": "Napi keresztrejtvény – ingyen, minden nap új",
     "dailyDescription": "Minden nap új keresztrejtvény, ingyen, regisztráció nélkül, és mindenkinek ugyanaz. 00:00-kor jön (UTC). A tegnapi megfejtések ugyanezen az oldalon vannak.",
-    "customTitle": "Keresztrejtvény készítése saját szavakból, online",
-    "customDescription": "Írd be a szavaidat és a meghatározásokat, és kapsz egy keresztrejtvényt vagy skandináv rejtvényt, amelyben minden szó a helyére kerül, bármilyen nyelven. Ingyen elkészítheted és szerkesztheted.",
+    "customTitle": "Keresztrejtvény készítése saját szavakból, ingyen",
+    "customDescription": "Saját keresztrejtvény vagy skandináv ingyen: írd be a szavaidat és a meghatározásokat bármilyen nyelven, és mind helyet kap a rácsban. Nyomtasd vagy oszd meg.",
     "customEditTitle": "Rejtvény szerkesztése",
     "customPuzzleDescription": "{count, plural, one {# szavas} other {# szavas}} {format, select, scanword {skandináv rejtvény} other {keresztrejtvény}}, a készítője állította össze. Fejtsd meg ingyen online, telefonon vagy számítógépen.",
     "customGalleryTitle": "Játékosok által készített rejtvények – fejtsd meg ingyen",
-    "customGalleryDescription": "Játékosok saját szavaikkal és meghatározásaikkal készített nyilvános keresztrejtvényei és svédrejtvényei. Fejtsd meg ingyen a böngészőben, vagy készíts sajátot."
+    "customGalleryDescription": "Játékosok saját szavaikkal és meghatározásaikkal készített nyilvános keresztrejtvényei és svédrejtvényei. Fejtsd meg ingyen a böngészőben, vagy készíts sajátot.",
+    "ogMakerChip": "Saját szavak · Bármilyen nyelv",
+    "ogMakerAlt": "Keresztrejtvény AI — készíts keresztrejtvényt a saját szavaidból"
   },
   "Formats": {
     "classic": {
@@ -255,7 +259,8 @@
     "faq6Answer": "Nyisd meg a ⋯ menüt a rács fölött, és válaszd a „Meghatározás jelentése” pontot. Ha három különböző játékos jelenti ugyanazt, kivonjuk, és többé nem jelenik meg.",
     "faqMore": "Minden kérdés és válasz →",
     "faq7Question": "Készíthetek keresztrejtvényt a saját szavaimból?",
-    "faq7Answer": "Igen, bármilyen nyelven: írd be vagy illeszd be a szavakat és a meghatározásokat, és az eszköz minden szót elhelyez egy klasszikus keresztrejtvényben vagy egy skandináv rejtvényben. A készítés és a szerkesztés ingyenes; a PDF-nyomtatás vagy a közzététel másoknak megfejthető oldalként alkalmanként 5 kredit, így az ingyenes kreditek havonta kettőre elegendők. Ezeket a rejtvényeket nem mesterséges intelligencia írja."
+    "faq7Answer": "Igen, bármilyen nyelven: írd be vagy illeszd be a szavakat és a meghatározásokat, és az eszköz minden szót elhelyez egy klasszikus keresztrejtvényben vagy egy skandináv rejtvényben. A készítés és a szerkesztés ingyenes; a PDF-nyomtatás vagy a közzététel másoknak megfejthető oldalként alkalmanként 5 kredit, így az ingyenes kreditek havonta kettőre elegendők. Ezeket a rejtvényeket nem mesterséges intelligencia írja.",
+    "makerLink": "Vannak saját szavaid? Készíts belőlük keresztrejtvényt"
   },
   "CrosswordPage": {
     "hero": {
@@ -701,6 +706,27 @@
         ]
       },
       {
+        "title": "Saját keresztrejtvény készítése",
+        "items": [
+          {
+            "question": "Készíthetek keresztrejtvényt a saját szavaimból?",
+            "answer": "Igen, a rejtvénykészítővel: írd be vagy illeszd be a szavaidat és a meghatározásokat bármilyen nyelven, és mindegyik helyet kap egy klasszikus keresztrejtvényben vagy egy skandináv rejtvényben."
+          },
+          {
+            "question": "Mennyibe kerül a saját keresztrejtvény?",
+            "answer": "A készítés, a szerkesztés és a rács összeállítása ingyenes. Egy PDF-nyomtatás vagy egy közzétett oldal alkalmanként 5 kredit, így a havi 11 ingyenes kredit kettőre elég."
+          },
+          {
+            "question": "Megfejthetik mások online a keresztrejtvényemet?",
+            "answer": "Igen: tedd közzé, és oszd meg a linket. Bárki megfejtheti a böngészőben, fiók nélkül. Te döntöd el, ellenőrizhetnek-e és felfedhetnek-e betűket (nekik ingyen), és látod a nevüket és az idejüket."
+          },
+          {
+            "question": "Mi az a galéria?",
+            "answer": "Keresztrejtvények, amelyeket a készítőjük nyilvánossá tett. Egy bejelentkezett, megerősített e-mail-című készítő nyilvánossá teheti a közzétett oldalát; ha legalább 10 szó van benne és 3-an megfejtették, megjelenik a galériában és a keresési találatok között."
+          }
+        ]
+      },
+      {
         "title": "Adatvédelem",
         "items": [
           {
@@ -928,7 +954,7 @@
   "Custom": {
     "hero": {
       "eyebrow": "Keresztrejtvény-készítő",
-      "title": "Készíts keresztrejtvényt <mark>a saját szavaidból</mark>",
+      "title": "Készíts keresztrejtvényt saját szavaidból, <mark>ingyen</mark>",
       "subtitle": "Írd be a szavakat és a meghatározásokat, és mindegyik helyet kap a rácsban, bármilyen nyelven.",
       "lede": "Órára, születésnapra, csapatkvízre vagy a nyelvhez, amelyet tanulsz: klasszikus keresztrejtvény vagy skandináv rejtvény a saját listádból."
     },
@@ -953,7 +979,8 @@
       "paste": "Lista beillesztése",
       "upload": "Fájl feltöltése",
       "new": "Új rejtvény",
-      "saved": "Mentve ezen az eszközön"
+      "saved": "Mentve ezen az eszközön",
+      "languageHintLearning": "A nyelv, amelyet tanulsz. A meghatározások lehetnek a te nyelveden."
     },
     "issues": {
       "answerMissing": "Írd be a meghatározáshoz tartozó szót.",
@@ -1004,7 +1031,8 @@
       "helpHint": "A fejtőknek ingyenes. Akkor lép életbe, amikor megosztod a rejtvényt.",
       "message": "Üzenet a megfejtés után",
       "messagePlaceholder": "Boldog születésnapot, Anna!",
-      "messageNote": "Bárki elolvashatja, aki belenéz az oldal kódjába, ezért titkot ne írj bele."
+      "messageNote": "Bárki elolvashatja, aki belenéz az oldal kódjába, ezért titkot ne írj bele.",
+      "messagePlaceholderGift": "Boldog születésnapot, Anna! Az ajándékod a kanapé mögött rejtőzik."
     },
     "preview": {
       "title": "A rácsod",
@@ -1065,7 +1093,7 @@
     "faq2Question": "Miért nem fér be az egyik szavam?",
     "faq2Answer": "A rácsban a szavaknak keresztezniük kell egymást, ezért mindegyiknek kell egy közös betű egy másik szóval. Adj hozzá egy összekötő szót, nyomd meg a Keverés gombot, vagy válts klasszikus keresztrejtvényre: a skandináv rejtvényben ráadásul minden szó előtt helyet kell hagyni egy meghatározásmezőnek.",
     "faq3Question": "Hová mentődnek a rejtvényeim?",
-    "faq3Answer": "Ebbe a böngészőbe, ezen az eszközön, már gépelés közben. Ha törlöd a böngésző adatait, ezek is törlődnek, és más böngészőben nem jelennek meg.",
+    "faq3Answer": "Ebben a böngészőben, már gépelés közben, bejelentkezés után pedig a fiókodban is, így a többi eszközödön is megjelennek. A bejelentkezés előtt készült rejtvények átkerülnek a fiókodba.",
     "faq4Question": "Lehet szóköz vagy kötőjel a megfejtésben?",
     "faq4Answer": "Nem: minden megfejtés egyetlen, betűkből álló szó, mert minden mezőbe egy betű kerül. Írd egybe a kifejezést (JÓREGGELT), vagy válassz helyette egyetlen szót.",
     "print": {
@@ -1077,7 +1105,7 @@
       "footer": "Készíts saját keresztrejtvényt: {url}"
     },
     "faq5Question": "Mennyibe kerül a rejtvénykészítő?",
-    "faq5Answer": "A készítés, a szerkesztés és a rács összeállítása ingyenes. A nyomtatás 5 kredit, így a havonta járó 11 ingyenes kredit két nyomtatásra elég.",
+    "faq5Answer": "A készítés, a szerkesztés és a rács összeállítása ingyenes. Minden PDF-nyomtatás és minden közzététel (egy oldal, amelyen mások online fejtik meg) 5 kredit, így a havonta járó 11 ingyenes kredit kettőre elég.",
     "publish": {
       "title": "Rejtvény közzététele",
       "titleAgain": "A közzétett rejtvény frissítése",
@@ -1158,6 +1186,133 @@
       "other": "Más nyelveken",
       "solves": "{count, plural, one {# alkalommal megfejtve} other {# alkalommal megfejtve}}",
       "cta": "Mások rejtvényei"
+    },
+    "useCases": {
+      "title": "Ötletek az induláshoz",
+      "subtitle": "Ugyanaz a rejtvénykészítő, beállítva egy osztálynak, gyerekeknek, ajándéknak vagy egy új nyelvhez, mindegyik egy mintával, amellyel elkezdheted.",
+      "sampleCta": "Kezdés ezekkel a szavakkal",
+      "sampleGridLabel": "Minta keresztrejtvény: {title}",
+      "sampleScanwordNote": "A skandináv rejtvényben a meghatározások a rácsban vannak: minden szürke mezőben egy meghatározás áll, a nyila pedig a megfejtésre mutat.",
+      "moreTitle": "Így is használhatod a rejtvénykészítőt",
+      "toMaker": "A rejtvénykészítő megnyitása"
+    }
+  },
+  "CustomUseCases": {
+    "teachers": {
+      "metaTitle": "Keresztrejtvény-készítő tanároknak, megoldókulccsal",
+      "metaDescription": "Készíts keresztrejtvényt az órára a saját szólistádból: nyomtatható PDF megoldókulccsal és szólistával, vagy link, amelyet a diákok online fejtenek meg.",
+      "cardTitle": "Tanároknak",
+      "cardText": "A heti szavak, egy nyomtatható feladatlap és a megoldókulcs.",
+      "hero": {
+        "eyebrow": "Keresztrejtvény-készítő tanároknak",
+        "title": "A heti szavakból <mark>osztályrejtvény</mark>",
+        "subtitle": "Illeszd be a szólistát, minden szóhoz egy meghatározással, aztán nyomtass feladatlapot megoldókulccsal, vagy küldj linket.",
+        "lede": "Klasszikus keresztrejtvényként indul, bekapcsolt megoldókulccsal és szólistával, a fejtőknek pedig kikapcsolt ellenőrzéssel. Bármelyiket átállíthatod. Korrepetitoroknak, szülőknek és kvízmestereknek is jól jön."
+      },
+      "sampleTitle": "Keresztrejtvény egy órához",
+      "sampleText": "Tíz szó egy természettudomány-óráról, olyan meghatározásokkal, amilyeneket egy tanár írna. Kezdd ezekkel, és cseréld le őket a sajátjaidra.",
+      "whyTitle": "Miért működik az órán",
+      "why1Title": "A te szavaid, a te meghatározásaid",
+      "why1": "A diákok pontosan azokat a szavakat gyakorolják, amelyeket tanítottál, úgy meghatározva, ahogy elmagyaráztad, nem egy véletlen listát.",
+      "why2Title": "Nyomtasd ki vagy oszd meg",
+      "why2": "PDF a ráccsal, a meghatározásokkal, szólistával és egy megoldókulcs-oldallal, vagy link, amelyet minden diák telefonon vagy számítógépen fejt meg.",
+      "why3Title": "Bármilyen tantárgy, bármilyen nyelv",
+      "why3": "Természettudományos fogalmak, történelmi alakok, egy idegen nyelv szókincse: bármilyen nyelv és ábécé jó, 5–50 szóval.",
+      "faq1Question": "Kinyomtathatom a keresztrejtvényt megoldókulccsal?",
+      "faq1Answer": "Igen. A PDF-ben ott a rács és a meghatározások a diákoknak, bekapcsolt megoldókulccsal (ezen az oldalon be van kapcsolva) pedig egy utolsó oldal a kitöltött ráccsal. Egy nyomtatás 5 kredit; a havi 11 ingyenes kredit kettőre elég.",
+      "faq2Question": "Hány szó legyen egy osztályrejtvényben?",
+      "faq2Answer": "A legtöbb órához 10–20 szó illik: elég a gyakorláshoz, és órán belül befejezhető. A rejtvénykészítő 5–50 szót fogad, és a hosszú szavak könnyebben keresztezik egymást, mint a rövidek.",
+      "faq3Question": "Megfejthetik a diákok online is?",
+      "faq3Answer": "Igen: tedd közzé, és oszd meg a linket. A diákok fiók nélkül fejtik meg a böngészőben, te pedig látod a nevüket és az idejüket. Ezen az oldalon az ellenőrzés és a felfedés kikapcsolva indul, hogy a munka az övék legyen; bekapcsolhatod.",
+      "faq4Question": "Felhasználhatom a rejtvényt jövőre is?",
+      "faq4Answer": "A rejtvényeid gépelés közben mentődnek ebben a böngészőben, bejelentkezés után pedig a fiókodban is. Nyisd meg az egyiket, cserélj ki néhány szót, és nyomtasd ki vagy tedd közzé újra."
+    },
+    "kids": {
+      "metaTitle": "Keresztrejtvény gyerekeknek: könnyű rejtvény saját szavakból",
+      "metaDescription": "Könnyű keresztrejtvény gyerekeknek ismerős szavakból: nevek, háziállatok, kedvenc állatok. Ingyen elkészíted, nyomtatható vagy telefonon játszható.",
+      "cardTitle": "Gyerekeknek",
+      "cardText": "Könnyű keresztrejtvény ismerős szavakból, segítségnek szólistával.",
+      "hero": {
+        "eyebrow": "Keresztrejtvény gyerekeknek",
+        "title": "Könnyű keresztrejtvény <mark>ismerős szavakból</mark>",
+        "subtitle": "A barátok neve, a család kutyája, a heti helyesírási szavak: írd be őket, mindegyikhez egy egyszerű meghatározással.",
+        "lede": "Klasszikus keresztrejtvényként indul, bekapcsolt szólistával, hogy a kis fejtők választhassanak a listából, és engedélyezett ellenőrzéssel és felfedéssel. A könnyű rejtvényt kedvelő felnőttek is szívesen látottak."
+      },
+      "sampleTitle": "Keresztrejtvény kis fejtőknek",
+      "sampleText": "Tíz állat olyan meghatározásokkal, amelyeket egy gyerek is el tud olvasni. Használd így, vagy cseréld le őket a sajátjaidra.",
+      "whyTitle": "Miért szeretik a gyerekek",
+      "why1Title": "Szavak az ő világukból",
+      "why1": "Egy rejtvény a saját családjukról, osztályukról vagy kedvenc dolgaikról sokkal mókásabb, mint egy idegenekről szóló.",
+      "why2Title": "Segítség, amikor kell",
+      "why2": "A szólista minden megfejtést felsorol, megosztott linken pedig ingyen ellenőrizhetnek egy betűt vagy felfedhetnek egy szót.",
+      "why3Title": "Papíron vagy tableten",
+      "why3": "Nyomtasd ki egy autós útra vagy esős délutánra, vagy küldj linket, és játsszanak telefonon vagy tableten.",
+      "faq1Question": "Hány éves kortól ajánlott?",
+      "faq1Answer": "Minden gyereknek, aki már olvas rövid szavakat, nagyjából hatéves kortól. A legkisebbeknek rövid, ismerős szavakat és egyszerű meghatározásokat adj, és ahogy nőnek, jöhetnek a hosszabb szavak.",
+      "faq2Question": "Hogyan tehetem könnyebbé?",
+      "faq2Answer": "Kevesebb szó (8–12), rövid meghatározások, bekapcsolt szólista, engedélyezett ellenőrzés és felfedés. A klasszikus keresztrejtvény könnyebben olvasható, mint a skandináv.",
+      "faq3Question": "Kell a gyerekeknek fiók a játékhoz?",
+      "faq3Answer": "Nem. Bárki, akinél ott a link, ingyen játszhat vele a böngészőben, regisztráció nélkül.",
+      "faq4Question": "Beleírhatom a gyerekem nevét?",
+      "faq4Answer": "Igen, de a megfejtéseket és az üzeneteket bárki elolvashatja, akinél ott a link, ezért a vezetéknevet, a lakcímet és az iskola nevét hagyd ki a megosztott rejtvényből."
+    },
+    "gifts": {
+      "metaTitle": "Születésnapi keresztrejtvény: személyre szabott ajándék",
+      "metaDescription": "Személyes keresztrejtvény születésnapra, évfordulóra vagy bulira, közös emlékekkel és belsős poénokkal, és egy üzenettel, amely a megfejtéskor jelenik meg.",
+      "cardTitle": "Ajándéknak és bulira",
+      "cardText": "Emlékek és belsős poénok, a végén egy üzenettel.",
+      "hero": {
+        "eyebrow": "Keresztrejtvény ajándékba",
+        "title": "Keresztrejtvény <mark>valakiről, akit szeretsz</mark>",
+        "subtitle": "Töltsd meg közös emlékekkel, becenevekkel és belsős poénokkal, és hagyj egy üzenetet, amely a megfejtés pillanatában előbukkan.",
+        "lede": "Születésnapra, évfordulóra, esküvőre, munkahelyi búcsúra vagy kincskeresésre. Az üzenet mezője már az elején nyitva van: írd bele, mit lásson a végén."
+      },
+      "sampleTitle": "Születésnapi keresztrejtvény",
+      "sampleText": "Születésnapi skandináv rejtvény, amelynek üzenete az igazi ajándékhoz vezeti a fejtőt. Kezdd ezzel, és szabd az ünnepeltre.",
+      "whyTitle": "Miért jó ajándék",
+      "why1Title": "Csak ő tudja megfejteni",
+      "why1": "Az olyan meghatározások, mint „Ahol megismerkedtünk” vagy „Az első autód”, olyan rejtvényt adnak, amilyet senki más nem készíthetett volna.",
+      "why2Title": "Meglepetés a végén",
+      "why2": "Az üzenet akkor jelenik meg, amikor az utolsó betű is a helyére kerül: egy jókívánság, egy találós kérdés, vagy hogy hol rejtőzik az ajándék.",
+      "why3Title": "Csomagold be vagy küldd el",
+      "why3": "Nyomtasd ki egy képeslapba vagy keretbe, vagy küldj linket, amelyet telefonon fejt meg, bárhol is van.",
+      "faq1Question": "Hozzáadhatok egy üzenetet, amely a megfejtéskor jelenik meg?",
+      "faq1Answer": "Igen: írd az „Üzenet a megfejtés után” mezőbe. A megosztott oldalon jelenik meg, amikor a rejtvény elkészül. Az oldallal együtt utazik, így nem titok annak, aki belenéz az oldal kódjába.",
+      "faq2Question": "Milyenek a jó meghatározások egy személyes rejtvényben?",
+      "faq2Answer": "Pillanatok, amelyeket csak ti ketten ismertek: helyek, becenevek, egy kedvenc étel, egy háziállat neve. Keverj közé néhány könnyűt is, hogy a fejtő belelendüljön.",
+      "faq3Question": "Kinyomtathatom egy képeslaphoz?",
+      "faq3Answer": "Igen, PDF-ként a ráccsal és a meghatározásokkal, és ha szeretnéd, egy megoldókulcs-oldallal. Egy nyomtatás 5 kredit; a havi ingyenes kreditek két nyomtatásra vagy linkre elegendők.",
+      "faq4Question": "Megfejtheti egy társaság egy bulin?",
+      "faq4Answer": "Oszd meg a linket, és mindenki a saját telefonján játszik, te pedig látod, ki végzett és milyen gyorsan. Vagy nyomtass példányokat, és versenyezzetek papíron."
+    },
+    "learners": {
+      "metaTitle": "Szókincs-keresztrejtvény készítése nyelvtanulóknak",
+      "metaDescription": "Szókincs-keresztrejtvény a nyelven, amelyet tanulsz: megfejtések angolul, németül, japánul vagy bármilyen nyelven, meghatározások magyarul. Ingyen elkészíthető.",
+      "cardTitle": "Nyelvtanulóknak",
+      "cardText": "Új szavak a tanult nyelven, meghatározások a sajátodon.",
+      "hero": {
+        "eyebrow": "Szókincs-keresztrejtvények",
+        "title": "Tanulj új szavakat <mark>saját keresztrejtvénnyel</mark>",
+        "subtitle": "Megfejtések a tanult nyelven, meghatározások a te nyelveden vagy azon. Bármilyen nyelv és ábécé jó.",
+        "lede": "Először a rejtvény nyelvét válaszd ki: bármilyen nyelv lehet, nem csak az oldal nyelvei. A szólista, az ellenőrzés és a felfedés bekapcsolva indul, így minden hiba gyakorlássá válik. Diákoknak, tanároknak és önálló tanulóknak egyaránt."
+      },
+      "sampleTitle": "Szókincs-keresztrejtvény",
+      "sampleText": "Tíz angol szó az ételek világából, magyar meghatározásokkal. Kezdd ezekkel, vagy írd be a saját tankönyved szavait.",
+      "whyTitle": "Miért ragadnak meg így a szavak",
+      "why1Title": "Felidézés, nem csak felismerés",
+      "why1": "Ha egy szót a jelentéséből betűről betűre leírsz, a helyesírása sokkal jobban rögzül, mint ha csak kipipálod egy listán.",
+      "why2Title": "Bármilyen nyelv, bármilyen ábécé",
+      "why2": "Ékezetek, cirill betűk, arab írás, dévanágari, japán kana: a betűket úgy számoljuk, ahogy az adott nyelv írja őket.",
+      "why3Title": "Cseréljetek rejtvényt",
+      "why3": "Készíts keresztrejtvényt egy osztálytársnak vagy nyelvi partnernek, és fejtsd meg az övét. Linkkel megoszthatod.",
+      "faq1Question": "Lehetnek a meghatározások más nyelven, mint a megfejtések?",
+      "faq1Answer": "Igen. A megfejtéseknek a rejtvény nyelvén kell lenniük, a meghatározások bármilyen nyelven lehetnek. A saját nyelvedről az új nyelvre fordítás klasszikus gyakorlat.",
+      "faq2Question": "Milyen nyelven készíthetek keresztrejtvényt?",
+      "faq2Answer": "Bármilyenen. Az oldal 33 nyelve megtartja a helyesírási szabályait, minden más nyelv pedig úgy bomlik betűkre, ahogy írják. „A rejtvény nyelve” alatt választhatod ki.",
+      "faq3Question": "Hogyan írjak be olyan betűket, amelyek nincsenek a billentyűzetemen?",
+      "faq3Answer": "Adj hozzá egy billentyűzetet az adott nyelvhez a telefonodon vagy a számítógépeden. Ha olyan nyelvű megosztott rejtvényt fejtesz, amelyhez az oldalnak nincs billentyűzete, egy mező megnyitja az eszközöd saját billentyűzetét.",
+      "faq4Question": "Mi kerüljön egy szókincs-keresztrejtvénybe?",
+      "faq4Answer": "Egy lecke vagy téma szavai, 10–20 darab, mindegyik egyetlen szó szóköz nélkül. Keverd a hosszakat: a hosszú szavak könnyebben keresztezik egymást."
     }
   }
 }

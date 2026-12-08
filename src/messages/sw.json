@@ -32,7 +32,9 @@
     "terms": "Masharti",
     "contact": "Wasiliana",
     "guides": "Miongozo",
-    "daily": "Chemshabongo cha leo"
+    "daily": "Chemshabongo cha leo",
+    "create": "Tunga",
+    "gallery": "Matunzio"
   },
   "Errors": {
     "network": "Seva haipatikani. Kagua muunganisho wako kisha ujaribu tena.",
@@ -58,8 +60,8 @@
     "gotIt": "Nimeelewa"
   },
   "Seo": {
-    "homeTitle": "Tengeneza Chemshabongo kwa AI, Jaribu Bure | Chemshabongo AI",
-    "homeDescription": "Tengeneza chemshabongo au skanwodi mtandaoni kwa lugha 33. Chagua mada na ugumu, na AI huandika vidokezo vipya kila mara. Fumbo la kwanza kila mwezi ni bure.",
+    "homeTitle": "Chemshabongo na Skanwodi Bure, Mpya Daima | Chemshabongo AI",
+    "homeDescription": "Cheza chemshabongo na skanwodi mpya mtandaoni kwa lugha 33. Chagua mada na ugumu, na AI huandika vidokezo vipya kila mara. Mikopo ya bure kila mwezi.",
     "keywords": "chemshabongo, tengeneza chemshabongo, chemshabongo ya kiswahili, chemshabongo bure, chemshabongo mtandaoni, wanyama, chakula, jiografia, historia, sayansi, michezo, chemshabongo ya wanyama, chemshabongo ya chakula, chemshabongo ya jiografia, chemshabongo ya historia, chemshabongo ya sayansi, chemshabongo ya michezo",
     "crosswordTitle": "Chemshabongo Mtandaoni, Jaribu Bure",
     "crosswordDescription": "Cheza chemshabongo mtandaoni zilizoandikwa na AI: vidokezo vyenye namba kwa mlalo na wima, mada 12, viwango vitatu. Fumbo la kwanza kila mwezi ni bure.",
@@ -95,12 +97,14 @@
     "guidesDescription": "Jinsi ya kutunga chemshabongo, kuitatua haraka, kucheza skanwodi na kuitumia darasani: miongozo ya vitendo yenye mifano ya vidokezo.",
     "dailyTitle": "Chemshabongo cha Leo — Bure, Kipya Kila Siku",
     "dailyDescription": "Cheza chemshabongo ya kawaida bila malipo kila siku, saa 00:00 UTC (saa 3:00 asubuhi EAT), sawa kwa kila mtu. Bila usajili. Majibu ya jana yapo ukurasani.",
-    "customTitle": "Tunga chemshabongo kwa maneno yako mwenyewe",
-    "customDescription": "Andika maneno na vidokezo vyako upate chemshabongo au skanwodi yenye kila neno mahali pake, kwa lugha yoyote. Bure kutunga na kuhariri.",
+    "customTitle": "Tunga chemshabongo yako bure mtandaoni, kwa maneno yako",
+    "customDescription": "Tunga chemshabongo au skanwodi yako mtandaoni bure: andika maneno na vidokezo vyako kwa lugha yoyote, na kila neno linapangwa kwenye gridi. Ichapishe au shiriki kiungo.",
     "customEditTitle": "Hariri chemshabongo yako",
     "customPuzzleDescription": "{format, select, scanword {Skanwodi} other {Chemshabongo}} yenye {count, plural, one {neno #} other {maneno #}}, iliyotungwa na mtunzi wake. Itatue bure mtandaoni, kwenye simu au kompyuta.",
     "customGalleryTitle": "Chemshabongo zilizotungwa na wachezaji — tatua bure",
-    "customGalleryDescription": "Chemshabongo za umma zilizotungwa na wachezaji kwa maneno na vidokezo vyao wenyewe. Zitatue bure kwenye kivinjari, au tunga yako."
+    "customGalleryDescription": "Chemshabongo za umma zilizotungwa na wachezaji kwa maneno na vidokezo vyao wenyewe. Zitatue bure kwenye kivinjari, au tunga yako.",
+    "ogMakerChip": "Maneno yako · Lugha yoyote",
+    "ogMakerAlt": "Chemshabongo AI — tunga chemshabongo kwa maneno yako"
   },
   "Formats": {
     "classic": {
@@ -255,7 +259,8 @@
     "faq6Answer": "Fungua menyu ya ⋯ juu ya gridi na uchague “Ripoti kidokezo”. Wachezaji watatu tofauti wakiripoti kidokezo kile kile, kinaondolewa wala hakionekani tena.",
     "faqMore": "Tazama maswali na majibu yote →",
     "faq7Question": "Je, naweza kutunga chemshabongo kwa maneno yangu mwenyewe?",
-    "faq7Answer": "Ndiyo, kwa lugha yoyote: andika au bandika maneno na vidokezo vyako, na kila neno litapangwa kwenye chemshabongo ya kawaida au skanwodi. Kutunga na kuhariri ni bure; kuichapisha kama PDF au kuiweka mtandaoni kama ukurasa wa wengine kutatua kunagharimu mikopo 5 kila mara, kwa hiyo mikopo ya bure inatosha mara mbili kwa mwezi. Hakuna AI inayoandika mafumbo haya."
+    "faq7Answer": "Ndiyo, kwa lugha yoyote: andika au bandika maneno na vidokezo vyako, na kila neno litapangwa kwenye chemshabongo ya kawaida au skanwodi. Kutunga na kuhariri ni bure; kuichapisha kama PDF au kuiweka mtandaoni kama ukurasa wa wengine kutatua kunagharimu mikopo 5 kila mara, kwa hiyo mikopo ya bure inatosha mara mbili kwa mwezi. Hakuna AI inayoandika mafumbo haya.",
+    "makerLink": "Una maneno yako? Tunga chemshabongo yako mwenyewe"
   },
   "CrosswordPage": {
     "hero": {
@@ -701,6 +706,27 @@
         ]
       },
       {
+        "title": "Kutunga chemshabongo yako mwenyewe",
+        "items": [
+          {
+            "question": "Naweza kutunga chemshabongo kwa maneno yangu mwenyewe?",
+            "answer": "Ndiyo, kwa zana ya kutunga chemshabongo: andika au bandika maneno na vidokezo vyako, kwa lugha yoyote, na kila neno linapangwa kwenye chemshabongo ya kawaida au skanwodi."
+          },
+          {
+            "question": "Kutunga chemshabongo yangu kunagharimu kiasi gani?",
+            "answer": "Kutunga, kuhariri na kujenga gridi ni bure. Kuchapisha PDF au kuweka ukurasa mtandaoni kunagharimu mikopo 5 kila mara, kwa hiyo mikopo 11 ya bure kila mwezi inatosha mara mbili."
+          },
+          {
+            "question": "Watu wengine wanaweza kutatua chemshabongo yangu mtandaoni?",
+            "answer": "Ndiyo: iweke mtandaoni na ushiriki kiungo. Yeyote anaitatua kwenye kivinjari bila akaunti. Wewe unaamua kama wanaweza kukagua na kufichua herufi (bure kwao), na unaona majina na muda wao."
+          },
+          {
+            "question": "Matunzio ni nini?",
+            "answer": "Chemshabongo ambazo watunzi wake walichagua ziwe za umma. Mtunzi aliyeingia kwenye akaunti na mwenye barua pepe iliyothibitishwa anaweza kufanya ukurasa wake uliowekwa mtandaoni uwe wa umma; ukiwa na maneno 10 au zaidi na watatuzi 3, unaonekana kwenye matunzio na kwenye matokeo ya utafutaji."
+          }
+        ]
+      },
+      {
         "title": "Faragha",
         "items": [
           {
@@ -928,7 +954,7 @@
   "Custom": {
     "hero": {
       "eyebrow": "Tunga chemshabongo",
-      "title": "Tunga chemshabongo kwa <mark>maneno yako mwenyewe</mark>",
+      "title": "Tunga chemshabongo yako mwenyewe, <mark>bure</mark>",
       "subtitle": "Andika maneno na vidokezo, na kila neno linapangwa kwenye gridi, kwa lugha yoyote.",
       "lede": "Kwa darasa, siku ya kuzaliwa, maswali ya timu au lugha unayojifunza: chemshabongo ya kawaida au skanwodi, kutoka kwenye orodha yako."
     },
@@ -953,7 +979,8 @@
       "paste": "Bandika orodha",
       "upload": "Pakia faili",
       "new": "Chemshabongo mpya",
-      "saved": "Imehifadhiwa kwenye kifaa hiki"
+      "saved": "Imehifadhiwa kwenye kifaa hiki",
+      "languageHintLearning": "Lugha unayojifunza. Vidokezo vinaweza kuwa kwa lugha yako."
     },
     "issues": {
       "answerMissing": "Andika neno la kidokezo hiki.",
@@ -1004,7 +1031,8 @@
       "helpHint": "Bure kwao. Inaanza kufanya kazi unaposhiriki mchezo.",
       "message": "Ujumbe baada ya kutatua",
       "messagePlaceholder": "Heri ya siku ya kuzaliwa, Amina!",
-      "messageNote": "Yeyote anayeangalia msimbo wa ukurasa anaweza kuusoma, kwa hiyo usiweke siri ndani yake."
+      "messageNote": "Yeyote anayeangalia msimbo wa ukurasa anaweza kuusoma, kwa hiyo usiweke siri ndani yake.",
+      "messagePlaceholderGift": "Heri ya siku ya kuzaliwa, Amina! Zawadi yako imefichwa nyuma ya sofa."
     },
     "preview": {
       "title": "Gridi yako",
@@ -1065,7 +1093,7 @@
     "faq2Question": "Kwa nini neno langu moja halitoshei?",
     "faq2Answer": "Maneno kwenye gridi lazima yakatizane, kwa hiyo kila neno linahitaji herufi moja inayofanana na neno jingine. Ongeza neno la kuliunganisha, bonyeza Changanya, au badili kwenda chemshabongo ya kawaida: skanwodi pia inahitaji nafasi ya kisanduku cha kidokezo mbele ya kila neno.",
     "faq3Question": "Chemshabongo zangu zinahifadhiwa wapi?",
-    "faq3Answer": "Kwenye kivinjari hiki, kwenye kifaa hiki, unapoandika. Ukifuta data ya kivinjari zitafutika, na hazionekani kwenye kivinjari kingine.",
+    "faq3Answer": "Kwenye kivinjari hiki unapoandika na, ukiingia kwenye akaunti, kwenye akaunti yako pia, kwa hiyo zinaonekana kwenye vifaa vyako vingine. Chemshabongo ulizotunga kabla ya kuingia zinaunganishwa na akaunti.",
     "faq4Question": "Jibu linaweza kuwa na nafasi au kistari?",
     "faq4Answer": "Hapana: kila jibu ni neno moja la herufi, kwa sababu kila kisanduku hubeba herufi moja. Unganisha kifungu kiwe neno moja (HABARIZAASUBUHI) au chagua neno moja badala yake.",
     "print": {
@@ -1077,7 +1105,7 @@
       "footer": "Tunga chemshabongo yako mwenyewe: {url}"
     },
     "faq5Question": "Kutunga chemshabongo kunagharimu kiasi gani?",
-    "faq5Answer": "Kutunga, kuhariri na kujenga gridi ni bure. Kuchapisha kunagharimu mikopo 5, kwa hiyo mikopo 11 ya bure unayopata kila mwezi inatosha kuchapisha mara mbili.",
+    "faq5Answer": "Kutunga, kuhariri na kujenga gridi ni bure. Kila uchapishaji wa PDF na kila kuweka mtandaoni (ukurasa ambao wengine wanatatua mtandaoni) kunagharimu mikopo 5, kwa hiyo mikopo 11 ya bure unayopata kila mwezi inatosha mara mbili.",
     "publish": {
       "title": "Weka chemshabongo yako mtandaoni",
       "titleAgain": "Sasisha chemshabongo uliyoweka mtandaoni",
@@ -1158,6 +1186,133 @@
       "other": "Kwa lugha nyingine",
       "solves": "{count, plural, one {Imetatuliwa mara #} other {Imetatuliwa mara #}}",
       "cta": "Tazama chemshabongo za wengine"
+    },
+    "useCases": {
+      "title": "Mawazo ya kuanzia",
+      "subtitle": "Zana ileile ya kutunga, imeandaliwa kwa darasa, kwa watoto, kwa zawadi au kwa lugha mpya, na kila moja ina mfano wa kuanzia.",
+      "sampleCta": "Anza na maneno haya",
+      "sampleGridLabel": "Mfano wa chemshabongo: {title}",
+      "sampleScanwordNote": "Katika skanwodi vidokezo viko ndani ya gridi: kila kisanduku chenye kivuli kina kidokezo, na mshale wake unaelekeza kwenye jibu.",
+      "moreTitle": "Njia nyingine za kutumia zana hii",
+      "toMaker": "Fungua zana ya kutunga chemshabongo"
+    }
+  },
+  "CustomUseCases": {
+    "teachers": {
+      "metaTitle": "Chemshabongo kwa walimu: bure, na ufunguo wa majibu",
+      "metaDescription": "Tunga chemshabongo ya msamiati ya darasa kutoka orodha yako: PDF ya kuchapisha yenye ufunguo na orodha ya majibu, au kiungo cha kutatua mtandaoni.",
+      "cardTitle": "Kwa walimu",
+      "cardText": "Msamiati wa wiki hii, karatasi ya kuchapisha na ufunguo wa majibu.",
+      "hero": {
+        "eyebrow": "Chemshabongo kwa walimu",
+        "title": "Geuza maneno ya wiki hii kuwa <mark>chemshabongo ya darasa</mark>",
+        "subtitle": "Bandika orodha yako ya msamiati na kidokezo kwa kila neno, kisha chapisha zoezi lenye ufunguo wa majibu au tuma kiungo.",
+        "lede": "Inaanza kama chemshabongo ya kawaida, ufunguo wa majibu na orodha ya majibu vikiwa vimewashwa, na ukaguzi kwa wanaotatua umezimwa. Badilisha chochote. Inafaa pia kwa wakufunzi, wazazi na yeyote anayeendesha mashindano ya maswali."
+      },
+      "sampleTitle": "Chemshabongo ya somo",
+      "sampleText": "Maneno kumi kutoka somo la sayansi kuhusu mzunguko wa maji, na vidokezo kama mwalimu angeviandika. Anza nayo, kisha weka maneno yako.",
+      "whyTitle": "Kwa nini inafaa darasani",
+      "why1Title": "Maneno yako, vidokezo vyako",
+      "why1": "Wanafunzi wanafanya mazoezi ya maneno uliyofundisha hasa, yakielezwa jinsi ulivyoyaeleza, si orodha ya bahati nasibu.",
+      "why2Title": "Ichapishe au ishiriki",
+      "why2": "PDF yenye gridi, vidokezo, orodha ya majibu na ukurasa wa ufunguo wa majibu, au kiungo ambacho kila mwanafunzi anatatua kwenye simu au kompyuta.",
+      "why3Title": "Somo lolote, lugha yoyote",
+      "why3": "Istilahi za sayansi, watu wa kihistoria, msamiati wa lugha ya kigeni: lugha na alfabeti yoyote inafanya kazi, kwa maneno 5 hadi 50.",
+      "faq1Question": "Naweza kuchapisha chemshabongo pamoja na ufunguo wa majibu?",
+      "faq1Answer": "Ndiyo. PDF ina gridi na vidokezo kwa wanafunzi na, ufunguo wa majibu ukiwa umewashwa (kwenye ukurasa huu umewashwa), ukurasa wa mwisho wenye gridi iliyotatuliwa. Kuchapisha kunagharimu mikopo 5; mikopo 11 ya bure kila mwezi inatosha kuchapisha mara mbili.",
+      "faq2Question": "Chemshabongo ya darasa iwe na maneno mangapi?",
+      "faq2Answer": "Kati ya 10 na 20 yanafaa masomo mengi: yanatosha kwa mazoezi, na ni machache kiasi cha kumaliza darasani. Zana inakubali maneno 5 hadi 50, na maneno marefu hukatizana kwa urahisi kuliko mafupi.",
+      "faq3Question": "Wanafunzi wanaweza kuitatua mtandaoni?",
+      "faq3Answer": "Ndiyo: iweke mtandaoni na ushiriki kiungo. Wanafunzi wanaitatua kwenye kivinjari bila akaunti, na unaona majina na muda wao. Kukagua na kufichua vimezimwa mwanzoni kwenye ukurasa huu ili kazi iwe yao; unaweza kuviwasha.",
+      "faq4Question": "Naweza kutumia chemshabongo hiyo tena mwaka ujao?",
+      "faq4Answer": "Chemshabongo zako huhifadhiwa unapoandika, kwenye kivinjari hiki, na kwenye akaunti yako ukishaingia. Fungua moja, badilisha maneno machache, kisha ichapishe au iweke mtandaoni tena."
+    },
+    "kids": {
+      "metaTitle": "Chemshabongo kwa watoto: mafumbo rahisi kwa maneno yako",
+      "metaDescription": "Tunga chemshabongo rahisi kwa watoto kwa maneno wanayoyajua: majina, mnyama kipenzi, wanyama wanaowapenda au maneno ya tahajia. Ichapishe au icheze simuni.",
+      "cardTitle": "Kwa watoto",
+      "cardText": "Chemshabongo rahisi zenye maneno anayoyajua mtoto, na orodha ya majibu ya kusaidia.",
+      "hero": {
+        "eyebrow": "Chemshabongo kwa watoto",
+        "title": "Chemshabongo rahisi ya <mark>maneno wanayoyajua</mark>",
+        "subtitle": "Majina ya marafiki zao, mnyama wa nyumbani, maneno ya tahajia ya wiki hii: yaandike na kidokezo rahisi kwa kila moja.",
+        "lede": "Inaanza kama chemshabongo ya kawaida, orodha ya majibu ikiwa imewashwa ili watatuzi wadogo wachague kutoka kwenye orodha, na kukagua na kufichua vikiruhusiwa. Watu wazima wanaopenda fumbo rahisi wanakaribishwa pia."
+      },
+      "sampleTitle": "Chemshabongo kwa watatuzi wadogo",
+      "sampleText": "Wanyama kumi wenye vidokezo ambavyo mtoto anaweza kusoma. Vitumie kama vilivyo, au weka maneno yako.",
+      "whyTitle": "Kwa nini watoto wanaipenda",
+      "why1Title": "Maneno ya ulimwengu wao",
+      "why1": "Fumbo kuhusu familia yao, darasa lao au vitu wanavyovipenda linafurahisha zaidi kuliko fumbo kuhusu watu wasiowajua.",
+      "why2Title": "Msaada wanapouhitaji",
+      "why2": "Orodha ya majibu inaonyesha kila jibu, na kwenye kiungo kilichoshirikiwa wanaweza kukagua herufi au kufichua neno, bure.",
+      "why3Title": "Kwenye karatasi au kwenye tableti",
+      "why3": "Ichapishe kwa safari ya gari au mchana wa mvua, au tuma kiungo wacheze kwenye simu au tableti.",
+      "faq1Question": "Inafaa umri gani?",
+      "faq1Answer": "Mtoto yeyote anayeweza kusoma maneno mafupi, takriban kuanzia miaka sita. Kwa wadogo kabisa tumia maneno mafupi wanayoyafahamu na vidokezo rahisi, kisha ongeza maneno marefu kadiri wanavyokua.",
+      "faq2Question": "Ninaifanyaje iwe rahisi zaidi?",
+      "faq2Answer": "Maneno machache (8 hadi 12), vidokezo vifupi, orodha ya majibu ikiwa imewashwa, na kukagua na kufichua vikiruhusiwa. Chemshabongo ya kawaida ni rahisi kusoma kuliko skanwodi.",
+      "faq3Question": "Watoto wanahitaji akaunti ili kucheza?",
+      "faq3Answer": "Hapana. Yeyote mwenye kiungo anacheza kwenye kivinjari, bure, bila kujisajili.",
+      "faq4Question": "Naweza kuweka jina la mtoto wangu ndani yake?",
+      "faq4Answer": "Ndiyo, lakini majibu na ujumbe vinaweza kusomwa na yeyote mwenye kiungo, kwa hiyo usiweke majina ya ukoo, anwani wala majina ya shule kwenye fumbo unaloshiriki."
+    },
+    "gifts": {
+      "metaTitle": "Chemshabongo ya siku ya kuzaliwa: zawadi ya kipekee",
+      "metaDescription": "Tunga chemshabongo ya kipekee kwa siku ya kuzaliwa, maadhimisho au sherehe, iliyojaa kumbukumbu na utani wenu, na ujumbe unaotokea ikitatuliwa.",
+      "cardTitle": "Kwa zawadi na sherehe",
+      "cardText": "Kumbukumbu na utani wenu, na ujumbe unaotokea ikitatuliwa.",
+      "hero": {
+        "eyebrow": "Chemshabongo kama zawadi",
+        "title": "Chemshabongo kuhusu <mark>mtu unayempenda</mark>",
+        "subtitle": "Ijaze kumbukumbu mlizoshiriki, majina ya utani na utani wenu wa ndani, na uache ujumbe unaotokea pale inapotatuliwa.",
+        "lede": "Kwa siku za kuzaliwa, maadhimisho, harusi, kuagana kazini au msako wa hazina. Kisanduku cha ujumbe kiko wazi tangu mwanzo: andika atakachokiona mwishoni."
+      },
+      "sampleTitle": "Chemshabongo ya siku ya kuzaliwa",
+      "sampleText": "Skanwodi ya siku ya kuzaliwa ambayo ujumbe wake unampeleka mtatuzi kwenye zawadi halisi. Anza nayo na uifanye imhusu mtu wako.",
+      "whyTitle": "Kwa nini ni zawadi nzuri",
+      "why1Title": "Ni yeye tu anayeweza kuitatua",
+      "why1": "Vidokezo kama “Tulipokutana” au “Gari lako la kwanza” vinatengeneza fumbo ambalo hakuna mwingine angeweza kulitunga.",
+      "why2Title": "Mshangao mwishoni",
+      "why2": "Ujumbe unatokea herufi ya mwisho ikiingizwa: salamu za siku ya kuzaliwa, kitendawili, au mahali zawadi ilipofichwa.",
+      "why3Title": "Ifunge au itume",
+      "why3": "Ichapishe kwa kadi au fremu, au tuma kiungo aitatue kwenye simu yake popote alipo.",
+      "faq1Question": "Naweza kuongeza ujumbe unaotokea ikitatuliwa?",
+      "faq1Answer": "Ndiyo: uandike kwenye “Ujumbe baada ya kutatua”. Unatokea kwenye ukurasa ulioshirikiwa fumbo likikamilika. Unasafiri pamoja na ukurasa, kwa hiyo si siri kwa yeyote anayesoma msimbo wa ukurasa.",
+      "faq2Question": "Vidokezo gani vinafaa chemshabongo ya kibinafsi?",
+      "faq2Answer": "Matukio mnayoyajua ninyi wawili tu: mahali, majina ya utani, chakula anachokipenda, jina la mnyama kipenzi. Changanya na vichache rahisi ili mtatuzi aanze kwa urahisi.",
+      "faq3Question": "Naweza kuichapisha kwa ajili ya kadi?",
+      "faq3Answer": "Ndiyo, kama PDF yenye gridi na vidokezo, na ukurasa wa ufunguo wa majibu ukipenda. Kuchapisha kunagharimu mikopo 5; mikopo ya bure ya kila mwezi inatosha machapisho mawili au viungo viwili.",
+      "faq4Question": "Kikundi kinaweza kuitatua kwenye sherehe?",
+      "faq4Answer": "Shiriki kiungo na kila mtu acheze kwenye simu yake, nawe uone nani amemaliza na kwa kasi gani. Au chapisha nakala mshindane kwenye karatasi."
+    },
+    "learners": {
+      "metaTitle": "Chemshabongo ya msamiati kwa wanaojifunza lugha",
+      "metaDescription": "Tunga chemshabongo ya msamiati katika lugha unayojifunza: majibu kwa Kiingereza, Kifaransa, Kiarabu au lugha yoyote, vidokezo kwa Kiswahili. Bure kutunga.",
+      "cardTitle": "Kwa wanaojifunza lugha",
+      "cardText": "Maneno mapya katika lugha unayojifunza, na vidokezo kwa lugha yako.",
+      "hero": {
+        "eyebrow": "Chemshabongo za msamiati",
+        "title": "Jifunze maneno mapya kwa <mark>chemshabongo uliyotunga</mark>",
+        "subtitle": "Majibu katika lugha unayojifunza, vidokezo kwa lugha yako au kwa ileile. Lugha na alfabeti yoyote inafanya kazi.",
+        "lede": "Chagua kwanza lugha ya mchezo: inaweza kuwa lugha yoyote, si za tovuti hii tu. Orodha ya majibu na kukagua na kufichua vimewashwa tangu mwanzo, ili kila kosa liwe zoezi. Kwa wanafunzi, walimu na wanaojifunza wenyewe."
+      },
+      "sampleTitle": "Chemshabongo ya msamiati",
+      "sampleText": "Maneno kumi ya Kiingereza kuhusu chakula, na vidokezo kwa Kiswahili. Anza nayo, au weka maneno ya kozi yako.",
+      "whyTitle": "Kwa nini maneno yanakaa akilini",
+      "why1Title": "Kukumbuka, si kutambua tu",
+      "why1": "Kuandika neno herufi kwa herufi kutoka kwenye maana yake kunaimarisha tahajia yake kuliko kuliwekea alama kwenye orodha.",
+      "why2Title": "Lugha yoyote, alfabeti yoyote",
+      "why2": "Herufi zenye alama, Kisiriliki, Kiarabu, Devanagari, kana za Kijapani: herufi zinahesabiwa jinsi lugha inavyoziandika.",
+      "why3Title": "Badilishana mafumbo na mwenzako",
+      "why3": "Tunga chemshabongo kwa mwanafunzi mwenzako au mwenzako wa kujifunza lugha, nawe utatue yake. Ishiriki kwa kiungo.",
+      "faq1Question": "Vidokezo vinaweza kuwa kwa lugha tofauti na majibu?",
+      "faq1Answer": "Ndiyo. Majibu lazima yawe katika lugha ya mchezo; vidokezo vinaweza kuwa kwa lugha yoyote. Kutafsiri kutoka lugha yako kwenda lugha mpya ni zoezi la zamani lenye manufaa.",
+      "faq2Question": "Naweza kutunga chemshabongo kwa lugha zipi?",
+      "faq2Answer": "Lugha yoyote. Lugha 33 za tovuti hii hufuata kanuni zake za tahajia, na lugha nyingine yoyote hugawanywa katika herufi kama inavyoandikwa. Ichague kwenye “Lugha ya mchezo”.",
+      "faq3Question": "Ninaandikaje herufi ambazo kibodi yangu haina?",
+      "faq3Answer": "Ongeza kibodi ya lugha hiyo kwenye simu au kompyuta yako. Unapotatua fumbo lililoshirikiwa katika lugha ambayo tovuti haina kibodi yake, kisanduku cha kuandika kinafungua kibodi ya kifaa chako.",
+      "faq4Question": "Chemshabongo ya msamiati iwe na nini?",
+      "faq4Answer": "Maneno ya somo moja au mada moja, 10 hadi 20, kila moja neno moja bila nafasi. Changanya urefu: maneno marefu hukatizana kwa urahisi zaidi."
     }
   }
 }

@@ -21,7 +21,7 @@ export const kreuzwortraetselErstellen: Guide = {
     'crossword maker deutsch',
   ],
   published: '2026-11-23',
-  updated: '2026-11-23',
+  updated: '2026-12-08',
   intro: [
     'Wer schon einmal ein Kreuzworträtsel erstellen wollte, kennt das Problem: Die Wörter müssen sich sauber kreuzen, kein Kästchen darf übrig bleiben, und zu jedem Wort braucht es eine Frage, die fair ist und trotzdem nicht alles verrät. Von Hand dauert das schnell einen ganzen Abend. Ein Kreuzworträtsel-Generator nimmt dir das Puzzeln am Gitter ab, damit du dich um das Wesentliche kümmern kannst: Worum soll es gehen, und wer soll es lösen?',
     'In diesem Ratgeber gehen wir Schritt für Schritt durch, wie du online ein Kreuzworträtsel machst, vom ersten Klick bis zum fertigen Gitter, das du auf dem Handy löst, an Freunde schickst oder für die Klasse ausdruckst. Dazu gibt es ein paar Hinweise, woran man eine gute Rätselfrage erkennt.',
@@ -182,7 +182,7 @@ export const kreuzwortraetselErstellen: Guide = {
     {
       question: 'Kann ich eigene Wörter und Fragen eingeben?',
       answer:
-        'Im Moment nicht. Wörter und Fragen werden passend zu deinem Thema und deiner Schwierigkeit geschrieben und anschließend vom Code geprüft. Du bestimmst Format, Thema, Größe und Schwierigkeit.',
+        'Ja, mit dem [Kreuzworträtsel-Generator für eigene Wörter](/custom): Tipp deine Wörter und Fragen ein oder füg sie als Liste ein, in jeder Sprache, und jedes Wort bekommt seinen Platz im Gitter. Die Rätsel in diesem Ratgeber sind die andere Sorte: Ihre Wörter und Fragen werden passend zu Thema und Schwierigkeit geschrieben und anschließend vom Code geprüft. Mehr dazu unter [Kreuzworträtsel mit eigenen Wörtern](/guides/kreuzwortraetsel-mit-eigenen-woertern).',
     },
     {
       question: 'Kann ich das Kreuzworträtsel ausdrucken?',

@@ -44,7 +44,22 @@ turned down; a turned-down one can leave a line under "Decided against" so it is
   Fine while it is young; it will not scale, and cards with no picture all look alike.
 - **Suggested:** when there are more than ~60 listed pages in one language: pages (`?page=`), a
   classic/scanword filter, and a small empty-grid thumbnail per card (no letters; the same drawing as
-  phase 7's link previews).
+  phase 7's link previews: `GridFrame` in `components/brand/SocialCard.tsx`).
+
+### Guides: say "11 free credits a month", not "first puzzle free" (2026-12-09) — small
+
+- **Why:** 33 guide files in every guide language say "your first puzzle each month is free". The real
+  rule is `FREE_MONTHLY_CREDITS` (11): one medium puzzle at medium difficulty, or two small ones, and
+  the maker's print and publish are paid from the same credits.
+- **Suggested:** reword to "11 free credits every month (a medium puzzle)", with a `updated` bump, a
+  group of languages at a time.
+
+### Link the older guides to the new maker guides (2026-12-09) — small
+
+- **Why:** the make and teachers guides now mention the maker in a sentence, but their `related` lists
+  (`['solve','scanword','teachers']`, `['make','solve','scanword']`) don't include `own-words` or
+  `vocabulary`, so the guide footer doesn't lead there.
+- **Suggested:** add `own-words` to make's `related` and `vocabulary` to teachers', in every guide language.
 
 ## Codebase and tooling
 
