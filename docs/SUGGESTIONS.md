@@ -9,28 +9,6 @@ turned down; a turned-down one can leave a line under "Decided against" so it is
 
 ## Experience
 
-### The report dialog should start with no reason chosen (2026-12-08) — small
-
-- **Why:** `CustomReportDialog` opens with "offensive" selected, and a single `offensive` report unlists
-  the page at once. A visitor who opens the dialog and presses Send without reading takes a page out of
-  the gallery. Clue reports on pool puzzles have the same default but a much smaller effect.
-- **Suggested:** no reason selected and Send disabled until one is picked; or "Something else" first.
-
-### Tell creators the gallery's rules before they pay to publish (2026-12-08) — small
-
-- **Why:** the "10 words or more" and "sign in" conditions appear only under the Public switch, which
-  shows after publishing (5 credits). A creator who wanted the gallery learns afterwards that a 6-word
-  puzzle can never join it.
-- **Suggested:** one line in the publish dialog ("To appear in the gallery: sign in, 10+ words") when
-  the list is short or the creator is a guest.
-
-### Don't hide the Public switch behind the share dialog (2026-12-08) — small
-
-- **Why:** after publishing, the share dialog opens over the editor and covers the published box, so
-  the Public switch is first seen only after closing it, if at all.
-- **Suggested:** a "Make it public" line or switch inside the share dialog's footer, for a signed-in
-  creator.
-
 ### Say when a newly listed puzzle will show in the gallery (2026-12-08) — small
 
 - **Why:** the gallery page is rebuilt every 10 minutes and the API's answer is cached for 5, so "It's in

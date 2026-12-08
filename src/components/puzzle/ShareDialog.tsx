@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useRef, useState, useSyncExternalStore } from 'react'
+import { type ReactNode, useEffect, useRef, useState, useSyncExternalStore } from 'react'
 import { Check, Copy, Mail, Share2 } from 'lucide-react'
 import { useLocale, useTranslations } from 'next-intl'
 import { usePoolPuzzle } from '@store/puzzle/play/store'
@@ -21,9 +21,10 @@ import { Dialog } from '@components/ui/Dialog'
  * the order the language's speakers use them), and the system share sheet where the browser
  * has one. A friend who opens the link gets the very same grid and clues.
  *
- * `link`: what to send instead of the pool puzzle being played (a published custom puzzle's page).
+ * `link`: what to send instead of the pool puzzle being played (a published custom puzzle's page);
+ * `extra`: shown under the ways to share (the creator's Public switch).
  */
-type ShareDialogProps = { open: boolean; onClose: () => void; link?: { url: string; text: string } }
+type ShareDialogProps = { open: boolean; onClose: () => void; link?: { url: string; text: string }; extra?: ReactNode }
 
 const COPIED_MS = 2000
 
@@ -34,7 +35,7 @@ const noop = () => () => undefined
 const tile =
   'flex min-h-11 flex-col items-center justify-center gap-1.5 rounded-control border-2 border-line-strong bg-white px-2 py-3 text-caption font-bold text-ink-900 transition-colors hover:border-ink-300 hover:bg-cream-50 focus-visible:border-ink-900'
 
-export const ShareDialog = ({ open, onClose, link }: ShareDialogProps) => {
+export const ShareDialog = ({ open, onClose, link, extra }: ShareDialogProps) => {
   const t = useTranslations('Play')
   const topics = useTranslations('Topics')
   // The apps follow the reader's language; the link follows the puzzle's.
@@ -152,6 +153,7 @@ export const ShareDialog = ({ open, onClose, link }: ShareDialogProps) => {
             {t('shareDialog.more')}
           </Button>
         )}
+        {extra}
       </div>
     </Dialog>
   )

@@ -9,20 +9,6 @@ not listed: its commit tells the story.
 
 ## Open
 
-### Ukrainian words with an apostrophe are refused in the maker (2026-12-09)
-
-- **Where:** the custom maker's row check (`checkCustomItem` in the custom twins → the alphabet twins), found
-  while writing phase 7's Ukrainian guides.
-- **What happens:** `м'ята` and `м’ята` (the apostrophe as Ukrainians type it, U+0027 or U+2019) get the
-  `letters` issue, while `мʼята` with the modifier letter apostrophe U+02BC passes and is stored as `мята`.
-  Ukrainian crosswords leave the apostrophe out, so all three should become `мята`. Common words are hit:
-  сім'я, п'ять, м'ясо, комп'ютер.
-- **Known:** U+02BC is `\p{L}`, the other two are punctuation; the uk rules drop U+02BC afterwards. The guides
-  tell creators to type such words without the apostrophe for now.
-- **Next step:** in the alphabet twins, let `uk` (and `be`, if it is ever added) treat `'` `’` `ʼ` inside a word
-  as the apostrophe and drop it before the letters check; a unit test in `tests/unit/alphabet.spec.ts`. Check
-  the pool's validation of generated words takes the same path (`entryValidation.ts`).
-
 ### Unit tests fail once, on the first run after a new import (2026-12-08)
 
 - **Where:** `tests/unit/seo/sitemap.spec.ts` and `tests/unit/seo/structuredData.spec.ts`, phase 6 of
@@ -30,11 +16,17 @@ not listed: its commit tells the story.
 - **What happened:** each failed once, on the first `vitest run` right after a source file gained an
   import (an async sitemap; new constants in `helpers/llms.ts`). The next runs passed: three in a row,
   a cold run after `touch`, and the full `pnpm verify`. The failing run's message was not captured.
+- **Again (2026-12-09), captured:** in `pnpm verify`, right after the custom twins changed, every
+  `customSamples.spec.ts › stores the grids the layout makes` (33 tests) hit the 5 s test timeout, each
+  running 12–75 s; the file took 1,116 s. Alone the same file takes 0.9 s and the whole unit project 8 s
+  (1,039 tests), both passing, minutes later with nothing changed.
 - **Known:** the first run's import phase took ~4.5 s against ~2 s later, so suspect Vite re-optimizing
-  dependencies on a cold run, or a hook (`beforeAll` awaiting the sitemap) running out of time.
-- **Next step:** when it happens again, save the whole output (`> log 2>&1`, not `| tail`). If it is a
-  timeout, raise `hookTimeout` for the unit project; if it is dependency optimization, list the
-  dependencies in `optimizeDeps.include`.
+  dependencies on a cold run, or a hook (`beforeAll` awaiting the sitemap) running out of time. The 2026-12-09
+  run points the same way: a whole file slowed down a thousandfold (CPU-bound layout code), which looks like
+  the machine or the worker being starved rather than a slow import.
+- **Next step:** when it happens again, look at what else is using the CPU (another `pnpm build`, a
+  `pnpm dev` with a watcher rebuilding, a second session's tests). If it is always the first run after
+  twin or layout changes, try `pool: 'forks'` or fewer workers for the unit project.
 
 ### `prisma migrate dev` wants to reset the dev database (2026-12-08)
 

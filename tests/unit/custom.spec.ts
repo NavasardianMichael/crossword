@@ -15,7 +15,18 @@ describe('custom row checks', () => {
   })
 
   it('refuses spaces, hyphens, apostrophes and digits instead of stripping them', () => {
-    for (const answer of ['ice cream', 'well-known', "o'clock", 'r2d2']) expect(issues(answer)).toEqual(['letters'])
+    for (const answer of ['ice cream', 'well-known', "o'clock", 'o’clock', 'r2d2']) expect(issues(answer)).toEqual(['letters'])
+  })
+
+  it("leaves out Ukrainian's apostrophe inside a word, however it is typed", () => {
+    for (const answer of ["м'ята", 'м’ята', 'мʼята', "М'ЯТА"]) {
+      expect(checkCustomItem({ answer, clue: 'Запашна трава' }, 'uk', 'classic')).toMatchObject({ answer: 'мята', issues: [] })
+    }
+    expect(checkCustomItem({ answer: "сім'я", clue: 'Батьки й діти' }, 'uk-UA', 'classic').cells).toHaveLength(4)
+    expect(issues("'мята", 'Трава', 'uk')).toEqual(['letters'])
+    expect(issues("мята'", 'Трава', 'uk')).toEqual(['letters'])
+    expect(issues("п'ять", "Число після чотирьох, п'ять", 'uk')).toEqual(['clueHasAnswer'])
+    expect(issues("м'ята", 'Mint', 'ru')).toEqual(['letters'])
   })
 
   it('refuses letters a language of the 33 cannot hold, but takes any script for other tags', () => {

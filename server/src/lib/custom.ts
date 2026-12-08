@@ -27,7 +27,8 @@ export type CustomItem = { answer: string; clue: string }
 
 /**
  * What is wrong with a row. `letters`: a space, hyphen, apostrophe or digit (the form refuses
- * them, never strips them); `script`: letters, but not ones the language's grid can hold.
+ * them, never strips them; only a language that writes an apostrophe inside its words, as Ukrainian
+ * does, has it left out); `script`: letters, but not ones the language's grid can hold.
  */
 export const CUSTOM_ISSUES = [
   'answerMissing',
@@ -73,10 +74,18 @@ export const maxClueLength = (format: PuzzleFormat): number =>
 
 const INVISIBLE_MARKS = /[­​-‍⁠﻿]/g
 
+/** Languages whose words carry an apostrophe the grid leaves out: Ukrainian `м'ята` is `мята`. */
+const APOSTROPHE_LANGUAGES = new Set(['uk'])
+const INNER_APOSTROPHE = /(?<=[\p{L}\p{M}])['’ʼ](?=\p{L})/gu
+
+const withoutApostrophes = (text: string, tag: string): string =>
+  APOSTROPHE_LANGUAGES.has(new Intl.Locale(tag).language) ? text.replace(INNER_APOSTROPHE, '') : text
+
 /** Scripts written without spaces between words: there a clue "contains" an answer anywhere in it. */
 const UNSPACED_LANGUAGES = new Set(['zh', 'ja', 'th', 'lo', 'km', 'my'])
 
-const clueHasAnswer = (clue: string, answer: string, tag: string): boolean => {
+const clueHasAnswer = (text: string, answer: string, tag: string): boolean => {
+  const clue = withoutApostrophes(text, tag)
   if (UNSPACED_LANGUAGES.has(new Intl.Locale(tag).language)) {
     return toCellsIn(answer, tag).length >= 2 && (normalizeWordIn(clue.replace(/[^\p{L}\p{M}]+/gu, ''), tag) ?? '').includes(answer)
   }
@@ -86,7 +95,7 @@ const clueHasAnswer = (clue: string, answer: string, tag: string): boolean => {
 /** One row on its own (duplicates need the list: `checkCustomItems`). `tag` must pass `isLanguageTag`. */
 export const checkCustomItem = (item: CustomItem, tag: string, format: PuzzleFormat): CustomRowCheck => {
   const issues: CustomIssue[] = []
-  const raw = item.answer.normalize('NFC').trim().replace(INVISIBLE_MARKS, '')
+  const raw = withoutApostrophes(item.answer.normalize('NFC').trim().replace(INVISIBLE_MARKS, ''), tag)
   const clue = item.clue.trim()
   let answer: string | null = null
   let cells: string[] = []

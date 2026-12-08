@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import { BarChart3, ExternalLink, Globe, Hammer, Printer, Share2, Shuffle } from 'lucide-react'
 import { useLocale, useTranslations } from 'next-intl'
+import { useAuthStore } from '@store/auth/store'
 import { useCustomEditorStore } from '@store/custom/editor/store'
 import type { CustomPreview } from '@store/custom/editor/types'
 import { CUSTOM_MIN_WORDS } from '@constants/puzzle'
@@ -46,6 +47,9 @@ export const PreviewPanel = ({ project, ready, unconnectable, leftOut }: Props) 
   const [publishing, setPublishing] = useState(false)
   const [sharing, setSharing] = useState(false)
   const [showResults, setShowResults] = useState(false)
+  // The share dialog has its own Public switch; the panel's reads the page again once it closes.
+  const [listingKey, setListingKey] = useState(0)
+  const signedIn = useAuthStore((state) => state.user !== null)
   const published = project.published ?? null
   const pageUrl = published ? customPuzzleUrl(published.id, project.lang) : null
   const behind = published !== null && published.key !== publishKey(project)
@@ -108,7 +112,7 @@ export const PreviewPanel = ({ project, ready, unconnectable, leftOut }: Props) 
               {t('open')}
             </Button>
           </div>
-          <GalleryListing puzzleId={published.id} projectId={project.id} />
+          <GalleryListing key={listingKey} puzzleId={published.id} projectId={project.id} />
         </div>
       ) : null}
 
@@ -142,8 +146,12 @@ export const PreviewPanel = ({ project, ready, unconnectable, leftOut }: Props) 
         <>
           <ShareDialog
             open={sharing}
-            onClose={() => setSharing(false)}
+            onClose={() => {
+              setSharing(false)
+              setListingKey((key) => key + 1)
+            }}
             link={{ url: pageUrl, text: project.title.trim() ? play('shareTextTitled', { title: project.title.trim() }) : play('shareText') }}
+            extra={signedIn ? <GalleryListing puzzleId={published.id} projectId={project.id} /> : undefined}
           />
           <ResultsDialog open={showResults} onClose={() => setShowResults(false)} puzzleId={published.id} />
         </>

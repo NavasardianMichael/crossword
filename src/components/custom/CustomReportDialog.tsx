@@ -14,29 +14,30 @@ import { ErrorAlert } from '@components/ui/ErrorAlert'
 /**
  * A report of a published custom puzzle, as a whole page (its words are the creator's own, so there is
  * no per-clue report). One per address; two, or one "offensive", take the page out of the gallery and
- * search, and the admin looks at it. The link keeps working.
+ * search, and the admin looks at it. The link keeps working. No reason is picked at first, so a quick
+ * Send cannot unlist a page with "offensive".
  */
 type Props = { open: boolean; onClose: () => void; puzzleId: string }
 
 export const CustomReportDialog = ({ open, onClose, puzzleId }: Props) => {
   const t = useTranslations('Custom.report')
   const shared = useTranslations('Play.report')
-  const [reason, setReason] = useState<CustomReportReason>('offensive')
+  const [reason, setReason] = useState<CustomReportReason | null>(null)
   const [note, setNote] = useState('')
   const [pending, setPending] = useState(false)
   const [error, setError] = useState<unknown>(null)
   const noteText = note.trim()
-  const needsNote = reason === 'other' && !noteText
+  const ready = reason !== null && (reason !== 'other' || Boolean(noteText))
 
   const close = () => {
-    setReason('offensive')
+    setReason(null)
     setNote('')
     setError(null)
     onClose()
   }
 
   const send = async () => {
-    if (needsNote) return
+    if (!ready || reason === null) return
     setPending(true)
     setError(null)
     try {
@@ -64,7 +65,7 @@ export const CustomReportDialog = ({ open, onClose, puzzleId }: Props) => {
           <Button variant='ghost' size='sm' onClick={close} disabled={pending}>
             {shared('cancel')}
           </Button>
-          <Button variant='primary' size='sm' onClick={send} loading={pending} disabled={needsNote}>
+          <Button variant='primary' size='sm' onClick={send} loading={pending} disabled={!ready}>
             {shared('send')}
           </Button>
         </>
