@@ -68,6 +68,11 @@ Per-layer rules: `src/CLAUDE.md` (web) and `server/CLAUDE.md` (API).
 
 ## Working rules
 
+- **Ask rather than guess.** When a feature or fix depends on something the request, the code and the
+  docs don't settle (what the player sees, prices and limits, copy, what happens at the edges), ask the
+  owner before building it; don't ask what the codebase already answers. For a large feature (a new
+  page, flow, plan or anything touching money or data), interview the owner first, a few questions at a
+  time, and write the answers into the plan's Decisions before writing code.
 - **Inspect before writing.** Follow the structure of neighbouring files in the same domain.
 - **Twin files stay identical** below their marker line (puzzle, alphabet, custom) — `tests/unit/twins.spec.ts`.
 - **Named exports declared inline**; default exports only where a framework requires them.
@@ -89,6 +94,10 @@ Per-layer rules: `src/CLAUDE.md` (web) and `server/CLAUDE.md` (API).
 - **Server-render what crawlers should see.** Pages fetch through `src/helpers/serverData.ts`,
   which degrades to empty when the API is down.
 - Comment only where the purpose is not obvious from the code.
+- **Log what you find and leave.** A problem noticed during a task and not fixed in it (outside its
+  scope, unreproduced, too big to fix on the side) goes into `docs/ISSUES.md`; an idea for a better
+  experience, product or codebase goes into `docs/SUGGESTIONS.md`. Both in the task's commit, not only
+  into the reply. Remove an entry in the commit that does it (or, for a suggestion, when it is turned down).
 
 ## Easy to get wrong
 

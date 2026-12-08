@@ -166,7 +166,8 @@ account when they sign in. One `CustomSolve` per device per version.
 
 Work through the phases in order; a new session starts at the first one not marked done, reads
 this whole file first, and marks its phase done here (with "What was built" notes) in the same
-commit as the code.
+commit as the code. Problems found along the way and not fixed in the phase go into
+`docs/ISSUES.md`, ideas for improvements into `docs/SUGGESTIONS.md`.
 
 | # | Phase | Status |
 |---|---|---|
