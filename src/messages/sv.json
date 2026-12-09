@@ -1050,7 +1050,6 @@
       "noFit": "De här orden fick inte plats: {words}.",
       "noFitHintClassic": "Prova Blanda, lägg till ett ord som binder ihop dem med de andra, eller ta bort ett.",
       "noFitHintScanword": "Prova Blanda, lägg till ett ord som binder ihop dem, eller byt till klassiskt korsord: ett rutkorsord behöver en ledtrådsruta framför varje ord.",
-      "print": "Skriv ut",
       "publish": "Publicera",
       "publishAgain": "Publicera igen",
       "published": "Publicerat · version {version}",
@@ -1097,7 +1096,6 @@
     "faq4Question": "Kan ett svar innehålla mellanslag eller bindestreck?",
     "faq4Answer": "Nej: varje svar är ett ord av bokstäver, eftersom varje ruta rymmer en bokstav. Skriv ihop uttrycket till ett ord (GOTTNYTTÅR) eller välj ett enda ord i stället.",
     "print": {
-      "title": "Skriv ut ditt korsord",
       "description": "En PDF att skriva ut eller skicka, som öppnas i en ny flik. Att göra och redigera korsordet är fortfarande gratis.",
       "cost": "Utskrift: {count, plural, one {# kredit} other {# krediter}}",
       "retryFree": "Redan betald: din förra utskrift blev aldrig klar, så den här är gratis.",

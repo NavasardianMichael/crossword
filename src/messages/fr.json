@@ -1051,7 +1051,6 @@
       "noFit": "Ces mots n'ont pas trouvé de place : {words}.",
       "noFitHintClassic": "Essayez Mélanger, ajoutez un mot qui les relie aux autres, ou retirez-en un.",
       "noFitHintScanword": "Essayez Mélanger, ajoutez un mot qui les relie, ou passez aux mots croisés classiques : les mots fléchés demandent une case de définition devant chaque mot.",
-      "print": "Imprimer",
       "publish": "Publier",
       "publishAgain": "Republier",
       "published": "Publiée · version {version}",
@@ -1098,7 +1097,6 @@
     "faq4Question": "Une réponse peut-elle contenir une espace ou un trait d'union ?",
     "faq4Answer": "Non : chaque réponse est un seul mot fait de lettres, car chaque case contient une lettre. Soudez l'expression en un seul mot (POMMEDETERRE) ou choisissez plutôt un mot simple.",
     "print": {
-      "title": "Imprimer votre grille",
       "description": "Un PDF à imprimer ou à envoyer, ouvert dans un nouvel onglet. La création et les modifications restent gratuites.",
       "cost": "Impression : {count, plural, one {# crédit} other {# crédits}}",
       "retryFree": "Déjà payée : votre dernière impression n'a pas abouti, celle-ci vous est donc offerte.",

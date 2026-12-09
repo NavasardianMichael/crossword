@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { BarChart3, ExternalLink, Globe, Hammer, Printer, Share2, Shuffle } from 'lucide-react'
+import { BarChart3, ExternalLink, FileDown, Globe, Hammer, Share2, Shuffle } from 'lucide-react'
 import { useLocale, useTranslations } from 'next-intl'
 import { useAuthStore } from '@store/auth/store'
 import { useCustomEditorStore } from '@store/custom/editor/store'
@@ -39,6 +39,7 @@ type Props = {
 export const PreviewPanel = ({ project, ready, unconnectable, leftOut }: Props) => {
   const t = useTranslations('Custom.preview')
   const play = useTranslations('Custom.play')
+  const pdf = useTranslations('Play.pdf')
   const preview = useCustomEditorStore.use.preview()
   const isPending = useCustomEditorStore.use.isPending()
   const error = useCustomEditorStore.use.error()
@@ -83,8 +84,8 @@ export const PreviewPanel = ({ project, ready, unconnectable, leftOut }: Props) 
           </Button>
         )}
         {grid && !stale && (
-          <Button variant='sun' onClick={() => setPrinting(true)} disabled={!canBuild} icon={<Printer aria-hidden className='size-5' />}>
-            {t('print')}
+          <Button variant='sun' onClick={() => setPrinting(true)} disabled={!canBuild} icon={<FileDown aria-hidden className='size-5' />}>
+            {pdf('open')}
           </Button>
         )}
         {grid && !stale && (

@@ -1051,7 +1051,6 @@
       "noFit": "Diese Wörter haben nicht gepasst: {words}.",
       "noFitHintClassic": "Probier Mischen, füg ein Wort hinzu, das sie mit den anderen verbindet, oder entferne eines.",
       "noFitHintScanword": "Probier Mischen, füg ein verbindendes Wort hinzu oder wechsle zum klassischen Kreuzworträtsel: Ein Schwedenrätsel braucht vor jedem Wort ein Fragefeld.",
-      "print": "Drucken",
       "publish": "Veröffentlichen",
       "publishAgain": "Erneut veröffentlichen",
       "published": "Veröffentlicht · Version {version}",
@@ -1098,7 +1097,6 @@
     "faq4Question": "Darf eine Antwort ein Leerzeichen oder einen Bindestrich enthalten?",
     "faq4Answer": "Nein: Jede Antwort ist ein Wort aus Buchstaben, denn in jedes Feld kommt genau ein Buchstabe. Schreib eine Wendung zusammen (GUTENMORGEN) oder nimm stattdessen ein einzelnes Wort.",
     "print": {
-      "title": "Dein Rätsel drucken",
       "description": "Ein PDF zum Ausdrucken oder Verschicken, das sich in einem neuen Tab öffnet. Erstellen und Bearbeiten bleiben kostenlos.",
       "cost": "Druckpreis: {count, plural, one {# Guthabenpunkt} other {# Guthabenpunkte}}",
       "retryFree": "Schon bezahlt: Dein letzter Druck wurde nicht fertig, deshalb ist dieser kostenlos.",

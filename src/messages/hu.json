@@ -1050,7 +1050,6 @@
       "noFit": "Ezek a szavak nem fértek el: {words}.",
       "noFitHintClassic": "Nyomd meg a Keverés gombot, adj hozzá egy szót, amely összeköti őket a többivel, vagy törölj egyet.",
       "noFitHintScanword": "Nyomd meg a Keverés gombot, adj hozzá egy összekötő szót, vagy válts klasszikus keresztrejtvényre: a skandinávban minden szó előtt kell egy meghatározásmező.",
-      "print": "Nyomtatás",
       "publish": "Közzététel",
       "publishAgain": "Újbóli közzététel",
       "published": "Közzétéve · {version}. verzió",
@@ -1097,7 +1096,6 @@
     "faq4Question": "Lehet szóköz vagy kötőjel a megfejtésben?",
     "faq4Answer": "Nem: minden megfejtés egyetlen, betűkből álló szó, mert minden mezőbe egy betű kerül. Írd egybe a kifejezést (JÓREGGELT), vagy válassz helyette egyetlen szót.",
     "print": {
-      "title": "Rejtvény nyomtatása",
       "description": "Nyomtatható vagy elküldhető PDF, új lapon nyílik meg. A készítés és a szerkesztés továbbra is ingyenes.",
       "cost": "Nyomtatás: {count, plural, one {# kredit} other {# kredit}}",
       "retryFree": "Már kifizetted: az előző nyomtatás nem fejeződött be, ezért ez most ingyenes.",

@@ -60,7 +60,7 @@ export const PrintDialog = ({ open, onClose, project }: { open: boolean; onClose
       <Dialog
         open={open}
         onClose={onClose}
-        title={t('title')}
+        title={pdf('title')}
         description={t('description')}
         variant='sheet'
         pending={pending}

@@ -9,6 +9,19 @@ not listed: its commit tells the story.
 
 ## Open
 
+### The maker's PDF dialog still talks about printing (2026-12-10)
+
+- **Where:** the custom maker's PDF dialog (`components/custom/PrintDialog.tsx`), after its button and
+  title were renamed to "Save as PDF" (the board's own `Play.pdf.open` / `Play.pdf.title`).
+- **What happened:** the button and the title say PDF, but the price line still reads "Printing: 5 credits"
+  (`Custom.print.cost`), the retry note says "your last print didn't finish" (`Custom.print.retryFree`),
+  and the unsupported-letters note says "can't be printed yet" (`Custom.print.unsupported`), in all 33
+  catalogues. The maker FAQ (`Custom.faq5Answer`) and the code names (`PrintDialog`, `useCustomPdf().print`,
+  `POST /custom/print`, `customPrint`) say print too.
+- **Known:** the rename was asked for the button only. Rewording these is copy in every language.
+- **Next step:** write the three lines (and the FAQ answer, if wanted) about a PDF in every language, group
+  by group, and apply them with `pnpm i18n:sync`; the code names can stay.
+
 ### Unit tests fail once, on the first run after a new import (2026-12-08)
 
 - **Where:** `tests/unit/seo/sitemap.spec.ts` and `tests/unit/seo/structuredData.spec.ts`, phase 6 of

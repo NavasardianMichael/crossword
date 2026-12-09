@@ -1050,7 +1050,6 @@
       "noFit": "Queste parole non sono entrate: {words}.",
       "noFitHintClassic": "Prova Mescola, aggiungi una parola che le colleghi alle altre o togline una.",
       "noFitHintScanword": "Prova Mescola, aggiungi una parola che le colleghi o passa al cruciverba classico: lo schema svedese ha bisogno di una casella con la definizione davanti a ogni parola.",
-      "print": "Stampa",
       "publish": "Pubblica",
       "publishAgain": "Pubblica di nuovo",
       "published": "Pubblicato · versione {version}",
@@ -1097,7 +1096,6 @@
     "faq4Question": "Una soluzione può contenere uno spazio o un trattino?",
     "faq4Answer": "No: ogni soluzione è una sola parola fatta di lettere, perché ogni casella contiene una lettera. Unisci l’espressione in una sola parola (FERRODASTIRO) oppure scegli una parola singola.",
     "print": {
-      "title": "Stampa il tuo cruciverba",
       "description": "Un PDF da stampare o inviare, che si apre in una scheda nuova. Creare e modificare resta gratis.",
       "cost": "Costo di stampa: {count, plural, one {# credito} other {# crediti}}",
       "retryFree": "Già pagata: la tua ultima stampa non è andata a buon fine, quindi questa è gratis.",

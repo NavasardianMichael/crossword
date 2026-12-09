@@ -1050,7 +1050,6 @@
       "noFit": "These words didn't fit: {words}.",
       "noFitHintClassic": "Try Shuffle, add a word that links them to the others, or remove one.",
       "noFitHintScanword": "Try Shuffle, add a word that links them, or switch to the classic crossword: a scanword needs a clue square in front of every word.",
-      "print": "Print",
       "publish": "Publish",
       "publishAgain": "Publish again",
       "published": "Published · version {version}",
@@ -1097,7 +1096,6 @@
     "faq4Question": "Can an answer have a space or a hyphen?",
     "faq4Answer": "No: each answer is one word of letters, because every square holds one letter. Join a phrase into one word (ICECREAM) or pick a single word instead.",
     "print": {
-      "title": "Print your puzzle",
       "description": "A PDF to print or send, opened in a new tab. Making and editing stay free.",
       "cost": "Printing: {count, plural, one {# credit} other {# credits}}",
       "retryFree": "Already paid: your last print didn't finish, so this one is free.",
