@@ -8,7 +8,7 @@ export const ROUTES = {
   crossword: '/crossword',
   scanword: '/scanword',
   topics: '/topics',
-  /** The custom maker (`docs/CUSTOM_PLAN.md`): indexed, in the sitemap and the header ("Create"). */
+  /** The custom maker (`docs/CUSTOM_PLAN.md`): indexed, in the sitemap and the header ("Make your own"). */
   custom: '/custom',
   /** One project, `?id=` read from `window.location`. Never indexed. */
   customEdit: '/custom/edit',

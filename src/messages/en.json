@@ -33,7 +33,7 @@
     "contact": "Contact",
     "guides": "Guides",
     "daily": "Daily",
-    "create": "Create",
+    "create": "Make your own",
     "gallery": "Gallery"
   },
   "Errors": {
@@ -221,8 +221,8 @@
       "lede": "Make a crossword or scanword online — your first one each month is free, with no sign-up. Topics run from animals, food and geography to history, science, sport, arts, home, professions and local culture — or mix them all."
     },
     "continueTitle": "Continue where you left off",
-    "formatsTitle": "Two ways to play",
-    "formatsSubtitle": "A roomy classic with clue lists, or a compact scanword with clues inside the grid.",
+    "formatsTitle": "Two ways to play, or make your own",
+    "formatsSubtitle": "A roomy classic with clue lists, a compact scanword with clues inside the grid, or a puzzle built from your own words.",
     "pointsTitle": "Why it's different",
     "points": {
       "fresh": {
@@ -260,7 +260,11 @@
     "faqMore": "See all questions and answers →",
     "faq7Question": "Can I make a crossword with my own words?",
     "faq7Answer": "Yes, in any language: type your words and clues, or paste them, and the maker fits every word into a classic crossword or a scanword. Making and editing are free; printing it as a PDF or publishing it as a page for others to solve costs 5 credits each time, so the free credits cover two a month. No AI writes these puzzles.",
-    "makerLink": "Have your own words? Make your own crossword"
+    "ownFormat": {
+      "name": "Your own words",
+      "description": "Type your words and clues, for a class, a birthday or a team quiz, and they're fitted into a crossword or scanword, in any language.",
+      "cta": "Make your own"
+    }
   },
   "CrosswordPage": {
     "hero": {
@@ -1312,5 +1316,10 @@
       "faq4Question": "What should go in a vocabulary crossword?",
       "faq4Answer": "Words from one lesson or theme, 10 to 20 of them, each a single word with no spaces. Mix the lengths: long words cross more easily."
     }
+  },
+  "MakeModes": {
+    "label": "How to make a puzzle",
+    "ai": "AI picks the words",
+    "own": "Use my own words"
   }
 }

@@ -32,6 +32,19 @@ turned down; a turned-down one can leave a line under "Decided against" so it is
 - **Suggested:** reword to "11 free credits every month (a medium puzzle)", with a `updated` bump, a
   group of languages at a time.
 
+### The maker's uses on the home page (2026-12-10) — medium
+
+- **Why:** the home page shows the maker only as a mode switch and a card; the four use-case pages
+  (`/custom/teachers`, `kids`, `gifts`, `learners`) are reached only from the maker page.
+- **Suggested:** a band under the daily teaser, "Make one for your class, a birthday, your kids, the
+  language you're learning", each linking to its page (internal links for SEO too). New copy in all 33.
+
+### Offer the maker when a puzzle is finished (2026-12-10) — small
+
+- **Why:** a player who just finished a puzzle is the likeliest to try making one.
+- **Suggested:** a line on the completion screen, "Liked it? Make one from your own words", linking to
+  `/custom`. New copy in all 33.
+
 ## Codebase and tooling
 
 ### A dev script for a signed-in, verified test user (2026-12-08) — small

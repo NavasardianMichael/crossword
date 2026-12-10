@@ -11,6 +11,7 @@ import { CustomProjects } from '@components/custom/CustomProjects'
 import { CustomUseCaseLinks } from '@components/custom/CustomUseCaseLinks'
 import { FaqSection } from '@components/marketing/FaqSection'
 import { Hero } from '@components/marketing/Hero'
+import { MakeModes } from '@components/marketing/MakeModes'
 import { JsonLd } from '@components/seo/JsonLd'
 import { ButtonLink } from '@components/ui/bare/AppLink'
 import { Section } from '@components/ui/layout/Section'
@@ -18,7 +19,7 @@ import { Section } from '@components/ui/layout/Section'
 /**
  * The custom crossword maker's landing page (`docs/CUSTOM_PLAN.md`): the editor right under the
  * headline, the creator's projects, the use-case pages, how it works and the FAQ. It owns "crossword
- * maker / make your own crossword" in every language; the header's "Create" leads here.
+ * maker / make your own crossword" in every language; the header's "Make your own" and the mode switch above the home form lead here.
  */
 const FAQ_COUNT = 5
 
@@ -52,7 +53,9 @@ export default async function CustomPage() {
           { name: nav('create'), path: ROUTES.custom },
         ])}
       />
-      <Hero namespace='Custom.hero' />
+      <Hero namespace='Custom.hero'>
+        <MakeModes current='own' />
+      </Hero>
       <div className='container-page pb-6'>
         <CustomMaker mode='new' />
       </div>

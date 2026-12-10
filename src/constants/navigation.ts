@@ -1,15 +1,18 @@
 import { ROUTES } from './routes'
 
-/** Header navigation. `labelKey` is under `Nav`. */
-export const PRIMARY_NAV = [
+/**
+ * Header navigation. `labelKey` is under `Nav`. The header shows as many as fit, from the start,
+ * so the maker ("Make your own", `accent`: pen icon, coral outline) stays near the front.
+ */
+export const PRIMARY_NAV: readonly { labelKey: string; href: string; accent?: boolean }[] = [
   { labelKey: 'history', href: ROUTES.history },
   { labelKey: 'daily', href: ROUTES.daily },
+  { labelKey: 'create', href: ROUTES.custom, accent: true },
   { labelKey: 'crossword', href: ROUTES.crossword },
   { labelKey: 'scanword', href: ROUTES.scanword },
-  { labelKey: 'create', href: ROUTES.custom },
   { labelKey: 'topics', href: ROUTES.topics },
   { labelKey: 'credits', href: ROUTES.credits },
-] as const
+]
 
 /** Extra links in the mobile menu and the footer. */
 export const SECONDARY_NAV = [

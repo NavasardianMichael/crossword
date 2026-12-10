@@ -1,4 +1,3 @@
-import { PenLine } from 'lucide-react'
 import type { Metadata } from 'next'
 import { getTranslations } from 'next-intl/server'
 import { currentLocale, pageMetadata } from '@i18n/metadata'
@@ -11,6 +10,7 @@ import { FaqSection } from '@components/marketing/FaqSection'
 import { FormatCards } from '@components/marketing/FormatCards'
 import { Hero } from '@components/marketing/Hero'
 import { HowItWorks } from '@components/marketing/HowItWorks'
+import { MakeModes } from '@components/marketing/MakeModes'
 import { TopicGrid } from '@components/marketing/TopicGrid'
 import { JsonLd } from '@components/seo/JsonLd'
 import { AppLink } from '@components/ui/bare/AppLink'
@@ -38,16 +38,8 @@ export default async function HomePage() {
       <JsonLd data={organizationSchema(locale, appName)} />
       <JsonLd data={gameSchema(locale, appName, seo('homeDescription'), ROUTES.home)} />
       <Hero namespace='Home.hero' languageTiles>
+        <MakeModes current='ai' className='mb-5' />
         <GeneratorForm />
-        <p className='mt-5 text-center'>
-          <AppLink
-            href={ROUTES.custom}
-            className='inline-flex items-center gap-2 font-bold text-teal-700 underline-offset-4 hover:text-coral-700 hover:underline'
-          >
-            <PenLine aria-hidden className='size-4' />
-            {t('makerLink')}
-          </AppLink>
-        </p>
       </Hero>
 
       <DailyTeaser className='pt-6' />
