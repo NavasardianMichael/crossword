@@ -181,7 +181,7 @@ commit as the code. Problems found along the way and not fixed in the phase go i
 | 5 | Accounts: project sync, guest → account handover | **Done 2026-12-08** |
 | 6 | Public: checks, gallery, reports, auto-unlist, admin mail, sitemap | **Done 2026-12-08** |
 | 7 | SEO: home retitle, use-case pages, JSON-LD, OG images, llms files, guides, navigation | **Done 2026-12-09** |
-| 8 | Discoverability: the two-mode switch, "Make your own" in the header, the third home card | **In progress — copy per language group, see below** |
+| 8 | Discoverability: the two-mode switch, "Make your own" in the header, the third home card | **Done 2026-12-10** |
 
 Each phase ends with `pnpm verify` and screenshots (`node scripts/shot.mjs`); billing phases add
 integration tests (charge, insufficient credits, guest `signInRequired`, print receipt retry,
@@ -509,6 +509,12 @@ Guides: the four new ones in all 15 guide languages (cs de en es fr hu hy it ja 
      section reads "Two ways to play, or make your own".
 - Left for later (`docs/SUGGESTIONS.md`): a use-case band on the home page, a maker offer on the
   finished-puzzle screen.
+- **Built:** `components/marketing/MakeModes.tsx` (server-rendered, a `nav` of two links, the page's own
+  marked `aria-current`) in the home hero above `GeneratorForm` and in the maker's hero; `PRIMARY_NAV`
+  takes `accent` (DesktopNav: pen icon + coral outline; MobileMenu: first, coral); `FormatCards` shows
+  three cards (`lg:grid-cols-3`, stacked inside a card from `lg`) and `MiniGrid` an `own` grid with one
+  word inked in coral. Where a language's "Create" already read as "make it yourself" (de, nl, sv, ar,
+  th), `Nav.create` kept its wording.
 
 Copy: `Nav.create`, `MakeModes.*`, `Home.ownFormat.*`, `Home.formatsTitle`, `Home.formatsSubtitle`,
 written natively per group (never Gemini); each group is committed and pushed with this table updated.
@@ -524,4 +530,4 @@ written natively per group (never Gemini); each group is committed and pushed wi
 | id ms fil vi | ✓ | done |
 | ru uk hy pl | ✓ | done |
 | hi mr bn ta | ✓ | done |
-| ja zh ko th | | next |
+| ja zh ko th | ✓ | done |
