@@ -517,8 +517,8 @@ written natively per group (never Gemini); each group is committed and pushed wi
 | Group | Copy in catalogues | Status |
 |---|---|---|
 | en | ✓ | done |
-| fr es it pt | | next |
-| de nl sv cs | | |
+| fr es it pt | ✓ | done |
+| de nl sv cs | | next |
 | hu ro el sw | | |
 | ar he fa ur | | |
 | id ms fil vi | | |

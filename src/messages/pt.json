@@ -33,7 +33,7 @@
     "contact": "Contato",
     "guides": "Guias",
     "daily": "Palavras cruzadas do dia",
-    "create": "Criar",
+    "create": "Monte o seu",
     "gallery": "Galeria"
   },
   "Errors": {
@@ -221,8 +221,8 @@
       "lede": "Faça palavras cruzadas ou um autodefinido online — a primeira grade de cada mês é grátis e sem cadastro. Os temas vão de animais, comida e geografia a história, ciência, esporte, arte, casa, profissões e cultura brasileira, ou misture todos."
     },
     "continueTitle": "Continue de onde parou",
-    "formatsTitle": "Dois jeitos de jogar",
-    "formatsSubtitle": "Palavras cruzadas clássicas, com listas de dicas, ou um autodefinido compacto, com as dicas dentro da grade.",
+    "formatsTitle": "Dois jeitos de jogar, ou monte o seu",
+    "formatsSubtitle": "Palavras cruzadas clássicas, com listas de dicas, um autodefinido compacto, com as dicas dentro da grade, ou um jogo feito com as suas próprias palavras.",
     "pointsTitle": "Por que é diferente",
     "points": {
       "fresh": {
@@ -259,7 +259,12 @@
     "faq6Answer": "Abra o menu ⋯ acima da grade e escolha «Informar uma dica». Quando três jogadores diferentes informam a mesma, ela sai de circulação e não volta.",
     "faqMore": "Ver todas as perguntas e respostas →",
     "faq7Question": "Posso criar palavras cruzadas com as minhas próprias palavras?",
-    "faq7Answer": "Sim, em qualquer idioma: digite ou cole suas palavras e dicas, e o criador encaixa todas elas numa grade de palavras cruzadas clássica ou num autodefinido. Criar e editar é grátis; imprimir em PDF ou publicar como página para outras pessoas resolverem custa 5 créditos cada vez, então os créditos grátis dão para duas por mês. Nenhuma inteligência artificial escreve esses jogos."
+    "faq7Answer": "Sim, em qualquer idioma: digite ou cole suas palavras e dicas, e o criador encaixa todas elas numa grade de palavras cruzadas clássica ou num autodefinido. Criar e editar é grátis; imprimir em PDF ou publicar como página para outras pessoas resolverem custa 5 créditos cada vez, então os créditos grátis dão para duas por mês. Nenhuma inteligência artificial escreve esses jogos.",
+    "ownFormat": {
+      "name": "Suas próprias palavras",
+      "description": "Digite suas palavras e dicas, para uma aula, um aniversário ou um quiz em equipe, e elas se encaixam em palavras cruzadas ou num autodefinido, em qualquer idioma.",
+      "cta": "Monte o seu"
+    }
   },
   "CrosswordPage": {
     "hero": {
@@ -1312,5 +1317,10 @@
       "faq4Question": "O que colocar em cruzadas de vocabulário?",
       "faq4Answer": "Palavras de uma mesma lição ou tema, de 10 a 20, cada uma de uma palavra só, sem espaços. Misture os tamanhos: palavras longas se cruzam com mais facilidade."
     }
+  },
+  "MakeModes": {
+    "label": "Como montar um jogo",
+    "ai": "A IA escolhe as palavras",
+    "own": "Com as minhas palavras"
   }
 }

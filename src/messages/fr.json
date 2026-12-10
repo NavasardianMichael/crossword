@@ -33,7 +33,7 @@
     "contact": "Contact",
     "guides": "Guides",
     "daily": "Mots croisés du jour",
-    "create": "Créer",
+    "create": "Créez la vôtre",
     "gallery": "Galerie"
   },
   "Errors": {
@@ -221,8 +221,8 @@
       "lede": "Faites des mots croisés ou des mots fléchés en ligne : la première grille de chaque mois est gratuite, sans inscription. Les thèmes vont des animaux, de la nourriture et de la géographie à l'histoire, aux sciences, au sport, aux arts, à la maison, aux métiers et à la culture francophone, ou mélangez-les tous."
     },
     "continueTitle": "Reprendre où vous en étiez",
-    "formatsTitle": "Deux façons de jouer",
-    "formatsSubtitle": "Des mots croisés spacieux, avec les listes de définitions, ou des mots fléchés compacts, avec les définitions dans la grille.",
+    "formatsTitle": "Deux façons de jouer, ou créez la vôtre",
+    "formatsSubtitle": "Des mots croisés spacieux, avec les listes de définitions, des mots fléchés compacts, avec les définitions dans la grille, ou une grille faite de vos propres mots.",
     "pointsTitle": "Ce qui change",
     "points": {
       "fresh": {
@@ -259,7 +259,12 @@
     "faq6Answer": "Ouvrez le menu ⋯ au-dessus de la grille et choisissez « Signaler une définition ». Quand trois joueurs différents signalent la même, elle est retirée et ne revient plus.",
     "faqMore": "Voir toutes les questions et réponses →",
     "faq7Question": "Puis-je créer des mots croisés avec mes propres mots ?",
-    "faq7Answer": "Oui, dans n'importe quelle langue : tapez ou collez vos mots et vos définitions, et le créateur place chaque mot dans des mots croisés classiques ou des mots fléchés. Créer et modifier est gratuit ; imprimer la grille en PDF ou la publier en ligne pour que d'autres la résolvent coûte 5 crédits à chaque fois : les crédits gratuits en couvrent donc deux par mois. Aucune intelligence artificielle n'écrit ces grilles."
+    "faq7Answer": "Oui, dans n'importe quelle langue : tapez ou collez vos mots et vos définitions, et le créateur place chaque mot dans des mots croisés classiques ou des mots fléchés. Créer et modifier est gratuit ; imprimer la grille en PDF ou la publier en ligne pour que d'autres la résolvent coûte 5 crédits à chaque fois : les crédits gratuits en couvrent donc deux par mois. Aucune intelligence artificielle n'écrit ces grilles.",
+    "ownFormat": {
+      "name": "Vos propres mots",
+      "description": "Saisissez vos mots et vos définitions, pour la classe, un anniversaire ou un quiz entre collègues : ils prennent place dans des mots croisés ou des mots fléchés, dans n'importe quelle langue.",
+      "cta": "Créez la vôtre"
+    }
   },
   "CrosswordPage": {
     "hero": {
@@ -1312,5 +1317,10 @@
       "faq4Question": "Que mettre dans des mots croisés de vocabulaire ?",
       "faq4Answer": "Les mots d'une même leçon ou d'un même thème, de 10 à 20, chacun en un seul mot, sans espace. Variez les longueurs : les mots longs se croisent plus facilement."
     }
+  },
+  "MakeModes": {
+    "label": "Comment créer une grille",
+    "ai": "L'IA choisit les mots",
+    "own": "Avec mes propres mots"
   }
 }

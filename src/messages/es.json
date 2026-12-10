@@ -33,7 +33,7 @@
     "contact": "Contacto",
     "guides": "Guías",
     "daily": "Crucigrama del día",
-    "create": "Crear",
+    "create": "Crea el tuyo",
     "gallery": "Galería"
   },
   "Errors": {
@@ -221,8 +221,8 @@
       "lede": "Haz un crucigrama o un autodefinido online: el primero de cada mes es gratis y sin registro. Los temas van de animales, comida y geografía a historia, ciencia, deporte, arte, casa, oficios y cultura hispana, o mézclalos todos."
     },
     "continueTitle": "Sigue donde lo dejaste",
-    "formatsTitle": "Dos maneras de jugar",
-    "formatsSubtitle": "Un crucigrama clásico, con listas de definiciones, o un autodefinido compacto, con las definiciones dentro de la cuadrícula.",
+    "formatsTitle": "Dos maneras de jugar, o crea el tuyo",
+    "formatsSubtitle": "Un crucigrama clásico, con listas de definiciones, un autodefinido compacto, con las definiciones dentro de la cuadrícula, o un pasatiempo hecho con tus propias palabras.",
     "pointsTitle": "Por qué es distinto",
     "points": {
       "fresh": {
@@ -259,7 +259,12 @@
     "faq6Answer": "Abre el menú ⋯ sobre la cuadrícula y elige «Informar de una definición». Cuando tres jugadores distintos informan la misma, se retira y no vuelve a aparecer.",
     "faqMore": "Ver todas las preguntas y respuestas →",
     "faq7Question": "¿Puedo crear un crucigrama con mis propias palabras?",
-    "faq7Answer": "Sí, en cualquier idioma: escribe o pega tus palabras y definiciones, y el creador coloca cada una en un crucigrama clásico o en un autodefinido. Crearlo y editarlo es gratis; imprimirlo en PDF o publicarlo como página para que otros lo resuelvan cuesta 5 créditos cada vez, así que los créditos gratis alcanzan para dos al mes. Estos crucigramas no los escribe ninguna inteligencia artificial."
+    "faq7Answer": "Sí, en cualquier idioma: escribe o pega tus palabras y definiciones, y el creador coloca cada una en un crucigrama clásico o en un autodefinido. Crearlo y editarlo es gratis; imprimirlo en PDF o publicarlo como página para que otros lo resuelvan cuesta 5 créditos cada vez, así que los créditos gratis alcanzan para dos al mes. Estos crucigramas no los escribe ninguna inteligencia artificial.",
+    "ownFormat": {
+      "name": "Tus propias palabras",
+      "description": "Escribe tus palabras y definiciones, para una clase, un cumpleaños o un concurso en equipo, y encajan en un crucigrama o un autodefinido, en cualquier idioma.",
+      "cta": "Crea el tuyo"
+    }
   },
   "CrosswordPage": {
     "hero": {
@@ -1312,5 +1317,10 @@
       "faq4Question": "¿Qué palabras poner en un crucigrama de vocabulario?",
       "faq4Answer": "Palabras de una misma lección o tema, entre 10 y 20, cada una de una sola palabra y sin espacios. Mezcla longitudes: las palabras largas se cruzan con más facilidad."
     }
+  },
+  "MakeModes": {
+    "label": "Cómo hacer tu crucigrama",
+    "ai": "La IA elige las palabras",
+    "own": "Con mis propias palabras"
   }
 }

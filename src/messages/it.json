@@ -33,7 +33,7 @@
     "contact": "Contatti",
     "guides": "Guide",
     "daily": "Cruciverba del giorno",
-    "create": "Crea",
+    "create": "Crea il tuo",
     "gallery": "Galleria"
   },
   "Errors": {
@@ -221,8 +221,8 @@
       "lede": "Crea un cruciverba italiano online: il primo di ogni mese è gratis, senza registrarti. I temi vanno da animali, cibo e geografia a storia, scienza, sport, arte, casa, mestieri e cultura — oppure mescolali tutti."
     },
     "continueTitle": "Riprendi da dove eri rimasto",
-    "formatsTitle": "Due modi di giocare",
-    "formatsSubtitle": "Un classico arioso con gli elenchi delle definizioni, oppure uno schema svedese compatto con le definizioni nella griglia.",
+    "formatsTitle": "Due modi di giocare, o crea il tuo",
+    "formatsSubtitle": "Un classico arioso con gli elenchi delle definizioni, uno schema svedese compatto con le definizioni nella griglia, oppure uno schema fatto con le tue parole.",
     "pointsTitle": "Perché è diverso",
     "points": {
       "fresh": {
@@ -259,7 +259,12 @@
     "faq6Answer": "Apri il menu ⋯ sopra la griglia e scegli «Segnala una definizione». Quando tre giocatori diversi segnalano la stessa, viene ritirata e non compare più.",
     "faqMore": "Tutte le domande e le risposte →",
     "faq7Question": "Posso creare un cruciverba con le mie parole?",
-    "faq7Answer": "Sì, in qualsiasi lingua: scrivi o incolla le tue parole e definizioni, e ognuna trova posto in un cruciverba classico o in uno schema svedese. Creare e modificare è gratis; stamparlo in PDF o pubblicarlo come pagina da far risolvere ad altri costa 5 crediti ogni volta, quindi i crediti gratuiti ne coprono due al mese. Questi schemi non li scrive nessuna IA."
+    "faq7Answer": "Sì, in qualsiasi lingua: scrivi o incolla le tue parole e definizioni, e ognuna trova posto in un cruciverba classico o in uno schema svedese. Creare e modificare è gratis; stamparlo in PDF o pubblicarlo come pagina da far risolvere ad altri costa 5 crediti ogni volta, quindi i crediti gratuiti ne coprono due al mese. Questi schemi non li scrive nessuna IA.",
+    "ownFormat": {
+      "name": "Le tue parole",
+      "description": "Scrivi le tue parole e le definizioni, per la classe, un compleanno o un quiz di squadra: trovano posto in un cruciverba o in uno schema svedese, in qualsiasi lingua.",
+      "cta": "Crea il tuo"
+    }
   },
   "CrosswordPage": {
     "hero": {
@@ -1311,5 +1316,10 @@
       "faq4Question": "Cosa mettere in un cruciverba di vocabolario?",
       "faq4Answer": "Parole di una stessa lezione o di uno stesso tema, da 10 a 20, ognuna di una sola parola senza spazi. Alterna le lunghezze: le parole lunghe si incrociano più facilmente."
     }
+  },
+  "MakeModes": {
+    "label": "Come creare uno schema",
+    "ai": "L'IA sceglie le parole",
+    "own": "Con le mie parole"
   }
 }
