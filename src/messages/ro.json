@@ -33,7 +33,7 @@
     "contact": "Contact",
     "guides": "Ghiduri",
     "daily": "Rebusul zilei",
-    "create": "Creează",
+    "create": "Fă-ți propriul rebus",
     "gallery": "Galerie"
   },
   "Errors": {
@@ -221,8 +221,8 @@
       "lede": "Fă un rebus sau cuvinte încrucișate online — primul careu din fiecare lună e gratis, fără cont. Temele merg de la animale, mâncare și geografie la istorie, știință, sport, arte, casă, meserii și cultură locală — sau le amesteci pe toate."
     },
     "continueTitle": "Continuă de unde ai rămas",
-    "formatsTitle": "Două feluri de joc",
-    "formatsSubtitle": "Un clasic încăpător, cu liste de definiții, sau un rebus scandinav strâns, cu definițiile în careu.",
+    "formatsTitle": "Două feluri de joc, sau fă-ți propriul rebus",
+    "formatsSubtitle": "Un clasic încăpător, cu liste de definiții, un rebus scandinav strâns, cu definițiile în careu, sau un careu făcut din propriile tale cuvinte.",
     "pointsTitle": "Cu ce se deosebește",
     "points": {
       "fresh": {
@@ -259,7 +259,12 @@
     "faq6Answer": "Deschide meniul ⋯ de deasupra careului și alege „Raportează definiția”. Când trei jucători diferiți raportează aceeași definiție, ea iese și nu mai apare.",
     "faqMore": "Toate întrebările și răspunsurile →",
     "faq7Question": "Pot face un rebus cu propriile cuvinte?",
-    "faq7Answer": "Da, în orice limbă: scrie sau lipește cuvintele și definițiile, iar creatorul așază fiecare cuvânt într-un rebus clasic sau într-un rebus scandinav. Crearea și editarea sunt gratuite; tipărirea ca PDF sau publicarea ca pagină pe care s-o rezolve alții costă de fiecare dată 5 credite, așa că creditele gratuite ajung pentru două pe lună. Aceste rebusuri nu sunt scrise de inteligența artificială."
+    "faq7Answer": "Da, în orice limbă: scrie sau lipește cuvintele și definițiile, iar creatorul așază fiecare cuvânt într-un rebus clasic sau într-un rebus scandinav. Crearea și editarea sunt gratuite; tipărirea ca PDF sau publicarea ca pagină pe care s-o rezolve alții costă de fiecare dată 5 credite, așa că creditele gratuite ajung pentru două pe lună. Aceste rebusuri nu sunt scrise de inteligența artificială.",
+    "ownFormat": {
+      "name": "Propriile tale cuvinte",
+      "description": "Scrie cuvintele și definițiile, pentru o oră de curs, o zi de naștere sau un concurs pe echipe, iar ele își găsesc locul în cuvinte încrucișate sau într-un rebus scandinav, în orice limbă.",
+      "cta": "Fă-ți propriul rebus"
+    }
   },
   "CrosswordPage": {
     "hero": {
@@ -1312,5 +1317,10 @@
       "faq4Question": "Ce să pun într-un rebus de vocabular?",
       "faq4Answer": "Cuvintele unei lecții sau ale unei teme, între 10 și 20, fiecare un singur cuvânt, fără spații. Amestecă lungimile: cuvintele lungi se încrucișează mai ușor."
     }
+  },
+  "MakeModes": {
+    "label": "Cum se face careul",
+    "ai": "AI-ul alege cuvintele",
+    "own": "Cu cuvintele mele"
   }
 }

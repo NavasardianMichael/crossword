@@ -33,7 +33,7 @@
     "contact": "Wasiliana",
     "guides": "Miongozo",
     "daily": "Chemshabongo cha leo",
-    "create": "Tunga",
+    "create": "Tunga yako",
     "gallery": "Matunzio"
   },
   "Errors": {
@@ -221,8 +221,8 @@
       "lede": "Tengeneza chemshabongo au skanwodi mtandaoni — ya kwanza kila mwezi ni bure, bila kujisajili. Mada zinaanzia wanyama, chakula na jiografia hadi historia, sayansi, michezo, sanaa, nyumbani, kazi na utamaduni — au zichanganye zote."
     },
     "continueTitle": "Endelea ulipoishia",
-    "formatsTitle": "Njia mbili za kucheza",
-    "formatsSubtitle": "Chemshabongo pana yenye orodha za vidokezo, au skanwodi iliyobana yenye vidokezo ndani ya gridi.",
+    "formatsTitle": "Njia mbili za kucheza, au tunga yako",
+    "formatsSubtitle": "Chemshabongo pana yenye orodha za vidokezo, skanwodi iliyobana yenye vidokezo ndani ya gridi, au mchezo uliotungwa kwa maneno yako mwenyewe.",
     "pointsTitle": "Kwa nini ni tofauti",
     "points": {
       "fresh": {
@@ -259,7 +259,12 @@
     "faq6Answer": "Fungua menyu ya ⋯ juu ya gridi na uchague “Ripoti kidokezo”. Wachezaji watatu tofauti wakiripoti kidokezo kile kile, kinaondolewa wala hakionekani tena.",
     "faqMore": "Tazama maswali na majibu yote →",
     "faq7Question": "Je, naweza kutunga chemshabongo kwa maneno yangu mwenyewe?",
-    "faq7Answer": "Ndiyo, kwa lugha yoyote: andika au bandika maneno na vidokezo vyako, na kila neno litapangwa kwenye chemshabongo ya kawaida au skanwodi. Kutunga na kuhariri ni bure; kuichapisha kama PDF au kuiweka mtandaoni kama ukurasa wa wengine kutatua kunagharimu mikopo 5 kila mara, kwa hiyo mikopo ya bure inatosha mara mbili kwa mwezi. Hakuna AI inayoandika mafumbo haya."
+    "faq7Answer": "Ndiyo, kwa lugha yoyote: andika au bandika maneno na vidokezo vyako, na kila neno litapangwa kwenye chemshabongo ya kawaida au skanwodi. Kutunga na kuhariri ni bure; kuichapisha kama PDF au kuiweka mtandaoni kama ukurasa wa wengine kutatua kunagharimu mikopo 5 kila mara, kwa hiyo mikopo ya bure inatosha mara mbili kwa mwezi. Hakuna AI inayoandika mafumbo haya.",
+    "ownFormat": {
+      "name": "Maneno yako mwenyewe",
+      "description": "Andika maneno na vidokezo, kwa darasa, siku ya kuzaliwa au maswali ya timu, na yanapangwa kwenye chemshabongo au skanwodi, kwa lugha yoyote.",
+      "cta": "Tunga yako"
+    }
   },
   "CrosswordPage": {
     "hero": {
@@ -1311,5 +1316,10 @@
       "faq4Question": "Chemshabongo ya msamiati iwe na nini?",
       "faq4Answer": "Maneno ya somo moja au mada moja, 10 hadi 20, kila moja neno moja bila nafasi. Changanya urefu: maneno marefu hukatizana kwa urahisi zaidi."
     }
+  },
+  "MakeModes": {
+    "label": "Jinsi ya kutunga mchezo",
+    "ai": "AI inachagua maneno",
+    "own": "Kwa maneno yangu mwenyewe"
   }
 }
