@@ -33,7 +33,7 @@
     "contact": "Kontakt",
     "guides": "Poradniki",
     "daily": "Krzyżówka dnia",
-    "create": "Utwórz",
+    "create": "Zrób własną",
     "gallery": "Galeria"
   },
   "Errors": {
@@ -221,8 +221,8 @@
       "lede": "Stwórz krzyżówkę online — pierwsza w każdym miesiącu za darmo, bez rejestracji. Tematy od zwierząt, jedzenia i geografii po historię, naukę, sport, sztukę, dom, zawody i polską kulturę — albo wszystkie naraz."
     },
     "continueTitle": "Wróć tam, gdzie przerwałeś",
-    "formatsTitle": "Dwa sposoby gry",
-    "formatsSubtitle": "Przestronna klasyka z listami haseł albo zwarta krzyżówka szwedzka z hasłami w diagramie.",
+    "formatsTitle": "Dwa sposoby gry albo zrób własną",
+    "formatsSubtitle": "Przestronna klasyka z listami haseł, zwarta krzyżówka szwedzka z hasłami w diagramie albo krzyżówka z twoich własnych słów.",
     "pointsTitle": "Czym się różni",
     "points": {
       "fresh": {
@@ -259,7 +259,12 @@
     "faq6Answer": "Otwórz menu ⋯ nad diagramem i wybierz „Zgłoś hasło”. Gdy trzech różnych graczy zgłosi to samo, zostaje wycofane i już nie wraca.",
     "faqMore": "Wszystkie pytania i odpowiedzi →",
     "faq7Question": "Czy mogę ułożyć krzyżówkę z własnych słów?",
-    "faq7Answer": "Tak, w dowolnym języku: wpisz lub wklej słowa i hasła, a kreator zmieści każde słowo w klasycznej krzyżówce lub krzyżówce szwedzkiej. Układanie i edycja są darmowe; wydruk do PDF albo publikacja jako strona do rozwiązania przez innych kosztuje za każdym razem 5 kredytów, więc darmowe kredyty wystarczą na dwa razy w miesiącu. Tych krzyżówek nie pisze AI."
+    "faq7Answer": "Tak, w dowolnym języku: wpisz lub wklej słowa i hasła, a kreator zmieści każde słowo w klasycznej krzyżówce lub krzyżówce szwedzkiej. Układanie i edycja są darmowe; wydruk do PDF albo publikacja jako strona do rozwiązania przez innych kosztuje za każdym razem 5 kredytów, więc darmowe kredyty wystarczą na dwa razy w miesiącu. Tych krzyżówek nie pisze AI.",
+    "ownFormat": {
+      "name": "Twoje własne słowa",
+      "description": "Wpisz słowa i hasła, na lekcję, urodziny albo quiz drużynowy, a znajdą miejsce w krzyżówce lub szwedzkiej, w dowolnym języku.",
+      "cta": "Zrób własną"
+    }
   },
   "CrosswordPage": {
     "hero": {
@@ -1311,5 +1316,10 @@
       "faq4Question": "Co wpisać do krzyżówki ze słówkami?",
       "faq4Answer": "Słowa z jednej lekcji lub tematu, od 10 do 20, każde jako jedno słowo bez spacji. Mieszaj długości: długie słowa łatwiej się krzyżują."
     }
+  },
+  "MakeModes": {
+    "label": "Jak ułożyć krzyżówkę",
+    "ai": "Słowa wybiera AI",
+    "own": "Z moich słów"
   }
 }

@@ -522,6 +522,6 @@ written natively per group (never Gemini); each group is committed and pushed wi
 | hu ro el sw | ✓ | done |
 | ar he fa ur | ✓ | done |
 | id ms fil vi | ✓ | done |
-| ru uk hy pl | | next |
-| hi mr bn ta | | |
+| ru uk hy pl | ✓ | done |
+| hi mr bn ta | | next |
 | ja zh ko th | | |
