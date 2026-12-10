@@ -520,8 +520,8 @@ written natively per group (never Gemini); each group is committed and pushed wi
 | fr es it pt | ✓ | done |
 | de nl sv cs | ✓ | done |
 | hu ro el sw | ✓ | done |
-| ar he fa ur | | next |
-| id ms fil vi | | |
+| ar he fa ur | ✓ | done |
+| id ms fil vi | | next |
 | ru uk hy pl | | |
 | hi mr bn ta | | |
 | ja zh ko th | | |
