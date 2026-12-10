@@ -33,7 +33,7 @@
     "contact": "Liên hệ",
     "guides": "Hướng dẫn",
     "daily": "Ô chữ hôm nay",
-    "create": "Tạo",
+    "create": "Tự tạo ô chữ",
     "gallery": "Thư viện"
   },
   "Errors": {
@@ -221,8 +221,8 @@
       "lede": "Tạo ô chữ tiếng Việt online — ô chữ đầu tiên mỗi tháng được miễn phí, không cần đăng ký. Chủ đề từ động vật, ẩm thực, địa lý đến lịch sử, khoa học, thể thao, nghệ thuật, nhà cửa, nghề nghiệp và văn hóa — hoặc trộn tất cả."
     },
     "continueTitle": "Chơi tiếp chỗ đã dừng",
-    "formatsTitle": "Hai cách chơi",
-    "formatsSubtitle": "Ô chữ cổ điển rộng rãi với danh sách gợi ý, hoặc ô chữ mũi tên gọn, gợi ý nằm trong lưới.",
+    "formatsTitle": "Hai cách chơi, hoặc tự tạo ô chữ",
+    "formatsSubtitle": "Ô chữ cổ điển rộng rãi với danh sách gợi ý, ô chữ mũi tên gọn với gợi ý nằm trong lưới, hoặc ô chữ làm từ chính từ của bạn.",
     "pointsTitle": "Khác ở chỗ nào",
     "points": {
       "fresh": {
@@ -259,7 +259,12 @@
     "faq6Answer": "Mở menu ⋯ phía trên lưới và chọn “Báo một gợi ý”. Khi ba người chơi khác nhau báo cùng một gợi ý, gợi ý đó bị rút và không xuất hiện nữa.",
     "faqMore": "Mọi câu hỏi và trả lời →",
     "faq7Question": "Tôi có thể làm ô chữ bằng từ của mình không?",
-    "faq7Answer": "Được, bằng bất kỳ ngôn ngữ nào: nhập hoặc dán từ và gợi ý, công cụ sẽ xếp mọi từ vào một ô chữ cổ điển hoặc ô chữ mũi tên. Tạo và chỉnh sửa miễn phí; mỗi lần in ra PDF hoặc đăng thành trang cho người khác giải tốn 5 tín dụng, nên tín dụng miễn phí đủ cho hai lần mỗi tháng. Không có AI nào viết những ô chữ này."
+    "faq7Answer": "Được, bằng bất kỳ ngôn ngữ nào: nhập hoặc dán từ và gợi ý, công cụ sẽ xếp mọi từ vào một ô chữ cổ điển hoặc ô chữ mũi tên. Tạo và chỉnh sửa miễn phí; mỗi lần in ra PDF hoặc đăng thành trang cho người khác giải tốn 5 tín dụng, nên tín dụng miễn phí đủ cho hai lần mỗi tháng. Không có AI nào viết những ô chữ này.",
+    "ownFormat": {
+      "name": "Từ của chính bạn",
+      "description": "Nhập từ và gợi ý, cho lớp học, sinh nhật hay đố vui cả nhóm, và chúng sẽ được xếp vào ô chữ hoặc ô chữ mũi tên, bằng bất kỳ ngôn ngữ nào.",
+      "cta": "Tự tạo ô chữ"
+    }
   },
   "CrosswordPage": {
     "hero": {
@@ -1311,5 +1316,10 @@
       "faq4Question": "Nên đưa gì vào ô chữ từ vựng?",
       "faq4Answer": "Các từ của một bài hay một chủ đề, khoảng 10 đến 20 từ, mỗi từ viết liền, không có dấu cách. Trộn từ dài và ngắn: từ dài dễ giao nhau hơn."
     }
+  },
+  "MakeModes": {
+    "label": "Cách tạo ô chữ",
+    "ai": "AI chọn từ",
+    "own": "Dùng từ của tôi"
   }
 }

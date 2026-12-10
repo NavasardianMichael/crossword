@@ -33,7 +33,7 @@
     "contact": "Hubungi",
     "guides": "Panduan",
     "daily": "Teka silang kata harian",
-    "create": "Cipta",
+    "create": "Cipta sendiri",
     "gallery": "Galeri"
   },
   "Errors": {
@@ -221,8 +221,8 @@
       "lede": "Buat teka silang kata atau teka petak dalam talian — yang pertama setiap bulan percuma, tanpa daftar. Topiknya dari haiwan, makanan dan geografi hingga sejarah, sains, sukan, seni, rumah, pekerjaan dan budaya tempatan — atau campur semuanya."
     },
     "continueTitle": "Sambung dari tadi",
-    "formatsTitle": "Dua cara bermain",
-    "formatsSubtitle": "Teka silang kata yang luas dengan senarai petunjuk, atau teka petak yang padat dengan petunjuk di dalam kekisi.",
+    "formatsTitle": "Dua cara bermain, atau cipta sendiri",
+    "formatsSubtitle": "Teka silang kata yang luas dengan senarai petunjuk, teka petak yang padat dengan petunjuk di dalam kekisi, atau teka daripada perkataan anda sendiri.",
     "pointsTitle": "Mengapa ia berbeza",
     "points": {
       "fresh": {
@@ -259,7 +259,12 @@
     "faq6Answer": "Buka menu ⋯ di atas kekisi dan pilih “Laporkan petunjuk”. Apabila tiga pemain berbeza melaporkan petunjuk yang sama, ia ditamatkan dan tidak muncul lagi.",
     "faqMore": "Lihat semua soalan dan jawapan →",
     "faq7Question": "Bolehkah saya mencipta teka silang kata dengan perkataan saya sendiri?",
-    "faq7Answer": "Boleh, dalam apa-apa bahasa: taip atau tampal perkataan dan petunjuk anda, dan setiap perkataan akan dimuatkan ke dalam teka silang kata klasik atau teka petak. Membuat dan mengedit adalah percuma; mencetaknya sebagai PDF atau menerbitkannya sebagai halaman untuk diselesaikan orang lain memerlukan 5 kredit setiap kali, jadi kredit percuma cukup untuk dua kali sebulan. Tiada AI yang menulis teka-teka ini."
+    "faq7Answer": "Boleh, dalam apa-apa bahasa: taip atau tampal perkataan dan petunjuk anda, dan setiap perkataan akan dimuatkan ke dalam teka silang kata klasik atau teka petak. Membuat dan mengedit adalah percuma; mencetaknya sebagai PDF atau menerbitkannya sebagai halaman untuk diselesaikan orang lain memerlukan 5 kredit setiap kali, jadi kredit percuma cukup untuk dua kali sebulan. Tiada AI yang menulis teka-teka ini.",
+    "ownFormat": {
+      "name": "Perkataan anda sendiri",
+      "description": "Taip perkataan dan petunjuk, untuk kelas, hari jadi atau kuiz berpasukan, dan semuanya dimuatkan ke dalam teka silang kata atau teka petak, dalam apa-apa bahasa.",
+      "cta": "Cipta sendiri"
+    }
   },
   "CrosswordPage": {
     "hero": {
@@ -1311,5 +1316,10 @@
       "faq4Question": "Apa yang patut dimasukkan dalam teka silang kata kosa kata?",
       "faq4Answer": "Perkataan daripada satu pelajaran atau tema, 10 hingga 20 perkataan, setiap satu satu perkataan tanpa jarak. Campurkan panjangnya: perkataan panjang lebih mudah bersilang."
     }
+  },
+  "MakeModes": {
+    "label": "Cara mencipta teka",
+    "ai": "AI memilih perkataan",
+    "own": "Guna perkataan saya sendiri"
   }
 }

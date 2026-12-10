@@ -33,7 +33,7 @@
     "contact": "Kontak",
     "guides": "Panduan",
     "daily": "TTS harian",
-    "create": "Buat",
+    "create": "Buat sendiri",
     "gallery": "Galeri"
   },
   "Errors": {
@@ -221,8 +221,8 @@
       "lede": "Buat teka-teki silang atau silang Swedia daring — yang pertama setiap bulan gratis, tanpa daftar. Topiknya dari hewan, makanan, dan geografi sampai sejarah, sains, olahraga, seni, rumah, profesi, dan budaya Indonesia, atau campur semuanya."
     },
     "continueTitle": "Lanjutkan dari tadi",
-    "formatsTitle": "Dua cara bermain",
-    "formatsSubtitle": "Teka-teki silang yang lega, dengan daftar petunjuk, atau silang Swedia yang ringkas, dengan petunjuk di dalam kisi.",
+    "formatsTitle": "Dua cara bermain, atau buat sendiri",
+    "formatsSubtitle": "Teka-teki silang yang lega, dengan daftar petunjuk, silang Swedia yang ringkas, dengan petunjuk di dalam kisi, atau teka-teki dari kata-katamu sendiri.",
     "pointsTitle": "Yang membedakan",
     "points": {
       "fresh": {
@@ -259,7 +259,12 @@
     "faq6Answer": "Buka menu ⋯ di atas kisi dan pilih «Laporkan petunjuk». Setelah tiga pemain berbeda melaporkan petunjuk yang sama, petunjuk itu dipensiunkan dan tidak muncul lagi.",
     "faqMore": "Lihat semua pertanyaan dan jawaban →",
     "faq7Question": "Bisakah aku membuat teka-teki silang dari kata-kataku sendiri?",
-    "faq7Answer": "Bisa, dalam bahasa apa pun: ketik atau tempel kata dan petunjukmu, lalu pembuat TTS memasang setiap kata ke dalam teka-teki silang klasik atau silang Swedia. Membuat dan mengedit itu gratis; mencetaknya sebagai PDF atau menerbitkannya sebagai halaman untuk diselesaikan orang lain memakai 5 kredit setiap kali, jadi kredit gratis cukup untuk dua kali sebulan. Teka-teki ini tidak ditulis oleh kecerdasan buatan."
+    "faq7Answer": "Bisa, dalam bahasa apa pun: ketik atau tempel kata dan petunjukmu, lalu pembuat TTS memasang setiap kata ke dalam teka-teki silang klasik atau silang Swedia. Membuat dan mengedit itu gratis; mencetaknya sebagai PDF atau menerbitkannya sebagai halaman untuk diselesaikan orang lain memakai 5 kredit setiap kali, jadi kredit gratis cukup untuk dua kali sebulan. Teka-teki ini tidak ditulis oleh kecerdasan buatan.",
+    "ownFormat": {
+      "name": "Kata-katamu sendiri",
+      "description": "Ketik kata dan petunjukmu, untuk kelas, ulang tahun, atau kuis tim, dan semuanya mendapat tempat di teka-teki silang atau silang Swedia, dalam bahasa apa pun.",
+      "cta": "Buat sendiri"
+    }
   },
   "CrosswordPage": {
     "hero": {
@@ -1312,5 +1317,10 @@
       "faq4Question": "Apa yang sebaiknya dimasukkan ke TTS kosakata?",
       "faq4Answer": "Kata dari satu pelajaran atau tema, 10 sampai 20 kata, masing-masing satu kata tanpa spasi. Campur panjangnya: kata panjang lebih mudah bersilangan."
     }
+  },
+  "MakeModes": {
+    "label": "Cara membuat teka-teki",
+    "ai": "AI yang memilih kata",
+    "own": "Pakai kataku sendiri"
   }
 }

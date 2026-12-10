@@ -33,7 +33,7 @@
     "contact": "Makipag-ugnayan",
     "guides": "Mga gabay",
     "daily": "Krusigrama ngayong araw",
-    "create": "Gumawa",
+    "create": "Gumawa ng sarili",
     "gallery": "Galeriya"
   },
   "Errors": {
@@ -221,8 +221,8 @@
       "lede": "Gumawa ng krusigrama o skanword — libre ang una mo bawat buwan, walang rehistrasyon. Ang mga paksa ay mula sa hayop, pagkain at heograpiya hanggang kasaysayan, agham, isports, sining, tahanan, hanapbuhay at lokal na kultura — o haluin silang lahat."
     },
     "continueTitle": "Ipagpatuloy kung saan ka tumigil",
-    "formatsTitle": "Dalawang paraan ng laro",
-    "formatsSubtitle": "Maluwag na klasiko na may listahan ng pahiwatig, o masinsing skanword na ang pahiwatig ay nasa loob ng parilya.",
+    "formatsTitle": "Dalawang paraan ng laro, o gumawa ng sarili",
+    "formatsSubtitle": "Maluwag na klasiko na may listahan ng pahiwatig, masinsing skanword na ang pahiwatig ay nasa loob ng parilya, o palaisipang gawa sa sarili mong mga salita.",
     "pointsTitle": "Bakit iba ito",
     "points": {
       "fresh": {
@@ -259,7 +259,12 @@
     "faq6Answer": "Buksan ang menu na ⋯ sa itaas ng parilya at piliin ang “Iulat ang pahiwatig”. Kapag tatlong magkakaibang manlalaro ang nag-ulat ng parehong pahiwatig, aalisin ito at hindi na lilitaw.",
     "faqMore": "Lahat ng tanong at sagot →",
     "faq7Question": "Puwede ba akong gumawa ng krusigrama gamit ang sarili kong mga salita?",
-    "faq7Answer": "Oo, sa anumang wika: i-type o i-paste ang mga salita at pahiwatig mo, at ilalagay ang bawat salita sa isang klasikong krusigrama o skanword. Libre ang paggawa at pag-edit; 5 credit ang bawat pag-print bilang PDF o paglathala bilang pahinang malulutas ng iba, kaya sapat ang mga libreng credit para sa dalawa bawat buwan. Walang AI na sumusulat ng mga palaisipang ito."
+    "faq7Answer": "Oo, sa anumang wika: i-type o i-paste ang mga salita at pahiwatig mo, at ilalagay ang bawat salita sa isang klasikong krusigrama o skanword. Libre ang paggawa at pag-edit; 5 credit ang bawat pag-print bilang PDF o paglathala bilang pahinang malulutas ng iba, kaya sapat ang mga libreng credit para sa dalawa bawat buwan. Walang AI na sumusulat ng mga palaisipang ito.",
+    "ownFormat": {
+      "name": "Sarili mong mga salita",
+      "description": "I-type ang mga salita at pahiwatig, para sa klase, kaarawan o pa-quiz ng grupo, at mailalagay ang mga ito sa krusigrama o skanword, sa anumang wika.",
+      "cta": "Gumawa ng sarili"
+    }
   },
   "CrosswordPage": {
     "hero": {
@@ -1311,5 +1316,10 @@
       "faq4Question": "Ano ang dapat ilagay sa krusigrama sa bokabularyo?",
       "faq4Answer": "Mga salita mula sa iisang aralin o tema, 10 hanggang 20, bawat isa iisang salita na walang espasyo. Paghaluin ang haba: mas madaling magsalubong ang mahahabang salita."
     }
+  },
+  "MakeModes": {
+    "label": "Paano gumawa ng palaisipan",
+    "ai": "AI ang pipili ng salita",
+    "own": "Sarili kong mga salita"
   }
 }
