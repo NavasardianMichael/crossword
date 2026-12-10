@@ -221,8 +221,8 @@
       "lede": "Mach ein Kreuzworträtsel oder Schwedenrätsel online – das erste jeden Monat ist kostenlos und ohne Anmeldung. Die Themen reichen von Tieren, Essen und Geografie über Geschichte, Wissenschaft und Sport bis zu Kunst, Zuhause, Berufen und deutscher Kultur, oder misch sie alle."
     },
     "continueTitle": "Mach weiter, wo du warst",
-    "formatsTitle": "Zwei Arten zu spielen",
-    "formatsSubtitle": "Ein geräumiges Kreuzworträtsel mit Fragenlisten, oder ein kompaktes Schwedenrätsel mit den Fragen im Gitter.",
+    "formatsTitle": "Zwei Arten zu spielen – oder selbst erstellen",
+    "formatsSubtitle": "Ein geräumiges Kreuzworträtsel mit Fragenlisten, ein kompaktes Schwedenrätsel mit den Fragen im Gitter, oder ein Rätsel aus deinen eigenen Wörtern.",
     "pointsTitle": "Was anders ist",
     "points": {
       "fresh": {
@@ -259,7 +259,12 @@
     "faq6Answer": "Öffne das Menü ⋯ über dem Gitter und wähle «Frage melden». Melden drei verschiedene Spieler dieselbe Frage, wird sie ausgemustert und kommt nicht wieder.",
     "faqMore": "Alle Fragen und Antworten →",
     "faq7Question": "Kann ich ein Kreuzworträtsel aus meinen eigenen Wörtern machen?",
-    "faq7Answer": "Ja, in jeder Sprache: Tipp deine Wörter und Fragen ein oder füg sie ein, und der Generator bringt jedes Wort in einem klassischen Kreuzworträtsel oder einem Schwedenrätsel unter. Erstellen und Bearbeiten sind kostenlos; als PDF drucken oder als Seite zum Lösen veröffentlichen kostet jedes Mal 5 Guthabenpunkte – die Gratis-Punkte reichen also für zwei im Monat. Diese Rätsel schreibt keine KI."
+    "faq7Answer": "Ja, in jeder Sprache: Tipp deine Wörter und Fragen ein oder füg sie ein, und der Generator bringt jedes Wort in einem klassischen Kreuzworträtsel oder einem Schwedenrätsel unter. Erstellen und Bearbeiten sind kostenlos; als PDF drucken oder als Seite zum Lösen veröffentlichen kostet jedes Mal 5 Guthabenpunkte – die Gratis-Punkte reichen also für zwei im Monat. Diese Rätsel schreibt keine KI.",
+    "ownFormat": {
+      "name": "Deine eigenen Wörter",
+      "description": "Gib deine Wörter und Fragen ein, für den Unterricht, einen Geburtstag oder ein Teamquiz, und sie finden ihren Platz in einem Kreuzworträtsel oder Schwedenrätsel, in jeder Sprache.",
+      "cta": "Selbst erstellen"
+    }
   },
   "CrosswordPage": {
     "hero": {
@@ -1312,5 +1317,10 @@
       "faq4Question": "Was gehört in ein Vokabelrätsel?",
       "faq4Answer": "Wörter aus einer Lektion oder zu einem Thema, 10 bis 20 Stück, jedes ein einzelnes Wort ohne Leerzeichen. Misch die Längen: Lange Wörter kreuzen sich leichter."
     }
+  },
+  "MakeModes": {
+    "label": "So entsteht dein Rätsel",
+    "ai": "Die KI wählt die Wörter",
+    "own": "Mit meinen eigenen Wörtern"
   }
 }

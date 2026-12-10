@@ -518,8 +518,8 @@ written natively per group (never Gemini); each group is committed and pushed wi
 |---|---|---|
 | en | ✓ | done |
 | fr es it pt | ✓ | done |
-| de nl sv cs | | next |
-| hu ro el sw | | |
+| de nl sv cs | ✓ | done |
+| hu ro el sw | | next |
 | ar he fa ur | | |
 | id ms fil vi | | |
 | ru uk hy pl | | |

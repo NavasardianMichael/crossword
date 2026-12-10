@@ -221,8 +221,8 @@
       "lede": "Maak online een kruiswoordpuzzel of Zweedse puzzel — je eerste van elke maand is gratis, zonder account. Onderwerpen lopen van dieren, eten en aardrijkskunde tot geschiedenis, wetenschap, sport, kunst, huis, beroepen en eigen cultuur — of meng ze allemaal."
     },
     "continueTitle": "Ga verder waar je was",
-    "formatsTitle": "Twee manieren om te spelen",
-    "formatsSubtitle": "Een ruime klassieker met hintlijsten, of een compacte Zweedse puzzel met hints in het raster.",
+    "formatsTitle": "Twee manieren om te spelen, of maak er zelf een",
+    "formatsSubtitle": "Een ruime klassieker met hintlijsten, een compacte Zweedse puzzel met hints in het raster, of een puzzel van je eigen woorden.",
     "pointsTitle": "Waarom het anders is",
     "points": {
       "fresh": {
@@ -259,7 +259,12 @@
     "faq6Answer": "Open het menu ⋯ boven het raster en kies “Meld een hint”. Als drie verschillende spelers dezelfde hint melden, gaat hij met pensioen en komt hij niet terug.",
     "faqMore": "Alle vragen en antwoorden →",
     "faq7Question": "Kan ik een kruiswoordpuzzel maken met mijn eigen woorden?",
-    "faq7Answer": "Ja, in elke taal: typ of plak je woorden en hints, en elk woord krijgt een plek in een klassieke kruiswoordpuzzel of een Zweedse puzzel. Maken en bewerken is gratis; afdrukken als pdf of publiceren als pagina die anderen kunnen oplossen kost elke keer 5 credits, dus de gratis credits zijn genoeg voor twee per maand. Deze puzzels worden niet door AI geschreven."
+    "faq7Answer": "Ja, in elke taal: typ of plak je woorden en hints, en elk woord krijgt een plek in een klassieke kruiswoordpuzzel of een Zweedse puzzel. Maken en bewerken is gratis; afdrukken als pdf of publiceren als pagina die anderen kunnen oplossen kost elke keer 5 credits, dus de gratis credits zijn genoeg voor twee per maand. Deze puzzels worden niet door AI geschreven.",
+    "ownFormat": {
+      "name": "Je eigen woorden",
+      "description": "Typ je woorden en hints, voor de klas, een verjaardag of een teamquiz, en ze krijgen een plek in een kruiswoord of Zweedse puzzel, in welke taal dan ook.",
+      "cta": "Zelf maken"
+    }
   },
   "CrosswordPage": {
     "hero": {
@@ -1312,5 +1317,10 @@
       "faq4Question": "Wat zet je in een woordjespuzzel?",
       "faq4Answer": "Woorden uit één les of thema, 10 tot 20 stuks, elk één woord zonder spaties. Wissel de lengtes af: lange woorden kruisen makkelijker."
     }
+  },
+  "MakeModes": {
+    "label": "Hoe je een puzzel maakt",
+    "ai": "AI kiest de woorden",
+    "own": "Met mijn eigen woorden"
   }
 }

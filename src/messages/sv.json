@@ -221,8 +221,8 @@
       "lede": "Gör ett korsord eller rutkorsord — ditt första varje månad är gratis, utan konto. Ämnena går från djur, mat och geografi till historia, vetenskap, sport, konst, hem, yrken och lokal kultur — eller blanda dem."
     },
     "continueTitle": "Fortsätt där du slutade",
-    "formatsTitle": "Två sätt att lösa",
-    "formatsSubtitle": "Ett rymligt klassiskt korsord med ledtrådslistor, eller ett tätt rutkorsord med ledtrådarna i rutorna.",
+    "formatsTitle": "Två sätt att lösa – eller gör ett eget",
+    "formatsSubtitle": "Ett rymligt klassiskt korsord med ledtrådslistor, ett tätt rutkorsord med ledtrådarna i rutorna, eller ett korsord av dina egna ord.",
     "pointsTitle": "Det som skiljer",
     "points": {
       "fresh": {
@@ -259,7 +259,12 @@
     "faq6Answer": "Öppna menyn ⋯ ovanför rutnätet och välj ”Rapportera en ledtråd”. När tre olika spelare rapporterar samma ledtråd tas den ur bruk.",
     "faqMore": "Alla frågor och svar →",
     "faq7Question": "Kan jag göra ett korsord med mina egna ord?",
-    "faq7Answer": "Ja, på vilket språk som helst: skriv eller klistra in dina ord och ledtrådar, så får varje ord plats i ett klassiskt korsord eller ett rutkorsord. Att göra och redigera är gratis; att skriva ut det som PDF eller publicera det som en sida som andra kan lösa kostar 5 krediter varje gång, så gratiskrediterna räcker till två i månaden. Ingen AI skriver de här korsorden."
+    "faq7Answer": "Ja, på vilket språk som helst: skriv eller klistra in dina ord och ledtrådar, så får varje ord plats i ett klassiskt korsord eller ett rutkorsord. Att göra och redigera är gratis; att skriva ut det som PDF eller publicera det som en sida som andra kan lösa kostar 5 krediter varje gång, så gratiskrediterna räcker till två i månaden. Ingen AI skriver de här korsorden.",
+    "ownFormat": {
+      "name": "Dina egna ord",
+      "description": "Skriv dina ord och ledtrådar, till lektionen, ett kalas eller en lagtävling, så får de plats i ett korsord eller rutkorsord – på vilket språk som helst.",
+      "cta": "Gör ett eget"
+    }
   },
   "CrosswordPage": {
     "hero": {
@@ -1311,5 +1316,10 @@
       "faq4Question": "Vad ska ett gloskorsord innehålla?",
       "faq4Answer": "Ord från en lektion eller ett tema, 10 till 20 stycken, vart och ett ett enda ord utan mellanslag. Blanda längderna: långa ord korsar lättare."
     }
+  },
+  "MakeModes": {
+    "label": "Så blir ditt korsord till",
+    "ai": "AI väljer orden",
+    "own": "Med mina egna ord"
   }
 }

@@ -33,7 +33,7 @@
     "contact": "Kontakt",
     "guides": "Návody",
     "daily": "Křížovka dne",
-    "create": "Vytvořit",
+    "create": "Vytvořit vlastní",
     "gallery": "Galerie"
   },
   "Errors": {
@@ -221,8 +221,8 @@
       "lede": "Vytvořte křížovku nebo skandinávku — první každý měsíc je zdarma, bez registrace. Témata sahají od zvířat, jídla a zeměpisu po historii, vědu, sport, umění, domov, povolání a místní kulturu — nebo je smíchejte."
     },
     "continueTitle": "Pokračujte, kde jste skončili",
-    "formatsTitle": "Dva způsoby luštění",
-    "formatsSubtitle": "Prostorná klasika se sloupci legend, nebo úsporná skandinávka s legendami v mřížce.",
+    "formatsTitle": "Dva způsoby luštění, nebo si vytvořte vlastní",
+    "formatsSubtitle": "Prostorná klasika se sloupci legend, úsporná skandinávka s legendami v mřížce, nebo křížovka z vašich vlastních slov.",
     "pointsTitle": "V čem je to jiné",
     "points": {
       "fresh": {
@@ -259,7 +259,12 @@
     "faq6Answer": "Otevřete nabídku ⋯ nad mřížkou a zvolte „Nahlásit legendu“. Když stejnou legendu nahlásí tři různí hráči, stáhne se a už se neobjeví.",
     "faqMore": "Všechny otázky a odpovědi →",
     "faq7Question": "Můžu si vytvořit křížovku z vlastních slov?",
-    "faq7Answer": "Ano, v jakémkoli jazyce: napište nebo vložte slova a legendy a tvůrce každé slovo umístí do klasické křížovky nebo skandinávky. Tvorba a úpravy jsou zdarma; tisk do PDF nebo zveřejnění jako stránky, kterou vyluští ostatní, stojí pokaždé 5 kreditů, takže kredity zdarma vystačí dvakrát za měsíc. Tyto křížovky nepíše umělá inteligence."
+    "faq7Answer": "Ano, v jakémkoli jazyce: napište nebo vložte slova a legendy a tvůrce každé slovo umístí do klasické křížovky nebo skandinávky. Tvorba a úpravy jsou zdarma; tisk do PDF nebo zveřejnění jako stránky, kterou vyluští ostatní, stojí pokaždé 5 kreditů, takže kredity zdarma vystačí dvakrát za měsíc. Tyto křížovky nepíše umělá inteligence.",
+    "ownFormat": {
+      "name": "Vaše vlastní slova",
+      "description": "Napište slova a legendy, do hodiny, k narozeninám nebo na týmový kvíz, a najdou místo v křížovce nebo skandinávce, v jakémkoli jazyce.",
+      "cta": "Vytvořit vlastní"
+    }
   },
   "CrosswordPage": {
     "hero": {
@@ -1311,5 +1316,10 @@
       "faq4Question": "Co do křížovky se slovíčky patří?",
       "faq4Answer": "Slova z jedné lekce nebo jednoho tématu, 10 až 20, každé jedno slovo bez mezer. Střídejte délky: dlouhá slova se kříží snáz."
     }
+  },
+  "MakeModes": {
+    "label": "Jak vytvořit křížovku",
+    "ai": "Slova vybere AI",
+    "own": "Z vlastních slov"
   }
 }
