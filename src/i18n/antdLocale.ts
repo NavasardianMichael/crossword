@@ -45,6 +45,9 @@ const ANTD_LOCALE_LOADERS: Record<Locale, Loader> = {
   fi: () => import('antd/locale/fi_FI'),
   da: () => import('antd/locale/da_DK'),
   nb: () => import('antd/locale/nb_NO'),
+  sk: () => import('antd/locale/sk_SK'),
+  bg: () => import('antd/locale/bg_BG'),
+  hr: () => import('antd/locale/hr_HR'),
 }
 
 export const getAntdLocale = async (locale: Locale): Promise<AntdLocale> => (await ANTD_LOCALE_LOADERS[locale]()).default

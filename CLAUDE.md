@@ -1,6 +1,6 @@
 # Crossword AI
 
-An AI crossword and scanword generator in thirty-six languages (forty-one as `docs/LANGUAGES_PLAN.md` goes on): 11 free credits a month, then
+An AI crossword and scanword generator in thirty-nine languages (forty-one as `docs/LANGUAGES_PLAN.md` goes on): 11 free credits a month, then
 credits (`docs/BILLING.md`). A Next.js App
 Router PWA and an Express/Prisma API in `server/`, in one pnpm workspace. Words and clues are
 written by Gemini natively per language and pooled in Postgres; every device excludes the

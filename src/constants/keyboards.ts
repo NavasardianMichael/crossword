@@ -10,6 +10,8 @@ import type { Locale } from './puzzle'
  * - English, and the other plain Latin languages: QWERTY.
  * - Russian: ЙЦУКЕН without `ё`, which Russian crosswords write as `е`.
  * - Armenian: the phonetic layout, with `և` and `ու` each one key.
+ * - Bulgarian: the phonetic layout, on the same keys as QWERTY.
+ * - Croatian: QWERTZ without the letters Croatian lacks, with `dž`, `lj` and `nj` each one key.
  */
 const chars = (text: string): string[] => [...text]
 
@@ -91,6 +93,9 @@ export const KEYBOARD_ROWS: Record<Locale, string[][]> = {
   fi: [chars('qwertyuiopå'), chars('asdfghjklöä'), chars('zxcvbnm')],
   da: [chars('qwertyuiopå'), chars('asdfghjklæø'), chars('zxcvbnm')],
   nb: [chars('qwertyuiopå'), chars('asdfghjkløæ'), chars('zxcvbnm')],
+  sk: qwerty([...'áäčďéíĺľňóôŕšťúýž']),
+  bg: [chars('явертъуиопшщ'), chars('асдфгхйключ'), chars('зьцжбнм')],
+  hr: [chars('ertzuiopšđ'), chars('asdfghjklčćž'), [...chars('cvbnm'), 'dž', 'lj', 'nj']],
 }
 
 const CODE_ROWS = [
@@ -205,4 +210,5 @@ export const KEY_CODE_LETTERS: Partial<Record<Locale, Record<string, string>>> =
   bn: positional(KEYBOARD_ROWS.bn),
   ta: positional(KEYBOARD_ROWS.ta),
   th: positional(KEYBOARD_ROWS.th),
+  bg: positional(KEYBOARD_ROWS.bg),
 }

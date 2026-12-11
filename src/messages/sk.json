@@ -1,0 +1,1326 @@
+{
+  "Common": {
+    "appName": "Krížovky AI",
+    "tagline": "Krížovky a švédske krížovky, ktoré ti umelá inteligencia napíše rovno v tvojom jazyku — prvá každý mesiac je zadarmo. V každej hre nové slová, nič sa neopakuje.",
+    "skipToContent": "Preskočiť na obsah",
+    "openMenu": "Otvoriť ponuku",
+    "menu": "Ponuka",
+    "close": "Zavrieť",
+    "retry": "Skúsiť znova",
+    "chooseLanguage": "Vybrať jazyk",
+    "language": "Jazyk",
+    "copyright": "© {year} {appName}. Vyrobené zo slov a štipky kúziel.",
+    "backOnline": "Si znova online.",
+    "offline": "Si offline. Krížovky, ktoré si už otvoril, sa dajú lúštiť ďalej.",
+    "lastUpdated": "Naposledy aktualizované: {date}",
+    "preferredSourceEyebrow": "Uvidíš nás na Googli častejšie",
+    "preferredSource": "Pridať ako preferovaný zdroj"
+  },
+  "Nav": {
+    "main": "Hlavná navigácia",
+    "footer": "Stránka",
+    "home": "Domov",
+    "crossword": "Krížovka",
+    "scanword": "Švédska krížovka",
+    "topics": "Témy",
+    "history": "Moje krížovky",
+    "credits": "Kredity",
+    "rules": "Ako hrať",
+    "faq": "Otázky",
+    "about": "O nás",
+    "privacy": "Súkromie",
+    "terms": "Podmienky",
+    "contact": "Kontakt",
+    "guides": "Návody",
+    "daily": "Denná krížovka",
+    "create": "Vytvor si vlastnú",
+    "gallery": "Galéria"
+  },
+  "Errors": {
+    "network": "Server je nedostupný. Skontroluj pripojenie a skús to znova.",
+    "rateLimited": "To bolo za minútu nejako veľa krížoviek! Nadýchni sa a o chvíľu to skús znova.",
+    "unauthorized": "Táto akcia nie je povolená.",
+    "notFound": "Toto sme nenašli.",
+    "server": "U nás sa niečo pokazilo. Skús to, prosím, znova.",
+    "generic": "Niečo sa pokazilo. Skús to, prosím, znova.",
+    "details": "Podrobnosti",
+    "pageErrorTitle": "Ups, odpadlo nám políčko",
+    "pageErrorBody": "Na tejto stránke nastala neočakávaná chyba. Zvyčajne pomôže skúsiť to znova.",
+    "notFoundTitle": "Táto stránka v mriežke nie je",
+    "notFoundBody": "Odkaz môže byť starý alebo preklepnutý. Nájdime ti radšej novú krížovku.",
+    "goHome": "Na úvodnú stránku"
+  },
+  "Pwa": {
+    "install": "Nainštalovať aplikáciu",
+    "iosTitle": "Pridaj si Krížovky AI na plochu",
+    "benefit": "Otváraj ju ako aplikáciu, na celú obrazovku — a uložené krížovky lúšti aj offline.",
+    "iosStep1": "Ťukni na tlačidlo Zdieľať v paneli Safari.",
+    "iosStep2": "Vyber „Pridať na plochu“.",
+    "iosStep3": "Ťukni na „Pridať“ — ikona aplikácie sa objaví na ploche.",
+    "gotIt": "Rozumiem"
+  },
+  "Seo": {
+    "homeTitle": "Krížovky a švédske krížovky od AI, vždy nové | Krížovky AI",
+    "homeDescription": "Lúšti nové krížovky a švédske krížovky online v {languageCount} jazykoch. Vyber tému a náročnosť a AI zakaždým napíše nové legendy. Kredity zadarmo každý mesiac.",
+    "keywords": "generátor krížoviek, krížovky AI, krížovky zadarmo, krížovky online, tvorba krížoviek, švédska krížovka, slovné hádanky, vytvoriť krížovku, krížovka o zvieratách, krížovka o jedle, zemepisná krížovka, historická krížovka, vedecká krížovka, športová krížovka",
+    "crosswordTitle": "Krížovky online, vyskúšaj zadarmo",
+    "crosswordDescription": "Lúšti krížovky online, ktoré píše AI: očíslované legendy vodorovne a zvisle, 12 tém, tri úrovne náročnosti. Prvá krížovka každý mesiac je zadarmo.",
+    "scanwordTitle": "Švédske krížovky online — legendy v mriežke",
+    "scanwordDescription": "Lúšti švédske krížovky online: legendy sú priamo v mriežke a šípky ukazujú na odpovede. Píše ich AI, pre mobil aj počítač. Prvá každý mesiac je zadarmo.",
+    "topicsTitle": "Témy krížoviek: zvieratá, jedlo, zemepis a viac",
+    "topicsDescription": "Vyber tému ďalšej krížovky alebo švédskej krížovky: príroda, zvieratá, jedlo, zemepis, história, veda, šport, umenie a ďalšie.",
+    "topicTitle": "{topic}: krížovky online, ktoré píše AI",
+    "topicDescription": "{topic}: krížovky a švédske krížovky od AI. Prvá každý mesiac zadarmo. {description}",
+    "historyTitle": "Moje krížovky",
+    "historyDescription": "Krížovky a švédske krížovky, ktoré si na tomto zariadení začal a nedokončil, s uloženým postupom.",
+    "creditsTitle": "Kredity a ceny",
+    "creditsDescription": "11 kreditov zadarmo každý mesiac, potom balíky kreditov bez predplatného: koľko stojí krížovka a ako si kúpiť kredity.",
+    "paymentTitle": "Platba",
+    "rulesTitle": "Ako lúštiť krížovky a švédske krížovky",
+    "rulesDescription": "Ako tu lúštiť krížovku alebo švédsku krížovku: písanie, pohyb po mriežke, kontrola a odkrývanie písmen a klávesové skratky.",
+    "faqTitle": "Otázky: krížovky AI, ceny, jazyky, súkromie",
+    "faqDescription": "Odpovede o Krížovkách AI: sú zadarmo, ako AI píše legendy, veľkosti mriežky, náročnosť, slová, ktoré sa neopakujú, hranie offline, zdieľanie a súkromie.",
+    "aboutTitle": "O nás — ako vznikajú naše krížovky s AI",
+    "aboutDescription": "Prečo sme postavili generátor krížoviek, ktorý nikdy nezopakuje slovo, a ako AI píše legendy priamo v každom jazyku.",
+    "privacyTitle": "Zásady ochrany súkromia",
+    "privacyDescription": "Čo Krížovky AI ukladajú, kde a prečo — vrátane účtov a platieb, a bez sledovania, kto si.",
+    "termsTitle": "Podmienky používania",
+    "termsDescription": "Jednoduché podmienky používania Krížoviek AI — čo smieš ty a za čo ručíme my.",
+    "contactTitle": "Kontaktuj nás",
+    "contactDescription": "Máš otázku, nápad alebo problém s krížovkou? Napíš nám a odpovieme ti na e‑mail.",
+    "puzzleDescription": "Krížovka zadarmo od Krížoviek AI — vylúšti ju priamo v prehliadači.",
+    "sharedPuzzleDescription": "{format, select, scanword {Švédska krížovka} other {Krížovka}} zadarmo · {size} · {topic} · {difficulty} · {words, plural, one {# slovo} few {# slová} other {# slov}}. Napísala ju AI — vylúšti ju v prehliadači, bez registrácie.",
+    "ogImageAlt": "Krížovky AI — krížovky a švédske krížovky, ktoré píše AI v tvojom jazyku",
+    "ogPuzzleCta": "Vylúštiš ju?",
+    "ogPuzzleMeta": "{size} · {words, plural, one {# slovo} few {# slová} other {# slov}}",
+    "guidesTitle": "Návody: tvorba, lúštenie a krížovky v škole",
+    "guidesDescription": "Ako vytvoriť krížovku, lúštiť rýchlejšie, hrať švédske krížovky a používať ich na hodine: praktické návody s príkladmi a ukážkami legiend.",
+    "dailyTitle": "Denná krížovka — zadarmo, každý deň nová",
+    "dailyDescription": "Lúšti každý deň klasickú krížovku zadarmo, novú o 00:00 UTC a rovnakú pre všetkých. Bez registrácie. Včerajšie riešenia nájdeš na tej istej stránke.",
+    "customTitle": "Tvorca krížoviek: vytvor si vlastnú zadarmo",
+    "customDescription": "Vytvor si vlastnú krížovku alebo švédsku krížovku online, zadarmo: napíš slová a legendy v akomkoľvek jazyku a každé slovo sa vloží do mriežky. Vytlač ju alebo zdieľaj.",
+    "customEditTitle": "Úprava krížovky",
+    "customPuzzleDescription": "{format, select, scanword {Švédska krížovka} other {Krížovka}} s {count, plural, one {# slovom} other {# slovami}} od jej autora. Vylúšti ju zadarmo online, na mobile alebo počítači.",
+    "customGalleryTitle": "Krížovky od hráčov — lúštenie zadarmo",
+    "customGalleryDescription": "Verejné krížovky a švédske krížovky, ktoré hráči vytvorili z vlastných slov a legiend. Vylúšti ich zadarmo v prehliadači alebo si urob vlastnú.",
+    "ogMakerChip": "Tvoje slová · Akýkoľvek jazyk",
+    "ogMakerAlt": "Krížovky AI — vytvor si krížovku z vlastných slov"
+  },
+  "Formats": {
+    "classic": {
+      "name": "Krížovka",
+      "short": "Očíslované legendy, vodorovne a zvisle",
+      "description": "Klasika: slová sa križujú vo voľnej mriežke a všetky legendy čakajú vedľa v zoznamoch Vodorovne a Zvisle.",
+      "cta": "Lúštiť krížovku"
+    },
+    "scanword": {
+      "name": "Švédska krížovka",
+      "short": "Legendy priamo v mriežke, so šípkami",
+      "description": "Každá legenda sedí priamo v mriežke a šípka ukazuje na odpoveď — rýchlo sa číta a ťažko sa od nej odchádza.",
+      "cta": "Lúštiť švédsku krížovku"
+    }
+  },
+  "Topics": {
+    "any": "Zmiešané témy",
+    "general": {
+      "name": "Bežné slová",
+      "description": "Slová každodenného života — domov, ľudia, čas, svet okolo nás."
+    },
+    "nature": {
+      "name": "Príroda",
+      "description": "Lesy, rieky, počasie, rastliny a ročné obdobia."
+    },
+    "animals": {
+      "name": "Zvieratá",
+      "description": "Divé a domáce zvieratá, vtáky, ryby a hmyz."
+    },
+    "food": {
+      "name": "Jedlo a pitie",
+      "description": "Jedlá, suroviny, kuchyňa a všetko, čo je na stole."
+    },
+    "geography": {
+      "name": "Zemepis",
+      "description": "Krajiny, mestá, rieky, hory a pamätihodnosti."
+    },
+    "history": {
+      "name": "História",
+      "description": "Epochy, vynálezy, remeslá a predmety minulosti."
+    },
+    "science": {
+      "name": "Veda",
+      "description": "Fyzika, chémia, biológia, vesmír a ľudské telo."
+    },
+    "sport": {
+      "name": "Šport",
+      "description": "Hry, športové vybavenie, súťaže a pravidlá."
+    },
+    "arts": {
+      "name": "Umenie",
+      "description": "Hudba, literatúra, divadlo, maliarstvo a film."
+    },
+    "home": {
+      "name": "Domácnosť",
+      "description": "Nábytok, náradie, oblečenie a veci, ktoré používame každý deň."
+    },
+    "professions": {
+      "name": "Povolania",
+      "description": "Zamestnania, remeslá, pracovné nástroje a pracoviská."
+    },
+    "localCulture": {
+      "name": "Miestna kultúra",
+      "description": "Tradície, sviatky, folklór a známe miesta kultúry, ktorá stojí za každým jazykom."
+    }
+  },
+  "Difficulty": {
+    "1": "Ľahká",
+    "2": "Stredná",
+    "3": "Ťažká"
+  },
+  "Sizes": {
+    "small": "Malá",
+    "medium": "Stredná",
+    "large": "Veľká"
+  },
+  "Generator": {
+    "format": "Vyber formát",
+    "topic": "Vyber tému",
+    "difficulty": "Náročnosť",
+    "size": "Veľkosť",
+    "create": "Vytvoriť krížovku",
+    "creating": "Skladáme tvoju krížovku…",
+    "creatingHint": "Vyberáme slová, ktoré si ešte nevidel. Úplne nové môžu trvať pár sekúnd.",
+    "cancel": "Zrušiť",
+    "freshHint": "Každá krížovka prináša slová, s ktorými si sa tu ešte nestretol.",
+    "exhausted": "Pre túto voľbu si už prešiel všetky slová, ktoré teraz máme! Píšeme nové — skús inú tému alebo sa vráť o minútu."
+  },
+  "Billing": {
+    "credits": "{count, plural, one {# kredit} few {# kredity} many {# kreditu} other {# kreditov}}",
+    "balance": "Tvoj zostatok: {count, plural, one {# kredit} few {# kredity} many {# kreditu} other {# kreditov}}",
+    "cost": "Táto krížovka: {count, plural, one {# kredit} few {# kredity} many {# kreditu} other {# kreditov}}",
+    "freeNow": "Tento mesiac to pokryjú tvoje kredity zadarmo.",
+    "youHave": "Máš {count, plural, one {# kredit} few {# kredity} many {# kreditu} other {# kreditov}}.",
+    "notEnough": "Na túto krížovku nemáš dosť kreditov.",
+    "guestUsed": "Kredity zadarmo na tento mesiac si už minul. Prihlás sa a každý mesiac dostaneš {count, plural, one {# kredit} few {# kredity} many {# kreditu} other {# kreditov}} zadarmo navyše — a môžeš si kredity aj kúpiť.",
+    "refusedSignIn": "Na túto krížovku tvoje kredity zadarmo nestačia. Prihlás sa a každý mesiac dostaneš {count, plural, one {# kredit} few {# kredity} many {# kreditu} other {# kreditov}} zadarmo navyše — a môžeš si kredity aj kúpiť.",
+    "refusedCredits": "Na túto krížovku nemáš dosť kreditov. Dobi si ich a lúšti ďalej.",
+    "helpCost": "Cena: {count, plural, one {# kredit} few {# kredity} many {# kreditu} other {# kreditov}}",
+    "refusedHelpSignIn": "Na toto tvoje kredity zadarmo nestačia. Prihlás sa a každý mesiac dostaneš {count, plural, one {# kredit} few {# kredity} many {# kreditu} other {# kreditov}} zadarmo navyše — a môžeš si kredity aj kúpiť.",
+    "refusedHelpCredits": "Na toto nemáš dosť kreditov. Dobi si ich a lúšti ďalej.",
+    "refusedFreeBusy": "Kredity zadarmo sú na chvíľu pozastavené: za poslednú hodinu sa s nimi vytvorilo veľa krížoviek. Skús to, prosím, neskôr.",
+    "signIn": "Prihlásiť sa",
+    "buyCredits": "Kúpiť kredity",
+    "refusalTitle": "Je čas na ďalšie kredity",
+    "seePacks": "Pozrieť balíky kreditov",
+    "notNow": "Teraz nie"
+  },
+  "Home": {
+    "hero": {
+      "eyebrow": "Vyskúšaj zadarmo · Bez predplatného · Funguje offline",
+      "title": "Krížovky, ktoré sú <mark>vždy nové</mark>",
+      "subtitle": "Vyber tému a náročnosť — AI napíše legendy v tvojom jazyku a to isté slovo nikdy nedostaneš dvakrát.",
+      "lede": "Vytvor si krížovku alebo švédsku krížovku online — prvá každý mesiac je zadarmo a bez registrácie. Témy siahajú od zvierat, jedla a zemepisu po históriu, vedu, šport, umenie, domácnosť, povolania a miestnu kultúru — alebo ich všetky zmiešaj."
+    },
+    "continueTitle": "Pokračuj, kde si prestal",
+    "formatsTitle": "Dva spôsoby hry, alebo si urob vlastnú",
+    "formatsSubtitle": "Priestranná klasika so zoznamami legiend, kompaktná švédska krížovka s legendami v mriežke alebo krížovka z tvojich vlastných slov.",
+    "pointsTitle": "Čím je iná",
+    "points": {
+      "fresh": {
+        "title": "Nikdy sa neopakuje",
+        "text": "Tvoje zariadenie si pamätá každé slovo, ktoré ti už ukázalo, takže každá nová krížovka prináša slová, ktoré si ešte nelúštil."
+      },
+      "native": {
+        "title": "Písané v tvojom jazyku",
+        "text": "Legendy vznikajú priamo v každom jazyku — tak, ako by ich napísal domáci autor krížoviek, nikdy nie prekladom z iného jazyka."
+      },
+      "ai": {
+        "title": "Vytvára AI, kontroluje kód",
+        "text": "AI navrhuje slová a legendy; naše kontroly vyradia všetko s chybou, nefér alebo čo prezrádza odpoveď."
+      },
+      "offline": {
+        "title": "Hráš kdekoľvek",
+        "text": "Nainštaluj si ju ako aplikáciu. Otvorené krížovky fungujú ďalej v lietadle, v metre, kdekoľvek."
+      }
+    },
+    "topicsTitle": "Vyber tému",
+    "topicsSubtitle": "Od vtákov na záhrade po slávne rieky — alebo všetko zmiešané.",
+    "faqTitle": "Otázky a odpovede",
+    "faq1Question": "Sú Krížovky AI zadarmo?",
+    "faq1Answer": "Každý mesiac dostaneš 11 kreditov zadarmo — to stačí na strednú krížovku — bez registrácie, a po prihlásení ďalších 11. Potom krížovky stoja kredity, ktoré si kúpiš jednorazovo, bez predplatného. Otvoriť krížovku, ktorú ti niekto poslal, je vždy zadarmo; kontrola a odkrývanie písmen stojí kredity.",
+    "faq2Question": "Uvidím tie isté slová znova?",
+    "faq2Answer": "Nie. Tvoje zariadenie si vedie zoznam slov, ktoré ti už ukázalo, a do novej krížovky ich nedá. Ak vymažeš údaje stránky v prehliadači, zoznam začne odznova. Keď si prihlásený, zoznam si pamätá aj tvoj účet, na každom zariadení.",
+    "faq3Question": "V akých jazykoch môžem hrať?",
+    "faq3Answer": "V {languageCount} jazykoch, každý s vlastnou zásobou slov písanou pre jeho hovoriacich, nikdy nie prekladom z iného: {languageList}.",
+    "faq4Question": "Aký je rozdiel medzi krížovkou a švédskou krížovkou?",
+    "faq4Answer": "Krížovka má očíslované legendy vedľa mriežky, vodorovne a zvisle. Švédska krížovka má každú legendu priamo v políčku mriežky so šípkou, ktorá ukazuje, kam patrí odpoveď.",
+    "faq5Question": "Dá sa hrať offline?",
+    "faq5Answer": "Áno. Každá krížovka, ktorú otvoríš, sa uloží v zariadení aj s tvojím postupom, takže funguje aj bez pripojenia. Na nové krížovky potrebuješ internet.",
+    "faq6Question": "Čo ak je legenda zlá?",
+    "faq6Answer": "Otvor ponuku ⋯ nad mriežkou a vyber „Nahlásiť legendu“. Keď tú istú legendu nahlásia traja rôzni hráči, vyradíme ju a už sa nikdy neobjaví.",
+    "faqMore": "Všetky otázky a odpovede →",
+    "faq7Question": "Môžem si urobiť krížovku z vlastných slov?",
+    "faq7Answer": "Áno, v akomkoľvek jazyku: napíš alebo vlož svoje slová a legendy a tvorca krížoviek vloží každé slovo do klasickej alebo švédskej krížovky. Tvorba a úpravy sú zadarmo; vytlačenie do PDF alebo zverejnenie ako stránky na lúštenie stojí zakaždým 5 kreditov, takže kredity zadarmo pokryjú dve za mesiac. Tieto krížovky nepíše AI.",
+    "ownFormat": {
+      "name": "Tvoje vlastné slová",
+      "description": "Napíš svoje slová a legendy — pre triedu, na narodeniny alebo do tímového kvízu — a vložíme ich do krížovky alebo švédskej krížovky, v akomkoľvek jazyku.",
+      "cta": "Vytvor si vlastnú"
+    }
+  },
+  "CrosswordPage": {
+    "hero": {
+      "eyebrow": "Klasická krížovka",
+      "title": "Klasická krížovka, <mark>urobená len pre teba</mark>",
+      "plainTitle": "Krížovka s AI",
+      "subtitle": "Očíslované legendy vodorovne a zvisle, mriežka, ktorá rastie od stredu, a slová, aké si ešte nevidel.",
+      "lede": "Lúšti klasickú krížovku online: očíslované legendy vodorovne a zvisle, na témy od zvierat a jedla po zemepis, históriu, vedu a šport."
+    },
+    "rulesTitle": "Ako funguje krížovka",
+    "rule1": "Do každého bieleho políčka patrí jedno písmeno. Slová idú vodorovne (zľava doprava) a zvisle (zhora nadol) a navzájom sa križujú.",
+    "rule2": "Každé slovo má v prvom políčku číslo a k nemu legendu v zozname Vodorovne alebo Zvisle.",
+    "rule3": "Ťukni na políčko alebo legendu a začni písať. Ďalším ťuknutím na to isté políčko — alebo medzerníkom — prepínaš medzi vodorovne a zvisle.",
+    "rule4": "Zasekol si sa? Skontroluj písmeno, slovo alebo celú krížovku, prípadne si odkry písmeno a pohni sa ďalej.",
+    "topicsTitle": "Krížovky podľa tém",
+    "faqTitle": "Otázky o krížovkách",
+    "faq1Question": "Aké veľké sú krížovky?",
+    "faq1Answer": "Vyber malú (asi do 14 slov), strednú alebo veľkú (viac ako 20 slov). Mriežka sa oreže na slová, ktoré obsahuje, takže sa ti vždy zmestí na obrazovku.",
+    "faq2Question": "Čo robí legendu ľahkou alebo ťažkou?",
+    "faq2Answer": "Ľahké krížovky majú bežné slová s priamymi definíciami. Ťažké majú zriedkavejšie slová a legendy, nad ktorými sa treba zamyslieť.",
+    "faq3Question": "Môžem používať klávesnicu?",
+    "faq3Answer": "Áno: píš písmená, pohybuj sa šípkami, Enter ťa presunie na ďalšiu legendu a Backspace späť. Na mobile sa pod mriežkou zobrazí vlastná klávesnica krížovky.",
+    "faq4Question": "Môžem krížovku poslať kamarátovi?",
+    "faq4Answer": "Áno — ťukni na Zdieľať nad mriežkou a skopíruj odkaz alebo ho pošli cez aplikáciu. Kamarát dostane presne tú istú mriežku a legendy."
+  },
+  "ScanwordPage": {
+    "hero": {
+      "eyebrow": "Švédska krížovka",
+      "title": "Švédske krížovky s legendami <mark>priamo v mriežke</mark>",
+      "plainTitle": "Švédska krížovka s AI",
+      "subtitle": "Žiadne hľadanie v zoznamoch: každá legenda má svoje políčko a šípku k odpovedi.",
+      "lede": "Lúšti švédsku krížovku online: legendy sú priamo v mriežke. Rovnaké témy ako pri krížovkách — zvieratá, jedlo, zemepis, história, veda, šport a ďalšie."
+    },
+    "rulesTitle": "Ako funguje švédska krížovka",
+    "rule1": "Vo farebných políčkach sú legendy. Šípka pri legende ukazuje, kde sa odpoveď začína a ktorým smerom ide.",
+    "rule2": "V jednom políčku môžu byť dve legendy: horná zvyčajne ukazuje doprava, dolná nadol.",
+    "rule3": "Ťukni na políčko s legendou alebo na ktorékoľvek písmenkové políčko a vyber slovo. Celá legenda sa vždy zobrazí v paneli nad mriežkou.",
+    "rule4": "Farebné dlaždice sú len ozdoba — písmená patria iba do bielych políčok.",
+    "topicsTitle": "Švédske krížovky podľa tém",
+    "faqTitle": "Otázky o švédskych krížovkách",
+    "faq1Question": "Čo je švédska krížovka?",
+    "faq1Answer": "Švédska krížovka je krížovka, ktorá má legendy vpísané priamo v mriežke. Pochádza zo Škandinávie a je obľúbená v krížovkárskych časopisoch na Slovensku, v Čechách aj v Rusku.",
+    "faq2Question": "Legendy v políčkach sú na mobile drobné. Čo s tým?",
+    "faq2Answer": "Ťukni na políčko: celá legenda sa vždy zobrazí v paneli nad mriežkou. Môžeš si aj priblížiť dvoma prstami alebo otvoriť celý zoznam legiend.",
+    "faq3Question": "Prečo sú niektoré šípky zalomené?",
+    "faq3Answer": "Keď nie je miesto na legendu tesne pred odpoveďou, je nad prvým písmenom alebo vedľa neho a zalomená šípka ukazuje smer.",
+    "faq4Question": "Sú legendy vo švédskej krížovke iné?",
+    "faq4Answer": "Sú kratšie — legenda sa musí zmestiť do jedného políčka, takže má najviac pár slov."
+  },
+  "Daily": {
+    "eyebrow": "Denná krížovka",
+    "title": "Denná krížovka",
+    "subtitle": "Každý deň o 00:00 UTC nová klasická krížovka. Zadarmo, bez registrácie a pre všetkých rovnaká.",
+    "today": "Dnes, {date}",
+    "todayTitle": "Dnešná krížovka",
+    "todaySubtitle": "{count, plural, one {# slovo} few {# slová} other {# slov}} s očíslovanými legendami vodorovne a zvisle. Prečítaj si ich tu a potom otvor mriežku a lúšti.",
+    "gridLabel": "Dnešná prázdna mriežka, {width} × {height} políčok",
+    "play": "Lúštiť dnešnú krížovku",
+    "across": "Vodorovne",
+    "down": "Zvisle",
+    "unavailable": "Dnešnú krížovku ešte pripravujeme. Pozri sa sem o pár minút.",
+    "streak": "{count, plural, =0 {Vylúšti dnešnú krížovku a začni sériu} one {# deň po sebe} few {# dni po sebe} other {# dní po sebe}}",
+    "yesterdayTitle": "Riešenie včerajšej krížovky",
+    "yesterdayShow": "Ukázať riešenie",
+    "yesterdayPlay": "Lúštiť včerajšiu krížovku",
+    "previousTitle": "Predchádzajúce dni",
+    "aboutTitle": "O dennej krížovke",
+    "about1": "Každý deň o 00:00 UTC sa na tejto stránke objaví nová klasická krížovka: stredná mriežka s očíslovanými legendami vodorovne a zvisle, napísanými priamo po slovensky, nie prekladom. Každý, kto ju v ten deň otvorí, dostane tú istú krížovku.",
+    "about2": "Je zadarmo a nepotrebuješ účet. Tvoj postup sa ukladá v tomto zariadení, takže môžeš prestať a vrátiť sa neskôr, a keď lúštiš deň čo deň, buduješ si sériu. Keď začne nový deň, včerajšie riešenie nájdeš nižšie na tejto stránke.",
+    "about3": "Denná krížovka vychádza v {languageCount} jazykoch, každá s vlastnými slovami a legendami. Slová na každý deň sa berú z osobitnej zásoby vyhradenej pre dennú krížovku, takže v iných krížovkách sa objavujú len zriedka.",
+    "makeOwnTitle": "Chceš ďalšiu krížovku?",
+    "makeOwnText": "Vytvor si krížovku na tému, ktorá ťa baví, od zvierat po históriu, vo veľkosti a náročnosti, akú si vyberieš.",
+    "makeOwnCta": "Vytvoriť krížovku",
+    "rulesLink": "Ako lúštiť krížovku",
+    "faqTitle": "Otázky o dennej krížovke",
+    "faq1Question": "Je denná krížovka zadarmo?",
+    "faq1Answer": "Áno. Denná krížovka je zadarmo každý deň, bez účtu a bez kreditov.",
+    "faq2Question": "Kedy vychádza nová denná krížovka?",
+    "faq2Answer": "Nová krížovka sa objaví každý deň o 00:00 UTC, v tej istej chvíli vo všetkých jazykoch.",
+    "faq3Question": "Je to tá istá krížovka pre všetkých?",
+    "faq3Answer": "Áno. Každý, kto v ten istý deň otvorí dennú krížovku v tom istom jazyku, dostane rovnakú mriežku aj legendy.",
+    "faq4Question": "Kde nájdem včerajšie riešenie?",
+    "faq4Answer": "Na tejto stránke: keď začne nový deň, včerajšie legendy aj s odpoveďami sa objavia pod dnešnou krížovkou. Krížovky z posledného týždňa sa dajú lúštiť aj naďalej.",
+    "faq5Question": "Môžem dennú krížovku lúštiť na mobile?",
+    "faq5Answer": "Áno. Funguje v každom prehliadači na mobile, tablete aj počítači a aplikáciu si môžeš nainštalovať. Krížovka, ktorú si otvoril, funguje aj offline.",
+    "teaserTitle": "Dnešná krížovka",
+    "teaserText": "Každý deň klasická krížovka zadarmo: rovnaká pre všetkých, bez registrácie.",
+    "teaserCta": "Lúštiť dnešnú krížovku"
+  },
+  "TopicsPage": {
+    "eyebrow": "Témy",
+    "title": "O čom má byť tvoja krížovka?",
+    "subtitle": "Každá téma má v každom jazyku vlastné slová. Vyber si jednu, alebo ich na úvodnej stránke zmiešaj všetky."
+  },
+  "TopicPage": {
+    "title": "Krížovky — {topic}",
+    "samplesTitle": "Ochutnávka: {topic}",
+    "samplesSubtitle": "Zopár legiend zo zásoby slov. Uhádneš ich? Skutočné krížovky prinášajú zakaždým nové.",
+    "showAnswer": "Ukázať odpoveď",
+    "moreTopics": "Ďalšie témy"
+  },
+  "Auth": {
+    "signIn": "Prihlásiť sa",
+    "signOut": "Odhlásiť sa",
+    "signOutConfirm": {
+      "title": "Odhlásiť sa?",
+      "text": "Prihlásiť sa môžeš kedykoľvek znova. Kredity aj nákupy ti zostanú na účte.",
+      "confirm": "Odhlásiť sa",
+      "cancel": "Teraz nie"
+    },
+    "signInTitle": "Prihlásenie",
+    "signInSubtitle": "Cez Google alebo e‑mailom a heslom k svojmu účtu.",
+    "signUpTitle": "Vytvorenie účtu",
+    "signUpSubtitle": "Pošleme ti e‑mailom odkaz na potvrdenie adresy, až potom sa môžeš prihlásiť.",
+    "forgotTitle": "Zabudol si heslo?",
+    "forgotSubtitle": "Ak k tejto adrese existuje účet, pošleme naň odkaz.",
+    "resetTitle": "Zvoľ si nové heslo",
+    "resetSubtitle": "Týmto sa prihlásiš a všetky ostatné zariadenia sa odhlásia.",
+    "verifyTitle": "Potvrď svoj e‑mail",
+    "verifySubtitle": "Otvor odkaz zo svojej schránky a potom ho potvrď tu. Poštové skenery ho tak nemôžu minúť za teba.",
+    "google": "Pokračovať cez Google",
+    "or": "alebo",
+    "name": "Meno",
+    "email": "E‑mail",
+    "password": "Heslo",
+    "passwordHint": "Aspoň 8 znakov, s písmenom aj číslicou. Nie tvoja e‑mailová adresa.",
+    "confirmPassword": "Potvrdenie hesla",
+    "passwordMismatch": "Heslá sa nezhodujú",
+    "required": "Toto pole je povinné",
+    "invalidEmail": "Tento e‑mail nevyzerá správne",
+    "forgot": "Zabudnuté heslo?",
+    "noAccount": "Ešte nemáš účet?",
+    "hasAccount": "Už máš účet?",
+    "submitSignIn": "Prihlásiť sa",
+    "submitSignUp": "Vytvoriť účet",
+    "submitForgot": "Poslať odkaz",
+    "submitReset": "Uložiť heslo",
+    "submitVerify": "Potvrdiť e‑mail",
+    "verifiedNotice": "E‑mail je potvrdený. Prihlás sa a pokračuj.",
+    "checkInbox": "Pozri sa do schránky {email}",
+    "checkInboxText": "Poslali sme ti odkaz. Otvor ho, potom sa vráť a prihlás sa.",
+    "resend": "Poslať odkaz znova",
+    "resent": "Odoslané znova.",
+    "forgotSent": "Ak k tejto adrese existuje účet, odkaz je na ceste.",
+    "invalidCredentials": "E‑mail a heslo k sebe nesedia.",
+    "tooManyAttempts": "Príliš veľa pokusov za krátky čas. Počkaj pár minút a skús to znova.",
+    "googleOnly": "K tomuto účtu sa prihlasuješ cez Google.",
+    "emailNotVerified": "Najprv potvrď svoj e‑mail. Odkaz nájdeš v schránke.",
+    "emailTaken": "Účet s týmto e‑mailom už existuje.",
+    "weakPassword": "Použi aspoň 8 znakov, s písmenom aj číslicou, a nie svoju e‑mailovú adresu.",
+    "verifyInvalid": "Tento potvrdzovací odkaz je neplatný alebo mu vypršala platnosť.",
+    "resetInvalid": "Tento odkaz na obnovu hesla je neplatný alebo mu vypršala platnosť.",
+    "mailFailed": "E‑mail sa nepodarilo odoslať. Skús to, prosím, znova.",
+    "googleErrors": {
+      "google_unavailable": "Prihlásenie cez Google teraz nie je dostupné.",
+      "google_denied": "Prihlásenie cez Google bolo zrušené.",
+      "google_failed": "Prihlásenie cez Google sa nedokončilo. Skús to, prosím, znova.",
+      "google_email_unverified": "Google túto e‑mailovú adresu neoveril."
+    }
+  },
+  "History": {
+    "title": "Moje krížovky",
+    "subtitle": "Krížovky a švédske krížovky, ktoré si začal a nedokončil. Tvoje písmená zostávajú v tomto zariadení, takže hociktorú otvor a pokračuj — online aj offline.",
+    "empty": "Zatiaľ tu nie sú žiadne nedokončené krížovky. Začni krížovku alebo švédsku krížovku a počká tu na teba, kým ju nedolúštiš.",
+    "detail": "Vyplnené na {percent} % · {difficulty} · {size}",
+    "seeAll": "Všetky nedokončené"
+  },
+  "Play": {
+    "title": "Krížovka",
+    "loading": "Otvárame tvoju krížovku…",
+    "missingTitle": "Táto krížovka tu nie je",
+    "missingText": "V tomto zariadení nie je uložená a server je práve nedostupný. Skontroluj odkaz alebo to skús znova, keď budeš online.",
+    "leaveTitle": "Odísť z krížovky?",
+    "leaveBody": "Tvoje písmená zostanú uložené v tomto zariadení a krížovku môžeš neskôr dolúštiť v sekcii Moje krížovky.",
+    "keepSolving": "Lúštiť ďalej",
+    "leave": "Odísť",
+    "newPuzzle": "Nová krížovka",
+    "newPuzzleConfirm": {
+      "title": "Vytvoriť novú krížovku?",
+      "text": "S rovnakým formátom, témou a náročnosťou ako táto.",
+      "create": "Vytvoriť",
+      "cancel": "Teraz nie"
+    },
+    "allClues": "Všetky legendy",
+    "across": "Vodorovne",
+    "down": "Zvisle",
+    "gridLabel": "Mriežka krížovky",
+    "cell": {
+      "position": "Riadok {row}, stĺpec {col}",
+      "empty": "prázdne",
+      "wrong": "chybné písmeno",
+      "revealed": "odkryté",
+      "clue": "Legenda: {clue}"
+    },
+    "wordNumbered": "{number} {dir, select, across {vodorovne} other {zvisle}}",
+    "wordDirection": "{dir, select, across {Vodorovne} other {Zvisle}}",
+    "wordLength": "{name}, {length, plural, one {# písmeno} few {# písmená} other {# písmen}}",
+    "wordLetter": "{name}, písmeno {letter} z {length}",
+    "previousWord": "Predchádzajúca legenda",
+    "nextWord": "Ďalšia legenda",
+    "toggleDirection": "Prepnúť smer",
+    "filled": "Vyplnené",
+    "keyboard": "Klávesnica",
+    "ime": "Napíš znak",
+    "erase": "Vymazať",
+    "time": "Čas: {time}",
+    "check": {
+      "label": "Skontrolovať",
+      "cell": "Skontrolovať písmeno",
+      "word": "Skontrolovať slovo",
+      "puzzle": "Skontrolovať krížovku"
+    },
+    "reveal": {
+      "label": "Odkryť",
+      "cell": "Odkryť písmeno",
+      "word": "Odkryť slovo",
+      "puzzle": "Odkryť krížovku",
+      "confirmTitle": "Odkryť celú krížovku?",
+      "confirmText": "Vyplnia sa všetky odpovede a krížovka sa skončí. Nedá sa to vrátiť späť.",
+      "cancel": "Lúštiť ďalej",
+      "confirm": "Odkryť všetko"
+    },
+    "clearWrong": "Vymazať chybné písmená",
+    "more": "Viac",
+    "fullscreen": {
+      "enter": "Celá obrazovka",
+      "exit": "Ukončiť celú obrazovku"
+    },
+    "zoom": {
+      "label": "Priblíženie",
+      "in": "Priblížiť",
+      "out": "Oddialiť",
+      "reset": "Zobraziť celú krížovku"
+    },
+    "settings": {
+      "label": "Nastavenia",
+      "skipFilled": "Preskakovať vyplnené políčka",
+      "skipFilledHint": "Pri písaní kurzor preskočí políčka, v ktorých už písmeno je."
+    },
+    "share": "Zdieľať krížovku",
+    "shareShort": "Zdieľať",
+    "shareTitle": "Skús túto krížovku!",
+    "linkCopied": "Odkaz je skopírovaný — pošli ho kamarátovi.",
+    "shareDialog": {
+      "title": "Zdieľať krížovku",
+      "description": "Kamarát dostane presne tú istú mriežku a legendy — zadarmo, bez registrácie.",
+      "link": "Odkaz na krížovku",
+      "copy": "Kopírovať",
+      "copied": "Skopírované!",
+      "copyFailed": "Kopírovanie zlyhalo — odkaz je označený, skopíruj ho ručne.",
+      "apps": "Poslať cez aplikáciu",
+      "email": "E‑mail",
+      "more": "Ďalšie možnosti…",
+      "text": "Vylúštiš túto {format, select, scanword {švédsku krížovku} other {krížovku}} na tému {topic}? Je zadarmo a AI ju napísala úplne nanovo.",
+      "textAny": "Vylúštiš túto {format, select, scanword {švédsku krížovku} other {krížovku}}? Je zadarmo a AI ju napísala úplne nanovo."
+    },
+    "pdf": {
+      "open": "Uložiť ako PDF",
+      "title": "Uložiť ako PDF",
+      "description": "Svetlofialová mriežka, farebná alebo čiernobiela. Otvorí sa na novej karte.",
+      "appearance": "Vzhľad",
+      "appearanceDefault": "Predvolený",
+      "appearanceColorful": "Farebný",
+      "appearanceMono": "Čiernobiely",
+      "letters": "Pridať moje písmená",
+      "lettersHint": "Zobrazí písmená, ktoré si už vyplnil.",
+      "answers": "Pridať riešenie",
+      "answersHint": "Vylúštená mriežka na samostatnej strane.",
+      "cancel": "Zrušiť",
+      "confirm": "Otvoriť PDF",
+      "preparing": "Pripravujeme tvoje PDF…",
+      "failed": "PDF sa nepodarilo vytvoriť. Skús to, prosím, znova.",
+      "answersTitle": "Riešenie",
+      "playOnline": "Lúšti online: {url}"
+    },
+    "report": {
+      "open": "Nahlásiť legendu",
+      "title": "Čo je s touto legendou zle?",
+      "cancel": "Zrušiť",
+      "send": "Odoslať hlásenie",
+      "thanks": "Ďakujeme! Hlásenia nám pomáhajú vyradiť zlé legendy.",
+      "note": "Čo by sme mali vedieť?",
+      "notePlaceholder": "Krátka poznámka, vlastnými slovami",
+      "reasons": {
+        "wrongClue": "Legenda nesedí k odpovedi",
+        "notAWord": "Odpoveď nie je skutočné slovo",
+        "offensive": "Je urážlivá alebo nevhodná",
+        "typo": "Je v nej preklep",
+        "other": "Niečo iné"
+      }
+    },
+    "solved": {
+      "title": "Vylúštené! Skvelé!",
+      "titleHelped": "Vylúštené — výborne!",
+      "time": "Čas",
+      "checks": "Kontroly",
+      "reveals": "Odkrytia",
+      "admire": "Pokochať sa mriežkou",
+      "next": "Ďalšia krížovka"
+    },
+    "announce": {
+      "checked": "{count, plural, one {# písmeno je zle} few {# písmená sú zle} other {# písmen je zle}}",
+      "allCorrect": "Všetko skontrolované je správne",
+      "revealed": "{count, plural, one {Odkryté # písmeno} few {Odkryté # písmená} other {Odkrytých # písmen}}",
+      "solved": "Krížovka vylúštená za {seconds, plural, one {# sekundu} few {# sekundy} other {# sekúnd}}!"
+    },
+    "deviceKeyboard": "Píš sem na klávesnici"
+  },
+  "Rules": {
+    "title": "Ako hrať",
+    "subtitle": "Všetko, čo potrebuješ na lúštenie krížovky alebo švédskej krížovky — na mobile, tablete aj počítači.",
+    "sections": [
+      {
+        "title": "Výber slova",
+        "paragraphs": [
+          "Ťukni alebo klikni na ktorékoľvek biele políčko. Slovo, do ktorého patrí, sa rozsvieti nažlto a jeho legenda sa zobrazí v paneli nad mriežkou.",
+          "Tam, kde sa dve slová križujú, ťukni na to isté políčko znova a prepneš medzi vodorovne a zvisle. Vo švédskej krížovke môžeš ťuknúť aj priamo na políčko s legendou."
+        ]
+      },
+      {
+        "title": "Písanie",
+        "paragraphs": [
+          "Na počítači jednoducho píš — rozloženie klávesnice prepínať netreba: ak máš nastavenú angličtinu, klávesy píšu písmená jazyka krížovky na ich obvyklých miestach.",
+          "Na mobile alebo tablete sa pod mriežkou zobrazí vlastná klávesnica krížovky. Pre arménčinu má samostatné písmená ՈՒ a և, každé v jednom políčku; keď napíšeš ո a potom ւ, spoja sa do ՈՒ samy.",
+          "V slovenských krížovkách si každé písmeno necháva diakritiku (á, ä, č, ď, ľ, ĺ, ô, ŕ…) a zaberá jedno políčko, kým ch, dz a dž sa píšu ako dve písmená, každé vo vlastnom políčku.",
+          "V ruských krížovkách sa písmeno Ё píše ako Е, rovnako ako v tlačených krížovkách."
+        ]
+      },
+      {
+        "title": "Pohyb po mriežke",
+        "paragraphs": [
+          "Šípky ťa posúvajú medzi políčkami; šípka naprieč aktuálnym smerom najprv otočí kurzor. Enter skočí na ďalšiu legendu, Shift+Enter na predchádzajúcu.",
+          "Backspace vymaže písmeno a vráti sa o krok. Home a End skočia na začiatok a koniec slova. Tab opustí mriežku."
+        ]
+      },
+      {
+        "title": "Pomoc",
+        "paragraphs": [
+          "Kontrola označí chybné písmená červeným prečiarknutím a správne uzamkne, za 0,1, 0,5 alebo 1 kredit (písmeno, slovo alebo celá krížovka). Odkrytie vyplní písmeno, slovo alebo celú krížovku, za 0,1, 1 alebo 3 kredity; odkryté písmená majú malú fialovú vlajočku.",
+          "Vymazanie chybných písmen (0,5 kreditu) vyprázdni všetky písmená, ktoré kontrola označila ako chybné. Na konci nič kontrolovať nemusíš: krížovka sa skončí sama, len čo sú všetky písmená správne."
+        ]
+      },
+      {
+        "title": "Zakaždým nové slová",
+        "paragraphs": [
+          "Tvoje zariadenie si pamätá slová, ktoré ti už ukázalo, a nikdy sa na ne nepýta znova. Každá nová krížovka je zo slov, s ktorými si sa tu ešte nestretol. Keď si prihlásený, pamätá si ich aj tvoj účet, takže slovo z mobilu sa ti už neobjaví v krížovkách na notebooku."
+        ]
+      }
+    ]
+  },
+  "Faq": {
+    "title": "Otázky a odpovede",
+    "subtitle": "Všetko o Krížovkách AI na jednom mieste: krížovky, ako ich AI píše, hranie na akomkoľvek zariadení a tvoje súkromie.",
+    "groups": [
+      {
+        "title": "O Krížovkách AI",
+        "items": [
+          {
+            "question": "Čo sú Krížovky AI?",
+            "answer": "Krížovky AI sú webová stránka, ktorá vytvára krížovky a švédske krížovky v {languageCount} jazykoch. Model umelej inteligencie píše slová a legendy priamo v každom jazyku, kód z nich poskladá mriežku a každé zariadenie dostane len slová, ktoré ešte nevidelo."
+          },
+          {
+            "question": "Sú Krížovky AI zadarmo?",
+            "answer": "Čiastočne. Každý mesiac dostaneš 11 kreditov zadarmo — to stačí na strednú krížovku — bez registrácie, a po prihlásení ďalších 11 mesačne. Kredity zadarmo sa do ďalšieho mesiaca neprenášajú. Ďalšie krížovky platíš kreditmi, ktoré si kúpiš: balík kúpiš jednorazovo — žiadne predplatné, kúpené kredity nikdy nepropadnú a nie sú tu reklamy. Otvoriť krížovku, ktorú ti niekto poslal, je vždy zadarmo; kontrola a odkrývanie písmen stojí kredity."
+          },
+          {
+            "question": "Potrebujem účet?",
+            "answer": "Na 11 kreditov zadarmo mesačne nie: tvoj postup, nastavenia a slová, ktoré si už videl, sa ukladajú v prehliadači. Účet ti každý mesiac pridá ďalších 11 kreditov zadarmo a umožní ti kredity kúpiť a uchovať."
+          },
+          {
+            "question": "Koľko stojí krížovka?",
+            "answer": "Malá krížovka stojí 5 kreditov, stredná 10 a veľká 15; stredná náročnosť pridá 1 kredit a ťažká 2. Tvojich 11 kreditov zadarmo mesačne pokryje strednú krížovku so strednou náročnosťou. Kredity sa predávajú v balíkoch: 200 za 4,99 $, 600 za 11,99 $ a 2 000 za 29,99 $. Pri platbe uvidíš cenu vo svojej mene, prípadne aj s daňou."
+          },
+          {
+            "question": "Kto robí Krížovky AI?",
+            "answer": "Je to nezávislý projekt vývojára Michaela Navasardyana: krížovky, ktoré sa čítajú, akoby ich napísal domáci autor, v každom jazyku stránky — medzi nimi aj v slovenčine, arménčine, ruštine a angličtine."
+          }
+        ]
+      },
+      {
+        "title": "Krížovky",
+        "items": [
+          {
+            "question": "Aký je rozdiel medzi krížovkou a švédskou krížovkou?",
+            "answer": "Krížovka má očíslované legendy vedľa mriežky, vodorovne a zvisle. Švédska krížovka má každú legendu priamo v políčku mriežky a šípka ukazuje, kam patrí odpoveď — presne ako v krížovkárskych časopisoch, ktoré poznáš z novinových stánkov."
+          },
+          {
+            "question": "Aké veľké sú krížovky?",
+            "answer": "Sú tri veľkosti. Klasická krížovka vyplní mriežku 9 × 9, 13 × 13 alebo 15 × 15 približne 8–14, 16–24 alebo 22–34 slovami a potom sa oreže na slová, ktoré obsahuje. Švédska krížovka má mriežku 8 × 10, 10 × 13 alebo 13 × 17 — je vyššia ako širšia, lebo väčšina sa lúšti na mobile."
+          },
+          {
+            "question": "Ako sa líšia úrovne náročnosti?",
+            "answer": "Ľahká má bežné slová s priamymi definíciami. Stredná siaha po širšej slovnej zásobe. Ťažká prináša zriedkavejšie slová a legendy, nad ktorými sa treba zamyslieť."
+          },
+          {
+            "question": "Aké témy si môžem vybrať?",
+            "answer": "Dvanásť: bežné slová, príroda, zvieratá, jedlo a pitie, zemepis, história, veda, šport, umenie, domácnosť, povolania a miestna kultúra — alebo ich všetky zmiešaj v jednej krížovke."
+          },
+          {
+            "question": "Uvidím niekedy to isté slovo dvakrát?",
+            "answer": "Na tom istom zariadení nie. Pamätá si až 4 000 slov na jazyk — zhruba 130 krížoviek — a do nových krížoviek ich nedá; až potom z neho vypadávajú najstaršie. Vymazaním údajov stránky v prehliadači začne zoznam odznova. Keď si prihlásený, aj tvoj účet si bez obmedzenia pamätá každé slovo, ktoré si videl, a vynechá ho na všetkých tvojich zariadeniach."
+          },
+          {
+            "question": "Ako AI píše legendy?",
+            "answer": "Model Gemini od Googlu píše slová a legendy priamo v každom jazyku podľa štýlovej príručky od rodených hovoriacich. Kód potom každé slovo skontroluje — správna abeceda, jedno skutočné slovo, férová legenda, ktorá neprezrádza odpoveď — a druhé kolo AI robí redaktora. Čo neprejde, vyradíme, nikdy neopravujeme. Samotnú mriežku skladá kód, nie AI."
+          },
+          {
+            "question": "Čo ak je legenda zlá?",
+            "answer": "Otvor ponuku ⋯ nad mriežkou a vyber „Nahlásiť legendu“. Keď tú istú legendu nahlásia traja rôzni hráči, vyradíme ju a už sa nikdy neobjaví."
+          }
+        ]
+      },
+      {
+        "title": "Hranie",
+        "items": [
+          {
+            "question": "Ako píšem odpovede na mobile alebo počítači?",
+            "answer": "Na počítači jednoducho píš: aj keď máš klávesnicu nastavenú na angličtinu, klávesy píšu písmená krížovky na ich obvyklých miestach, takže nemusíš nič prepínať. Na mobile alebo tablete sa pod mriežkou zobrazí vlastná klávesnica krížovky a systémová klávesnica ju nikdy nezakryje."
+          },
+          {
+            "question": "Môžem si skontrolovať odpovede alebo dostať nápovedu?",
+            "answer": "Áno. Kontrola označí chybné písmená v jednom políčku, jednom slove alebo v celej krížovke, za 0,1, 0,5 alebo 1 kredit, a Odkrytie vyplní písmeno, slovo alebo všetko, za 0,1, 1 alebo 3 kredity. Na dokončenie kontrolu nepotrebuješ: krížovka sa skončí sama, len čo sú všetky písmená správne."
+          },
+          {
+            "question": "Ako sa píšu slovenské písmená s diakritikou, arménske ու a և či ruské Ё?",
+            "answer": "V slovenských krížovkách si každé písmeno necháva diakritiku (á, ä, č, ľ, ô…) a zaberá jedno políčko, kým ch, dz a dž sa píšu ako dve písmená. V arménskych krížovkách sú ու a և samostatné písmená a každé zaberá jedno políčko, ako v tlačených arménskych krížovkách; klávesnica na obrazovke má obe a keď napíšeš ո a potom ւ, spoja sa do ու. V ruských krížovkách sa Ё píše ako Е, rovnako ako v tlačených krížovkách."
+          },
+          {
+            "question": "Ukladá sa môj postup?",
+            "answer": "Áno, automaticky počas hry. Každá krížovka alebo švédska krížovka, ktorú začneš a nedokončíš, je v sekcii „Moje krížovky“ aj s tvojimi písmenami, takže v ktorejkoľvek môžeš neskôr pokračovať — aj offline."
+          },
+          {
+            "question": "Môžem hrať offline alebo si to nainštalovať ako aplikáciu?",
+            "answer": "Áno. Krížovky AI si nainštaluješ z prehliadača ako aplikáciu (na iPhone: Zdieľať → Pridať na plochu). Každá krížovka, ktorú otvoríš, sa uloží aj s postupom a funguje bez pripojenia; internet potrebuješ len na nové krížovky."
+          },
+          {
+            "question": "Môžem krížovku poslať kamarátovi?",
+            "answer": "Áno. Ťukni na Zdieľať nad mriežkou a skopíruj odkaz alebo ho pošli cez WhatsApp, Telegram, Facebook, X, VK či e‑mailom. Kamarát dostane presne tú istú mriežku a legendy."
+          },
+          {
+            "question": "Dá sa hrať s klávesnicou alebo s čítačkou obrazovky?",
+            "answer": "Áno. Mriežka sa dá celá ovládať z klávesnice aj s čítačkami obrazovky: každé políčko má popis, aktívna legenda sa ohlási a kontroly aj odkrytia sa prečítajú nahlas. Chybné a odkryté písmená sú označené tvarom, nikdy len farbou."
+          }
+        ]
+      },
+      {
+        "title": "Vlastná krížovka",
+        "items": [
+          {
+            "question": "Môžem si urobiť krížovku z vlastných slov?",
+            "answer": "Áno, v tvorcovi krížoviek: napíš alebo vlož svoje slová a legendy, v akomkoľvek jazyku, a každé slovo sa vloží do klasickej alebo švédskej krížovky."
+          },
+          {
+            "question": "Koľko stojí vytvorenie vlastnej krížovky?",
+            "answer": "Tvorba, úpravy aj poskladanie mriežky sú zadarmo. Tlač do PDF alebo zverejnená stránka stojí zakaždým 5 kreditov, takže 11 kreditov zadarmo mesačne pokryje dve."
+          },
+          {
+            "question": "Môžu moju krížovku lúštiť online aj iní?",
+            "answer": "Áno: zverejni ju a pošli odkaz. Ktokoľvek ju vylúšti v prehliadači bez účtu. Ty rozhodneš, či si smú kontrolovať a odkrývať písmená (pre nich zadarmo), a vidíš ich mená a časy."
+          },
+          {
+            "question": "Čo je galéria?",
+            "answer": "Krížovky, ktoré ich autori sprístupnili verejnosti. Prihlásený autor s overeným e‑mailom môže zverejnenú stránku nastaviť ako verejnú; keď má aspoň 10 slov a 3 lúštiteľov, objaví sa v galérii a vo výsledkoch vyhľadávania."
+          }
+        ]
+      },
+      {
+        "title": "Súkromie",
+        "items": [
+          {
+            "question": "Aké údaje uchovávate?",
+            "answer": "Veľmi málo. Tvoje krížovky, postup, nastavenia a zoznam videných slov zostávajú v prehliadači. Server ukladá vytvorené krížovky (aby zdieľaný odkaz otvoril rovnakú mriežku), hlásenia legiend s jednosmerným hašom IP adresy a anonymné počty vylúštení. Žiadne mená ani profily. Ak sa prihlásiš, tvoj účet si navyše pamätá, ktoré krížovky si dostal a ako si si poradil s každým slovom, aby sa ti žiadne slovo nevrátilo na inom zariadení."
+          },
+          {
+            "question": "Posiela sa o mne niečo umelej inteligencii?",
+            "answer": "Nie. Modelom Gemini od Googlu idú len nastavenia krížovky — jazyk, téma, náročnosť — a zoznamy slov, nikdy nič o tebe."
+          }
+        ]
+      }
+    ],
+    "ctaTitle": "Máš chuť na novú krížovku?",
+    "ctaText": "Vyber tému a náročnosť — tvoja ďalšia mriežka je len pár sekúnd od teba.",
+    "cta": "Vytvoriť krížovku"
+  },
+  "About": {
+    "title": "O Krížovkách AI",
+    "subtitle": "Generátor krížoviek, ktorý píše v tvojom jazyku a nikdy ti nedá to isté slovo dvakrát.",
+    "sections": [
+      {
+        "title": "Prečo sme ho urobili",
+        "paragraphs": [
+          "Väčšina krížoviek na internete točí dokola krátky zoznam slov a väčšina preložených znie ako preklad. Chceli sme krížovky, ktoré pôsobia, akoby ich napísal domáci autor — a ktoré zostanú nové, nech ich vylúštiš koľkokoľvek."
+        ]
+      },
+      {
+        "title": "Ako vznikajú slová",
+        "paragraphs": [
+          "Model umelej inteligencie píše slová a legendy priamo v každom jazyku podľa štýlovej príručky od rodených hovoriacich: gramatické tvary, aké krížovky používajú, pravopisná norma a spôsob, akým sa legendy formulujú v krížovkárskej tradícii daného jazyka.",
+          "Každé slovo potom prejde automatickými kontrolami — správna abeceda, jedno skutočné slovo, žiadna legenda, ktorá prezrádza odpoveď — a druhou AI v úlohe redaktora. Čo by aj tak prekĺzlo, vyradia hlásenia hráčov."
+        ]
+      },
+      {
+        "title": "Ako vznikajú mriežky",
+        "paragraphs": [
+          "Samotnú mriežku skladá kód, nie AI: algoritmus spojí slová tak, aby každé písmeno patrilo skutočnému slovu s legendou. Práve vďaka tomu je každá krížovka férová."
+        ]
+      }
+    ]
+  },
+  "Privacy": {
+    "title": "Zásady ochrany súkromia",
+    "subtitle": "Stručne: účet len vtedy, keď ho chceš, žiadne profilovanie. Tu je všetko, čo uchovávame.",
+    "sections": [
+      {
+        "title": "V tvojom zariadení",
+        "paragraphs": [
+          "Tvoj prehliadač ukladá krížovky, ktoré otvoríš, tvoj postup, nastavenia a zoznam slov, ktoré si už videl, aby sa nikdy neopakovali. Všetko to zostáva v tvojom zariadení; vymazaním údajov stránky to odstrániš."
+        ]
+      },
+      {
+        "title": "Na našom serveri",
+        "paragraphs": [
+          "Ukladáme vytvorené krížovky, aby zdieľaný odkaz otvoril rovnakú mriežku. Keď nahlásiš legendu, uchováme hlásenie s jednosmerným hašom tvojej IP adresy, len aby jeden človek nemohol legendu vyradiť sám. Anonymne tiež počítame, ako sa krížovky hrajú (či boli vylúštené, ktoré slová sa odkryli), aby sme vyladili náročnosť.",
+          "Aby každé zariadenie dostalo svoje mesačné kredity zadarmo, stránka nastaví cookie s náhodným identifikátorom. Pri každej krížovke zaplatenej kreditmi zadarmo uchovávame tento identifikátor a jednosmerný haš tvojej IP adresy.",
+          "Keď zverejníš krížovku, ktorú si vytvoril, uložíme jej slová, legendy, názov a ďalšie doplnky, aby jej odkaz fungoval, spolu s náhodným identifikátorom tvojho zariadenia (alebo tvojho účtu), aby si ju mohol upravovať a vidieť jej výsledky len ty. Keď lúštiš zverejnenú krížovku, uchováme tvoj čas, či si odkryl písmená, a — len ak ho napíšeš — meno, ktoré zadáš; jej autor ich vidí. Z jedného zariadenia uchovávame jedno vylúštenie, pod jednosmerným hašom identifikátora zariadenia.",
+          "Keď si prihlásený, krížovky, ktoré tvoríš, sa ukladajú aj na tvoj účet, takže sa otvoria na každom tvojom zariadení; keď jednu vymažeš, zmizne aj tam. Krížovky zverejnené zo zariadenia skôr, než si sa na ňom prihlásil, sa po prihlásení presunú na tvoj účet.",
+          "Ak zverejnenú krížovku nastavíš ako verejnú, môže sa objaviť v našej galérii a vo výsledkoch vyhľadávania, s názvom a počtom vylúštení; kedykoľvek ju môžeš znova skryť a jej odkaz bude fungovať ďalej. Keď nahlásiš zverejnenú krížovku, uchováme hlásenie s jednosmerným hašom tvojej IP adresy a nahlásenú krížovku môžeme z galérie stiahnuť."
+        ]
+      },
+      {
+        "title": "Účty a kredity",
+        "paragraphs": [
+          "Ak si vytvoríš účet, uchovávame tvoje meno, e‑mailovú adresu a pri prihlásení cez Google aj profilovú fotku z Googlu. Uchovávame aj zostatok kreditov a jeho históriu: každý nákup, každú zaplatenú krížovku a každé vrátenie peňazí.",
+          "Kým si prihlásený, uchovávame aj krížovky, ktoré si dostal, a ako dopadlo každé ich slovo: vylúštené, vylúštené s odkrytým písmenom, odkryté alebo nevylúštené. Vďaka tomu sa žiadne slovo nezopakuje na žiadnom z tvojich zariadení. Pridajú sa aj krížovky, ktoré si na zariadení hral pred prihlásením."
+        ]
+      },
+      {
+        "title": "Platby",
+        "paragraphs": [
+          "Platby spracúva Paddle.com, náš predajca (Merchant of Record). Paddle zbiera tvoje platobné údaje a krajinu fakturácie podľa vlastných zásad ochrany súkromia; číslo tvojej karty nikdy nevidíme. Od Paddle dostávame sumu, menu, daň a typ platobnej metódy pri každom nákupe."
+        ]
+      },
+      {
+        "title": "Poskytovateľ AI",
+        "paragraphs": [
+          "Nové slová a legendy píšu modely Gemini od Googlu. Posielajú sa im len nastavenia krížovky (jazyk, téma, náročnosť) a zoznamy slov — nikdy nič o tebe."
+        ]
+      },
+      {
+        "title": "Analytika a hlásenia chýb",
+        "paragraphs": [
+          "Google Analytics počíta zobrazenia stránok a nastavuje svoje cookies, aby rozlíšil jednotlivé návštevy. V EÚ a EHP, Spojenom kráľovstve a Švajčiarsku (podľa časového pásma tvojho zariadenia) sa stránka najprv opýta: kým nesúhlasíš alebo oznámenie nezavrieš, čo sa počíta ako súhlas, analytika beží bez cookies. Inde sa cookies nastavujú od prvej návštevy. Nech si kdekoľvek, môžeš ich kedykoľvek vypnúť v „Nastaveniach cookies“ dole na každej stránke. Sentry dostáva hlásenia chýb bez osobných údajov. Ani jedno sa nepoužíva na reklamu ani profilovanie.",
+          "Stránky v niektorých jazykoch načítavajú písmo z Google Fonts, ktoré pri tejto požiadavke dostane tvoju IP adresu."
+        ]
+      }
+    ]
+  },
+  "Terms": {
+    "title": "Podmienky používania",
+    "subtitle": "Krížovky AI sú na zábavu a učenie. Tieto podmienky sa týkajú hrania a nákupu kreditov.",
+    "sections": [
+      {
+        "title": "Používanie služby",
+        "paragraphs": [
+          "Krížovky môžeš hrať, zdieľať a tlačiť na osobné a vzdelávacie účely. Nepreťažuj, prosím, službu automatizovanými požiadavkami."
+        ]
+      },
+      {
+        "title": "Kredity zadarmo a kúpené kredity",
+        "paragraphs": [
+          "Každé zariadenie dostane každý kalendárny mesiac 11 kreditov zadarmo a každý účet ďalších 11. Kredity zadarmo sa míňajú pred kúpenými a do ďalšieho mesiaca sa neprenášajú. Krížovky sa platia kreditmi, za cenu, ktorú uvidíš pred vytvorením; krížovka sa strhne pri jej poskladaní. Pomoc pri akejkoľvek krížovke stojí kredity, ktoré sa strhnú pri jej použití: kontrola stojí 0,1 kreditu za písmeno, 0,5 za slovo a 1 za celú krížovku; odkrytie 0,1 za písmeno, 1 za slovo a 3 za celú krížovku; vymazanie chybných písmen 0,5. Otvorenie uloženej krížovky je zadarmo.",
+          "Kredity sa kupujú v balíkoch jednorazovou platbou — nie je to predplatné — a kúpené kredity nikdy nepropadnú. Kredity nemajú peňažnú hodnotu a nedajú sa previesť."
+        ]
+      },
+      {
+        "title": "Platby",
+        "paragraphs": [
+          "Objednávky za nás vybavuje náš online predajca Paddle.com. Paddle.com je predajcom (Merchant of Record) pri všetkých našich objednávkach. Paddle vybavuje všetky otázky zákazníkov a reklamácie."
+        ]
+      },
+      {
+        "title": "Vrátenie peňazí",
+        "paragraphs": [
+          "O vrátenie peňazí za balík kreditov môžeš požiadať do 14 dní od nákupu, cez Paddle alebo nám napíš. Pri vrátení sa kredity z balíka odpočítajú z tvojho zostatku. Už minuté kredity sa vrátiť nedajú, takže za čiastočne použitý balík môžeme vrátiť len časť sumy."
+        ]
+      },
+      {
+        "title": "Obsah od AI",
+        "paragraphs": [
+          "Slová a legendy píše AI a automaticky sa kontrolujú, no chyba sa môže vyskytnúť. Ak nejakú nájdeš, nahlás ju — práve tak zlé legendy miznú."
+        ]
+      },
+      {
+        "title": "Bez záruky",
+        "paragraphs": [
+          "Služba sa poskytuje tak, ako je, bez záruky dostupnosti či presnosti. Funkcie môžeme kedykoľvek zmeniť alebo zrušiť."
+        ]
+      }
+    ]
+  },
+  "Credits": {
+    "title": "Kredity",
+    "subtitle": "11 kreditov zadarmo každý mesiac — to stačí na strednú krížovku. Potom platíš len za krížovky, ktoré si vytvoríš: žiadne predplatné a kúpené kredity nikdy nepropadnú.",
+    "balanceTitle": "Tvoj zostatok",
+    "freeAvailable": "Vrátane {count, plural, one {# kreditu} few {# kreditov} many {# kreditu} other {# kreditov}} zadarmo na tento mesiac. Kredity zadarmo sa obnovia {date}.",
+    "freeUsed": "Kredity zadarmo na tento mesiac sú minuté. {count, plural, one {# nový kredit zadarmo príde} few {# nové kredity zadarmo prídu} many {# nového kreditu zadarmo príde} other {# nových kreditov zadarmo príde}} {date}.",
+    "guestText": "Prihlás sa a na účet dostaneš každý mesiac {count, plural, one {# kredit} few {# kredity} many {# kreditu} other {# kreditov}} zadarmo navyše — a môžeš si kredity aj kúpiť.",
+    "pricesTitle": "Koľko stojí krížovka",
+    "pricesText": "V kreditoch, podľa veľkosti a náročnosti. Otvoriť krížovku, ktorú ti niekto poslal, alebo krížovku z tvojej histórie je vždy zadarmo.",
+    "helpTitle": "Koľko stojí pomoc",
+    "helpText": "Zasekol si sa? Skontroluj alebo odkry písmeno, slovo či celú mriežku v akejkoľvek krížovke, aj v dennej a zdieľanej.",
+    "size": "Veľkosť",
+    "packsTitle": "Balíky kreditov",
+    "packs": {
+      "starter": "Štartovací",
+      "popular": "Obľúbený",
+      "big": "Veľký"
+    },
+    "popularBadge": "Najobľúbenejší",
+    "bestValueBadge": "Najvýhodnejší",
+    "packPuzzles": "Asi {count} stredných krížoviek",
+    "buy": "Kúpiť",
+    "signInToBuy": "Prihlás sa a kúp",
+    "shopClosed": "Kredity sa teraz kúpiť nedajú. Pozri sa sem, prosím, čoskoro.",
+    "checkoutFailed": "Platobnú stránku sa nepodarilo otvoriť. Skús to, prosím, znova.",
+    "paddleNote": "Platby spracúva Paddle.com, náš predajca (Merchant of Record). Ceny obsahujú DPH alebo daň z predaja, ak sa uplatňuje; konečnú cenu vo svojej mene uvidíš pri platbe.",
+    "refundsNote": "Vrátenie peňazí upravujú podmienky používania.",
+    "customTitle": "Tvoja vlastná krížovka",
+    "customText": "Vytvorenie a úpravy vlastnej krížovky sú zadarmo. Každá tlač do PDF a každé zverejnenie stojí {count, plural, one {# kredit} few {# kredity} many {# kreditu} other {# kreditov}}, takže kredity zadarmo pokryjú dve za mesiac.",
+    "customLink": "Vytvoriť krížovku →"
+  },
+  "Payments": {
+    "checkoutTitle": "Platba",
+    "opening": "Otvárame zabezpečenú platobnú stránku…",
+    "checkoutUnavailable": "Platobnú stránku sa nepodarilo otvoriť. Skús to, prosím, znova zo stránky s kreditmi.",
+    "backToCredits": "Späť na kredity",
+    "verifying": "Potvrdzujeme tvoju platbu…",
+    "successTitle": "Ďakujeme!",
+    "successText": "{count, plural, one {Na tvoj zostatok pribudol # kredit} few {Na tvoj zostatok pribudli # kredity} many {Na tvoj zostatok pribudlo # kreditu} other {Na tvoj zostatok pribudlo # kreditov}}.",
+    "pendingText": "Platba prešla. Kredity sa na tvojom zostatku objavia do pár minút.",
+    "verifyError": "Platbu sa teraz nepodarilo potvrdiť. Ak ti peniaze strhli, kredity aj tak prídu — pozri si zostatok o pár minút.",
+    "lateHelp": "Na tejto stránke čakať nemusíš. Ak kredity do hodiny neprídu, napíš nám a vyriešime to.",
+    "contactUs": "Napíš nám",
+    "makePuzzle": "Vytvoriť krížovku"
+  },
+  "Contact": {
+    "title": "Kontaktuj nás",
+    "subtitle": "Máš otázku, nápad alebo sa niečo pokazilo? Napíš nám a odpovieme ti na e‑mail.",
+    "fullName": "Meno",
+    "email": "E‑mail",
+    "message": "Správa",
+    "messagePlaceholder": "S čím ti môžeme pomôcť?",
+    "required": "Toto pole je povinné",
+    "invalidEmail": "Tento e‑mail nevyzerá správne",
+    "submit": "Odoslať",
+    "sent": "Správa odoslaná",
+    "sentText": "Ďakujeme. Odpovieme ti na e‑mail, len čo to pôjde.",
+    "sendAnother": "Napísať ďalšiu správu",
+    "tooMany": "To je nejako veľa správ. Skús to, prosím, o chvíľu."
+  },
+  "Consent": {
+    "label": "Súhlas s cookies",
+    "text": "Radi by sme používali cookies Google Analytics, aby sme videli, ako sa stránka používa. Žiadne reklamy, žiadne profilovanie. Kým neodpovieš, analytika beží bez cookies; zavretie tohto oznámenia sa počíta ako súhlas.",
+    "privacy": "Zásady ochrany súkromia",
+    "accept": "Súhlasím",
+    "decline": "Odmietnuť",
+    "settings": "Nastavenia cookies"
+  },
+  "Content": {
+    "hubTitle": "Návody ku krížovkám",
+    "hubSubtitle": "Ako vytvoriť krížovku, vylúštiť ju, napísať dobré legendy a používať krížovky na hodine: praktické rady s príkladmi.",
+    "languagesTitle": "Krížovky v iných jazykoch",
+    "languagesSubtitle": "Každý jazyk tu má vlastné slová a legendy, písané priamo v ňom. Čím sa jednotlivé jazyky líšia a ako začať.",
+    "breadcrumb": "Navigačná cesta",
+    "toc": "Na tejto stránke",
+    "faqTitle": "Otázky",
+    "tip": "Tip",
+    "weak": "Slabšie",
+    "strong": "Lepšie",
+    "showAnswer": "Ukázať odpoveď",
+    "byline": "Autor: <link>{name}</link>",
+    "updated": "Aktualizované <date></date>",
+    "readingTime": "{minutes, plural, one {# minúta čítania} few {# minúty čítania} many {# minúty čítania} other {# minút čítania}}",
+    "relatedTitle": "Ďalšie návody",
+    "ctaTitle": "Vytvor si krížovku hneď teraz",
+    "ctaText": "Vyber tému a náročnosť a AI zakaždým napíše nové slová a legendy. Prvá krížovka každý mesiac je zadarmo.",
+    "ctaCrossword": "Vytvoriť krížovku",
+    "ctaScanword": "Vytvoriť švédsku krížovku",
+    "languageCtaTitle": "Vytvor si krížovku v tomto jazyku",
+    "languageCtaText": "Verzia stránky „{language}“ píše každé slovo aj legendu priamo v tomto jazyku a v ňom je aj celá ponuka."
+  },
+  "Custom": {
+    "hero": {
+      "eyebrow": "Tvorca krížoviek",
+      "title": "Vytvor si vlastnú krížovku, <mark>zadarmo</mark>",
+      "subtitle": "Napíš svoje slová a legendy a každé z nich sa vloží do mriežky, v akomkoľvek jazyku.",
+      "lede": "Pre triedu, na narodeniny, do tímového kvízu alebo na jazyk, ktorý sa učíš: klasická alebo švédska krížovka z tvojho zoznamu."
+    },
+    "editor": {
+      "language": "Jazyk krížovky",
+      "languageHint": "Jazyk tvojich slov. Môže sa líšiť od jazyka stránky.",
+      "siteLanguages": "Jazyky stránky",
+      "moreLanguages": "Ďalšie jazyky",
+      "otherTag": "Použiť {name}",
+      "noLanguage": "Jazyk s takým názvom nepoznáme",
+      "format": "Formát",
+      "wordsTitle": "Slová a legendy",
+      "wordsHint": "{min} až {max} slov. Jedno slovo na odpoveď, len písmená.",
+      "count": "{count, plural, one {# slovo} few {# slová} other {# slov}}",
+      "word": "Slovo",
+      "clue": "Legenda",
+      "wordLabel": "Slovo {number}",
+      "clueLabel": "Legenda k slovu {number}",
+      "cells": "{count, plural, one {# písmeno} few {# písmená} other {# písmen}}",
+      "removeRow": "Odstrániť slovo {number}",
+      "addRow": "Pridať slovo",
+      "paste": "Vložiť zoznam",
+      "upload": "Nahrať súbor",
+      "new": "Nová krížovka",
+      "saved": "Uložené v tomto zariadení",
+      "languageHintLearning": "Jazyk, ktorý sa učíš. Legendy môžu byť v tvojom."
+    },
+    "issues": {
+      "answerMissing": "Napíš slovo k tejto legende.",
+      "letters": "Jedno slovo, len písmená: bez medzier, spojovníkov, apostrofov a číslic.",
+      "script": "Použi písmená jazyka krížovky.",
+      "tooShort": "Aspoň {min} písmená.",
+      "tooLong": "Najviac {max} písmen.",
+      "duplicate": "Toto slovo už v zozname je.",
+      "clueMissing": "Teraz k nemu napíš legendu.",
+      "clueTooLong": "Legenda môže mať najviac {max} znakov.",
+      "clueTooLongScanword": "Legenda vo švédskej krížovke sa musí zmestiť do políčka: najviac {max} znakov.",
+      "clueHasAnswer": "Legenda prezrádza odpoveď.",
+      "tooFew": "Na poskladanie mriežky pridaj ešte {count, plural, one {# slovo} few {# slová} other {# slov}}.",
+      "tooMany": "Najviac {max} slov: odstráň {count, plural, one {# slovo} few {# slová} other {# slov}}.",
+      "unconnectable": "Nemá žiadne spoločné písmeno s ostatnými slovami. Pridaj slovo, ktoré ho prekríži, alebo ho zmeň.",
+      "noFit": "Toto slovo sa do mriežky nezmestilo."
+    },
+    "import": {
+      "pasteTitle": "Vložiť zoznam slov",
+      "pasteHelp": "Na každý riadok jedno slovo a jeho legendu, oddelené tabulátorom (skopírované z Excelu alebo Tabuliek Google), pomlčkou alebo dvojbodkou.",
+      "pasteLabel": "Tvoj zoznam",
+      "pastePlaceholder": "planéta - Zem je jedna z nich\ndráha: Cesta okolo hviezdy",
+      "fileTitle": "Slová zo súboru {file}",
+      "header": "V prvom riadku sú názvy stĺpcov",
+      "found": "{count, plural, =0 {Zatiaľ sme nenašli žiadne slová} one {Našli sme # slovo} few {Našli sme # slová} other {Našli sme # slov}}",
+      "rejected": "{count, plural, one {Preskočili sme # riadok: nie je v ňom slovo} few {Preskočili sme # riadky: nie je v nich slovo} other {Preskočili sme # riadkov: nie je v nich slovo}}",
+      "line": "Riadok {line}:",
+      "more": "a ďalšie ({count})",
+      "add": "{count, plural, =0 {Pridať slová} one {Pridať # slovo} few {Pridať # slová} other {Pridať # slov}}",
+      "cancel": "Zrušiť",
+      "added": "{count, plural, one {Pridali sme # slovo.} few {Pridali sme # slová.} other {Pridali sme # slov.}}",
+      "skipped": "{count, plural, one {# slovo sa nezmestilo: krížovka pojme najviac {max}.} few {# slová sa nezmestili: krížovka pojme najviac {max}.} other {# slov sa nezmestilo: krížovka pojme najviac {max}.}}",
+      "tooLarge": "Tento súbor je na zoznam slov priveľký.",
+      "unsupported": "Nahraj súbor .csv alebo .xlsx.",
+      "unreadable": "Tento súbor sa nám nepodarilo prečítať. Ulož ho ako .csv alebo .xlsx a skús to znova."
+    },
+    "extras": {
+      "title": "Názov a doplnky",
+      "puzzleTitle": "Názov",
+      "titlePlaceholder": "Náš výlet k moru",
+      "instructions": "Pokyny",
+      "instructionsPlaceholder": "Každá odpoveď je z tohtotýždňového učiva.",
+      "wordBank": "Slová na výber",
+      "wordBankHint": "Vypíše odpovede pod krížovku, aby bola ľahšia.",
+      "answerKey": "Riešenie",
+      "answerKeyHint": "Pridá do PDF stranu s vylúštenou mriežkou.",
+      "help": "Dovoliť lúštiteľom kontrolu a odkrytie",
+      "helpHint": "Pre nich zadarmo. Platí, keď krížovku zdieľaš.",
+      "message": "Správa po vylúštení",
+      "messagePlaceholder": "Všetko najlepšie, Anka!",
+      "messageNote": "Ktokoľvek, kto sa pozrie do kódu stránky, si ju prečíta, takže tajomstvá do nej nepíš.",
+      "messagePlaceholderGift": "Všetko najlepšie k narodeninám, Anka! Darček je schovaný za gaučom."
+    },
+    "preview": {
+      "title": "Tvoja mriežka",
+      "hint": "S vyplnenými odpoveďami, ako ju vidíš len ty.",
+      "build": "Poskladať mriežku",
+      "rebuild": "Poskladať znova",
+      "shuffle": "Zamiešať",
+      "building": "Vkladáme tvoje slová…",
+      "empty": "Pridaj aspoň {min} slov s legendami a potom poskladaj mriežku.",
+      "notReady": "Oprav zvýraznené riadky a potom poskladaj mriežku.",
+      "unconnectable": "{count, plural, one {# slovo nemá} few {# slová nemajú} other {# slov nemá}} žiadne spoločné písmeno so zvyškom, takže {count, plural, one {ho} other {ich}} žiadna mriežka neprekríži. Pridaj slovo, ktoré ich prepojí, alebo zmeň zvýraznené.",
+      "stale": "Od poskladania mriežky sa tvoje slová zmenili.",
+      "size": "{words, plural, one {# slovo} few {# slová} other {# slov}} · {width} × {height}",
+      "label": "Tvoja krížovka s vyplnenými odpoveďami",
+      "noFit": "Tieto slová sa nezmestili: {words}.",
+      "noFitHintClassic": "Skús Zamiešať, pridaj slovo, ktoré ich prepojí s ostatnými, alebo jedno odstráň.",
+      "noFitHintScanword": "Skús Zamiešať, pridaj slovo, ktoré ich prepojí, alebo prepni na klasickú krížovku: švédska krížovka potrebuje pred každým slovom políčko na legendu.",
+      "publish": "Zverejniť",
+      "publishAgain": "Zverejniť znova",
+      "published": "Zverejnené · verzia {version}",
+      "behind": "Od zverejnenia sa zmenila. Zverejni ju znova a stránka sa aktualizuje: odkaz zostane rovnaký.",
+      "share": "Zdieľať",
+      "results": "Výsledky",
+      "open": "Otvoriť stránku"
+    },
+    "projects": {
+      "title": "Tvoje krížovky",
+      "hint": "Uložené v tomto prehliadači na tomto zariadení.",
+      "untitled": "Krížovka bez názvu",
+      "meta": "{words, plural, one {# slovo} few {# slová} other {# slov}} · {format} · {language}",
+      "edited": "Upravené {date}",
+      "delete": "Vymazať „{title}“",
+      "deleteTitle": "Vymazať túto krížovku?",
+      "deleteText": "„{title}“ natrvalo zmizne z tohto zariadenia.",
+      "cancel": "Ponechať",
+      "confirmDelete": "Vymazať",
+      "missing": "Táto krížovka v tomto zariadení nie je. Projekty zostávajú v prehliadači, v ktorom vznikli.",
+      "startNew": "Začať novú krížovku",
+      "hintAccount": "Uložené na tvojom účte: na každom zariadení, kde sa prihlásiš.",
+      "deleteTextAccount": "„{title}“ natrvalo zmizne z tvojho účtu aj zo všetkých zariadení.",
+      "missingAccount": "Táto krížovka nie je na tvojom účte ani v tomto zariadení. Možno ju niekto vymazal na inom zariadení."
+    },
+    "how": {
+      "title": "Ako to funguje",
+      "step1Title": "Vyber jazyk a formát",
+      "step1": "Jazyk krížovky sa môže líšiť od jazyka stránky. Vyber klasickú alebo švédsku krížovku.",
+      "step2Title": "Pridaj slová a legendy",
+      "step2": "Napíš ich, vlož zoznam alebo nahraj súbor CSV či Excel: 5 až 50 slov.",
+      "step3Title": "Poskladaj mriežku",
+      "step3": "Každé slovo dostane svoje miesto. Miešaj, kým sa ti rozloženie nepáči.",
+      "step4Title": "Dolaď ju",
+      "step4": "Pridaj názov, pokyny, slová na výber a správu pre toho, kto ju vylúšti."
+    },
+    "faqTitle": "Otázky o tvorcovi krížoviek",
+    "faq1Question": "V akých jazykoch môžem krížovku napísať?",
+    "faq1Answer": "V akomkoľvek. Jazyky stránky si zachovávajú svoje pravopisné pravidlá (v slovenčine zaberá každé písmeno s diakritikou jedno políčko, v arménčine aj ու) a každý iný jazyk sa rozdelí na písmená presne tak, ako sa píše. Vyber ho v časti „Jazyk krížovky“.",
+    "faq2Question": "Prečo sa jedno z mojich slov nezmestí?",
+    "faq2Answer": "Slová v mriežke sa musia križovať, takže každé potrebuje spoločné písmeno s iným. Pridaj slovo, ktoré ho prepojí, stlač Zamiešať alebo prepni na klasickú krížovku: švédska krížovka potrebuje pred každým slovom aj miesto na políčko s legendou.",
+    "faq3Question": "Kde sa moje krížovky ukladajú?",
+    "faq3Answer": "Počas písania v tomto prehliadači a po prihlásení aj na tvojom účte, takže ich uvidíš aj na ďalších zariadeniach. Krížovky vytvorené pred prihlásením sa pridajú k účtu.",
+    "faq4Question": "Môže mať odpoveď medzeru alebo spojovník?",
+    "faq4Answer": "Nie: každá odpoveď je jedno slovo z písmen, lebo do každého políčka patrí jedno písmeno. Spoj slovné spojenie do jedného slova (VEĽKÁNOC) alebo radšej vyber jedno slovo.",
+    "print": {
+      "description": "PDF na tlač alebo odoslanie, otvorí sa na novej karte. Tvorba a úpravy zostávajú zadarmo.",
+      "cost": "Tlač: {count, plural, one {# kredit} few {# kredity} many {# kreditu} other {# kreditov}}",
+      "retryFree": "Už zaplatené: posledná tlač sa nedokončila, takže táto je zadarmo.",
+      "unsupported": "Tieto písmená sa zatiaľ nedajú vytlačiť: {letters}. Krížovku však môžeš ďalej tvoriť a upravovať.",
+      "footer": "Vytvor si vlastnú krížovku: {url}"
+    },
+    "faq5Question": "Koľko stojí tvorca krížoviek?",
+    "faq5Answer": "Tvorba, úpravy aj poskladanie mriežky sú zadarmo. Každá tlač do PDF a každé zverejnenie (stránka, ktorú iní lúštia online) stojí 5 kreditov, takže 11 kreditov zadarmo, ktoré dostaneš každý mesiac, pokryje dve.",
+    "publish": {
+      "title": "Zverejni svoju krížovku",
+      "titleAgain": "Aktualizuj zverejnenú krížovku",
+      "description": "Stránka, ktorú vylúšti ktokoľvek s odkazom, na mobile aj počítači. Keď ju neskôr zverejníš znova, odkaz zostane rovnaký.",
+      "descriptionAgain": "Stránka na tom istom odkaze dostane tvoje zmeny. Kto je v polovici, začne odznova.",
+      "helpHint": "Pre lúštiteľov zadarmo. Keď je to vypnuté, kontrola ani odkrytie nie sú.",
+      "visible": "Odpovede aj tvoja správa idú spolu so stránkou, ako pri každej krížovke online: kto si prečíta kód stránky, nájde ich.",
+      "cost": "Zverejnenie: {count, plural, one {# kredit} few {# kredity} many {# kreditu} other {# kreditov}}",
+      "cancel": "Zrušiť",
+      "confirm": "Zverejniť",
+      "confirmAgain": "Zverejniť znova",
+      "notYours": "Táto stránka bola zverejnená z iného zariadenia alebo účtu, takže ju odtiaľto nemôžeš aktualizovať. Zverejnením teraz vznikne nová stránka s vlastným odkazom."
+    },
+    "results": {
+      "title": "Výsledky",
+      "started": "Začaté",
+      "solved": "Vylúštené",
+      "empty": "Zatiaľ ju nikto nevylúštil. Pošli odkaz ďalej!",
+      "earlier": "{count, plural, one {# vylúštenie} few {# vylúštenia} other {# vylúštení}} starších verzií",
+      "name": "Meno",
+      "time": "Čas",
+      "anonymous": "Bez mena",
+      "helped": "s pomocou",
+      "refresh": "Obnoviť",
+      "loading": "Načítavame výsledky…"
+    },
+    "play": {
+      "kind": "{format, select, scanword {Švédska krížovka} other {Krížovka}} · {count, plural, one {# slovo} few {# slová} other {# slov}}",
+      "language": "jazyk: {language}",
+      "start": "Lúštiť",
+      "continue": "Pokračovať",
+      "reopen": "Pozrieť vylúštenú mriežku",
+      "share": "Zdieľať",
+      "helpOn": "Kontrola a odkrytie sú pri tejto krížovke zadarmo.",
+      "helpOff": "Tu nie je kontrola ani odkrytie: len ty a legendy.",
+      "updated": "Krížovka sa od začiatku tvojho lúštenia zmenila, takže začína odznova.",
+      "back": "Späť na stránku krížovky",
+      "gridLabel": "Prázdna mriežka, {width} × {height} políčok",
+      "makeOwnTitle": "Vytvor si vlastnú krížovku",
+      "makeOwnText": "Tvoje slová, tvoje legendy, akýkoľvek jazyk. Vytvorenie je zadarmo; o pár minút ju môžeš vytlačiť alebo zdieľať.",
+      "makeOwnCta": "Vytvoriť krížovku",
+      "messageTitle": "Správa od autora",
+      "nameLabel": "Tvoje meno do výsledkov autora (nepovinné)",
+      "namePlaceholder": "Tvoje meno",
+      "nameSave": "Pridať moje meno",
+      "nameSaved": "Hotovo: autor uvidí tvoje meno a čas.",
+      "shareText": "Vylúštiš túto krížovku?",
+      "shareTextTitled": "Vylúštiš krížovku „{title}“?"
+    },
+    "report": {
+      "open": "Nahlásiť krížovku",
+      "title": "Čo je s touto krížovkou zle?",
+      "reasons": {
+        "spam": "Je to spam alebo reklama",
+        "personal": "Zverejňuje niečie osobné údaje"
+      },
+      "thanks": "Ďakujeme! Pozrieme sa na to."
+    },
+    "listing": {
+      "label": "Verejná",
+      "hint": "Verejné krížovky sa môžu objaviť v galérii a vo výsledkoch vyhľadávania. Odkaz funguje tak či tak.",
+      "signIn": "Chceš ju mať v galérii verejných krížoviek?",
+      "signInCta": "Prihlásiť sa",
+      "listed": "Je v galérii.",
+      "galleryLink": "Pozrieť galériu",
+      "unlisted": "Po hláseniach stiahnutá z galérie. Odkaz stále funguje.",
+      "verify": "Potvrď svoju e‑mailovú adresu a krížovka sa môže dostať do galérie.",
+      "words": "Do galérie berieme krížovky s aspoň {min} slovami.",
+      "reported": "Niekto ju nahlásil, takže počká, kým sa na ňu pozrieme.",
+      "solves": "Do galérie sa dostane, keď túto verziu {min, plural, one {vylúšti # človek} few {vylúštia # ľudia} other {vylúšti # ľudí}} (zatiaľ: {count})."
+    },
+    "gallery": {
+      "eyebrow": "Galéria",
+      "title": "Krížovky od hráčov",
+      "intro": "Verejné krížovky vytvorené v našom tvorcovi, vo všetkých jazykoch. Vyber si jednu a vylúšti ju v prehliadači, zadarmo.",
+      "here": "Po slovensky",
+      "empty": "Zatiaľ tu nie sú žiadne verejné krížovky po slovensky. Vytvor jednu, zverejni ju a možno bude prvá.",
+      "other": "V iných jazykoch",
+      "solves": "{count, plural, one {Vylúštená # raz} few {Vylúštená # razy} other {Vylúštená # ráz}}",
+      "cta": "Pozrieť krížovky od iných"
+    },
+    "useCases": {
+      "title": "Nápady na začiatok",
+      "subtitle": "Ten istý tvorca krížoviek, nastavený pre triedu, pre deti, na darček alebo na nový jazyk, a pri každom ukážka na začiatok.",
+      "sampleCta": "Začať s týmito slovami",
+      "sampleGridLabel": "Ukážková krížovka: {title}",
+      "sampleScanwordNote": "Vo švédskej krížovke sú legendy priamo v mriežke: v každom tónovanom políčku je legenda a jej šípka ukazuje na odpoveď.",
+      "moreTitle": "Ďalšie spôsoby, ako využiť tvorcu krížoviek",
+      "toMaker": "Otvoriť tvorcu krížoviek"
+    }
+  },
+  "CustomUseCases": {
+    "teachers": {
+      "metaTitle": "Tvorca krížoviek pre učiteľov, s riešením",
+      "metaDescription": "Vytvor pre triedu krížovku zo slovíčok z vlastného zoznamu: PDF na tlač s riešením a slovami na výber alebo odkaz, ktorý žiaci vylúštia online.",
+      "cardTitle": "Pre učiteľov",
+      "cardText": "Učivo tohto týždňa, pracovný list na tlač a riešenie.",
+      "hero": {
+        "eyebrow": "Tvorca krížoviek pre učiteľov",
+        "title": "Premeň slová z tohto týždňa na <mark>krížovku pre triedu</mark>",
+        "subtitle": "Vlož zoznam pojmov s legendou ku každému slovu a potom vytlač pracovný list s riešením alebo pošli odkaz.",
+        "lede": "Začína sa ako klasická krížovka so zapnutým riešením a slovami na výber a s vypnutou kontrolou pre lúštiteľov. Čokoľvek z toho môžeš zmeniť. Rovnako dobre poslúži doučovateľom, rodičom aj každému, kto chystá kvíz."
+      },
+      "sampleTitle": "Krížovka na hodinu",
+      "sampleText": "Desať pojmov z hodiny prírodovedy s legendami, aké by napísal učiteľ. Začni s nimi a vymeň ich za svoje.",
+      "whyTitle": "Prečo to v triede funguje",
+      "why1Title": "Tvoje slová, tvoje legendy",
+      "why1": "Žiaci si precvičia presne tie slová, ktoré si učil, vysvetlené tak, ako si ich vysvetlil ty, nie náhodný zoznam.",
+      "why2Title": "Vytlač alebo zdieľaj",
+      "why2": "PDF s mriežkou, legendami, slovami na výber a stranou s riešením alebo odkaz, ktorý každý žiak vylúšti na mobile či počítači.",
+      "why3Title": "Akýkoľvek predmet, akýkoľvek jazyk",
+      "why3": "Prírodovedné pojmy, historické osobnosti, slovíčka z cudzieho jazyka: funguje každý jazyk a abeceda, s 5 až 50 slovami.",
+      "faq1Question": "Môžem vytlačiť krížovku s riešením?",
+      "faq1Answer": "Áno. PDF má mriežku a legendy pre žiakov a so zapnutým riešením (na tejto stránke je zapnuté) aj poslednú stranu s vylúštenou mriežkou. Tlač stojí 5 kreditov; 11 kreditov zadarmo mesačne pokryje dve.",
+      "faq2Question": "Koľko slov by mala mať krížovka pre triedu?",
+      "faq2Answer": "Väčšine hodín sedí 10 až 20: dosť na precvičenie a dosť málo, aby sa to stihlo na hodine. Tvorca berie 5 až 50 slov a dlhé slová sa križujú ľahšie ako krátke.",
+      "faq3Question": "Môžu ju žiaci lúštiť online?",
+      "faq3Answer": "Áno: zverejni ju a pošli odkaz. Žiaci ju vylúštia v prehliadači bez účtu a ty vidíš ich mená a časy. Kontrola a odkrytie sú na tejto stránke na začiatku vypnuté, aby to bola ich práca; môžeš ich zapnúť.",
+      "faq4Question": "Môžem krížovku použiť aj budúci rok?",
+      "faq4Answer": "Tvoje krížovky sa ukladajú počas písania v tomto prehliadači a po prihlásení aj na tvojom účte. Otvor jednu, zmeň pár slov a znova ju vytlač alebo zverejni."
+    },
+    "kids": {
+      "metaTitle": "Krížovky pre deti: ľahké, z tvojich slov",
+      "metaDescription": "Vytvor ľahkú krížovku pre deti zo slov, ktoré poznajú: mená, domáci miláčik, obľúbené zvieratá či slová z diktátu. Zadarmo; vytlač ju alebo hraj na mobile.",
+      "cardTitle": "Pre deti",
+      "cardText": "Ľahké krížovky zo slov, ktoré dieťa pozná, a slová na výber ako pomoc.",
+      "hero": {
+        "eyebrow": "Krížovky pre deti",
+        "title": "Ľahká krížovka zo <mark>slov, ktoré poznajú</mark>",
+        "subtitle": "Mená kamarátov, rodinný miláčik, slová z tohtotýždňového diktátu: napíš ich, ku každému jednoduchú legendu.",
+        "lede": "Začína sa ako klasická krížovka so zapnutými slovami na výber, aby si malí lúštitelia mohli vyberať zo zoznamu, a s povolenou kontrolou aj odkrytím. Vítaní sú aj dospelí, ktorí majú radi ľahké krížovky."
+      },
+      "sampleTitle": "Krížovka pre malých lúštiteľov",
+      "sampleText": "Desať zvierat s legendami, ktoré dieťa samo prečíta. Použi ich tak, ako sú, alebo ich vymeň za svoje.",
+      "whyTitle": "Prečo ju deti majú rady",
+      "why1Title": "Slová z ich sveta",
+      "why1": "Krížovka o vlastnej rodine, triede či obľúbených veciach je oveľa zábavnejšia ako o cudzích ľuďoch.",
+      "why2Title": "Pomoc, keď ju potrebujú",
+      "why2": "Slová na výber ukážu všetky odpovede a cez zdieľaný odkaz si môžu zadarmo skontrolovať písmeno alebo odkryť slovo.",
+      "why3Title": "Na papieri aj na tablete",
+      "why3": "Vytlač ju na cestu autom alebo na daždivé popoludnie, alebo pošli odkaz na hranie na mobile či tablete.",
+      "faq1Question": "Pre aký vek je to?",
+      "faq1Answer": "Pre každé dieťa, ktoré vie prečítať krátke slová, zhruba od šiestich rokov. Pre najmenších použi krátke, známe slová a jednoduché legendy a s pribúdajúcim vekom pridávaj dlhšie slová.",
+      "faq2Question": "Ako ju urobím ľahšou?",
+      "faq2Answer": "Menej slov (8 až 12), krátke legendy, zapnuté slová na výber a povolená kontrola aj odkrytie. Klasická krížovka sa číta ľahšie ako švédska.",
+      "faq3Question": "Potrebujú deti na hranie účet?",
+      "faq3Answer": "Nie. Ktokoľvek s odkazom ju hrá v prehliadači, zadarmo a bez registrácie.",
+      "faq4Question": "Môžem do nej dať meno svojho dieťaťa?",
+      "faq4Answer": "Áno, ale odpovede aj správy si prečíta každý, kto má odkaz, takže priezviská, adresy a názvy škôl do zdieľanej krížovky nedávaj."
+    },
+    "gifts": {
+      "metaTitle": "Krížovka na narodeniny: osobný darček",
+      "metaDescription": "Vytvor osobnú krížovku na narodeniny, výročie či oslavu, plnú spomienok a vtipov, ktorým rozumiete len vy, so správou, ktorá sa objaví po vylúštení.",
+      "cardTitle": "Na darčeky a oslavy",
+      "cardText": "Spomienky a vtipy, ktorým rozumiete len vy, so správou po vylúštení.",
+      "hero": {
+        "eyebrow": "Krížovka ako darček",
+        "title": "Krížovka o <mark>niekom, koho máš rád</mark>",
+        "subtitle": "Naplň ju spoločnými spomienkami, prezývkami a vtipmi, ktorým rozumiete len vy, a nechaj správu, ktorá sa objaví hneď po vylúštení.",
+        "lede": "Na narodeniny, výročia, svadby, rozlúčku v práci alebo hľadanie pokladu. Pole na správu je otvorené od začiatku: napíš, čo uvidí na konci."
+      },
+      "sampleTitle": "Narodeninová krížovka",
+      "sampleText": "Narodeninová švédska krížovka, ktorej správa nasmeruje lúštiteľa k skutočnému darčeku. Začni s ňou a prispôsob ju svojmu človeku.",
+      "whyTitle": "Prečo je to dobrý darček",
+      "why1Title": "Vylúšti ju len on",
+      "why1": "Legendy ako „Kde sme sa spoznali“ alebo „Tvoje prvé auto“ urobia krížovku, akú by nikto iný nevymyslel.",
+      "why2Title": "Prekvapenie na konci",
+      "why2": "Správa sa objaví, keď je vpísané posledné písmeno: blahoželanie, hádanka alebo miesto, kde je schovaný darček.",
+      "why3Title": "Zabaľ ju alebo pošli",
+      "why3": "Vytlač ju do pohľadnice či rámika, alebo pošli odkaz, ktorý vylúšti na mobile, nech je kdekoľvek.",
+      "faq1Question": "Môžem pridať správu, ktorá sa objaví po vylúštení?",
+      "faq1Answer": "Áno: napíš ju do poľa „Správa po vylúštení“. Na zdieľanej stránke sa objaví, keď je krížovka hotová. Ide spolu so stránkou, takže nie je tajomstvom pre nikoho, kto si prečíta kód stránky.",
+      "faq2Question": "Aké legendy sa hodia do osobnej krížovky?",
+      "faq2Answer": "Chvíle, ktoré poznáte len vy dvaja: miesta, prezývky, obľúbené jedlo, meno domáceho zvieraťa. Pridaj aj pár ľahkých, nech sa lúštiteľ rozbehne.",
+      "faq3Question": "Môžem ju vytlačiť do pohľadnice?",
+      "faq3Answer": "Áno, ako PDF s mriežkou a legendami, a ak chceš, aj so stranou s riešením. Tlač stojí 5 kreditov; kredity zadarmo každý mesiac pokryjú dve tlače alebo odkazy.",
+      "faq4Question": "Môže ju na oslave lúštiť celá partia?",
+      "faq4Answer": "Pošli odkaz a každý hrá na vlastnom mobile, a ty vidíš, kto skončil a ako rýchlo. Alebo vytlač kópie a pretekajte na papieri."
+    },
+    "learners": {
+      "metaTitle": "Tvorca krížoviek na učenie slovíčok",
+      "metaDescription": "Vytvor si krížovku so slovíčkami jazyka, ktorý sa učíš: odpovede po anglicky, nemecky či v inom jazyku, legendy po slovensky. Vytvorenie je zadarmo.",
+      "cardTitle": "Na učenie jazykov",
+      "cardText": "Nové slovíčka v jazyku, ktorý sa učíš, s legendami v tvojom.",
+      "hero": {
+        "eyebrow": "Krížovky so slovíčkami",
+        "title": "Uč sa nové slovíčka s <mark>krížovkou od seba</mark>",
+        "subtitle": "Odpovede v jazyku, ktorý sa učíš, legendy v tvojom alebo v tom istom. Funguje každý jazyk a abeceda.",
+        "lede": "Najprv vyber jazyk krížovky: môže to byť akýkoľvek jazyk, nielen jazyk stránky. Slová na výber, kontrola aj odkrytie sú na začiatku zapnuté, takže každá chyba je cvičenie. Pre študentov, učiteľov aj samoukov."
+      },
+      "sampleTitle": "Krížovka so slovíčkami",
+      "sampleText": "Desať anglických slovíčok o jedle so slovenskými legendami. Začni s nimi alebo vlož slovíčka zo svojho kurzu.",
+      "whyTitle": "Prečo slovíčka lepšie utkvejú",
+      "why1Title": "Vybaviť si, nie len spoznať",
+      "why1": "Keď píšeš slovo písmeno po písmene podľa jeho významu, zapamätáš si pravopis oveľa lepšie ako odškrtnutím v zozname.",
+      "why2Title": "Akýkoľvek jazyk, akákoľvek abeceda",
+      "why2": "Diakritika, cyrilika, arabské písmo, dévanágarí, japonská kana: písmená sa počítajú tak, ako ich jazyk píše.",
+      "why3Title": "Vymieňaj si krížovky s partnerom",
+      "why3": "Vytvor krížovku pre spolužiaka alebo jazykového partnera a vylúšti tú jeho. Zdieľaš ju odkazom.",
+      "faq1Question": "Môžu byť legendy v inom jazyku ako odpovede?",
+      "faq1Answer": "Áno. Odpovede musia byť v jazyku krížovky; legendy môžu byť v akomkoľvek jazyku. Preklad z tvojho jazyka do nového je klasické cvičenie.",
+      "faq2Question": "V akých jazykoch môžem vytvoriť krížovku?",
+      "faq2Answer": "V akomkoľvek. {languageCount, plural, one {# jazyk stránky si zachováva} few {# jazyky stránky si zachovávajú} other {# jazykov stránky si zachováva}} svoje pravopisné pravidlá a každý iný jazyk sa rozdelí na písmená tak, ako sa píše. Vyber ho v časti „Jazyk krížovky“.",
+      "faq3Question": "Ako napíšem písmená, ktoré moja klávesnica nemá?",
+      "faq3Answer": "Pridaj si na mobile alebo počítači klávesnicu pre daný jazyk. Keď lúštiš zdieľanú krížovku v jazyku, pre ktorý stránka nemá klávesnicu, otvorí sa pole s klávesnicou tvojho zariadenia.",
+      "faq4Question": "Čo by malo byť v krížovke so slovíčkami?",
+      "faq4Answer": "Slová z jednej lekcie alebo témy, 10 až 20, každé jedno slovo bez medzier. Kombinuj dĺžky: dlhé slová sa križujú ľahšie."
+    }
+  },
+  "MakeModes": {
+    "label": "Ako vytvoriť krížovku",
+    "ai": "Slová vyberie AI",
+    "own": "Použiť vlastné slová"
+  }
+}

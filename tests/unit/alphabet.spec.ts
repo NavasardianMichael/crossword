@@ -40,6 +40,26 @@ describe('normalizeWord', () => {
     expect(normalizeWord('idé', 'fi')).toBeNull()
   })
 
+  it('gives Croatian dž, lj and nj one cell, and drops words that split them across a prefix', () => {
+    expect(toCells('njuška', 'hr')).toEqual(['nj', 'u', 'š', 'k', 'a'])
+    expect(toCells('ljubav', 'hr')).toEqual(['lj', 'u', 'b', 'a', 'v'])
+    expect(cellCount('džep', 'hr')).toBe(3)
+    expect(normalizeWord('ǈubav', 'hr')).toBe('ljubav')
+    for (const word of ['podžupan', 'nadživjeti', 'injekcija', 'konjugacija']) expect(normalizeWord(word, 'hr')).toBeNull()
+    expect(normalizeWord('konj', 'hr')).toBe('konj')
+    expect(displayWord('njuška', 'hr')).toBe('NJUŠKA')
+    expect(mergeTyped('n', 'j', 'hr')).toBe('nj')
+    expect(normalizeWord('xilofon', 'hr')).toBeNull()
+  })
+
+  it('keeps Slovak marks with ch as two cells, and folds Bulgarian ѝ', () => {
+    expect(toCells('chlieb', 'sk')).toEqual(['c', 'h', 'l', 'i', 'e', 'b'])
+    expect(normalizeWord('Ľaliová', 'sk')).toBe('ľaliová')
+    expect(normalizeWord('ѝ', 'bg')).toBe('и')
+    expect(normalizeWord('Ябълка', 'bg')).toBe('ябълка')
+    expect(normalizeWord('ёлка', 'bg')).toBeNull()
+  })
+
   it('folds ё into е but never touches й', () => {
     expect(normalizeWord('Ёлка', 'ru')).toBe('елка')
     expect(normalizeWord('чайник', 'ru')).toBe('чайник')

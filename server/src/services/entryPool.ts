@@ -25,6 +25,7 @@ const NON_INITIAL: Partial<Record<Locale, readonly string[]>> = {
   ru: ['ъ', 'ы', 'ь', 'й'],
   hy: ['և'],
   uk: ['ь'],
+  bg: ['ь'],
   he: ['ך', 'ם', 'ן', 'ף', 'ץ'],
   ja: ['ぁ', 'ぃ', 'ぅ', 'ぇ', 'ぉ', 'ゃ', 'ゅ', 'ょ', 'っ', 'ー'],
 }

@@ -36,6 +36,8 @@ const SCRIPT_FAMILIES: Partial<Record<Locale, string>> = {
   el: 'Noto Sans',
   pl: 'Noto Sans',
   cs: 'Noto Sans',
+  sk: 'Noto Sans',
+  hr: 'Noto Sans',
   hu: 'Noto Sans',
   ro: 'Noto Sans',
   vi: 'Noto Sans',

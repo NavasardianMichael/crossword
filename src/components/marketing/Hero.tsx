@@ -49,6 +49,9 @@ const LANGUAGE_LETTERS: Record<Locale, string> = {
   fi: 'Ö',
   da: 'Æ',
   nb: 'Ø',
+  sk: 'Ľ',
+  bg: 'Ъ',
+  hr: 'Đ',
 }
 
 const TILE_COLOURS = [

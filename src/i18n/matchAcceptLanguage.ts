@@ -58,8 +58,8 @@ export const matchAcceptLanguage = (header: string | null | undefined): Locale =
     if (!byPrimary.has(primary)) byPrimary.set(primary, locale)
   }
 
-  // Legacy primary tags browsers still send; generic Norwegian and Nynorsk read Bokmål.
-  const aliases: Record<string, Locale> = { tl: 'fil', iw: 'he', in: 'id', no: 'nb', nn: 'nb' }
+  // Legacy primary tags browsers still send; generic Norwegian and Nynorsk read Bokmål; `sh` was Serbo-Croatian.
+  const aliases: Record<string, Locale> = { tl: 'fil', iw: 'he', in: 'id', no: 'nb', nn: 'nb', sh: 'hr' }
 
   for (const { tag } of requested) {
     const exact = byLowercase.get(tag)

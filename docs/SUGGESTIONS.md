@@ -47,6 +47,16 @@ turned down; a turned-down one can leave a line under "Decided against" so it is
 
 ## Codebase and tooling
 
+### Seed checker: roots inside clue words, and pairs across the seed files (2026-12-12) — small
+
+- **Why:** the writers of the Finnish, Danish, Norwegian, Slovak, Bulgarian and Croatian seed found
+  giveaways `prisma/check-seed.ts` lets through: a short root or compound part inside a longer clue
+  word (`kaari` for `sateenkaari`, `hasí` for `hasič`, `tok` for `potok`), and same-root pairs between
+  the hand-written `entries.<code>.json` and the Claude-written files (`brankár`/`bránka`), which the
+  pair report only checks among the Claude-written words. Each fixed them by hand with a script of its own.
+- **Suggested:** report (not fail) clue words that contain the answer's first 4+ letters with marks
+  stripped, anywhere in the word; run the same-root pair report over all of a language's seed files.
+
 ### A dev script for a signed-in, verified test user (2026-12-08) — small
 
 - **Why:** checking signed-in flows (project sync, the Public switch) needed a user inserted with `psql`

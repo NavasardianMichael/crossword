@@ -51,6 +51,9 @@ export const LOCALES = [
   'fi',
   'da',
   'nb',
+  'sk',
+  'bg',
+  'hr',
 ] as const
 export type Locale = (typeof LOCALES)[number]
 

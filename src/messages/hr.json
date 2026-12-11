@@ -1,0 +1,1326 @@
+{
+  "Common": {
+    "appName": "Križaljke AI",
+    "tagline": "Križaljke i skandinavke koje AI svaki put piše iznova, na tvom jeziku — prva svaki mjesec je besplatna. U svakoj igri nove riječi, bez ponavljanja.",
+    "skipToContent": "Preskoči na sadržaj",
+    "openMenu": "Otvori izbornik",
+    "menu": "Izbornik",
+    "close": "Zatvori",
+    "retry": "Pokušaj ponovno",
+    "chooseLanguage": "Odaberi jezik",
+    "language": "Jezik",
+    "copyright": "© {year} {appName}. Složeno od riječi i malo čarolije.",
+    "backOnline": "Opet si na mreži.",
+    "offline": "Nisi na mreži. Križaljke koje su već otvorene i dalje se mogu igrati.",
+    "lastUpdated": "Zadnje ažurirano: {date}",
+    "preferredSourceEyebrow": "Viđaj nas češće na Googleu",
+    "preferredSource": "Dodaj kao željeni izvor"
+  },
+  "Nav": {
+    "main": "Glavni izbornik",
+    "footer": "Stranica",
+    "home": "Početna",
+    "crossword": "Križaljka",
+    "scanword": "Skandinavka",
+    "topics": "Teme",
+    "history": "Moje križaljke",
+    "credits": "Krediti",
+    "rules": "Kako se igra",
+    "faq": "Pitanja",
+    "about": "O nama",
+    "privacy": "Privatnost",
+    "terms": "Uvjeti",
+    "contact": "Kontakt",
+    "guides": "Vodiči",
+    "daily": "Dnevna",
+    "create": "Napravi svoju",
+    "gallery": "Galerija"
+  },
+  "Errors": {
+    "network": "Ne možemo doći do poslužitelja. Provjeri vezu i pokušaj ponovno.",
+    "rateLimited": "To je bilo puno križaljki u jednoj minuti! Predahni pa pokušaj ponovno malo kasnije.",
+    "unauthorized": "Ta radnja nije dopuštena.",
+    "notFound": "To nismo uspjeli pronaći.",
+    "server": "Nešto je pošlo po zlu kod nas. Pokušaj ponovno.",
+    "generic": "Nešto je pošlo po zlu. Pokušaj ponovno.",
+    "details": "Pojedinosti",
+    "pageErrorTitle": "Ups, ispala je jedna pločica",
+    "pageErrorBody": "Na ovoj stranici dogodila se neočekivana pogreška. Obično pomaže da pokušaš ponovno.",
+    "notFoundTitle": "Ove stranice nema u mreži",
+    "notFoundBody": "Poveznica je možda zastarjela ili krivo upisana. Idemo ti radije pronaći novu križaljku.",
+    "goHome": "Na početnu stranicu"
+  },
+  "Pwa": {
+    "install": "Instaliraj aplikaciju",
+    "iosTitle": "Dodaj Križaljke AI na početni zaslon",
+    "benefit": "Otvaraj ih kao aplikaciju, preko cijelog zaslona — i igraj spremljene križaljke i bez interneta.",
+    "iosStep1": "Dodirni gumb Dijeli na alatnoj traci Safarija.",
+    "iosStep2": "Odaberi „Dodaj na početni zaslon”.",
+    "iosStep3": "Dodirni „Dodaj” — ikona aplikacije pojavit će se na početnom zaslonu.",
+    "gotIt": "Razumijem"
+  },
+  "Seo": {
+    "homeTitle": "Besplatne AI križaljke i skandinavke, uvijek nove | Križaljke AI",
+    "homeDescription": "Igraj nove križaljke i skandinavke online {languageCount, plural, one {na # jeziku} few {na # jezika} other {na # jezika}}. Odaberi temu i težinu, a AI svaki put piše nove opise. Besplatni krediti svaki mjesec.",
+    "keywords": "generator križaljki, AI križaljka, besplatne križaljke, križaljke online, izrada križaljki, skandinavka, skandinavke online, napravi križaljku, križaljka o životinjama, križaljka o hrani, križaljka iz geografije, križaljka iz povijesti, križaljka iz znanosti, sportska križaljka",
+    "crosswordTitle": "Križaljke online — isprobaj besplatno",
+    "crosswordDescription": "Rješavaj križaljke online koje piše AI: numerirani opisi vodoravno i okomito, 12 tema, tri razine težine. Prva križaljka svaki mjesec je besplatna.",
+    "scanwordTitle": "Skandinavke online — opisi unutar mreže",
+    "scanwordDescription": "Rješavaj skandinavke online: opisi su u samoj mreži, sa strelicama prema rješenjima. Piše ih AI, za mobitel ili računalo. Prva svaki mjesec je besplatna.",
+    "topicsTitle": "Teme križaljki: životinje, hrana, povijest i više",
+    "topicsDescription": "Odaberi temu za sljedeću križaljku ili skandinavku: priroda, životinje, hrana, geografija, povijest, znanost, sport, umjetnost i još mnogo toga.",
+    "topicTitle": "{topic}: križaljke online koje piše AI",
+    "topicDescription": "{topic}: križaljke i skandinavke koje piše AI. Prva svaki mjesec je besplatna. {description}",
+    "historyTitle": "Moje križaljke",
+    "historyDescription": "Križaljke i skandinavke započete na ovom uređaju koje još nisu dovršene, sa spremljenim napretkom.",
+    "creditsTitle": "Krediti i cijene",
+    "creditsDescription": "11 besplatnih kredita svaki mjesec, a zatim paketi kredita bez pretplate: koliko stoji koja križaljka i kako kupiti kredite.",
+    "paymentTitle": "Plaćanje",
+    "rulesTitle": "Kako rješavati križaljke i skandinavke",
+    "rulesDescription": "Kako se ovdje rješava križaljka ili skandinavka: upisivanje slova, kretanje po mreži, provjera i otkrivanje slova te tipkovnički prečaci.",
+    "faqTitle": "Pitanja: AI križaljke, cijene, jezici, privatnost",
+    "faqDescription": "Sve o Križaljkama AI: cijena, kako AI piše opise, veličine mreže, težina, riječi koje se ne ponavljaju, igra bez interneta, dijeljenje i privatnost.",
+    "aboutTitle": "O nama — kako nastaju naše AI križaljke",
+    "aboutDescription": "Zašto smo napravili generator križaljki koji nikad ne ponavlja riječ i kako AI piše opise izravno na svakom jeziku, bez prevođenja.",
+    "privacyTitle": "Pravila privatnosti",
+    "privacyDescription": "Što Križaljke AI spremaju, gdje i zašto — uključujući korisničke račune i plaćanja, bez praćenja tko si.",
+    "termsTitle": "Uvjeti korištenja",
+    "termsDescription": "Jednostavni uvjeti korištenja Križaljki AI.",
+    "contactTitle": "Piši nam",
+    "contactDescription": "Imaš pitanje, ideju ili problem s nekom križaljkom? Piši nam i odgovorit ćemo ti na tvoju e-adresu.",
+    "puzzleDescription": "Besplatna križaljka iz Križaljki AI — riješi je u pregledniku.",
+    "sharedPuzzleDescription": "Besplatna {format, select, scanword {skandinavka} other {križaljka}} {size} · {topic} · {difficulty} · {words, plural, one {# riječ} few {# riječi} other {# riječi}}. Napisao ju je AI — riješi je odmah u pregledniku, bez registracije.",
+    "ogImageAlt": "Križaljke AI — križaljke i skandinavke koje AI piše na tvom jeziku",
+    "ogPuzzleCta": "Možeš li je riješiti?",
+    "ogPuzzleMeta": "{size} · {words, plural, one {# riječ} few {# riječi} other {# riječi}}",
+    "guidesTitle": "Vodiči: izrada, rješavanje i križaljke u nastavi",
+    "guidesDescription": "Kako napraviti križaljku, brže je riješiti, igrati skandinavke i koristiti križaljke u nastavi: praktični vodiči s primjerima i oglednim opisima.",
+    "dailyTitle": "Dnevna križaljka — besplatna, svaki dan nova",
+    "dailyDescription": "Besplatna klasična križaljka svaki dan, nova u 00:00 UTC i ista za sve. Bez registracije. Jučerašnja rješenja nalaze se na istoj stranici.",
+    "customTitle": "Izrada križaljki: napravi svoju besplatno",
+    "customDescription": "Napravi vlastitu križaljku ili skandinavku online, besplatno: upiši riječi i opise na bilo kojem jeziku i svaka riječ dobiva mjesto u mreži. Ispiši je ili podijeli.",
+    "customEditTitle": "Uredi svoju križaljku",
+    "customPuzzleDescription": "{format, select, scanword {Skandinavka} other {Križaljka}} od {count, plural, one {# riječi} few {# riječi} other {# riječi}} koju je složio njezin autor. Riješi je besplatno online, na mobitelu ili računalu.",
+    "customGalleryTitle": "Križaljke koje su složili igrači — riješi ih besplatno",
+    "customGalleryDescription": "Javne križaljke i skandinavke koje su igrači složili od vlastitih riječi i opisa. Riješi ih besplatno u pregledniku ili napravi svoju.",
+    "ogMakerChip": "Tvoje riječi · Bilo koji jezik",
+    "ogMakerAlt": "Križaljke AI — napravi križaljku od svojih riječi"
+  },
+  "Formats": {
+    "classic": {
+      "name": "Križaljka",
+      "short": "Numerirani opisi, vodoravno i okomito",
+      "description": "Klasika: riječi se križaju u slobodnoj mreži, a svi opisi čekaju pokraj nje, u popisima Vodoravno i Okomito.",
+      "cta": "Igraj križaljku"
+    },
+    "scanword": {
+      "name": "Skandinavka",
+      "short": "Opisi u mreži, sa strelicama",
+      "description": "Svaki opis stoji u samoj mreži, sa strelicom koja pokazuje na rješenje — brzo se čita, a teško ostavlja.",
+      "cta": "Igraj skandinavku"
+    }
+  },
+  "Topics": {
+    "any": "Mješovite teme",
+    "general": {
+      "name": "Svakodnevne riječi",
+      "description": "Riječi iz svakodnevice — dom, ljudi, vrijeme i svijet oko nas."
+    },
+    "nature": {
+      "name": "Priroda",
+      "description": "Šume, rijeke, vremenske prilike, biljke i godišnja doba."
+    },
+    "animals": {
+      "name": "Životinje",
+      "description": "Divlje i domaće životinje, ptice, ribe i kukci."
+    },
+    "food": {
+      "name": "Hrana i piće",
+      "description": "Jela, namirnice, kuhinja i sve što se nađe na stolu."
+    },
+    "geography": {
+      "name": "Geografija",
+      "description": "Države, gradovi, rijeke, planine i znamenitosti."
+    },
+    "history": {
+      "name": "Povijest",
+      "description": "Razdoblja, izumi, zanati i predmeti iz prošlosti."
+    },
+    "science": {
+      "name": "Znanost",
+      "description": "Fizika, kemija, biologija, svemir i ljudsko tijelo."
+    },
+    "sport": {
+      "name": "Sport",
+      "description": "Igre, sportska oprema, natjecanja i pravila igre."
+    },
+    "arts": {
+      "name": "Umjetnost",
+      "description": "Glazba, književnost, kazalište, slikarstvo i film."
+    },
+    "home": {
+      "name": "Dom i kućanstvo",
+      "description": "Namještaj, alat, odjeća i stvari kojima se služimo svaki dan."
+    },
+    "professions": {
+      "name": "Zanimanja",
+      "description": "Poslovi, obrti, alati struke i radna mjesta."
+    },
+    "localCulture": {
+      "name": "Kultura i običaji",
+      "description": "Tradicija, blagdani, folklor i poznata mjesta kulture iz koje jezik potječe."
+    }
+  },
+  "Difficulty": {
+    "1": "Lagana",
+    "2": "Srednja",
+    "3": "Teška"
+  },
+  "Sizes": {
+    "small": "Mala",
+    "medium": "Srednja",
+    "large": "Velika"
+  },
+  "Generator": {
+    "format": "Odaberi oblik",
+    "topic": "Odaberi temu",
+    "difficulty": "Težina",
+    "size": "Veličina",
+    "create": "Napravi moju križaljku",
+    "creating": "Slažemo tvoju križaljku…",
+    "creatingHint": "Biramo riječi koje ti se još nisu pojavile. Za nove ponekad treba nekoliko sekundi.",
+    "cancel": "Odustani",
+    "freshHint": "Svaka križaljka donosi riječi koje ovdje još nisu bile pred tobom.",
+    "exhausted": "Odigrane su sve riječi koje za ovaj izbor trenutačno imamo! Pišemo nove — probaj drugu temu ili se vrati za minutu."
+  },
+  "Billing": {
+    "credits": "{count, plural, one {# kredit} few {# kredita} other {# kredita}}",
+    "balance": "Tvoje stanje: {count, plural, one {# kredit} few {# kredita} other {# kredita}}",
+    "cost": "Ova križaljka: {count, plural, one {# kredit} few {# kredita} other {# kredita}}",
+    "freeNow": "Pokrivaju je tvoji besplatni krediti za ovaj mjesec.",
+    "youHave": "Imaš {count, plural, one {# kredit} few {# kredita} other {# kredita}}.",
+    "notEnough": "Nemaš dovoljno kredita za ovu križaljku.",
+    "guestUsed": "Ovomjesečni besplatni krediti su potrošeni. Prijavi se i dobit ćeš još {count, plural, one {# besplatni kredit} few {# besplatna kredita} other {# besplatnih kredita}} svaki mjesec, a moći ćeš i kupiti kredite.",
+    "refusedSignIn": "Tvoji besplatni krediti ne pokrivaju ovu križaljku. Prijavi se i dobit ćeš još {count, plural, one {# besplatni kredit} few {# besplatna kredita} other {# besplatnih kredita}} svaki mjesec, a moći ćeš i kupiti kredite.",
+    "refusedCredits": "Nemaš dovoljno kredita za ovu križaljku. Nadoplati ih i igraj dalje.",
+    "helpCost": "Cijena: {count, plural, one {# kredit} few {# kredita} other {# kredita}}",
+    "refusedHelpSignIn": "Tvoji besplatni krediti ne pokrivaju ovo. Prijavi se i dobit ćeš još {count, plural, one {# besplatni kredit} few {# besplatna kredita} other {# besplatnih kredita}} svaki mjesec, a moći ćeš i kupiti kredite.",
+    "refusedHelpCredits": "Nemaš dovoljno kredita za ovo. Nadoplati ih i igraj dalje.",
+    "refusedFreeBusy": "Besplatni krediti nakratko su pauzirani: u zadnjih sat vremena s njima je napravljeno jako puno križaljki. Pokušaj ponovno malo kasnije.",
+    "signIn": "Prijavi se",
+    "buyCredits": "Kupi kredite",
+    "refusalTitle": "Vrijeme je za nove kredite",
+    "seePacks": "Pogledaj pakete kredita",
+    "notNow": "Ne sada"
+  },
+  "Home": {
+    "hero": {
+      "eyebrow": "Isprobaj besplatno · Bez pretplate · Radi i bez interneta",
+      "title": "Križaljke koje su <mark>uvijek nove</mark>",
+      "subtitle": "Odaberi temu i težinu — AI piše opise na tvom jeziku, a istu riječ nikad ne dobiješ dvaput.",
+      "lede": "Napravi križaljku ili skandinavku online — prva svaki mjesec je besplatna, bez registracije. Teme sežu od životinja, hrane i geografije do povijesti, znanosti, sporta, umjetnosti, doma, zanimanja i kulture — ili ih sve pomiješaj."
+    },
+    "continueTitle": "Nastavi započeto",
+    "formatsTitle": "Dva načina igre — ili napravi svoju",
+    "formatsSubtitle": "Prostrana klasika s popisima opisa, zbijena skandinavka s opisima u samoj mreži ili križaljka od tvojih riječi.",
+    "pointsTitle": "Po čemu smo drukčiji",
+    "points": {
+      "fresh": {
+        "title": "Nikad ponavljanja",
+        "text": "Tvoj uređaj pamti svaku riječ koju ti je pokazao, pa svaka nova križaljka donosi riječi koje još nisu bile u tvojim križaljkama."
+      },
+      "native": {
+        "title": "Napisano na tvom jeziku",
+        "text": "Opisi se pišu izravno na svakom jeziku — onako kako bi ih napisao domaći autor križaljki, a nikad se ne prevode s drugog jezika."
+      },
+      "ai": {
+        "title": "Piše AI, provjerava kod",
+        "text": "AI predlaže riječi i opise, a naše provjere izbacuju sve što je krivo napisano, nepošteno ili odaje rješenje."
+      },
+      "offline": {
+        "title": "Igraj bilo gdje",
+        "text": "Instaliraj je kao aplikaciju. Otvorene križaljke rade i u avionu, u tramvaju, bilo gdje."
+      }
+    },
+    "topicsTitle": "Odaberi temu",
+    "topicsSubtitle": "Od ptica u dvorištu do slavnih rijeka — ili sve pomiješaj.",
+    "faqTitle": "Pitanja i odgovori",
+    "faq1Question": "Jesu li Križaljke AI besplatne?",
+    "faq1Answer": "Svaki mjesec dobivaš 11 besplatnih kredita — dovoljno za srednju križaljku — bez registracije, a prijava donosi još 11. Nakon toga križaljke se plaćaju kreditima koje kupuješ jednokratno, bez pretplate. Otvaranje križaljke koju je netko podijelio s tobom uvijek je besplatno; provjera i otkrivanje slova naplaćuju se kreditima.",
+    "faq2Question": "Hoću li opet dobiti iste riječi?",
+    "faq2Answer": "Nećeš. Tvoj uređaj vodi popis riječi koje ti je već pokazao i izostavlja ih iz svake nove križaljke. Ako u pregledniku izbrišeš podatke stranice, popis kreće ispočetka. Uz prijavu popis čuva i tvoj račun, na svim uređajima.",
+    "faq3Question": "Na kojim jezicima mogu igrati?",
+    "faq3Answer": "{languageCount, plural, one {Na # jeziku} few {Na # jezika} other {Na # jezika}}, a svaki ima vlastiti skup riječi napisan za svoje govornike, nikad preveden s drugog jezika: {languageList}.",
+    "faq4Question": "Koja je razlika između križaljke i skandinavke?",
+    "faq4Answer": "Križaljka ima numerirane opise pokraj mreže, vodoravno i okomito. Skandinavka ima svaki opis upisan u polje mreže, sa strelicom koja pokazuje kamo ide rješenje.",
+    "faq5Question": "Mogu li igrati bez interneta?",
+    "faq5Answer": "Možeš. Svaka križaljka koju otvoriš sprema se na tvoj uređaj zajedno s napretkom, pa radi i bez veze. Za nove križaljke treba ti internet.",
+    "faq6Question": "Što ako je neki opis pogrešan?",
+    "faq6Answer": "Otvori izbornik ⋯ iznad mreže i odaberi „Prijavi opis”. Kad isti opis prijave tri različita igrača, opis se povlači i više se nikad ne pojavljuje.",
+    "faqMore": "Sva pitanja i odgovori →",
+    "faq7Question": "Mogu li napraviti križaljku od svojih riječi?",
+    "faq7Answer": "Možeš, na bilo kojem jeziku: upiši ili zalijepi riječi i opise, a alat za izradu smjestit će svaku riječ u klasičnu križaljku ili skandinavku. Izrada i uređivanje su besplatni; ispis u PDF ili objava stranice koju drugi rješavaju stoji 5 kredita svaki put, pa besplatni krediti pokrivaju dva ispisa ili objave mjesečno. Ove križaljke ne piše AI.",
+    "ownFormat": {
+      "name": "Tvoje riječi",
+      "description": "Upiši svoje riječi i opise — za razred, rođendan ili kviz s ekipom — i oni se slažu u križaljku ili skandinavku, na bilo kojem jeziku.",
+      "cta": "Napravi svoju"
+    }
+  },
+  "CrosswordPage": {
+    "hero": {
+      "eyebrow": "Klasična križaljka",
+      "title": "Klasična križaljka, <mark>složena samo za tebe</mark>",
+      "plainTitle": "AI križaljka",
+      "subtitle": "Numerirani opisi vodoravno i okomito, mreža koja raste iz sredine i riječi koje još nisu bile pred tobom.",
+      "lede": "Igraj klasičnu križaljku online: numerirani opisi vodoravno i okomito, na teme od životinja i hrane do geografije, povijesti, znanosti i sporta."
+    },
+    "rulesTitle": "Kako funkcionira križaljka",
+    "rule1": "U svako bijelo polje ide jedno slovo. Riječi idu vodoravno (slijeva nadesno) i okomito (odozgo prema dolje) i međusobno se križaju.",
+    "rule2": "Svaka riječ ima broj u prvom polju i odgovarajući opis u popisu Vodoravno ili Okomito.",
+    "rule3": "Dodirni polje ili opis i počni upisivati. Ponovno dodirni isto polje — ili pritisni razmaknicu — da prijeđeš s vodoravnog na okomiti smjer i natrag.",
+    "rule4": "Ne ide dalje? Provjeri slovo, riječ ili cijelu križaljku, ili otkrij jedno slovo da opet kreneš.",
+    "topicsTitle": "Križaljke po temama",
+    "faqTitle": "Pitanja o križaljkama",
+    "faq1Question": "Koliko su velike križaljke?",
+    "faq1Answer": "Odaberi malu (do otprilike 14 riječi), srednju ili veliku (više od 20 riječi). Mreža se obrezuje oko riječi koje sadrži, pa uvijek stane na zaslon.",
+    "faq2Question": "Po čemu je opis lagan ili težak?",
+    "faq2Answer": "Lagane križaljke imaju svakodnevne riječi s izravnim opisima. Teške donose rjeđe riječi i opise nad kojima ćeš se dobro zamisliti.",
+    "faq3Question": "Mogu li koristiti tipkovnicu?",
+    "faq3Answer": "Možeš: upisuj slova, kreći se strelicama, Enter vodi na sljedeći opis, a Backspace natrag. Na mobitelu se ispod mreže pojavljuje tipkovnica same križaljke.",
+    "faq4Question": "Mogu li podijeliti križaljku s prijateljem?",
+    "faq4Answer": "Možeš — dodirni Dijeli iznad mreže pa kopiraj poveznicu ili je pošalji putem aplikacije. Prijatelj dobiva potpuno istu mrežu i iste opise."
+  },
+  "ScanwordPage": {
+    "hero": {
+      "eyebrow": "Skandinavka",
+      "title": "Skandinavke s opisima <mark>u samoj mreži</mark>",
+      "plainTitle": "AI skandinavka",
+      "subtitle": "Nema traženja po popisima: svaki opis stoji u svom polju, sa strelicom prema rješenju.",
+      "lede": "Igraj skandinavku online: opisi su u samoj mreži. Iste teme kao kod križaljki — životinje, hrana, geografija, povijest, znanost, sport i još mnogo toga."
+    },
+    "rulesTitle": "Kako funkcionira skandinavka",
+    "rule1": "U obojenim poljima su opisi. Strelica uz opis pokazuje gdje rješenje počinje i u kojem smjeru ide.",
+    "rule2": "Polje s opisom može imati dva opisa: gornji obično pokazuje udesno, a donji prema dolje.",
+    "rule3": "Dodirni polje s opisom ili bilo koje polje za slovo da odabereš riječ. Cijeli opis uvijek se prikazuje na traci iznad mreže.",
+    "rule4": "Šarene pločice samo su ukras — slova idu isključivo u bijela polja.",
+    "topicsTitle": "Skandinavke po temama",
+    "faqTitle": "Pitanja o skandinavkama",
+    "faq1Question": "Što je skandinavka?",
+    "faq1Answer": "Skandinavka je križaljka kojoj su opisi upisani izravno u mrežu. Ime je dobila po Skandinaviji, odakle potječe, a stalni je gost enigmatskih časopisa u Hrvatskoj i diljem Europe.",
+    "faq2Question": "Opisi u poljima na mobitelu su sitni. Što mogu napraviti?",
+    "faq2Answer": "Dodirni polje: cijeli opis uvijek se prikazuje na traci iznad mreže. Prikaz možeš i povećati s dva prsta ili otvoriti cijeli popis opisa.",
+    "faq3Question": "Zašto su neke strelice svinute?",
+    "faq3Answer": "Kad neposredno ispred rješenja nema mjesta za opis, on stoji iznad ili pokraj prvog slova, a strelica se savija i pokazuje smjer.",
+    "faq4Question": "Jesu li opisi u skandinavkama drukčiji?",
+    "faq4Answer": "Kraći su — opis u skandinavci mora stati u jedno polje, pa ima najviše nekoliko riječi."
+  },
+  "Daily": {
+    "eyebrow": "Dnevna križaljka",
+    "title": "Dnevna križaljka",
+    "subtitle": "Nova klasična križaljka svaki dan u 00:00 UTC. Besplatna, bez registracije i ista za sve.",
+    "today": "Danas, {date}",
+    "todayTitle": "Današnja križaljka",
+    "todaySubtitle": "{count, plural, one {# riječ} few {# riječi} other {# riječi}} s numeriranim opisima vodoravno i okomito. Pročitaj ih ovdje, a zatim otvori mrežu i rješavaj.",
+    "gridLabel": "Današnja prazna mreža, {width} × {height} polja",
+    "play": "Igraj današnju križaljku",
+    "across": "Vodoravno",
+    "down": "Okomito",
+    "unavailable": "Današnja križaljka upravo se priprema. Navrati za nekoliko minuta.",
+    "streak": "{count, plural, =0 {Riješi današnju križaljku i započni niz} one {# dan zaredom} few {# dana zaredom} other {# dana zaredom}}",
+    "yesterdayTitle": "Rješenja jučerašnje križaljke",
+    "yesterdayShow": "Prikaži rješenja",
+    "yesterdayPlay": "Igraj jučerašnju križaljku",
+    "previousTitle": "Prethodni dani",
+    "aboutTitle": "O dnevnoj križaljci",
+    "about1": "Svaki dan u 00:00 UTC na ovoj se stranici pojavljuje nova klasična križaljka: mreža srednje veličine s numeriranim opisima vodoravno i okomito, napisanima izravno na hrvatskom, a ne prevedenima. Svi koji je toga dana otvore dobivaju istu križaljku.",
+    "about2": "Besplatna je i za nju ne treba račun. Napredak se sprema na ovaj uređaj, pa možeš stati i vratiti se kasnije, a rješavanjem iz dana u dan gradiš niz. Kad počne novi dan, jučerašnja rješenja pojavljuju se niže na ovoj stranici.",
+    "about3": "Dnevna križaljka izlazi {languageCount, plural, one {na # jeziku} few {na # jezika} other {na # jezika}}, svaki s vlastitim riječima i opisima. Riječi za svaki dan dolaze iz posebne zalihe odvojene za dnevnu križaljku, pa se rijetko pojavljuju u drugim križaljkama.",
+    "makeOwnTitle": "Želiš još jednu križaljku?",
+    "makeOwnText": "Napravi vlastitu križaljku na temu koja ti se sviđa, od životinja do povijesti, u veličini i težini koju sam odabereš.",
+    "makeOwnCta": "Napravi križaljku",
+    "rulesLink": "Kako se rješava križaljka",
+    "faqTitle": "Pitanja o dnevnoj križaljci",
+    "faq1Question": "Je li dnevna križaljka besplatna?",
+    "faq1Answer": "Jest. Dnevna križaljka besplatna je svaki dan, bez računa i bez kredita.",
+    "faq2Question": "Kada izlazi nova dnevna križaljka?",
+    "faq2Answer": "Nova križaljka pojavljuje se svaki dan u 00:00 UTC, u istom trenutku na svim jezicima.",
+    "faq3Question": "Je li križaljka ista za sve?",
+    "faq3Answer": "Jest. Svi koji istoga dana otvore dnevnu križaljku na istom jeziku dobivaju istu mrežu i iste opise.",
+    "faq4Question": "Gdje mogu pronaći jučerašnja rješenja?",
+    "faq4Answer": "Na ovoj stranici: kad počne novi dan, jučerašnji opisi i njihova rješenja pojavljuju se ispod današnje križaljke. Križaljke iz posljednjih tjedan dana i dalje se mogu igrati.",
+    "faq5Question": "Mogu li igrati dnevnu križaljku na mobitelu?",
+    "faq5Answer": "Možeš. Radi u svakom pregledniku na mobitelu, tabletu ili računalu, a aplikaciju možeš i instalirati. Križaljka koju jednom otvoriš radi i bez interneta.",
+    "teaserTitle": "Današnja križaljka",
+    "teaserText": "Besplatna klasična križaljka svaki dan: ista za sve, bez registracije.",
+    "teaserCta": "Igraj današnju križaljku"
+  },
+  "TopicsPage": {
+    "eyebrow": "Teme",
+    "title": "O čemu će biti tvoja križaljka?",
+    "subtitle": "Svaka tema ima vlastite riječi na svakom jeziku. Odaberi jednu ili ih sve pomiješaj na početnoj stranici."
+  },
+  "TopicPage": {
+    "title": "Križaljke: {topic}",
+    "samplesTitle": "Za probu: {topic}",
+    "samplesSubtitle": "Nekoliko opisa iz zalihe riječi. Možeš li pogoditi rješenja? Prave križaljke svaki put donose nove.",
+    "showAnswer": "Prikaži rješenje",
+    "moreTopics": "Još tema"
+  },
+  "Auth": {
+    "signIn": "Prijava",
+    "signOut": "Odjava",
+    "signOutConfirm": {
+      "title": "Odjaviti se?",
+      "text": "Možeš se ponovno prijaviti kad god želiš. Krediti i kupnje ostaju na tvom računu.",
+      "confirm": "Odjavi se",
+      "cancel": "Ne sada"
+    },
+    "signInTitle": "Prijava",
+    "signInSubtitle": "Prijavi se Googleom ili e-adresom i lozinkom svog računa.",
+    "signUpTitle": "Izradi račun",
+    "signUpSubtitle": "Poslat ćemo ti poveznicu e-poštom da potvrdiš adresu prije prve prijave.",
+    "forgotTitle": "Zaboravljena lozinka?",
+    "forgotSubtitle": "Poslat ćemo poveznicu ako neki račun koristi ovu adresu.",
+    "resetTitle": "Odaberi novu lozinku",
+    "resetSubtitle": "Time se prijavljuješ, a svi ostali uređaji bit će odjavljeni.",
+    "verifyTitle": "Potvrdi e-adresu",
+    "verifySubtitle": "Otvori poveznicu iz svog sandučića, a zatim potvrdi ovdje. Skeneri e-pošte ne mogu potrošiti poveznicu.",
+    "google": "Nastavi s Googleom",
+    "or": "ili",
+    "name": "Ime",
+    "email": "E-adresa",
+    "password": "Lozinka",
+    "passwordHint": "Najmanje 8 znakova, sa slovom i brojkom. Ne smije biti tvoja e-adresa.",
+    "confirmPassword": "Potvrdi lozinku",
+    "passwordMismatch": "Lozinke se ne podudaraju",
+    "required": "Ovo polje je obavezno",
+    "invalidEmail": "Ta e-adresa ne izgleda ispravno",
+    "forgot": "Zaboravljena lozinka?",
+    "noAccount": "Još nemaš račun?",
+    "hasAccount": "Već imaš račun?",
+    "submitSignIn": "Prijavi se",
+    "submitSignUp": "Izradi račun",
+    "submitForgot": "Pošalji poveznicu",
+    "submitReset": "Spremi lozinku",
+    "submitVerify": "Potvrdi e-adresu",
+    "verifiedNotice": "E-adresa je potvrđena. Prijavi se za nastavak.",
+    "checkInbox": "Provjeri {email}",
+    "checkInboxText": "Poslali smo ti poveznicu. Otvori je, a zatim se vrati ovamo i prijavi se.",
+    "resend": "Pošalji poveznicu ponovno",
+    "resent": "Ponovno poslano.",
+    "forgotSent": "Ako neki račun koristi tu adresu, poveznica je na putu.",
+    "invalidCredentials": "E-adresa i lozinka se ne podudaraju.",
+    "tooManyAttempts": "Previše pokušaja u kratkom vremenu. Pričekaj nekoliko minuta i pokušaj ponovno.",
+    "googleOnly": "Ovaj se račun prijavljuje putem Googlea.",
+    "emailNotVerified": "Najprije potvrdi e-adresu. Poveznica je u tvom sandučiću.",
+    "emailTaken": "Račun s ovom e-adresom već postoji.",
+    "weakPassword": "Upotrijebi najmanje 8 znakova, sa slovom i brojkom, i nemoj upisati svoju e-adresu.",
+    "verifyInvalid": "Ova poveznica za potvrdu nije valjana ili je istekla.",
+    "resetInvalid": "Ova poveznica za novu lozinku nije valjana ili je istekla.",
+    "mailFailed": "Nismo uspjeli poslati e-poruku. Pokušaj ponovno.",
+    "googleErrors": {
+      "google_unavailable": "Prijava Googleom trenutačno nije dostupna.",
+      "google_denied": "Prijava Googleom je otkazana.",
+      "google_failed": "Prijava Googleom nije dovršena. Pokušaj ponovno.",
+      "google_email_unverified": "Google nije potvrdio tu e-adresu."
+    }
+  },
+  "History": {
+    "title": "Moje križaljke",
+    "subtitle": "Započete križaljke i skandinavke koje još nisu riješene. Tvoja slova ostaju na ovom uređaju, pa otvori bilo koju i nastavi — s internetom ili bez njega.",
+    "empty": "Još nema nedovršenih križaljki. Započni križaljku ili skandinavku i ovdje će te čekati dok je ne riješiš.",
+    "detail": "{percent} % popunjeno · {difficulty} · {size}",
+    "seeAll": "Sve nedovršene"
+  },
+  "Play": {
+    "title": "Križaljka",
+    "loading": "Otvaramo tvoju križaljku…",
+    "missingTitle": "Ove križaljke ovdje nema",
+    "missingText": "Nije spremljena na ovom uređaju, a poslužitelj trenutačno nije dostupan. Provjeri poveznicu ili pokušaj ponovno kad opet budeš na mreži.",
+    "leaveTitle": "Napustiti ovu križaljku?",
+    "leaveBody": "Tvoja slova ostaju spremljena na ovom uređaju, a križaljku možeš dovršiti kasnije u Mojim križaljkama.",
+    "keepSolving": "Nastavi rješavati",
+    "leave": "Izađi",
+    "newPuzzle": "Nova križaljka",
+    "newPuzzleConfirm": {
+      "title": "Napraviti novu križaljku?",
+      "text": "Isti oblik, tema i težina kao i ova.",
+      "create": "Napravi",
+      "cancel": "Ne sada"
+    },
+    "allClues": "Svi opisi",
+    "across": "Vodoravno",
+    "down": "Okomito",
+    "gridLabel": "Mreža križaljke",
+    "cell": {
+      "position": "Redak {row}, stupac {col}",
+      "empty": "prazno",
+      "wrong": "pogrešno slovo",
+      "revealed": "otkriveno",
+      "clue": "Opis: {clue}"
+    },
+    "wordNumbered": "{number} {dir, select, across {vodoravno} other {okomito}}",
+    "wordDirection": "{dir, select, across {Vodoravno} other {Okomito}}",
+    "wordLength": "{name}, {length, plural, one {# slovo} few {# slova} other {# slova}}",
+    "wordLetter": "{name}, slovo {letter} od {length}",
+    "previousWord": "Prethodni opis",
+    "nextWord": "Sljedeći opis",
+    "toggleDirection": "Promijeni smjer",
+    "filled": "Popunjeno",
+    "keyboard": "Tipkovnica",
+    "ime": "Upiši znak",
+    "erase": "Obriši",
+    "time": "Vrijeme: {time}",
+    "check": {
+      "label": "Provjeri",
+      "cell": "Provjeri slovo",
+      "word": "Provjeri riječ",
+      "puzzle": "Provjeri križaljku"
+    },
+    "reveal": {
+      "label": "Otkrij",
+      "cell": "Otkrij slovo",
+      "word": "Otkrij riječ",
+      "puzzle": "Otkrij križaljku",
+      "confirmTitle": "Otkriti cijelu križaljku?",
+      "confirmText": "Sva rješenja bit će upisana i križaljka će završiti. To se ne može poništiti.",
+      "cancel": "Nastavi rješavati",
+      "confirm": "Otkrij sve"
+    },
+    "clearWrong": "Obriši pogrešna slova",
+    "more": "Više",
+    "fullscreen": {
+      "enter": "Cijeli zaslon",
+      "exit": "Izađi iz cijelog zaslona"
+    },
+    "zoom": {
+      "label": "Zumiranje",
+      "in": "Povećaj",
+      "out": "Smanji",
+      "reset": "Prikaži cijelu križaljku"
+    },
+    "settings": {
+      "label": "Postavke",
+      "skipFilled": "Preskači popunjena polja",
+      "skipFilledHint": "Pri upisivanju kursor preskače polja u kojima već postoji slovo."
+    },
+    "share": "Podijeli križaljku",
+    "shareShort": "Podijeli",
+    "shareTitle": "Probaj ovu križaljku!",
+    "linkCopied": "Poveznica je kopirana — pošalji je prijatelju.",
+    "shareDialog": {
+      "title": "Podijeli ovu križaljku",
+      "description": "Prijatelj dobiva potpuno istu mrežu i iste opise — besplatno, bez registracije.",
+      "link": "Poveznica na križaljku",
+      "copy": "Kopiraj",
+      "copied": "Kopirano!",
+      "copyFailed": "Kopiranje nije uspjelo — poveznica je označena, pa je kopiraj ručno.",
+      "apps": "Pošalji putem aplikacije",
+      "email": "E-pošta",
+      "more": "Više mogućnosti…",
+      "text": "Možeš li riješiti ovu {format, select, scanword {skandinavku} other {križaljku}} na temu „{topic}”? Besplatna je, a svježe ju je napisao AI.",
+      "textAny": "Možeš li riješiti ovu {format, select, scanword {skandinavku} other {križaljku}}? Besplatna je, a svježe ju je napisao AI."
+    },
+    "pdf": {
+      "open": "Spremi kao PDF",
+      "title": "Spremi kao PDF",
+      "description": "Svijetloljubičasta mreža, šarena ili crno-bijela. Otvara se u novoj kartici.",
+      "appearance": "Izgled",
+      "appearanceDefault": "Zadano",
+      "appearanceColorful": "Šareno",
+      "appearanceMono": "Crno-bijelo",
+      "letters": "Uključi moja slova",
+      "lettersHint": "Prikaži slova koja su već upisana.",
+      "answers": "Dodaj rješenja",
+      "answersHint": "Riješena mreža, na zasebnoj stranici.",
+      "cancel": "Odustani",
+      "confirm": "Otvori PDF",
+      "preparing": "Pripremamo tvoj PDF…",
+      "failed": "PDF nije uspio. Pokušaj ponovno.",
+      "answersTitle": "Rješenja",
+      "playOnline": "Igraj online: {url}"
+    },
+    "report": {
+      "open": "Prijavi opis",
+      "title": "Što nije u redu s ovim opisom?",
+      "cancel": "Odustani",
+      "send": "Pošalji prijavu",
+      "thanks": "Hvala! Prijave nam pomažu povući loše opise.",
+      "note": "Što bismo trebali znati?",
+      "notePlaceholder": "Kratka napomena, tvojim riječima",
+      "reasons": {
+        "wrongClue": "Opis ne odgovara rješenju",
+        "notAWord": "Rješenje nije prava riječ",
+        "offensive": "Uvredljivo je ili neprimjereno",
+        "typo": "Ima pogrešku u pisanju",
+        "other": "Nešto drugo"
+      }
+    },
+    "solved": {
+      "title": "Riješeno! Bravo!",
+      "titleHelped": "Riješeno — odlično obavljeno!",
+      "time": "Vrijeme",
+      "checks": "Provjere",
+      "reveals": "Otkrivanja",
+      "admire": "Pogledaj mrežu",
+      "next": "Sljedeća križaljka"
+    },
+    "announce": {
+      "checked": "{count, plural, one {# slovo je pogrešno} few {# slova su pogrešna} other {# slova je pogrešno}}",
+      "allCorrect": "Sve provjereno je točno",
+      "revealed": "{count, plural, one {Otkriveno je # slovo} few {Otkrivena su # slova} other {Otkriveno je # slova}}",
+      "solved": "Križaljka je riješena za {seconds, plural, one {# sekundu} few {# sekunde} other {# sekundi}}!"
+    },
+    "deviceKeyboard": "Ovdje upisuj svojom tipkovnicom"
+  },
+  "Rules": {
+    "title": "Kako se igra",
+    "subtitle": "Sve što ti treba da ovdje riješiš križaljku ili skandinavku — na mobitelu, tabletu ili računalu.",
+    "sections": [
+      {
+        "title": "Odabir riječi",
+        "paragraphs": [
+          "Dodirni ili klikni bilo koje bijelo polje. Riječ kojoj ono pripada zasvijetli žuto, a njezin se opis pojavi na traci iznad mreže.",
+          "Gdje se dvije riječi križaju, ponovno dodirni isto polje da prijeđeš s vodoravnog na okomiti smjer i natrag. U skandinavci možeš dodirnuti i samo polje s opisom."
+        ]
+      },
+      {
+        "title": "Upisivanje",
+        "paragraphs": [
+          "Na računalu samo upisuj — raspored tipkovnice ne trebaš mijenjati: čak i kad je tipkovnica postavljena na engleski, tipke upisuju slova jezika križaljke na njihovim uobičajenim mjestima.",
+          "Na mobitelu ili tabletu ispod mreže pojavljuje se tipkovnica same križaljke. Za armenski ima zasebna slova ՈՒ i և, a svako zauzima jedno polje; kad upišeš ո pa ւ, automatski se spoje u ՈՒ.",
+          "U hrvatskim križaljkama dž, lj i nj zauzimaju po jedno polje, kao u hrvatskim enigmatskim časopisima, a č, ć, đ, š i ž zasebna su slova. Na zaslonskoj tipkovnici svako od njih ima svoju tipku, a kad upišeš n pa j (ili l pa j, d pa ž), dva se slova sama spoje u isto polje.",
+          "U ruskim križaljkama slovo Ё piše se kao Е, kao u tiskanim križaljkama."
+        ]
+      },
+      {
+        "title": "Kretanje po mreži",
+        "paragraphs": [
+          "Strelice pomiču kursor iz polja u polje; strelica okomita na trenutačni smjer najprije okreće kursor. Enter vodi na sljedeći opis, a Shift+Enter na prethodni.",
+          "Backspace briše slovo i vraća se korak natrag. Home i End skaču na početak i kraj riječi. Tab izlazi iz mreže."
+        ]
+      },
+      {
+        "title": "Pomoć",
+        "paragraphs": [
+          "Provjera označava pogrešna slova crvenim precrtavanjem i zaključava točna, za 0,1, 0,5 ili 1 kredit (slovo, riječ ili cijela križaljka). Otkrivanje upisuje slovo, riječ ili cijelu križaljku, za 0,1, 1 ili 3 kredita; otkrivena slova nose malu ljubičastu zastavicu.",
+          "Brisanje pogrešnih slova (0,5 kredita) prazni sva slova koja je provjera označila kao pogrešna. Na kraju ništa ne moraš provjeravati: križaljka završava sama čim su sva slova točna."
+        ]
+      },
+      {
+        "title": "Uvijek nove riječi",
+        "paragraphs": [
+          "Tvoj uređaj pamti riječi koje ti je pokazao i više ih ne traži. Svaka nova križaljka sastoji se od riječi koje ovdje još nisu bile pred tobom. Uz prijavu ih pamti i tvoj račun, pa se riječ koja ti se pojavila na mobitelu ne vraća u križaljkama na prijenosnom računalu."
+        ]
+      }
+    ]
+  },
+  "Faq": {
+    "title": "Pitanja i odgovori",
+    "subtitle": "Sve o Križaljkama AI na jednom mjestu: križaljke, kako ih AI piše, igra na bilo kojem uređaju i tvoja privatnost.",
+    "groups": [
+      {
+        "title": "O Križaljkama AI",
+        "items": [
+          {
+            "question": "Što su Križaljke AI?",
+            "answer": "To je web-stranica koja stvara križaljke i skandinavke {languageCount, plural, one {na # jeziku} few {na # jezika} other {na # jezika}}. AI model piše riječi i opise izravno na svakom jeziku, kod slaže mrežu, a svaki uređaj dobiva samo riječi koje još nije vidio."
+          },
+          {
+            "question": "Jesu li Križaljke AI besplatne?",
+            "answer": "Djelomično. Svaki mjesec dobivaš 11 besplatnih kredita — dovoljno za srednju križaljku — bez registracije, a prijava donosi još 11 svaki mjesec. Besplatni krediti ne prenose se u sljedeći mjesec. Nakon toga križaljke se plaćaju kupljenim kreditima: paket se kupuje jednokratno — nema pretplate, kupljeni krediti nikad ne istječu, a oglasa nema. Otvaranje križaljke koju je netko podijelio s tobom uvijek je besplatno; provjera i otkrivanje slova naplaćuju se kreditima."
+          },
+          {
+            "question": "Trebam li korisnički račun?",
+            "answer": "Ne za 11 besplatnih kredita mjesečno: tvoj napredak, postavke i riječi koje su ti već pokazane čuvaju se u pregledniku. Račun donosi još 11 besplatnih kredita svaki mjesec i omogućuje ti da kupuješ i čuvaš kredite."
+          },
+          {
+            "question": "Koliko stoji jedna križaljka?",
+            "answer": "Mala križaljka stoji 5 kredita, srednja 10, a velika 15; srednja težina dodaje 1 kredit, a teška 2. Tvojih 11 besplatnih kredita mjesečno pokriva srednju križaljku srednje težine. Krediti se prodaju u paketima: 200 za 4,99 $, 600 za 11,99 $ i 2000 za 29,99 $. Pri plaćanju cijena se prikazuje u tvojoj valuti, s porezom ondje gdje se plaća."
+          },
+          {
+            "question": "Tko stoji iza Križaljki AI?",
+            "answer": "To je neovisni projekt programera Michaela Navasardyana: križaljke koje zvuče kao da ih je napisao domaći autor, na svakom jeziku koji stranica nudi — među njima i na armenskom, ruskom i engleskom."
+          }
+        ]
+      },
+      {
+        "title": "Križaljke",
+        "items": [
+          {
+            "question": "Koja je razlika između križaljke i skandinavke?",
+            "answer": "Križaljka ima numerirane opise pokraj mreže, vodoravno i okomito. Skandinavka ima svaki opis upisan u polje mreže, sa strelicom koja pokazuje kamo ide rješenje — to je oblik kojim su puni enigmatski časopisi na kioscima."
+          },
+          {
+            "question": "Koliko su velike križaljke?",
+            "answer": "Postoje tri veličine. Klasična križaljka popunjava mrežu 9 × 9, 13 × 13 ili 15 × 15 s otprilike 8–14, 16–24 ili 22–34 riječi, a zatim se obrezuje oko riječi koje sadrži. Skandinavka ima mrežu 8 × 10, 10 × 13 ili 13 × 17 — višu nego širu, jer se većina rješava na mobitelu."
+          },
+          {
+            "question": "Po čemu se razlikuju razine težine?",
+            "answer": "Lagana ima svakodnevne riječi s izravnim opisima. Srednja posiže za širim rječnikom. Teška donosi rjeđe riječi i opise nad kojima ćeš se dobro zamisliti."
+          },
+          {
+            "question": "Koje teme mogu odabrati?",
+            "answer": "Dvanaest: svakodnevne riječi, priroda, životinje, hrana i piće, geografija, povijest, znanost, sport, umjetnost, dom i kućanstvo, zanimanja te kultura i običaji — ili ih sve pomiješaj u jednoj križaljci."
+          },
+          {
+            "question": "Hoću li ikad dvaput dobiti istu riječ?",
+            "answer": "Ne na istom uređaju. On pamti do 4000 riječi po jeziku — otprilike 130 križaljki — i izostavlja ih iz svake nove križaljke; tek nakon toga s popisa otpadaju najstarije. Brisanjem podataka stranice u pregledniku popis kreće ispočetka. Uz prijavu i tvoj račun čuva svaku riječ koja ti je pokazana, bez ograničenja, i izostavlja je na svim tvojim uređajima."
+          },
+          {
+            "question": "Kako AI piše opise?",
+            "answer": "Googleov model Gemini piše riječi i opise izravno na svakom jeziku, prema stilskom priručniku koji su sastavili izvorni govornici. Zatim kod provjerava svaku riječ — pravo pismo, jedna stvarna riječ, pošten opis koji ne odaje rješenje — a drugi prolaz AI-ja radi kao urednik. Sve što ne prođe izbacuje se, nikad se ne krpa. Samu mrežu slaže kod, a ne AI."
+          },
+          {
+            "question": "Što ako je neki opis pogrešan?",
+            "answer": "Otvori izbornik ⋯ iznad mreže i odaberi „Prijavi opis”. Kad isti opis prijave tri različita igrača, opis se povlači i više se nikad ne pojavljuje."
+          }
+        ]
+      },
+      {
+        "title": "Igra",
+        "items": [
+          {
+            "question": "Kako upisujem rješenja na mobitelu ili računalu?",
+            "answer": "Na računalu samo upisuj: čak i kad je tipkovnica postavljena na engleski, tipke upisuju slova križaljke na njihovim uobičajenim mjestima, pa raspored ne trebaš mijenjati. Na mobitelu ili tabletu ispod mreže pojavljuje se tipkovnica same križaljke, a sistemska tipkovnica nikad je ne prekriva."
+          },
+          {
+            "question": "Mogu li provjeriti rješenja ili dobiti pomoć?",
+            "answer": "Možeš. Provjera označava pogrešna slova u jednom polju, jednoj riječi ili cijeloj križaljci, za 0,1, 0,5 ili 1 kredit, a otkrivanje upisuje slovo, riječ ili sve, za 0,1, 1 ili 3 kredita. Za kraj ti ne treba provjera: križaljka završava sama čim su sva slova točna."
+          },
+          {
+            "question": "Kako se pišu hrvatski dž, lj i nj, armenski ու i և te ruski Ё?",
+            "answer": "U hrvatskim križaljkama dž, lj i nj zauzimaju po jedno polje, kao u enigmatskim časopisima; na zaslonskoj tipkovnici svako ima svoju tipku, a n pa j (l pa j, d pa ž) sami se spajaju u isto polje. U armenskim križaljkama ու i և su zasebna slova i svako zauzima jedno polje, kao u tiskanim armenskim križaljkama; zaslonska tipkovnica ima oba, a kad upišeš ո pa ւ, spoje se u ու. U ruskim križaljkama Ё se piše kao Е, kao u tiskanim križaljkama."
+          },
+          {
+            "question": "Sprema li se moj napredak?",
+            "answer": "Sprema, automatski, dok igraš. Svaka započeta i nedovršena križaljka ili skandinavka nalazi se u „Mojim križaljkama”, sa spremljenim slovima, pa bilo koju možeš nastaviti kasnije — i bez interneta."
+          },
+          {
+            "question": "Mogu li igrati bez interneta ili instalirati aplikaciju?",
+            "answer": "Možeš. Križaljke AI instaliraju se iz preglednika kao aplikacija (na iPhoneu: Dijeli → Dodaj na početni zaslon). Svaka križaljka koju otvoriš sprema se s napretkom i radi bez veze; internet treba samo za nove križaljke."
+          },
+          {
+            "question": "Mogu li podijeliti križaljku s prijateljem?",
+            "answer": "Možeš. Dodirni Dijeli iznad mreže i kopiraj poveznicu ili je pošalji putem WhatsAppa, Telegrama, Facebooka, X-a, VK-a ili e-pošte. Prijatelj dobiva potpuno istu mrežu i iste opise."
+          },
+          {
+            "question": "Mogu li igrati tipkovnicom ili s čitačem zaslona?",
+            "answer": "Možeš. Mrežom se u potpunosti upravlja tipkovnicom i čitačem zaslona: svako polje ima oznaku, aktivni opis se najavljuje, a provjere i otkrivanja čitaju se naglas. Pogrešna i otkrivena slova označena su oblikom, nikad samo bojom."
+          }
+        ]
+      },
+      {
+        "title": "Izrada vlastite križaljke",
+        "items": [
+          {
+            "question": "Mogu li napraviti križaljku od svojih riječi?",
+            "answer": "Možeš, alatom za izradu križaljki: upiši ili zalijepi riječi i opise, na bilo kojem jeziku, i svaka će riječ dobiti mjesto u klasičnoj križaljci ili skandinavci."
+          },
+          {
+            "question": "Koliko stoji izrada vlastite križaljke?",
+            "answer": "Izrada, uređivanje i slaganje mreže su besplatni. Ispis u PDF ili objavljena stranica stoji 5 kredita svaki put, pa 11 besplatnih kredita mjesečno pokriva dva ispisa ili objave."
+          },
+          {
+            "question": "Mogu li drugi rješavati moju križaljku online?",
+            "answer": "Mogu: objavi je i podijeli poveznicu. Svatko je rješava u pregledniku, bez računa. Ti odlučuješ smiju li provjeravati i otkrivati slova (za njih besplatno), a vidiš njihova imena i vremena."
+          },
+          {
+            "question": "Što je galerija?",
+            "answer": "Križaljke koje su njihovi autori odlučili učiniti javnima. Prijavljeni autor s potvrđenom e-adresom može objavljenu stranicu učiniti javnom; kad ima 10 ili više riječi i 3 rješavača, pojavljuje se u galeriji i u rezultatima pretraživanja."
+          }
+        ]
+      },
+      {
+        "title": "Privatnost",
+        "items": [
+          {
+            "question": "Koje podatke čuvate?",
+            "answer": "Vrlo malo. Tvoje križaljke, napredak, postavke i popis viđenih riječi ostaju u pregledniku. Poslužitelj sprema napravljene križaljke (da podijeljena poveznica otvori istu mrežu), prijave opisa s jednosmjernim sažetkom (hashom) IP adrese i anonimne brojeve rješavanja. Bez imena i bez profila. Ako se prijaviš, račun pamti i koje su ti križaljke pokazane i kako je prošla svaka riječ, da ti se nijedna riječ ne vrati na drugom uređaju."
+          },
+          {
+            "question": "Šalje li se AI-ju išta o meni?",
+            "answer": "Ne. Googleovim modelima Gemini idu samo postavke križaljke — jezik, tema, težina — i popisi riječi, nikad ništa o tebi."
+          }
+        ]
+      }
+    ],
+    "ctaTitle": "Može nova križaljka?",
+    "ctaText": "Odaberi temu i težinu — tvoja sljedeća mreža udaljena je samo nekoliko sekundi.",
+    "cta": "Napravi križaljku"
+  },
+  "About": {
+    "title": "O Križaljkama AI",
+    "subtitle": "Generator križaljki koji piše na tvom jeziku i nikad ti ne servira istu riječ dvaput.",
+    "sections": [
+      {
+        "title": "Zašto smo ga napravili",
+        "paragraphs": [
+          "Većina križaljki na internetu vrti isti mali popis riječi, a većina prevedenih zvuči kao prijevod. Htjeli smo križaljke koje djeluju kao da ih je sastavio domaći autor — i koje ostaju nove ma koliko ih riješiš."
+        ]
+      },
+      {
+        "title": "Kako nastaju riječi",
+        "paragraphs": [
+          "AI model piše riječi i opise izravno na svakom jeziku, prema stilskom priručniku koji su sastavili izvorni govornici: gramatički oblici kakve križaljke koriste, pravopisna norma, način na koji se opisi sročuju u enigmatskoj tradiciji tog jezika.",
+          "Svaka riječ zatim prolazi automatske provjere — pravo pismo, jedna stvarna riječ, nijedan opis ne odaje rješenje — i drugi AI koji radi kao urednik. Prijave igrača povlače sve što se ipak provuče."
+        ]
+      },
+      {
+        "title": "Kako se slaže mreža",
+        "paragraphs": [
+          "Samu mrežu slaže kod, a ne AI: algoritam uklapa riječi tako da svako slovo pripada stvarnoj riječi s opisom. Upravo to svaku križaljku čini poštenom."
+        ]
+      }
+    ]
+  },
+  "Privacy": {
+    "title": "Pravila privatnosti",
+    "subtitle": "Ukratko: račun samo ako ga želiš, bez profiliranja. Evo svega što čuvamo.",
+    "sections": [
+      {
+        "title": "Na tvom uređaju",
+        "paragraphs": [
+          "Tvoj preglednik sprema križaljke koje otvoriš, tvoj napredak, postavke i popis riječi koje su ti već pokazane, da se nikad ne ponove. Sve to ostaje na tvom uređaju; brisanjem podataka stranice sve se uklanja."
+        ]
+      },
+      {
+        "title": "Na našem poslužitelju",
+        "paragraphs": [
+          "Spremamo napravljene križaljke, da podijeljena poveznica otvori istu mrežu. Kad prijaviš opis, prijavu čuvamo s jednosmjernim sažetkom (hashom) tvoje IP adrese, samo zato da jedna osoba ne bi mogla sama povući opis. Anonimno bilježimo i kako se križaljke igraju (jesu li riješene, koje su riječi otkrivene) da bismo bolje ugodili težinu.",
+          "Da bi svaki uređaj dobio svoje besplatne kredite za mjesec, stranica postavlja kolačić sa slučajnim identifikatorom. Uz svaku križaljku plaćenu besplatnim kreditima čuvamo taj identifikator i jednosmjerni sažetak tvoje IP adrese.",
+          "Kad objaviš vlastitu križaljku, spremamo njezine riječi, opise, naslov i ostale dodatke da bi poveznica radila, zajedno sa slučajnim identifikatorom tvog uređaja (ili računa), da samo ti možeš ažurirati križaljku i vidjeti njezine rezultate. Kad rješavaš objavljenu križaljku, čuvamo tvoje vrijeme, podatak o tome jesu li otkrivana slova i, samo ako ga upišeš, ime koje navedeš; to vidi autor križaljke. Po uređaju se čuva jedno rješavanje, pod jednosmjernim sažetkom identifikatora uređaja.",
+          "Uz prijavu se križaljke koje izrađuješ čuvaju i na tvom računu, pa se otvaraju na svakom tvom uređaju; kad jednu izbrišeš, briše se i ondje. Križaljke objavljene s nekog uređaja prije prijave na njemu prelaze na tvoj račun čim se prijaviš.",
+          "Ako objavljenu križaljku učiniš javnom, može se pojaviti u našoj galeriji i u rezultatima pretraživanja, s naslovom i brojem rješavanja; u svakom je trenutku možeš ponovno učiniti privatnom, a poveznica i dalje radi. Kad prijaviš objavljenu križaljku, prijavu čuvamo s jednosmjernim sažetkom tvoje IP adrese, a prijavljena križaljka može biti uklonjena iz galerije."
+        ]
+      },
+      {
+        "title": "Računi i krediti",
+        "paragraphs": [
+          "Ako izradiš račun, čuvamo tvoje ime, e-adresu i, kad se prijaviš Googleom, profilnu sliku s Googlea. Čuvamo i stanje kredita i njegovu povijest: svaku kupnju, svaku plaćenu križaljku i svaki povrat novca.",
+          "Dok je prijava aktivna, čuvamo i koje su ti križaljke pokazane i kako je prošla svaka njihova riječ: riješena, riješena uz otkriveno slovo, otkrivena ili neriješena. Tako se nijedna riječ ne ponavlja ni na jednom tvom uređaju. Dodaju se i križaljke odigrane na uređaju prije prijave na njemu."
+        ]
+      },
+      {
+        "title": "Plaćanja",
+        "paragraphs": [
+          "Plaćanja obrađuje Paddle.com, naš Merchant of Record (službeni prodavatelj). Paddle prikuplja podatke o plaćanju i zemlju naplate prema vlastitim pravilima privatnosti; broj tvoje kartice nikad ne vidimo. Od Paddlea za svaku kupnju dobivamo iznos, valutu, porez i vrstu načina plaćanja."
+        ]
+      },
+      {
+        "title": "Pružatelj AI-ja",
+        "paragraphs": [
+          "Nove riječi i opise pišu Googleovi modeli Gemini. Šalju im se samo postavke križaljke (jezik, tema, težina) i popisi riječi — nikad ništa o tebi."
+        ]
+      },
+      {
+        "title": "Analitika i izvješća o pogreškama",
+        "paragraphs": [
+          "Google Analytics broji preglede stranica i postavlja svoje kolačiće kako bi razlikovao posjete. U EU-u i EGP-u, Ujedinjenoj Kraljevini i Švicarskoj (prema vremenskoj zoni tvog uređaja) stranica najprije pita: dok ne prihvatiš ili ne zatvoriš obavijest, što se smatra prihvaćanjem, analitika radi bez kolačića. Drugdje se kolačići postavljaju od prvog posjeta. Bez obzira na to gdje se nalaziš, možeš ih u svakom trenutku isključiti pod „Postavke kolačića” na dnu svake stranice. Sentry prima izvješća o pogreškama bez osobnih podataka. Ništa od toga ne koristi se za oglase ni za profiliranje.",
+          "Stranice na nekim jezicima učitavaju font s Google Fontsa, koji uz taj zahtjev prima tvoju IP adresu."
+        ]
+      }
+    ]
+  },
+  "Terms": {
+    "title": "Uvjeti korištenja",
+    "subtitle": "Križaljke AI služe za zabavu i učenje. Ovi uvjeti obuhvaćaju igru i kupnju kredita.",
+    "sections": [
+      {
+        "title": "Korištenje usluge",
+        "paragraphs": [
+          "Križaljke smiješ igrati, dijeliti i ispisivati za osobnu i obrazovnu upotrebu. Molimo te da uslugu ne opterećuješ automatiziranim zahtjevima."
+        ]
+      },
+      {
+        "title": "Besplatni i kupljeni krediti",
+        "paragraphs": [
+          "Svaki uređaj dobiva 11 besplatnih kredita svaki kalendarski mjesec, a svaki račun još 11. Besplatni krediti troše se prije kupljenih i ne prenose se u sljedeći mjesec. Križaljke se plaćaju kreditima, po cijeni prikazanoj prije izrade; križaljka se naplaćuje kad se složi. Pomoć u bilo kojoj križaljci naplaćuje se kreditima u trenutku kad je upotrijebiš: provjera stoji 0,1 kredita za slovo, 0,5 za riječ i 1 za cijelu križaljku; otkrivanje 0,1 za slovo, 1 za riječ i 3 za cijelu križaljku; brisanje pogrešnih slova 0,5. Otvaranje spremljene križaljke je besplatno.",
+          "Krediti se kupuju u paketima, jednokratnim plaćanjem — nema pretplate — a kupljeni krediti nikad ne istječu. Krediti nemaju novčanu vrijednost i ne mogu se prenositi."
+        ]
+      },
+      {
+        "title": "Plaćanja",
+        "paragraphs": [
+          "Postupak narudžbe provodi naš online preprodavatelj Paddle.com. Paddle.com je Merchant of Record (službeni prodavatelj) za sve naše narudžbe. Paddle odgovara na sve upite kupaca i obrađuje povrate."
+        ]
+      },
+      {
+        "title": "Povrat novca",
+        "paragraphs": [
+          "Povrat novca za paket kredita možeš zatražiti u roku od 14 dana od kupnje, putem Paddlea ili tako da nam pišeš. Povratom se krediti iz paketa oduzimaju s tvog stanja. Već potrošeni krediti ne mogu se vratiti, pa se za djelomično iskorišten paket novac može vratiti samo djelomično."
+        ]
+      },
+      {
+        "title": "Sadržaj koji piše AI",
+        "paragraphs": [
+          "Riječi i opise piše AI i automatski se provjeravaju, ali pogreške su moguće. Ako naiđeš na pogrešku, prijavi je — tako se uklanjaju loši opisi."
+        ]
+      },
+      {
+        "title": "Bez jamstva",
+        "paragraphs": [
+          "Usluga se pruža takva kakva jest, bez jamstva dostupnosti ili točnosti. Značajke možemo promijeniti ili ukinuti u bilo kojem trenutku."
+        ]
+      }
+    ]
+  },
+  "Credits": {
+    "title": "Krediti",
+    "subtitle": "11 besplatnih kredita svaki mjesec — dovoljno za srednju križaljku. Nakon toga plaćaš samo križaljke koje napraviš: bez pretplate, a kupljeni krediti nikad ne istječu.",
+    "balanceTitle": "Tvoje stanje",
+    "freeAvailable": "Uključuje {count, plural, one {# besplatni kredit} few {# besplatna kredita} other {# besplatnih kredita}} za ovaj mjesec. Besplatni krediti obnavljaju se {date}.",
+    "freeUsed": "Ovomjesečni besplatni krediti su potrošeni. {count, plural, one {# novi besplatni kredit stiže} few {# nova besplatna kredita stižu} other {# novih besplatnih kredita stiže}} {date}.",
+    "guestText": "Prijavi se i dobivaj na svom računu još {count, plural, one {# besplatni kredit} few {# besplatna kredita} other {# besplatnih kredita}} svaki mjesec, a moći ćeš i kupiti kredite.",
+    "pricesTitle": "Koliko stoji križaljka",
+    "pricesText": "U kreditima, prema veličini i težini. Otvaranje križaljke koju je netko podijelio s tobom ili one iz tvoje povijesti uvijek je besplatno.",
+    "helpTitle": "Koliko stoji pomoć",
+    "helpText": "Ne ide dalje? Provjeri ili otkrij slovo, riječ ili cijelu mrežu u bilo kojoj križaljci, pa i u dnevnoj i podijeljenoj.",
+    "size": "Veličina",
+    "packsTitle": "Paketi kredita",
+    "packs": {
+      "starter": "Početni",
+      "popular": "Popularni",
+      "big": "Veliki"
+    },
+    "popularBadge": "Najpopularniji",
+    "bestValueBadge": "Najisplativiji",
+    "packPuzzles": "Otprilike {count, plural, one {# srednja križaljka} few {# srednje križaljke} other {# srednjih križaljki}}",
+    "buy": "Kupi",
+    "signInToBuy": "Prijavi se za kupnju",
+    "shopClosed": "Kupnja kredita trenutačno nije moguća. Navrati uskoro.",
+    "checkoutFailed": "Nismo uspjeli otvoriti plaćanje. Pokušaj ponovno.",
+    "paddleNote": "Plaćanja obrađuje Paddle.com, naš preprodavatelj i Merchant of Record. Cijene uključuju PDV ili porez na promet ondje gdje se plaća; konačna cijena u tvojoj valuti prikazuje se pri plaćanju.",
+    "refundsNote": "Povrat novca opisan je u uvjetima korištenja.",
+    "customTitle": "Tvoja vlastita križaljka",
+    "customText": "Izrada i uređivanje vlastite križaljke su besplatni. Svaki ispis u PDF i svaka objava stoji {count, plural, one {# kredit} few {# kredita} other {# kredita}}, pa besplatni krediti pokrivaju dva mjesečno.",
+    "customLink": "Napravi križaljku →"
+  },
+  "Payments": {
+    "checkoutTitle": "Plaćanje",
+    "opening": "Otvaramo sigurno plaćanje…",
+    "checkoutUnavailable": "Plaćanje se nije moglo otvoriti. Pokušaj ponovno sa stranice s kreditima.",
+    "backToCredits": "Natrag na kredite",
+    "verifying": "Potvrđujemo tvoje plaćanje…",
+    "successTitle": "Hvala!",
+    "successText": "{count, plural, one {# kredit je dodan} few {# kredita su dodana} other {# kredita je dodano}} na tvoje stanje.",
+    "pendingText": "Plaćanje je prošlo. Krediti će se pojaviti na tvom stanju za nekoliko minuta.",
+    "verifyError": "Plaćanje trenutačno ne možemo potvrditi. Ako ti je iznos naplaćen, krediti će svejedno stići — provjeri stanje za nekoliko minuta.",
+    "lateHelp": "Na ovoj stranici ne moraš čekati. Ako krediti ne stignu u roku od sat vremena, piši nam i riješit ćemo to.",
+    "contactUs": "Piši nam",
+    "makePuzzle": "Napravi križaljku"
+  },
+  "Contact": {
+    "title": "Piši nam",
+    "subtitle": "Imaš pitanje, ideju ili je nešto pošlo po zlu? Piši nam i odgovorit ćemo ti na e-adresu.",
+    "fullName": "Ime",
+    "email": "E-adresa",
+    "message": "Poruka",
+    "messagePlaceholder": "Kako ti možemo pomoći?",
+    "required": "Ovo polje je obavezno",
+    "invalidEmail": "Ta e-adresa ne izgleda ispravno",
+    "submit": "Pošalji",
+    "sent": "Poruka je poslana",
+    "sentText": "Hvala. Odgovorit ćemo ti na e-adresu čim budemo mogli.",
+    "sendAnother": "Napiši novu poruku",
+    "tooMany": "To je puno poruka. Pokušaj ponovno malo kasnije."
+  },
+  "Consent": {
+    "label": "Privola za kolačiće",
+    "text": "Željeli bismo koristiti kolačiće Google Analyticsa da vidimo kako se stranica koristi. Bez oglasa, bez profiliranja. Dok ne odgovoriš, analitika radi bez kolačića; zatvaranje ove poruke smatra se prihvaćanjem.",
+    "privacy": "Pravila privatnosti",
+    "accept": "Prihvaćam",
+    "decline": "Odbijam",
+    "settings": "Postavke kolačića"
+  },
+  "Content": {
+    "hubTitle": "Vodiči za križaljke",
+    "hubSubtitle": "Kako napraviti križaljku, riješiti je, napisati dobre opise i koristiti križaljke u nastavi: praktični savjeti s primjerima.",
+    "languagesTitle": "Križaljke na drugim jezicima",
+    "languagesSubtitle": "Svaki jezik ovdje ima vlastite riječi i opise, napisane izravno na njemu. Po čemu se koji razlikuje i kako početi.",
+    "breadcrumb": "Navigacijski put",
+    "toc": "Na ovoj stranici",
+    "faqTitle": "Pitanja",
+    "tip": "Savjet",
+    "weak": "Slabije",
+    "strong": "Bolje",
+    "showAnswer": "Prikaži rješenje",
+    "byline": "Autor: <link>{name}</link>",
+    "updated": "Ažurirano <date></date>",
+    "readingTime": "{minutes, plural, one {# min čitanja} few {# min čitanja} other {# min čitanja}}",
+    "relatedTitle": "Još vodiča",
+    "ctaTitle": "Napravi svoju križaljku odmah",
+    "ctaText": "Odaberi temu i težinu, a AI svaki put piše nove riječi i opise. Prva križaljka svaki mjesec je besplatna.",
+    "ctaCrossword": "Napravi križaljku",
+    "ctaScanword": "Napravi skandinavku",
+    "languageCtaTitle": "Napravi križaljku na ovom jeziku",
+    "languageCtaText": "Verzija stranice „{language}” piše svaku riječ i svaki opis izravno na tom jeziku, a na njemu su i svi izbornici."
+  },
+  "Custom": {
+    "hero": {
+      "eyebrow": "Izrada križaljki",
+      "title": "Napravi svoju križaljku, <mark>besplatno</mark>",
+      "subtitle": "Upiši svoje riječi i opise i svaka od njih dobit će mjesto u mreži, na bilo kojem jeziku.",
+      "lede": "Za razred, rođendan, kviz s ekipom ili jezik koji učiš: klasična križaljka ili skandinavka, složena od tvog popisa."
+    },
+    "editor": {
+      "language": "Jezik križaljke",
+      "languageHint": "Jezik tvojih riječi. Može se razlikovati od jezika stranice.",
+      "siteLanguages": "Jezici stranice",
+      "moreLanguages": "Ostali jezici",
+      "otherTag": "Koristi: {name}",
+      "noLanguage": "Nema jezika s tim imenom",
+      "format": "Oblik",
+      "wordsTitle": "Riječi i opisi",
+      "wordsHint": "Od {min} do {max} riječi. Jedna riječ po rješenju, samo slova.",
+      "count": "{count, plural, one {# riječ} few {# riječi} other {# riječi}}",
+      "word": "Riječ",
+      "clue": "Opis",
+      "wordLabel": "Riječ {number}",
+      "clueLabel": "Opis za riječ {number}",
+      "cells": "{count, plural, one {# slovo} few {# slova} other {# slova}}",
+      "removeRow": "Ukloni riječ {number}",
+      "addRow": "Dodaj riječ",
+      "paste": "Zalijepi popis",
+      "upload": "Učitaj datoteku",
+      "new": "Nova križaljka",
+      "saved": "Spremljeno na ovom uređaju",
+      "languageHintLearning": "Jezik koji učiš. Opisi mogu biti na tvom jeziku."
+    },
+    "issues": {
+      "answerMissing": "Upiši riječ za ovaj opis.",
+      "letters": "Jedna riječ, samo slova: bez razmaka, crtica, apostrofa i brojki.",
+      "script": "Koristi slova jezika križaljke.",
+      "tooShort": "Najmanje {min} slova.",
+      "tooLong": "Najviše {max} slova.",
+      "duplicate": "Ova je riječ već na popisu.",
+      "clueMissing": "Sad napiši njezin opis.",
+      "clueTooLong": "Opis može imati najviše {max} znakova.",
+      "clueTooLongScanword": "Opis u skandinavci mora stati u svoje polje: najviše {max} znakova.",
+      "clueHasAnswer": "Opis odaje rješenje.",
+      "tooFew": "Dodaj još {count, plural, one {# riječ} few {# riječi} other {# riječi}} da se može složiti mreža.",
+      "tooMany": "Najviše {max} riječi: ukloni {count, plural, one {# riječ} few {# riječi} other {# riječi}}.",
+      "unconnectable": "Nema nijedno zajedničko slovo s ostalim riječima. Dodaj riječ koja je križa ili je promijeni.",
+      "noFit": "Ova riječ nije stala u mrežu."
+    },
+    "import": {
+      "pasteTitle": "Zalijepi popis riječi",
+      "pasteHelp": "U svakom retku jedna riječ i njezin opis, odvojeni tabulatorom (kad kopiraš iz Excela ili Google tablica), crticom ili dvotočkom.",
+      "pasteLabel": "Tvoj popis",
+      "pastePlaceholder": "planet - Zemlja je jedan od njih\norbita: Putanja oko zvijezde",
+      "fileTitle": "Riječi iz datoteke {file}",
+      "header": "U prvom retku su nazivi stupaca",
+      "found": "{count, plural, =0 {Još nema pronađenih riječi} one {Pronađena je # riječ} few {Pronađene su # riječi} other {Pronađeno je # riječi}}",
+      "rejected": "{count, plural, one {Preskočen je # redak: u njemu nema riječi} few {Preskočena su # retka: u njima nema riječi} other {Preskočeno je # redaka: u njima nema riječi}}",
+      "line": "Redak {line}:",
+      "more": "i još {count}",
+      "add": "{count, plural, =0 {Dodaj riječi} one {Dodaj # riječ} few {Dodaj # riječi} other {Dodaj # riječi}}",
+      "cancel": "Odustani",
+      "added": "{count, plural, one {Dodana je # riječ.} few {Dodane su # riječi.} other {Dodano je # riječi.}}",
+      "skipped": "{count, plural, one {# riječ nije stala: križaljka prima najviše {max} riječi.} few {# riječi nisu stale: križaljka prima najviše {max} riječi.} other {# riječi nije stalo: križaljka prima najviše {max} riječi.}}",
+      "tooLarge": "Ta je datoteka prevelika za popis riječi.",
+      "unsupported": "Učitaj datoteku .csv ili .xlsx.",
+      "unreadable": "Nismo uspjeli pročitati tu datoteku. Spremi je kao .csv ili .xlsx i pokušaj ponovno."
+    },
+    "extras": {
+      "title": "Naslov i dodaci",
+      "puzzleTitle": "Naslov",
+      "titlePlaceholder": "Naš izlet na more",
+      "instructions": "Upute",
+      "instructionsPlaceholder": "Svako je rješenje pojam iz ovotjedne lekcije.",
+      "wordBank": "Popis riječi",
+      "wordBankHint": "Ispiši rješenja ispod križaljke, da bude lakše.",
+      "answerKey": "Rješenja",
+      "answerKeyHint": "Dodaj u PDF stranicu s riješenom mrežom.",
+      "help": "Dopusti rješavačima provjeru i otkrivanje",
+      "helpHint": "Za njih je besplatno. Vrijedi kad podijeliš križaljku.",
+      "message": "Poruka nakon rješavanja",
+      "messagePlaceholder": "Sretan rođendan, Ana!",
+      "messageNote": "Može je pročitati svatko tko pogleda kod stranice, zato u nju ne stavljaj tajne.",
+      "messagePlaceholderGift": "Sretan rođendan, Ana! Tvoj poklon skriven je iza kauča."
+    },
+    "preview": {
+      "title": "Tvoja mreža",
+      "hint": "S upisanim rješenjima, onako kako je vidiš samo ti.",
+      "build": "Složi mrežu",
+      "rebuild": "Složi ponovno",
+      "shuffle": "Promiješaj",
+      "building": "Uklapamo tvoje riječi…",
+      "empty": "Dodaj najmanje {min} riječi s opisima, a zatim složi mrežu.",
+      "notReady": "Ispravi označene retke, a zatim složi mrežu.",
+      "unconnectable": "{count, plural, one {# riječ nema nijedno zajedničko slovo s ostalima, pa se ne može} few {# riječi nemaju nijedno zajedničko slovo s ostalima, pa se ne mogu} other {# riječi nema nijedno zajedničko slovo s ostalima, pa se ne mogu}} uklopiti ni u jednu mrežu. Dodaj riječ koja ih povezuje s ostalima ili promijeni označene.",
+      "stale": "Riječi su se promijenile otkako je ova mreža složena.",
+      "size": "{words, plural, one {# riječ} few {# riječi} other {# riječi}} · {width} × {height}",
+      "label": "Tvoja križaljka s upisanim rješenjima",
+      "noFit": "Ove riječi nisu stale: {words}.",
+      "noFitHintClassic": "Probaj Promiješaj, dodaj riječ koja ih povezuje s ostalima ili ukloni jednu.",
+      "noFitHintScanword": "Probaj Promiješaj, dodaj riječ koja ih povezuje ili prijeđi na klasičnu križaljku: skandinavka ispred svake riječi treba polje za opis.",
+      "publish": "Objavi",
+      "publishAgain": "Objavi ponovno",
+      "published": "Objavljeno · verzija {version}",
+      "behind": "Promijenjeno nakon objave. Objavi ponovno da ažuriraš stranicu: poveznica ostaje ista.",
+      "share": "Podijeli",
+      "results": "Rezultati",
+      "open": "Otvori stranicu"
+    },
+    "projects": {
+      "title": "Tvoje križaljke",
+      "hint": "Spremljeno u ovom pregledniku na ovom uređaju.",
+      "untitled": "Križaljka bez naslova",
+      "meta": "{words, plural, one {# riječ} few {# riječi} other {# riječi}} · {format} · {language}",
+      "edited": "Uređeno {date}",
+      "delete": "Izbriši „{title}”",
+      "deleteTitle": "Izbrisati ovu križaljku?",
+      "deleteText": "Križaljka „{title}” bit će trajno uklonjena s ovog uređaja.",
+      "cancel": "Zadrži je",
+      "confirmDelete": "Izbriši",
+      "missing": "Ove križaljke nema na ovom uređaju. Projekti ostaju u pregledniku u kojem su napravljeni.",
+      "startNew": "Započni novu križaljku",
+      "hintAccount": "Spremljeno na tvom računu: na svakom uređaju na kojem se prijaviš.",
+      "deleteTextAccount": "Križaljka „{title}” bit će trajno uklonjena s tvog računa i sa svih uređaja.",
+      "missingAccount": "Ove križaljke nema ni na tvom računu ni na ovom uređaju. Možda je izbrisana na nekom drugom uređaju."
+    },
+    "how": {
+      "title": "Kako funkcionira",
+      "step1Title": "Odaberi jezik i oblik",
+      "step1": "Jezik križaljke može se razlikovati od jezika stranice. Odaberi klasičnu križaljku ili skandinavku.",
+      "step2Title": "Dodaj riječi i opise",
+      "step2": "Upiši ih, zalijepi popis ili učitaj CSV ili Excel datoteku: od 5 do 50 riječi.",
+      "step3Title": "Složi mrežu",
+      "step3": "Svaka riječ dobiva svoje mjesto. Miješaj dok ti se raspored ne svidi.",
+      "step4Title": "Dovrši je",
+      "step4": "Dodaj naslov, upute, popis riječi i poruku za onoga tko je riješi."
+    },
+    "faqTitle": "Pitanja o izradi križaljki",
+    "faq1Question": "Na kojim jezicima mogu napisati križaljku?",
+    "faq1Answer": "Na bilo kojem. Jezici stranice zadržavaju svoja pravopisna pravila (u hrvatskom dž, lj i nj zauzimaju po jedno polje, a u armenskom isto vrijedi za ու), a svaki drugi jezik dijeli se na slova točno onako kako se piše. Odaberi ga pod „Jezik križaljke”.",
+    "faq2Question": "Zašto jedna od mojih riječi ne stane?",
+    "faq2Answer": "Riječi se u mreži moraju križati, pa svaka treba barem jedno slovo zajedničko s nekom drugom. Dodaj riječ koja je povezuje s ostalima, pritisni Promiješaj ili prijeđi na klasičnu križaljku: skandinavka uz to ispred svake riječi treba mjesto za polje s opisom.",
+    "faq3Question": "Gdje se spremaju moje križaljke?",
+    "faq3Answer": "U ovom pregledniku, dok pišeš, a nakon prijave i na tvom računu, pa se pojavljuju i na tvojim drugim uređajima. Križaljke napravljene prije prijave prelaze na račun.",
+    "faq4Question": "Može li rješenje imati razmak ili crticu?",
+    "faq4Answer": "Ne može: svako rješenje je jedna riječ od slova, jer u svako polje ide jedno slovo. Spoji izraz u jednu riječ (DOBROJUTRO) ili radije odaberi jednu riječ.",
+    "print": {
+      "description": "PDF za ispis ili slanje, otvara se u novoj kartici. Izrada i uređivanje ostaju besplatni.",
+      "cost": "Ispis: {count, plural, one {# kredit} few {# kredita} other {# kredita}}",
+      "retryFree": "Već plaćeno: prošli ispis nije dovršen, pa je ovaj besplatan.",
+      "unsupported": "Ova se slova još ne mogu ispisati: {letters}. Križaljku i dalje možeš izrađivati i uređivati.",
+      "footer": "Napravi svoju križaljku: {url}"
+    },
+    "faq5Question": "Koliko stoji izrada križaljke?",
+    "faq5Answer": "Izrada, uređivanje i slaganje mreže su besplatni. Svaki ispis u PDF i svaka objava (stranica koju drugi rješavaju online) stoji 5 kredita, pa 11 besplatnih kredita koje dobivaš svaki mjesec pokriva dva ispisa ili objave.",
+    "publish": {
+      "title": "Objavi svoju križaljku",
+      "titleAgain": "Ažuriraj objavljenu križaljku",
+      "description": "Stranica koju svatko s poveznicom može rješavati, na mobitelu ili računalu. Kad kasnije ponovno objaviš, poveznica ostaje ista.",
+      "descriptionAgain": "Stranica na istoj poveznici dobiva tvoje izmjene. Tko je bio na pola, kreće ispočetka.",
+      "helpHint": "Za rješavače besplatno. Ako je isključeno, nema provjere ni otkrivanja.",
+      "visible": "Rješenja i tvoja poruka putuju sa stranicom, kao kod svake križaljke na internetu: tko pročita kod stranice, može ih pronaći.",
+      "cost": "Objava: {count, plural, one {# kredit} few {# kredita} other {# kredita}}",
+      "cancel": "Odustani",
+      "confirm": "Objavi",
+      "confirmAgain": "Objavi ponovno",
+      "notYours": "Ova je stranica objavljena s drugog uređaja ili računa, pa se odavde ne može ažurirati. Ako sad objaviš, nastat će nova stranica s vlastitom poveznicom."
+    },
+    "results": {
+      "title": "Rezultati",
+      "started": "Započeto",
+      "solved": "Riješeno",
+      "empty": "Još je nitko nije riješio. Podijeli poveznicu!",
+      "earlier": "{count, plural, one {# rješavanje} few {# rješavanja} other {# rješavanja}} ranijih verzija",
+      "name": "Ime",
+      "time": "Vrijeme",
+      "anonymous": "Bez imena",
+      "helped": "uz pomoć",
+      "refresh": "Osvježi",
+      "loading": "Učitavamo rezultate…"
+    },
+    "play": {
+      "kind": "{format, select, scanword {Skandinavka} other {Križaljka}} · {count, plural, one {# riječ} few {# riječi} other {# riječi}}",
+      "language": "Jezik: {language}",
+      "start": "Igraj",
+      "continue": "Nastavi",
+      "reopen": "Pogledaj riješenu mrežu",
+      "share": "Podijeli",
+      "helpOn": "U ovoj su križaljci provjera i otkrivanje besplatni.",
+      "helpOff": "Ovdje nema provjere ni otkrivanja: samo ti i opisi.",
+      "updated": "Križaljka je u međuvremenu ažurirana, pa kreće ispočetka.",
+      "back": "Natrag na stranicu križaljke",
+      "gridLabel": "Prazna mreža, {width} × {height} polja",
+      "makeOwnTitle": "Napravi svoju križaljku",
+      "makeOwnText": "Tvoje riječi, tvoji opisi, bilo koji jezik. Izrada je besplatna, a za nekoliko minuta možeš je ispisati ili podijeliti.",
+      "makeOwnCta": "Napravi križaljku",
+      "messageTitle": "Poruka od autora",
+      "nameLabel": "Tvoje ime za autorove rezultate (nije obavezno)",
+      "namePlaceholder": "Tvoje ime",
+      "nameSave": "Dodaj moje ime",
+      "nameSaved": "Gotovo: autor će vidjeti tvoje ime i vrijeme.",
+      "shareText": "Možeš li riješiti ovu križaljku?",
+      "shareTextTitled": "Možeš li riješiti „{title}”?"
+    },
+    "report": {
+      "open": "Prijavi ovu križaljku",
+      "title": "Što nije u redu s ovom križaljkom?",
+      "reasons": {
+        "spam": "Spam je ili reklama",
+        "personal": "Otkriva nečije osobne podatke"
+      },
+      "thanks": "Hvala! Pogledat ćemo je."
+    },
+    "listing": {
+      "label": "Javno",
+      "hint": "Javne križaljke mogu se pojaviti u galeriji i u rezultatima pretraživanja. Poveznica radi u oba slučaja.",
+      "signIn": "Želiš je u galeriji javnih križaljki?",
+      "signInCta": "Prijavi se",
+      "listed": "U galeriji je.",
+      "galleryLink": "Pogledaj galeriju",
+      "unlisted": "Uklonjena je iz galerije nakon prijava. Poveznica i dalje radi.",
+      "verify": "Potvrdi e-adresu i križaljka može ući u galeriju.",
+      "words": "Galerija prima križaljke od najmanje {min} riječi.",
+      "reported": "Netko ju je prijavio, pa čeka dok je ne pregledamo.",
+      "solves": "U galeriju ulazi kad ovu verziju {min, plural, one {riješi # osoba} few {riješe # osobe} other {riješi # osoba}} (dosad: {count})."
+    },
+    "gallery": {
+      "eyebrow": "Galerija",
+      "title": "Križaljke koje su složili igrači",
+      "intro": "Javne križaljke napravljene našim alatom, na svim jezicima. Odaberi jednu i riješi je u pregledniku, besplatno.",
+      "here": "Na hrvatskom",
+      "empty": "Još nema javnih križaljki na hrvatskom. Napravi jednu, učini je javnom i možda bude prva.",
+      "other": "Na drugim jezicima",
+      "solves": "{count, plural, one {Riješena # put} few {Riješena # puta} other {Riješena # puta}}",
+      "cta": "Pogledaj križaljke drugih igrača"
+    },
+    "useCases": {
+      "title": "Ideje za početak",
+      "subtitle": "Isti alat, prilagođen za razred, za djecu, za poklon ili za novi jezik, svaki s primjerom za početak.",
+      "sampleCta": "Počni s ovim riječima",
+      "sampleGridLabel": "Primjer križaljke: {title}",
+      "sampleScanwordNote": "U skandinavci su opisi u samoj mreži: svako osjenčano polje sadrži opis, a njegova strelica pokazuje na rješenje.",
+      "moreTitle": "Drugi načini korištenja",
+      "toMaker": "Otvori alat za izradu križaljki"
+    }
+  },
+  "CustomUseCases": {
+    "teachers": {
+      "metaTitle": "Izrada križaljki za učitelje, besplatno, s rješenjima",
+      "metaDescription": "Napravi križaljku za razred od vlastitog popisa pojmova: PDF za ispis s rješenjima i popisom riječi ili poveznica koju učenici rješavaju online.",
+      "cardTitle": "Za učitelje",
+      "cardText": "Ovotjedni pojmovi, listić za ispis i rješenja.",
+      "hero": {
+        "eyebrow": "Izrada križaljki za učitelje",
+        "title": "Pretvori ovotjedne pojmove u <mark>križaljku za razred</mark>",
+        "subtitle": "Zalijepi popis pojmova s opisom za svaki, a zatim ispiši radni listić s rješenjima ili pošalji poveznicu.",
+        "lede": "Kreće kao klasična križaljka s uključenim rješenjima i popisom riječi, a provjera je za rješavače isključena. Sve to možeš promijeniti. Jednako dobro dođe instruktorima, roditeljima i svima koji vode kviz."
+      },
+      "sampleTitle": "Križaljka složena za sat",
+      "sampleText": "Deset pojmova sa sata prirode, s opisima kakve bi napisao učitelj. Počni s njima i zamijeni ih svojima.",
+      "whyTitle": "Zašto funkcionira u razredu",
+      "why1Title": "Tvoje riječi, tvoji opisi",
+      "why1": "Učenici vježbaju upravo pojmove s tvog sata, opisane tvojim riječima, a ne nasumičan popis.",
+      "why2Title": "Ispiši je ili podijeli",
+      "why2": "PDF s mrežom, opisima, popisom riječi i stranicom s rješenjima ili poveznica koju svaki učenik rješava na mobitelu ili računalu.",
+      "why3Title": "Bilo koji predmet, bilo koji jezik",
+      "why3": "Pojmovi iz prirode, povijesne osobe, rječnik stranog jezika: radi svaki jezik i svako pismo, s 5 do 50 riječi.",
+      "faq1Question": "Mogu li ispisati križaljku s rješenjima?",
+      "faq1Answer": "Možeš. PDF sadrži mrežu i opise za učenike i, kad su rješenja uključena (na ovoj stranici jesu), posljednju stranicu s riješenom mrežom. Ispis stoji 5 kredita; 11 besplatnih kredita mjesečno pokriva dva ispisa.",
+      "faq2Question": "Koliko riječi treba imati križaljka za razred?",
+      "faq2Answer": "Za većinu sati odgovara između 10 i 20: dovoljno za vježbu, a dovoljno kratko da se riješi na satu. Alat prima od 5 do 50 riječi, a duge se riječi lakše križaju od kratkih.",
+      "faq3Question": "Mogu li je učenici rješavati online?",
+      "faq3Answer": "Mogu: objavi je i podijeli poveznicu. Učenici je rješavaju u pregledniku bez računa, a ti vidiš njihova imena i vremena. Provjera i otkrivanje na ovoj su stranici isprva isključeni, da rad bude samo njihov; možeš ih uključiti.",
+      "faq4Question": "Mogu li križaljku ponovno upotrijebiti iduće godine?",
+      "faq4Answer": "Tvoje križaljke spremaju se dok pišeš, u ovom pregledniku, a nakon prijave i na tvom računu. Otvori jednu, promijeni nekoliko riječi i ponovno je ispiši ili objavi."
+    },
+    "kids": {
+      "metaTitle": "Izrada križaljki za djecu: lagane, od tvojih riječi",
+      "metaDescription": "Napravi laganu križaljku za djecu od riječi koje znaju: imena, ljubimci, omiljene životinje ili riječi iz diktata. Izrada je besplatna; ispiši je ili igraj na mobitelu.",
+      "cardTitle": "Za djecu",
+      "cardText": "Lagane križaljke od riječi koje dijete zna, s popisom riječi kao pomoći.",
+      "hero": {
+        "eyebrow": "Križaljke za djecu",
+        "title": "Lagana križaljka od <mark>riječi koje znaju</mark>",
+        "subtitle": "Imena prijatelja, kućni ljubimac, riječi iz ovotjednog diktata: upiši ih, svaku s jednostavnim opisom.",
+        "lede": "Kreće kao klasična križaljka s uključenim popisom riječi, da mali rješavači mogu birati s popisa, a provjera i otkrivanje su dopušteni. Dobrodošli su i odrasli koji vole laganu križaljku."
+      },
+      "sampleTitle": "Križaljka za male rješavače",
+      "sampleText": "Deset životinja s opisima koje dijete može samo pročitati. Uzmi ih kakve jesu ili ih zamijeni svojima.",
+      "whyTitle": "Zašto je djeca vole",
+      "why1Title": "Riječi iz njihova svijeta",
+      "why1": "Križaljka o vlastitoj obitelji, razredu ili omiljenim stvarima mnogo je zabavnija od one o neznancima.",
+      "why2Title": "Pomoć kad zatreba",
+      "why2": "Popis riječi sadrži sva rješenja, a na podijeljenoj poveznici djeca mogu besplatno provjeriti slovo ili otkriti riječ.",
+      "why3Title": "Na papiru ili na tabletu",
+      "why3": "Ispiši je za put autom ili kišno poslijepodne ili pošalji poveznicu za igru na mobitelu ili tabletu.",
+      "faq1Question": "Za koju je dob?",
+      "faq1Answer": "Za svako dijete koje čita kratke riječi, otprilike od šeste godine. Za najmlađe koristi kratke, poznate riječi i jednostavne opise, a duže riječi dodaj kako rastu.",
+      "faq2Question": "Kako da bude lakša?",
+      "faq2Answer": "Manje riječi (8 do 12), kratki opisi, uključen popis riječi te dopuštena provjera i otkrivanje. Klasična križaljka lakše se čita od skandinavke.",
+      "faq3Question": "Trebaju li djeca račun za igru?",
+      "faq3Answer": "Ne trebaju. Svatko s poveznicom igra u pregledniku, besplatno i bez registracije.",
+      "faq4Question": "Mogu li u križaljku staviti djetetovo ime?",
+      "faq4Answer": "Možeš, ali rješenja i poruke može pročitati svatko s poveznicom, zato prezimena, adrese i nazive škola ne stavljaj u križaljku koju dijeliš."
+    },
+    "gifts": {
+      "metaTitle": "Rođendanska križaljka: osobni poklon od riječi",
+      "metaDescription": "Napravi osobnu križaljku za rođendan, godišnjicu ili zabavu, punu uspomena i internih šala, s porukom koja se pojavi kad je riješena.",
+      "cardTitle": "Za poklone i zabave",
+      "cardText": "Uspomene i interne šale, s porukom koja se pojavi kad je riješena.",
+      "hero": {
+        "eyebrow": "Križaljka kao poklon",
+        "title": "Križaljka o <mark>nekome koga voliš</mark>",
+        "subtitle": "Ispuni je zajedničkim uspomenama, nadimcima i internim šalama i ostavi poruku koja se pojavi u trenutku kad je riješena.",
+        "lede": "Za rođendane, godišnjice, vjenčanja, oproštaj na poslu ili lov na blago. Polje za poruku otvoreno je od početka: napiši što će tvoja osoba vidjeti na kraju."
+      },
+      "sampleTitle": "Rođendanska skandinavka",
+      "sampleText": "Rođendanska skandinavka čija poruka rješavača vodi do pravog poklona. Počni s njom i prilagodi je svojoj osobi.",
+      "whyTitle": "Zašto je to dobar poklon",
+      "why1Title": "Nitko drugi je ne bi složio",
+      "why1": "Opisi poput „Gdje smo se upoznali” ili „Tvoj prvi auto” čine križaljku kakvu nitko drugi ne bi mogao napraviti.",
+      "why2Title": "Iznenađenje na kraju",
+      "why2": "Poruka se pojavi kad se upiše posljednje slovo: rođendanska čestitka, zagonetka ili mjesto gdje je skriven poklon.",
+      "why3Title": "Zamotaj je ili pošalji",
+      "why3": "Ispiši je za čestitku ili okvir ili pošalji poveznicu koju će riješiti na mobitelu, gdje god bili.",
+      "faq1Question": "Mogu li dodati poruku koja se pojavi kad je križaljka riješena?",
+      "faq1Answer": "Možeš: napiši je pod „Poruka nakon rješavanja”. Pojavljuje se na podijeljenoj stranici kad je križaljka riješena. Putuje zajedno sa stranicom, pa nije tajna za onoga tko pročita kod stranice.",
+      "faq2Question": "Kakvi su opisi dobri za osobnu križaljku?",
+      "faq2Answer": "Trenuci koje znate samo vas dvoje: mjesta, nadimci, omiljeno jelo, ime ljubimca. Ubaci i nekoliko laganih da rješavač lakše krene.",
+      "faq3Question": "Mogu li je ispisati za čestitku?",
+      "faq3Answer": "Možeš, kao PDF s mrežom i opisima, a po želji i sa stranicom rješenja. Ispis stoji 5 kredita; besplatni krediti svaki mjesec pokrivaju dva ispisa ili poveznice.",
+      "faq4Question": "Može li je na zabavi rješavati cijela ekipa?",
+      "faq4Answer": "Podijeli poveznicu i svatko igra na svom mobitelu, a ti vidiš tko je završio i koliko brzo. Ili ispiši primjerke pa se natječite na papiru."
+    },
+    "learners": {
+      "metaTitle": "Izrada križaljki za učenje stranih riječi",
+      "metaDescription": "Napravi križaljku s riječima jezika koji učiš: rješenja na engleskom, njemačkom, talijanskom ili bilo kojem drugom jeziku, opisi na hrvatskom. Izrada je besplatna.",
+      "cardTitle": "Za učenje jezika",
+      "cardText": "Nove riječi na jeziku koji učiš, s opisima na tvom.",
+      "hero": {
+        "eyebrow": "Križaljke za učenje riječi",
+        "title": "Uči nove riječi uz <mark>križaljku koju sam složiš</mark>",
+        "subtitle": "Rješenja na jeziku koji učiš, opisi na tvom ili na tom jeziku. Radi svaki jezik i svako pismo.",
+        "lede": "Najprije odaberi jezik križaljke: može biti bilo koji jezik, ne samo jezici stranice. Popis riječi te provjera i otkrivanje isprva su uključeni, pa svaka pogreška postaje vježba. Za učenike, nastavnike i samouke."
+      },
+      "sampleTitle": "Križaljka za učenje riječi",
+      "sampleText": "Deset engleskih riječi o hrani s opisima na hrvatskom. Počni s njima ili upiši riječi iz svog tečaja.",
+      "whyTitle": "Zašto riječi bolje ostaju u glavi",
+      "why1Title": "Prisjećanje, a ne samo prepoznavanje",
+      "why1": "Kad riječ prema njezinu značenju upisuješ slovo po slovo, pravopis zapamtiš mnogo bolje nego kad je samo prekrižiš na popisu.",
+      "why2Title": "Bilo koji jezik, bilo koje pismo",
+      "why2": "Naglasci, ćirilica, arapsko pismo, devanagari, japanska kana: slova se broje onako kako ih jezik piše.",
+      "why3Title": "Razmjenjuj križaljke s partnerom",
+      "why3": "Napravi križaljku za kolegu iz razreda ili partnera za učenje jezika i riješi njegovu. Podijeli je poveznicom.",
+      "faq1Question": "Mogu li opisi biti na drugom jeziku od rješenja?",
+      "faq1Answer": "Mogu. Rješenja moraju biti na jeziku križaljke, a opisi mogu biti na bilo kojem jeziku. Prevođenje s tvog jezika na novi klasična je vježba.",
+      "faq2Question": "Na kojim jezicima mogu napraviti križaljku?",
+      "faq2Answer": "Na bilo kojem. Svaki od {languageCount} jezika stranice zadržava svoja pravopisna pravila, a svaki drugi jezik dijeli se na slova onako kako se piše. Odaberi ga pod „Jezik križaljke”.",
+      "faq3Question": "Kako upisati slova kojih nema na mojoj tipkovnici?",
+      "faq3Answer": "Dodaj tipkovnicu za taj jezik na mobitelu ili računalu. Kad rješavaš podijeljenu križaljku na jeziku za koji stranica nema tipkovnicu, polje za upis otvara tipkovnicu tvog uređaja.",
+      "faq4Question": "Što staviti u križaljku za učenje riječi?",
+      "faq4Answer": "Riječi iz jedne lekcije ili teme, njih 10 do 20, svaku kao jednu riječ bez razmaka. Miješaj duljine: duge riječi lakše se križaju."
+    }
+  },
+  "MakeModes": {
+    "label": "Kako napraviti križaljku",
+    "ai": "AI bira riječi",
+    "own": "Koristi moje riječi"
+  }
+}

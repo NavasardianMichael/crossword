@@ -10,11 +10,11 @@ import { isLocale, LOCALES } from '@constants/puzzle'
  * `Intl.DisplayNames`, never from here.
  */
 export const MORE_LANGUAGE_TAGS = [
-  'tr', 'af', 'sq', 'am', 'ast', 'az', 'eu', 'be', 'bs', 'br', 'bg', 'my', 'ca', 'ceb', 'ckb', 'co', 'hr',
+  'tr', 'af', 'sq', 'am', 'ast', 'az', 'eu', 'be', 'bs', 'br', 'my', 'ca', 'ceb', 'ckb', 'co',
   'dv', 'eo', 'et', 'fo', 'fy', 'gl', 'ka', 'gu', 'ht', 'ha', 'haw', 'hmn', 'is', 'ig', 'ga',
   'jv', 'kn', 'kk', 'km', 'rw', 'ky', 'lo', 'la', 'lv', 'ln', 'lt', 'lb', 'mk', 'mg', 'ml', 'mt', 'mi', 'mn',
   'ne', 'nn', 'oc', 'or', 'om', 'ps', 'pa', 'qu', 'sm', 'sa', 'gd', 'sr-Cyrl', 'sr-Latn', 'st', 'sn',
-  'sd', 'si', 'sk', 'sl', 'so', 'su', 'tg', 'tt', 'te', 'bo', 'ti', 'tn', 'tk', 'ug', 'uz', 'cy', 'wo', 'xh',
+  'sd', 'si', 'sl', 'so', 'su', 'tg', 'tt', 'te', 'bo', 'ti', 'tn', 'tk', 'ug', 'uz', 'cy', 'wo', 'xh',
   'yi', 'yo', 'zu', 'zh-Hant', 'pt-BR', 'es-419', 'fr-CA', 'en-GB', 'ku', 'as', 'ks', 'lg', 'ak', 'ee', 'ff',
   'nso', 'se', 'kw', 'gv', 'sc', 'rm', 'fur', 'sat', 'mni', 'kok', 'mai', 'doi',
 ] as const

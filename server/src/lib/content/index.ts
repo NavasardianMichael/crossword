@@ -1,4 +1,5 @@
 import { AR_CONTENT } from './ar.js'
+import { BG_CONTENT } from './bg.js'
 import { BN_CONTENT } from './bn.js'
 import { CS_CONTENT } from './cs.js'
 import { DA_CONTENT } from './da.js'
@@ -12,6 +13,7 @@ import { FIL_CONTENT } from './fil.js'
 import { FR_CONTENT } from './fr.js'
 import { HE_CONTENT } from './he.js'
 import { HI_CONTENT } from './hi.js'
+import { HR_CONTENT } from './hr.js'
 import { HU_CONTENT } from './hu.js'
 import { HY_CONTENT } from './hy.js'
 import { ID_CONTENT } from './id.js'
@@ -26,6 +28,7 @@ import { PL_CONTENT } from './pl.js'
 import { PT_CONTENT } from './pt.js'
 import { RO_CONTENT } from './ro.js'
 import { RU_CONTENT } from './ru.js'
+import { SK_CONTENT } from './sk.js'
 import { SV_CONTENT } from './sv.js'
 import { SW_CONTENT } from './sw.js'
 import { TA_CONTENT } from './ta.js'
@@ -75,4 +78,7 @@ export const LOCALE_CONTENT: Record<Locale, LocaleContent> = {
   fi: FI_CONTENT,
   da: DA_CONTENT,
   nb: NB_CONTENT,
+  sk: SK_CONTENT,
+  bg: BG_CONTENT,
+  hr: HR_CONTENT,
 }

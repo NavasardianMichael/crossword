@@ -8,7 +8,8 @@ import { isLocale, type Locale } from './puzzle'
  * - Latin crosswords that ignore accents (Spanish `ñ` kept, German `äöü` kept, `ß` written `ss`)
  *   fold the marks. Polish, Czech, Hungarian, Romanian, Swedish, Finnish and Vietnamese keep theirs;
  *   Danish and Norwegian keep `æøå` and fold any other accent.
- * - Dutch `ij` is one cell. Greek tonos is dropped and final `ς` is `σ`.
+ * - Dutch `ij` and Croatian `dž`, `lj`, `nj` are one cell. Greek tonos is dropped and final `ς` is `σ`.
+ * - Bulgarian `ѝ` is `и`. Slovak keeps every mark; its `ch` is two cells, as Czech's is.
  * - Hindi, Marathi, Bengali, Tamil and Thai cells are Unicode grapheme clusters, so a vowel
  *   sign shares its consonant's cell. Chinese is one Han character per cell; Korean is one
  *   Hangul syllable, typed as jamo. Japanese answers are hiragana.
@@ -63,6 +64,9 @@ export const ALPHABETS: Record<Locale, readonly string[]> = {
   fi: LETTERS('abcdefghijklmnopqrstuvwxyzåäö'),
   da: LETTERS('abcdefghijklmnopqrstuvwxyzæøå'),
   nb: LETTERS('abcdefghijklmnopqrstuvwxyzæøå'),
+  sk: LETTERS('aáäbcčdďeéfghiíjklĺľmnňoóôpqrŕsštťuúvwxyýzž'),
+  bg: LETTERS('абвгдежзийклмнопрстуфхцчшщъьюя'),
+  hr: [...LETTERS('abcčćdđefghijklmnoprsštuvzž'), 'dž', 'lj', 'nj'],
 }
 
 /**
@@ -120,6 +124,9 @@ const TOKENS: Record<Locale, ReadonlySet<string>> = {
   fi: new Set(ALPHABETS.fi),
   da: new Set(ALPHABETS.da),
   nb: new Set(ALPHABETS.nb),
+  sk: new Set(ALPHABETS.sk),
+  bg: new Set(ALPHABETS.bg),
+  hr: new Set(ALPHABETS.hr),
 }
 
 /**
@@ -181,6 +188,9 @@ const CLUE_PIECES: Record<Locale, readonly CluePiece[]> = {
   fi: ['latin'],
   da: ['latin'],
   nb: ['latin'],
+  sk: ['latin'],
+  bg: ['cyrillic'],
+  hr: ['latin'],
 }
 
 const characterClass = (pieces: readonly CluePiece[]): RegExp =>
@@ -224,6 +234,9 @@ export const SCRIPTS: Record<Locale, RegExp> = {
   fi: characterClass(CLUE_PIECES.fi),
   da: characterClass(CLUE_PIECES.da),
   nb: characterClass(CLUE_PIECES.nb),
+  sk: characterClass(CLUE_PIECES.sk),
+  bg: characterClass(CLUE_PIECES.bg),
+  hr: characterClass(CLUE_PIECES.hr),
 }
 
 const ALL_PIECES = Object.keys(CLUE_PIECE) as CluePiece[]
@@ -266,6 +279,9 @@ export const CLUE_FOREIGN: Record<Locale, RegExp> = {
   fi: characterClass(ALL_PIECES.filter((piece) => !CLUE_PIECES.fi.includes(piece))),
   da: characterClass(ALL_PIECES.filter((piece) => !CLUE_PIECES.da.includes(piece))),
   nb: characterClass(ALL_PIECES.filter((piece) => !CLUE_PIECES.nb.includes(piece))),
+  sk: characterClass(ALL_PIECES.filter((piece) => !CLUE_PIECES.sk.includes(piece))),
+  bg: characterClass(ALL_PIECES.filter((piece) => !CLUE_PIECES.bg.includes(piece))),
+  hr: characterClass(ALL_PIECES.filter((piece) => !CLUE_PIECES.hr.includes(piece))),
 }
 
 /**
@@ -339,6 +355,16 @@ const GREEK_TONE: Record<string, string> = {
 /** Danish and Norwegian keep `æ ø å`; an accent elsewhere (allé, idé, fôr) is printed as the plain letter. */
 const NORDIC_ACCENTS: Record<string, string> = { é: 'e', è: 'e', ê: 'e', ó: 'o', ò: 'o', ô: 'o', à: 'a', á: 'a', ü: 'u' }
 
+/** Croatian digraphs typed as one compatibility character. */
+const CROATIAN_DIGRAPHS: Record<string, string> = { ǆ: 'dž', ǅ: 'dž', ǉ: 'lj', ǈ: 'lj', ǌ: 'nj', ǋ: 'nj' }
+
+/**
+ * Croatian words whose `dž` or `nj` are two letters across a prefix (`pod|župan`, `in|jekcija`):
+ * one-cell rules would split them wrongly, so they are not grid words. Dropping a rare real
+ * `dž` word (`odžak`) is the safe side.
+ */
+const CROATIAN_SPLIT = /^(?:iz|is|ne)?(?:pod|nad|pred|od)ž|injek|konjunk|konjug|vanjezi/
+
 const ALEF: Record<string, string> = { أ: 'ا', إ: 'ا', آ: 'ا', ٱ: 'ا', ؤ: 'و', ئ: 'ي' }
 
 const CHO = LETTERS('ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ')
@@ -386,6 +412,8 @@ const foldWord = (word: string, locale: Locale): string => {
   if (locale === 'el') word = mapChars(word, GREEK_TONE).replaceAll('ς', 'σ')
   if (locale === 'ro') word = word.replaceAll('ş', 'ș').replaceAll('ţ', 'ț')
   if (locale === 'da' || locale === 'nb') word = mapChars(word, NORDIC_ACCENTS)
+  if (locale === 'bg') word = word.replaceAll('ѝ', 'и').replaceAll('ѐ', 'е')
+  if (locale === 'hr') word = mapChars(word, CROATIAN_DIGRAPHS)
   if (locale === 'ar' || locale === 'fa' || locale === 'ur') {
     word = mapChars(word.replace(/[\u064B-\u065F\u0670\u0640]/g, ''), ALEF)
     if (locale === 'fa') word = mapChars(word, { ي: 'ی', ك: 'ک', ى: 'ی', ة: 'ه' })
@@ -439,16 +467,24 @@ const lettersOnly = (word: string, locale: Locale): boolean => {
   return /^[\p{L}]+$/u.test(word)
 }
 
-/** Splits a normalized word into cell tokens. Armenian `ու` and Dutch `ij` are one token each. */
+/** Two letters that fill one cell. */
+const PAIR_CELLS: Partial<Record<Locale, ReadonlySet<string>>> = {
+  hy: new Set(['ու']),
+  nl: new Set(['ij']),
+  hr: new Set(['dž', 'lj', 'nj']),
+}
+
+/** Splits a normalized word into cell tokens. Armenian `ու`, Dutch `ij` and Croatian `dž lj nj` are one token each. */
 export const toCells = (word: string, locale: Locale): string[] => {
   if (GRAPHEME_LOCALES.has(locale)) return graphemesOf(word, locale)
   const chars = [...word]
-  if (locale !== 'hy' && locale !== 'nl') return chars
+  const pairs = PAIR_CELLS[locale]
+  if (!pairs) return chars
   const cells: string[] = []
   for (let i = 0; i < chars.length; i++) {
-    const pair = locale === 'hy' ? chars[i] === 'ո' && chars[i + 1] === 'ւ' : chars[i] === 'i' && chars[i + 1] === 'j'
-    if (pair) {
-      cells.push(locale === 'hy' ? 'ու' : 'ij')
+    const pair = chars[i]! + (chars[i + 1] ?? '')
+    if (pairs.has(pair)) {
+      cells.push(pair)
       i++
     } else {
       cells.push(chars[i]!)
@@ -469,6 +505,7 @@ export const normalizeWord = (raw: string, locale: Locale): string | null => {
     word = word.replaceAll('եւ', 'և')
     if (word.replaceAll('ու', '').includes('ւ')) return null
   }
+  if (locale === 'hr' && CROATIAN_SPLIT.test(word)) return null
 
   if (!lettersOnly(word, locale)) return null
   const cells = toCells(word, locale)
@@ -498,7 +535,7 @@ export const foldTyped = (key: string, locale: Locale): string | null => {
 
 /**
  * A keystroke that completes the token in the previous cell instead of filling a new one:
- * Armenian `ո` then `ւ`, Dutch `i` then `j`, a vowel sign on a consonant, jamo building a syllable.
+ * Armenian `ո` then `ւ`, Dutch `i` then `j`, Croatian `n` then `j`, a vowel sign on a consonant, jamo building a syllable.
  */
 export const mergeTyped = (previous: string, key: string, locale: Locale): string | null => {
   const typed = key.normalize('NFC').toLocaleLowerCase(locale)

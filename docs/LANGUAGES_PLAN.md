@@ -54,8 +54,8 @@ count once the three phases are done (`grep -rn` the number words in `src/conten
 | Phase | Languages | State |
 |---|---|---|
 | 1 | `fi`, `da`, `nb` | done 2026-12-12: everything in Scope; 163/153/150 hand-written + 500 Claude-written words each |
-| 2 | `sk`, `bg`, `hr` | **next** |
-| 3 | `ka`, `te` | — |
+| 2 | `sk`, `bg`, `hr` | done 2026-12-12: everything in Scope; 152/193/183 hand-written + 500 Claude-written words each |
+| 3 | `ka`, `te` | **next** |
 | Later | guides in the eight languages | not planned yet |
 
 ## Notes from phase 1
@@ -68,3 +68,7 @@ count once the three phases are done (`grep -rn` the number words in `src/conten
   `sateenkaari`), which Finnish, Danish and Norwegian are full of; the writers removed those by hand.
 - The first cold run of `customSamples.spec.ts` sometimes fails on the stored grids and passes on a
   rerun (the 5 s timeout in `docs/ISSUES.md`).
+- From phase 2 on, the sample themes are fixed in both writers' briefs (teachers: a nature lesson;
+  kids: ten animals; gifts: a birthday scanword; learners: ten English food words), so the catalogue's
+  `sampleText` and the samples agree without a second pass.
+- The Croatian split-prefix rule also drops a few real `dž` words (`odžak`, `hodža` is kept): the safe side.
