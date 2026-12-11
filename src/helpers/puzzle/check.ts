@@ -1,5 +1,6 @@
-import { WORD_STATES, type WordState } from '@constants/puzzle'
-import type { BoardPuzzle } from './model'
+import { type HelpScope, WORD_STATES, type WordState } from '@constants/puzzle'
+import { activeWord, type Cursor } from './cursor'
+import type { BoardPuzzle, PuzzleModel } from './model'
 
 /**
  * Per-cell marks, as bit flags so a cell can be both revealed and checked. The solution is on
@@ -80,3 +81,10 @@ export const wordStates = (
 /** Every letter cell, for whole-puzzle checks. */
 export const letterCells = (puzzle: BoardPuzzle): number[] =>
   puzzle.solution.flatMap((token, cell) => (token ? [cell] : []))
+
+/** The cells a check or reveal covers: the cursor's letter, its word, or every letter. */
+export const scopeCells = (puzzle: BoardPuzzle, model: PuzzleModel, cursor: Cursor, scope: HelpScope): number[] => {
+  if (scope === 'cell') return [cursor.cell]
+  if (scope === 'word') return [...model.wordCells[activeWord(model, cursor)]!]
+  return letterCells(puzzle)
+}

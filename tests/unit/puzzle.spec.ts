@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { ALPHABETS, COMBINERS, foldTyped, OPEN_LOCALES } from '@constants/alphabet'
 import { KEY_CODE_LETTERS, KEYBOARD_ROWS } from '@constants/keyboards'
 import { LOCALES, type PuzzleView, WORD_STATES } from '@constants/puzzle'
-import { checkCells, isSolved, MARK_LOCKED, MARK_REVEALED, MARK_WRONG, revealCells, wordStates, wouldCheck, wouldReveal } from '@helpers/puzzle/check'
+import { checkCells, isSolved, MARK_LOCKED, MARK_REVEALED, MARK_WRONG, revealCells, scopeCells, wordStates, wouldCheck, wouldReveal } from '@helpers/puzzle/check'
 import { activeWord, afterType, moveCursor, nextWord, previousInWord, selectCell } from '@helpers/puzzle/cursor'
 import { buildModel } from '@helpers/puzzle/model'
 import { mergeSeen } from '@helpers/puzzle/seen'
@@ -112,6 +112,14 @@ describe('check and reveal', () => {
 
     expect(wouldReveal(puzzle, ['c', 'a', 't', 'o', '', '', 'w', '', ''], [0, 1, 2])).toBe(false)
     expect(wouldReveal(puzzle, entries, [0, 1, 2])).toBe(true)
+  })
+
+  it('covers the cursor\'s letter, its word, or every letter', () => {
+    const down = { cell: 3, dir: 'down' as const }
+    expect(scopeCells(puzzle, model, down, 'cell')).toEqual([3])
+    expect(scopeCells(puzzle, model, down, 'word')).toEqual([0, 3, 6])
+    expect(scopeCells(puzzle, model, { cell: 1, dir: 'across' }, 'word')).toEqual([0, 1, 2])
+    expect(scopeCells(puzzle, model, down, 'puzzle')).toEqual([0, 1, 2, 3, 6])
   })
 
   it('is solved only when every letter matches', () => {

@@ -19,13 +19,14 @@ import {
   Share2,
 } from 'lucide-react'
 import { useFormatter, useTranslations } from 'next-intl'
-import { usePlayStore } from '@store/puzzle/play/store'
+import { usePlayStore, usePlayStoreBase } from '@store/puzzle/play/store'
 import type { Scope } from '@store/puzzle/play/types'
 import { toast } from '@store/toast/store'
-import { CLEAR_WRONG_CREDITS, type HelpAction, helpCredits, REVEAL_CREDITS } from '@constants/puzzle'
+import { CLEAR_WRONG_CREDITS, HELP_SCOPES as SCOPES, type HelpAction, helpCredits, REVEAL_CREDITS } from '@constants/puzzle'
 import { billingRefusal } from '@helpers/billing'
 import { cn } from '@helpers/cn'
 import { classifyError } from '@helpers/error'
+import { scopeCells, wouldCheck } from '@helpers/puzzle/check'
 import { PaymentRefusalDialog } from '@components/billing/CreditsRefusalDialog'
 import { Button } from '@components/ui/Button'
 import { Dialog } from '@components/ui/Dialog'
@@ -39,7 +40,7 @@ import { Timer } from './Timer'
  * puzzle, each with its price; a whole reveal asks first), and a "more" menu with clearing wrong
  * letters (paid too), settings, a PDF and reporting a bad clue (sharing and a new puzzle sit beside
  * the heading, in `PuzzleBoard`). The server charges for help before the board changes, and a
- * refusal opens the credits dialog.
+ * refusal opens the credits dialog. A check's answer is a toast; a scope with nothing to check is greyed out.
  *
  * `compact` (the game layout's top bar): the clock and one menu holding every action — a new
  * puzzle, sharing and the clue list first, then check and reveal as submenus, then the rest.
@@ -76,6 +77,13 @@ export const Toolbar = ({ compact, fullscreen, className }: ToolbarProps) => {
   const dismissHelpError = usePlayStore.use.dismissHelpError()
   const clearWrong = usePlayStore.use.clearWrong()
   const setSetting = usePlayStore.use.setSetting()
+  // Which check scopes have a letter to check, as bits (1 letter, 2 word, 4 puzzle): one number, so the
+  // selector returns the same value until the answer changes.
+  const checkable = usePlayStore(({ puzzle, model, cursor, entries, marks }) =>
+    puzzle && model
+      ? SCOPES.reduce((bits, scope, i) => (wouldCheck(entries, marks, scopeCells(puzzle, model, cursor, scope)) ? bits | (1 << i) : bits), 0)
+      : 0
+  )
   const [overlay, setOverlay] = useState<Overlay>('none')
   // The refused help's price outlives the error while the dialog animates out.
   const [refusedPrice, setRefusedPrice] = useState(0)
@@ -88,6 +96,18 @@ export const Toolbar = ({ compact, fullscreen, className }: ToolbarProps) => {
     toast(tAll(`Errors.${classifyError(helpError.error).kind}`), 'error')
     dismissHelpError()
   }, [helpError, tAll, dismissHelpError])
+
+  // A check's answer is shown too, not only announced: an all-correct check leaves the grid as it was.
+  // Subscribed, so only answers that arrive while mounted: another layout's toolbar does not repeat one.
+  useEffect(
+    () =>
+      usePlayStoreBase.subscribe(({ announcement }, previous) => {
+        if (!announcement || announcement === previous.announcement) return
+        if (announcement.key === 'checked') toast(t('announce.checked', announcement.values as Record<string, number>), 'info')
+        else if (announcement.key === 'allCorrect') toast(t('announce.allCorrect'), 'success')
+      }),
+    [t]
+  )
 
   if (!puzzle) return null
   const playing = status === 'playing'
@@ -113,9 +133,11 @@ export const Toolbar = ({ compact, fullscreen, className }: ToolbarProps) => {
 
   // Keyed `check:word`, `reveal:puzzle`…: the compact menu holds both sets at once.
   const scopeItems = (action: Exclude<HelpAction, 'clearWrong'>) =>
-    (['cell', 'word', 'puzzle'] as Scope[]).map((scope) => ({
+    SCOPES.map((scope, i) => ({
       key: `${action}:${scope}`,
       label: priced(t(`${action}.${scope}`), helpCredits(action, scope)),
+      // An empty or already-marked letter has nothing to check: greyed out, rather than a silent answer.
+      disabled: action === 'check' && !(checkable & (1 << i)),
     }))
 
   const helps = help !== 'off'

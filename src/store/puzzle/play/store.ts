@@ -16,10 +16,10 @@ import {
   hasMark,
   isSolved,
   isWordFull,
-  letterCells,
   MARK_LOCKED,
   MARK_WRONG,
   revealCells,
+  scopeCells as cellsOf,
   wouldCheck,
   wouldReveal,
 } from '@helpers/puzzle/check'
@@ -152,10 +152,7 @@ export const usePlayStoreBase = create<PlayState & PlayActions>()(
 
       const scopeCells = (scope: Scope): number[] => {
         const { puzzle, model, cursor } = get()
-        if (!puzzle || !model) return []
-        if (scope === 'cell') return [cursor.cell]
-        if (scope === 'word') return [...model.wordCells[activeWord(model, cursor)]!]
-        return letterCells(puzzle)
+        return puzzle && model ? cellsOf(puzzle, model, cursor, scope) : []
       }
 
       /**
@@ -358,8 +355,8 @@ export const usePlayStoreBase = create<PlayState & PlayActions>()(
             })
             scheduleSave()
           }
-          // Nothing it would tell that the marks do not already show: answered again, free.
-          if (!wouldCheck(entries, marks, cells)) return apply()
+          // Nothing to check (empty, or already marked): the menu offers it greyed out, so nothing to do.
+          if (!wouldCheck(entries, marks, cells)) return
           await payFor('check', scope, apply)
         },
 
