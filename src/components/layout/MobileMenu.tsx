@@ -13,9 +13,9 @@ import { Dialog } from '@components/ui/Dialog'
 import { IconButton } from '@components/ui/IconButton'
 import { isActivePath } from './DesktopNav'
 
-/** The maker comes first and stands out (`accent`), as in the header. */
-const ITEMS: { labelKey: string; href: string; icon: LucideIcon; accent?: boolean }[] = [
-  { labelKey: 'create', href: ROUTES.custom, icon: PenLine, accent: true },
+/** The maker comes first. */
+const ITEMS: { labelKey: string; href: string; icon: LucideIcon }[] = [
+  { labelKey: 'create', href: ROUTES.custom, icon: PenLine },
   { labelKey: 'history', href: ROUTES.history, icon: History },
   { labelKey: 'daily', href: ROUTES.daily, icon: CalendarDays },
   { labelKey: 'crossword', href: ROUTES.crossword, icon: Grid3x3 },
@@ -47,7 +47,7 @@ export const MobileMenu = () => {
       <Dialog open={open} onClose={close} title={t('Common.menu')} variant='drawer'>
         <nav aria-label={t('Nav.main')}>
           <ul className='flex flex-col gap-1.5'>
-            {ITEMS.filter(({ href }) => href !== ROUTES.guides || hasGuides(locale)).map(({ labelKey, href, icon: Icon, accent }) => {
+            {ITEMS.filter(({ href }) => href !== ROUTES.guides || hasGuides(locale)).map(({ labelKey, href, icon: Icon }) => {
               const active = isActivePath(pathname, href)
               return (
                 <li key={href}>
@@ -57,11 +57,7 @@ export const MobileMenu = () => {
                     aria-current={active ? 'page' : undefined}
                     className={cn(
                       'flex min-h-12 items-center gap-3 rounded-control border-2 px-3 font-display font-bold transition-colors',
-                      active
-                        ? 'border-ink-900 bg-sun-200'
-                        : accent
-                          ? 'border-coral-300 text-coral-700 hover:border-coral-500 hover:text-ink-900'
-                          : 'border-transparent hover:bg-cream-200'
+                      active ? 'border-ink-900 bg-sun-200' : 'border-transparent hover:bg-cream-200'
                     )}
                   >
                     <Icon aria-hidden className='size-5 text-coral-600' />

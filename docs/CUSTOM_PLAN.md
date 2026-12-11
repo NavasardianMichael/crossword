@@ -503,15 +503,15 @@ Guides: the four new ones in all 15 guide languages (cs de en es fr hu hy it ja 
      sits under the maker's headline, the other way round, so either page leads back to the other. It
      replaces the old `Home.makerLink`.
   2. **"Make your own" in the header** (`Nav.create`, the owner's wording over "Crossword maker" and "Your
-     words"), third after "My puzzles" and "Daily" so it rarely drops out, with the pen icon and a coral
-     outline; first and in coral in the mobile menu.
+     words"), third after "My puzzles" and "Daily" so it rarely drops out, and first in the mobile menu.
+     Styled like the other links: no icon, no accent (the owner's call, 2026-12-12).
   3. **A third home card, "Your own words"** (`Home.ownFormat.*`) beside Crossword and Scanword; the
      section reads "Two ways to play, or make your own".
 - Left for later (`docs/SUGGESTIONS.md`): a use-case band on the home page, a maker offer on the
   finished-puzzle screen.
 - **Built:** `components/marketing/MakeModes.tsx` (server-rendered, a `nav` of two links, the page's own
   marked `aria-current`) in the home hero above `GeneratorForm` and in the maker's hero; `PRIMARY_NAV`
-  takes `accent` (DesktopNav: pen icon + coral outline; MobileMenu: first, coral); `FormatCards` shows
+  puts it third (MobileMenu: first), styled like the other links; `FormatCards` shows
   three cards (`lg:grid-cols-3`, stacked inside a card from `lg`) and `MiniGrid` an `own` grid with one
   word inked in coral. Where a language's "Create" already read as "make it yourself" (de, nl, sv, ar,
   th), `Nav.create` kept its wording.
