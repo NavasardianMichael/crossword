@@ -6,7 +6,7 @@ import { customPuzzlePath } from '@constants/routes'
 import { cellsOfWord } from '@helpers/puzzle/model'
 import { absoluteUrl } from '@helpers/url'
 
-/** A published puzzle's one canonical prefix: its language when that is one of the 33, else English. */
+/** A published puzzle's one canonical prefix: its language when that is a site language, else English. */
 export const canonicalLocaleOf = (tag: string): Locale => tagLocale(tag) ?? 'en'
 
 /** The link to a published puzzle, at its canonical URL. */

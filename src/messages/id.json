@@ -61,7 +61,7 @@
   },
   "Seo": {
     "homeTitle": "TTS & Silang Swedia Gratis Selalu Baru | Teka-Teki Silang AI",
-    "homeDescription": "Main teka-teki silang dan silang Swedia online dalam 33 bahasa. Pilih topik dan tingkat, AI menulis petunjuk baru setiap kali. Kredit gratis tiap bulan.",
+    "homeDescription": "Main teka-teki silang dan silang Swedia online dalam {languageCount} bahasa. Pilih topik dan tingkat, AI menulis petunjuk baru setiap kali. Kredit gratis tiap bulan.",
     "keywords": "teka teki silang, teka-teki silang, buat teka teki silang, membuat teka-teki silang, TTS online, TTS gratis, generator teka teki silang, silang Swedia, teka teki silang hewan, teka teki silang makanan, teka teki silang geografi, teka teki silang sejarah, teka teki silang sains, teka teki silang olahraga",
     "crosswordTitle": "Teka-teki silang online, gratis dicoba",
     "crosswordDescription": "Main teka-teki silang online buatan AI: petunjuk bernomor mendatar dan menurun, 12 topik, tiga tingkat kesulitan. TTS pertama setiap bulan gratis.",
@@ -250,7 +250,7 @@
     "faq2Question": "Apakah kata yang sama akan muncul lagi?",
     "faq2Answer": "Tidak. Perangkatmu menyimpan daftar kata yang sudah ditampilkan dan mengeluarkannya dari setiap teka-teki baru. Jika data situs di peramban dihapus, daftar itu mulai dari awal. Jika kamu masuk, akunmu juga menyimpan daftar itu, di semua perangkat.",
     "faq3Question": "Dalam bahasa apa saya bisa bermain?",
-    "faq3Answer": "Tiga puluh tiga bahasa, masing-masing dengan kumpulan kata sendiri yang ditulis untuk penuturnya, tidak diterjemahkan dari bahasa lain: Inggris, Spanyol, Portugis, Prancis, Jerman, Italia, Belanda, Polandia, Ceko, Swedia, Rumania, Hungaria, Indonesia, Melayu, Filipino, Vietnam, Swahili, Rusia, Ukraina, Yunani, Arab, Persia, Urdu, Ibrani, Hindi, Marathi, Bengali, Tamil, Thai, Jepang, Korea, Tionghoa, dan Armenia.",
+    "faq3Answer": "{languageCount} bahasa, masing-masing dengan kumpulan kata sendiri yang ditulis untuk penuturnya, tidak diterjemahkan dari bahasa lain: {languageList}.",
     "faq4Question": "Apa beda teka-teki silang dan silang Swedia?",
     "faq4Answer": "Teka-teki silang menaruh petunjuk bernomor di samping kisi, mendatar dan menurun. Silang Swedia mencetak setiap petunjuk di dalam kotak, dengan panah yang menunjukkan tempat jawabannya.",
     "faq5Question": "Bisakah main tanpa internet?",
@@ -334,7 +334,7 @@
     "aboutTitle": "Tentang TTS harian",
     "about1": "Setiap hari pukul 00:00 UTC, teka-teki silang klasik baru muncul di halaman ini: kotak berukuran sedang dengan pertanyaan Mendatar dan Menurun yang bernomor, disusun langsung dalam bahasa Indonesia, bukan terjemahan. Semua orang yang membukanya hari itu mendapat teka-teki yang sama.",
     "about2": "TTS ini gratis dan tidak perlu akun. Kemajuan Anda tersimpan di perangkat ini, jadi Anda bisa berhenti dan melanjutkan nanti, dan menyelesaikannya setiap hari akan membangun rangkaian hari berturut-turut. Begitu hari baru dimulai, jawaban kemarin muncul di bagian bawah halaman ini.",
-    "about3": "TTS harian tersedia dalam 33 bahasa, masing-masing dengan kata dan pertanyaannya sendiri. Kata-katanya diambil dari kumpulan yang disisihkan khusus untuk TTS harian, jadi jarang muncul di teka-teki lain.",
+    "about3": "TTS harian tersedia dalam {languageCount} bahasa, masing-masing dengan kata dan pertanyaannya sendiri. Kata-katanya diambil dari kumpulan yang disisihkan khusus untuk TTS harian, jadi jarang muncul di teka-teki lain.",
     "makeOwnTitle": "Mau teka-teki lagi?",
     "makeOwnText": "Buat teka-teki silang sendiri dengan topik favorit, dari hewan sampai sejarah, dengan ukuran dan tingkat kesulitan pilihan Anda.",
     "makeOwnCta": "Buat teka-teki silang",
@@ -624,7 +624,7 @@
         "items": [
           {
             "question": "Apa itu Teka-Teki Silang AI?",
-            "answer": "Teka-Teki Silang AI adalah situs web yang membuat teka-teki silang dan scanword dalam 33 bahasa. Model AI menulis kata dan petunjuk secara alami dalam setiap bahasa, kode menyusun kotaknya, dan setiap perangkat hanya mendapatkan kata yang belum pernah dilihat sebelumnya."
+            "answer": "Teka-Teki Silang AI adalah situs web yang membuat teka-teki silang dan scanword dalam {languageCount} bahasa. Model AI menulis kata dan petunjuk secara alami dalam setiap bahasa, kode menyusun kotaknya, dan setiap perangkat hanya mendapatkan kata yang belum pernah dilihat sebelumnya."
           },
           {
             "question": "Apakah Teka-Teki Silang AI gratis?",
@@ -1311,7 +1311,7 @@
       "faq1Question": "Bolehkah petunjuknya dalam bahasa yang berbeda dari jawabannya?",
       "faq1Answer": "Boleh. Jawaban harus dalam bahasa teka-tekinya; petunjuk boleh dalam bahasa apa pun. Menerjemahkan dari bahasamu ke bahasa baru adalah latihan klasik.",
       "faq2Question": "Dalam bahasa apa saja aku bisa membuat TTS?",
-      "faq2Answer": "Bahasa apa pun. Ke-33 bahasa situs ini tetap memakai aturan ejaannya, dan bahasa lain dipecah menjadi huruf persis seperti tulisannya. Pilih di «Bahasa teka-teki».",
+      "faq2Answer": "Bahasa apa pun. Ke-{languageCount} bahasa situs ini tetap memakai aturan ejaannya, dan bahasa lain dipecah menjadi huruf persis seperti tulisannya. Pilih di «Bahasa teka-teki».",
       "faq3Question": "Bagaimana mengetik huruf yang tidak ada di papan ketikku?",
       "faq3Answer": "Tambahkan papan ketik untuk bahasa itu di ponsel atau komputermu. Saat kamu mengisi teka-teki yang dibagikan dalam bahasa yang tidak punya papan ketik di situs ini, sebuah kolom membuka papan ketik bawaan perangkatmu.",
       "faq4Question": "Apa yang sebaiknya dimasukkan ke TTS kosakata?",

@@ -3,6 +3,7 @@ import { getTranslations } from 'next-intl/server'
 import { currentLocale, pageMetadata } from '@i18n/metadata'
 import { CONTENT_UPDATED_AT } from '@constants/legal'
 import { ROUTES } from '@constants/routes'
+import { withLanguageValues } from '@helpers/siteLanguages'
 import { breadcrumbSchema, faqSchema } from '@linkedDataSchema/index'
 import { FaqAccordion, type FaqItem } from '@components/marketing/FaqAccordion'
 import { JsonLd } from '@components/seo/JsonLd'
@@ -26,7 +27,10 @@ export default async function FaqPage() {
   const locale = await currentLocale()
   const t = await getTranslations('Faq')
   const nav = await getTranslations('Nav')
-  const groups = t.raw('groups') as Group[]
+  const groups = (t.raw('groups') as Group[]).map((group) => ({
+    ...group,
+    items: group.items.map((item) => ({ ...item, answer: withLanguageValues(item.answer, locale) })),
+  }))
 
   return (
     <>

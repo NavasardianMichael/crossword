@@ -61,7 +61,7 @@
   },
   "Seo": {
     "homeTitle": "Ô chữ và ô chữ mũi tên AI miễn phí, luôn mới | Ô chữ AI",
-    "homeDescription": "Chơi ô chữ và ô chữ mũi tên mới online bằng 33 ngôn ngữ. Chọn chủ đề và độ khó, AI viết gợi ý mới mỗi lần. Tín dụng miễn phí mỗi tháng.",
+    "homeDescription": "Chơi ô chữ và ô chữ mũi tên mới online bằng {languageCount} ngôn ngữ. Chọn chủ đề và độ khó, AI viết gợi ý mới mỗi lần. Tín dụng miễn phí mỗi tháng.",
     "keywords": "ô chữ, ô chữ online, tạo ô chữ, ô chữ tiếng Việt, trò chơi ô chữ, ô chữ miễn phí, ô chữ mũi tên, ô chữ động vật, ô chữ ẩm thực, ô chữ địa lý, ô chữ lịch sử, ô chữ khoa học, ô chữ thể thao",
     "crosswordTitle": "Ô chữ online, chơi thử miễn phí",
     "crosswordDescription": "Chơi ô chữ online do AI viết: gợi ý đánh số hàng ngang và hàng dọc, 12 chủ đề, ba mức độ. Ô chữ đầu tiên mỗi tháng được miễn phí, không cần đăng ký.",
@@ -250,7 +250,7 @@
     "faq2Question": "Tôi có gặp lại cùng một từ không?",
     "faq2Answer": "Không. Thiết bị giữ danh sách những từ đã hiện và bỏ chúng khỏi mọi ô chữ mới. Nếu bạn xóa dữ liệu trang trong trình duyệt, danh sách bắt đầu lại. Nếu bạn đăng nhập, tài khoản cũng giữ danh sách này trên mọi thiết bị.",
     "faq3Question": "Chơi được những ngôn ngữ nào?",
-    "faq3Answer": "Ba mươi ba ngôn ngữ, mỗi ngôn ngữ một kho từ viết cho người nói ngôn ngữ ấy, không dịch từ ngôn ngữ khác: tiếng Anh, Tây Ban Nha, Bồ Đào Nha, Pháp, Đức, Ý, Hà Lan, Ba Lan, Séc, Thụy Điển, Romania, Hungary, Indonesia, Mã Lai, Filipino, Việt, Swahili, Nga, Ukraina, Hy Lạp, Ả Rập, Ba Tư, Urdu, Do Thái, Hindi, Marathi, Bengal, Tamil, Thái, Nhật, Hàn, Trung và Armenia.",
+    "faq3Answer": "{languageCount} ngôn ngữ, mỗi ngôn ngữ một kho từ viết cho người nói ngôn ngữ ấy, không dịch từ ngôn ngữ khác: {languageList}.",
     "faq4Question": "Ô chữ khác ô chữ mũi tên chỗ nào?",
     "faq4Answer": "Ô chữ liệt kê gợi ý đánh số cạnh lưới, hàng ngang và hàng dọc. Ô chữ mũi tên in mỗi gợi ý trong một ô, mũi tên chỉ chỗ điền đáp án.",
     "faq5Question": "Chơi ngoại tuyến được không?",
@@ -334,7 +334,7 @@
     "aboutTitle": "Về ô chữ mỗi ngày",
     "about1": "Mỗi ngày lúc 00:00 UTC (07:00 giờ Việt Nam), một ô chữ cổ điển mới xuất hiện trên trang này: lưới cỡ vừa với các gợi ý Hàng ngang và Hàng dọc có đánh số, được viết trực tiếp bằng tiếng Việt chứ không dịch lại. Ai mở ô chữ trong ngày đó cũng nhận cùng một câu đố.",
     "about2": "Ô chữ hoàn toàn miễn phí và không cần tài khoản. Tiến độ của bạn được lưu ngay trên thiết bị này, nên bạn có thể dừng giữa chừng rồi quay lại sau, và giải đều mỗi ngày sẽ tạo thành một chuỗi ngày liên tiếp. Khi sang ngày mới, đáp án hôm qua sẽ hiện ở phía dưới trang này.",
-    "about3": "Ô chữ mỗi ngày có 33 ngôn ngữ, mỗi ngôn ngữ có từ và gợi ý riêng. Các từ được lấy từ một kho để riêng cho ô chữ này, nên hiếm khi gặp lại trong những câu đố khác.",
+    "about3": "Ô chữ mỗi ngày có {languageCount} ngôn ngữ, mỗi ngôn ngữ có từ và gợi ý riêng. Các từ được lấy từ một kho để riêng cho ô chữ này, nên hiếm khi gặp lại trong những câu đố khác.",
     "makeOwnTitle": "Muốn chơi thêm?",
     "makeOwnText": "Tự tạo ô chữ về chủ đề bạn thích, từ động vật đến lịch sử, với kích thước và độ khó tùy chọn.",
     "makeOwnCta": "Tạo ô chữ",
@@ -623,7 +623,7 @@
         "items": [
           {
             "question": "Ô chữ AI là gì?",
-            "answer": "Ô chữ AI là trang web tạo các ô chữ và scanword bằng 33 ngôn ngữ. Mô hình AI viết các từ và gợi ý một cách tự nhiên theo từng ngôn ngữ, mã nguồn sẽ dựng lưới, và mỗi thiết bị chỉ nhận được những từ chưa từng thấy trước đây."
+            "answer": "Ô chữ AI là trang web tạo các ô chữ và scanword bằng {languageCount} ngôn ngữ. Mô hình AI viết các từ và gợi ý một cách tự nhiên theo từng ngôn ngữ, mã nguồn sẽ dựng lưới, và mỗi thiết bị chỉ nhận được những từ chưa từng thấy trước đây."
           },
           {
             "question": "Ô chữ AI có miễn phí không?",
@@ -1310,7 +1310,7 @@
       "faq1Question": "Gợi ý có thể khác ngôn ngữ với đáp án không?",
       "faq1Answer": "Có. Đáp án phải bằng ngôn ngữ ô chữ; gợi ý viết bằng tiếng nào cũng được. Dịch từ tiếng mẹ đẻ sang ngôn ngữ mới là bài tập kinh điển.",
       "faq2Question": "Tôi có thể làm ô chữ bằng những ngôn ngữ nào?",
-      "faq2Answer": "Bất kỳ ngôn ngữ nào. 33 ngôn ngữ của trang giữ quy tắc chính tả riêng, còn ngôn ngữ khác được tách thành chữ cái đúng như cách viết. Chọn ở mục “Ngôn ngữ ô chữ”.",
+      "faq2Answer": "Bất kỳ ngôn ngữ nào. {languageCount} ngôn ngữ của trang giữ quy tắc chính tả riêng, còn ngôn ngữ khác được tách thành chữ cái đúng như cách viết. Chọn ở mục “Ngôn ngữ ô chữ”.",
       "faq3Question": "Làm sao gõ những chữ mà bàn phím tôi không có?",
       "faq3Answer": "Thêm bàn phím cho ngôn ngữ đó trên điện thoại hoặc máy tính. Khi bạn giải một ô chữ được chia sẻ bằng ngôn ngữ mà trang không có bàn phím riêng, một ô nhập sẽ mở bàn phím của chính thiết bị.",
       "faq4Question": "Nên đưa gì vào ô chữ từ vựng?",

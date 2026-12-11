@@ -10,6 +10,7 @@ import { routing } from '@i18n/routing'
 import { AUTHOR } from '@constants/app'
 import { cn } from '@helpers/cn'
 import { manifestPath } from '@helpers/manifest'
+import { languageValues } from '@helpers/siteLanguages'
 import { getSiteUrl } from '@helpers/url'
 import { Analytics, AnalyticsConsentDefaults } from '@components/analytics/Analytics'
 import { App } from '@components/App'
@@ -39,7 +40,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     metadataBase: new URL(getSiteUrl()),
     title: { default: t('homeTitle'), template: `%s | ${appName}` },
-    description: t('homeDescription'),
+    description: t('homeDescription', languageValues(isLocale(locale) ? locale : DEFAULT_LOCALE)),
     keywords: t('keywords'),
     applicationName: appName,
     manifest: manifestPath(isLocale(locale) ? locale : DEFAULT_LOCALE),

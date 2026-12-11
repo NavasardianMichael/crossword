@@ -18,7 +18,7 @@ import { cn } from '@helpers/cn'
  * two rather than scrolled. Armenian `ու` is one key, because it is one cell; `և` sits where
  * the Armenian layout's `7` key types it.
  *
- * A custom puzzle in a language outside the 33 has no key rows: a field opens the device's own
+ * A custom puzzle in a language outside the site's languages has no key rows: a field opens the device's own
  * keyboard (any script, any input method), each typed letter goes to the cursor, and Direction and
  * Erase sit beside it.
  */

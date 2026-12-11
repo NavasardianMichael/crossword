@@ -5,6 +5,7 @@ import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { type Locale, LOCALES } from '@i18n/config'
 import { TOPICS } from '@constants/puzzle'
+import { languageValues } from '@helpers/siteLanguages'
 
 /**
  * Search snippets in every language. Google cuts a title at about 600 px and a description at
@@ -42,8 +43,8 @@ describe.each(LOCALES)('%s search snippets', (locale) => {
 
   it('keeps the home title and description within budget', () => {
     expect(width(locale, t('Seo.homeTitle'))).toBeLessThanOrEqual(HOME_TITLE_MAX)
-    expect(width(locale, t('Seo.homeDescription'))).toBeGreaterThanOrEqual(DESCRIPTION_MIN)
-    expect(width(locale, t('Seo.homeDescription'))).toBeLessThanOrEqual(DESCRIPTION_MAX)
+    expect(width(locale, t('Seo.homeDescription', languageValues(locale)))).toBeGreaterThanOrEqual(DESCRIPTION_MIN)
+    expect(width(locale, t('Seo.homeDescription', languageValues(locale)))).toBeLessThanOrEqual(DESCRIPTION_MAX)
   })
 
   it.each(PAGES)('keeps the %s page title and description within budget', (page) => {

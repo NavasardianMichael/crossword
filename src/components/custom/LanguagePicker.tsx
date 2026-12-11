@@ -7,7 +7,7 @@ import { LOCALES } from '@constants/puzzle'
 import { canonicalTag, languageAutonym, languageName, LISTED_LANGUAGE_TAGS, MORE_LANGUAGE_TAGS } from '@helpers/custom/languages'
 
 /**
- * The puzzle's language, separate from the interface's: the site's 33 first, then other widely
+ * The puzzle's language, separate from the interface's: the site's languages first, then other widely
  * written languages, named in the interface language and in their own. Any valid BCP-47 tag typed
  * into the search is offered as well, so no language is out of reach.
  */

@@ -61,7 +61,7 @@
   },
   "Seo": {
     "homeTitle": "Kruiswoordpuzzels en Zweedse puzzels gratis | Kruiswoord AI",
-    "homeDescription": "Speel steeds nieuwe kruiswoordpuzzels en Zweedse puzzels online, in 33 talen. Kies onderwerp en niveau; AI schrijft verse hints. Elke maand gratis credits.",
+    "homeDescription": "Speel steeds nieuwe kruiswoordpuzzels en Zweedse puzzels online, in {languageCount} talen. Kies onderwerp en niveau; AI schrijft verse hints. Elke maand gratis credits.",
     "keywords": "kruiswoordpuzzel, kruiswoordpuzzel maken, Nederlandse kruiswoordpuzzel, kruiswoordraadsel, gratis kruiswoordpuzzel, Zweedse puzzel, kruiswoordpuzzel dieren, kruiswoordpuzzel eten, kruiswoordpuzzel aardrijkskunde, kruiswoordpuzzel geschiedenis, kruiswoordpuzzel wetenschap, kruiswoordpuzzel sport",
     "crosswordTitle": "Kruiswoordpuzzel online, gratis te proberen",
     "crosswordDescription": "Speel AI-kruiswoordpuzzels online: genummerde hints horizontaal en verticaal, 12 onderwerpen, drie niveaus. Je eerste puzzel per maand is gratis.",
@@ -250,7 +250,7 @@
     "faq2Question": "Krijg ik dezelfde woorden terug?",
     "faq2Answer": "Nee. Je apparaat houdt een lijst bij van woorden die het al heeft getoond en laat die uit elke nieuwe puzzel. Wis je de sitegegevens, dan begint die lijst opnieuw. Ben je ingelogd, dan houdt je account die lijst ook bij, op al je apparaten.",
     "faq3Question": "In welke talen kan ik spelen?",
-    "faq3Answer": "Drieëndertig talen, elk met een eigen woordenvoorraad, geschreven voor de sprekers en nooit vertaald: Engels, Spaans, Portugees, Frans, Duits, Italiaans, Nederlands, Pools, Tsjechisch, Zweeds, Roemeens, Hongaars, Indonesisch, Maleis, Filipijns, Vietnamees, Swahili, Russisch, Oekraïens, Grieks, Arabisch, Perzisch, Urdu, Hebreeuws, Hindi, Marathi, Bengaals, Tamil, Thai, Japans, Koreaans, Chinees en Armeens.",
+    "faq3Answer": "{languageCount} talen, elk met een eigen woordenvoorraad, geschreven voor de sprekers en nooit vertaald: {languageList}.",
     "faq4Question": "Wat is het verschil tussen een kruiswoord en een Zweedse puzzel?",
     "faq4Answer": "Een kruiswoord zet genummerde hints naast het raster, horizontaal en verticaal. Een Zweedse puzzel zet elke hint in een vakje, met een pijl naar waar het antwoord komt.",
     "faq5Question": "Kan ik offline spelen?",
@@ -334,7 +334,7 @@
     "aboutTitle": "Over het kruiswoord van de dag",
     "about1": "Elke dag om 00:00 UTC verschijnt hier een nieuwe klassieke kruiswoordpuzzel: een raster van gemiddelde grootte met genummerde hints horizontaal en verticaal, rechtstreeks in het Nederlands geschreven en niet vertaald. Wie de puzzel die dag opent, krijgt dezelfde puzzel.",
     "about2": "Hij is gratis en je hebt geen account nodig. Je voortgang wordt op dit apparaat bewaard, dus je kunt stoppen en later verdergaan, en wie elke dag oplost, bouwt een reeks op. Zodra een nieuwe dag begint, staan de antwoorden van gisteren verderop op deze pagina.",
-    "about3": "Het kruiswoord van de dag verschijnt in 33 talen, elk met eigen woorden en hints. De woorden van elke dag komen uit een aparte voorraad, dus je ziet ze zelden in andere puzzels terug.",
+    "about3": "Het kruiswoord van de dag verschijnt in {languageCount} talen, elk met eigen woorden en hints. De woorden van elke dag komen uit een aparte voorraad, dus je ziet ze zelden in andere puzzels terug.",
     "makeOwnTitle": "Zin in nog een puzzel?",
     "makeOwnText": "Maak je eigen kruiswoordpuzzel over een onderwerp dat je leuk vindt, van dieren tot geschiedenis, in de grootte en moeilijkheid die jij kiest.",
     "makeOwnCta": "Kruiswoordpuzzel maken",
@@ -624,7 +624,7 @@
         "items": [
           {
             "question": "Wat is Kruiswoord AI?",
-            "answer": "Kruiswoord AI is een website die kruiswoordraadsels en scandiagrammen genereert in drieëndertig talen. Een AI-model schrijft de woorden en omschrijvingen als een moedertaalspreker in elke taal, code bouwt het raster en elk apparaat krijgt alleen woorden die het nog niet eerder heeft gezien."
+            "answer": "Kruiswoord AI is een website die kruiswoordraadsels en scandiagrammen genereert in {languageCount} talen. Een AI-model schrijft de woorden en omschrijvingen als een moedertaalspreker in elke taal, code bouwt het raster en elk apparaat krijgt alleen woorden die het nog niet eerder heeft gezien."
           },
           {
             "question": "Is Kruiswoord AI gratis?",
@@ -1311,7 +1311,7 @@
       "faq1Question": "Mogen de hints in een andere taal zijn dan de antwoorden?",
       "faq1Answer": "Ja. De antwoorden moeten in de taal van de puzzel zijn; de hints mogen in elke taal. Vertalen van je eigen taal naar de nieuwe is een klassieke oefening.",
       "faq2Question": "In welke talen kan ik een kruiswoordpuzzel maken?",
-      "faq2Answer": "In elke taal. De 33 talen van de site houden hun spellingsregels, en elke andere taal wordt in letters verdeeld zoals hij geschreven wordt. Kies hem bij “Taal van de puzzel”.",
+      "faq2Answer": "In elke taal. De {languageCount} talen van de site houden hun spellingsregels, en elke andere taal wordt in letters verdeeld zoals hij geschreven wordt. Kies hem bij “Taal van de puzzel”.",
       "faq3Question": "Hoe typ ik letters die niet op mijn toetsenbord staan?",
       "faq3Answer": "Voeg op je telefoon of computer een toetsenbord voor die taal toe. Los je een gedeelde puzzel op in een taal waarvoor de site geen toetsenbord heeft, dan opent een invoerveld het toetsenbord van je eigen apparaat.",
       "faq4Question": "Wat zet je in een woordjespuzzel?",

@@ -166,7 +166,7 @@ describe('puzzle PDF', () => {
     ['Japanese', crosswordIn('ja', ['ね', 'こ', 'や'], ['う', 'し'], ['ニャーと鳴く動物', '牛乳を出す動物']), { title: 'クロスワード' }],
     ['Korean', crosswordIn('ko', ['고', '양', '이'], ['소', '야'], ['야옹 하고 우는 동물', '우유를 주는 동물']), { title: '십자말풀이' }],
     ['Vietnamese', crosswordIn('vi', ['m', 'è', 'o'], ['ư', 'ơ'], ['Con vật kêu meo meo', 'Con vật cho sữa']), { title: 'Ô chữ' }],
-    // The custom maker's languages beyond the 33, one per script cut.
+    // The custom maker's languages beyond the site's languages, one per script cut.
     ['Lingala', crosswordIn('ln', ['n', 'g', 'ɔ'], ['m', 'b'], ['Nyama oyo epesaka mabɛ́lɛ́', 'Nyama ya ndáko']), { title: 'Mayele ya maloba' }],
     ['Georgian', crosswordIn('ka', ['კ', 'ა', 'ტ'], ['ძ', 'ა'], ['შინაური ცხოველი', 'რძეს იძლევა']), { title: 'კროსვორდი' }],
     ['Amharic', crosswordIn('am', ['ድ', 'መ', 'ት'], ['ላ', 'ም'], ['የቤት እንስሳ', 'ወተት የምትሰጥ']), { title: 'መስቀለኛ ቃላት' }],

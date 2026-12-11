@@ -61,7 +61,7 @@
   },
   "Seo": {
     "homeTitle": "Libreng Krusigrama at Skanword, Laging Bago | Krusigrama AI",
-    "homeDescription": "Maglaro ng bagong krusigrama at skanword online sa 33 wika. Pumili ng paksa at antas, at bagong pahiwatig ang isinusulat ng AI. May libreng credits bawat buwan.",
+    "homeDescription": "Maglaro ng bagong krusigrama at skanword online sa {languageCount} wika. Pumili ng paksa at antas, at bagong pahiwatig ang isinusulat ng AI. May libreng credits bawat buwan.",
     "keywords": "krusigrama, krusigrama sa Filipino, gumawa ng krusigrama, krusigrama online, skanword, krusigrama hayop, krusigrama pagkain, krusigrama heograpiya, krusigrama kasaysayan, krusigrama agham, krusigrama isports",
     "crosswordTitle": "Klasikong krusigrama online, subukan nang libre",
     "crosswordDescription": "Maglaro ng krusigrama online na isinulat ng AI: may bilang na pahiwatig pahalang at patayo, 12 paksa, tatlong antas. Libre ang una mong palaisipan bawat buwan.",
@@ -250,7 +250,7 @@
     "faq2Question": "Makikita ko ba ulit ang parehong salita?",
     "faq2Answer": "Hindi. May listahan ang aparato ng mga salitang naipakita na, at iniiwan ang mga iyon sa bawat bagong palaisipan. Kapag binura mo ang data ng site sa browser, magsisimula ulit ang listahan. Kung naka-sign in ka, hawak din ng account mo ang listahan, sa bawat aparato.",
     "faq3Question": "Sa anong mga wika puwedeng maglaro?",
-    "faq3Answer": "Sa tatlumpu't tatlong wika, bawat isa ay may sariling pulutong ng salita para sa mga nagsasalita nito, hindi kailanman isinalin mula sa iba: Ingles, Espanyol, Portuges, Pranses, Aleman, Italyano, Olandes, Polako, Tseko, Suweko, Rumano, Unggaro, Indones, Malay, Filipino, Biyetnames, Swahili, Ruso, Ukranyano, Griyego, Arabe, Persa, Urdu, Hebreo, Hindi, Marathi, Bengali, Tamil, Tay, Hapones, Koreano, Tsino at Armenyo.",
+    "faq3Answer": "Sa {languageCount} wika, bawat isa ay may sariling pulutong ng salita para sa mga nagsasalita nito, hindi kailanman isinalin mula sa iba: {languageList}.",
     "faq4Question": "Ano ang pagkakaiba ng krusigrama at skanword?",
     "faq4Answer": "Ang krusigrama ay may numerong pahiwatig sa tabi ng parilya, pahalang at patayo. Ang skanword ay inilalagay ang bawat pahiwatig sa loob ng kahon, na may palaso kung saan pupunta ang sagot.",
     "faq5Question": "Puwede bang maglaro nang offline?",
@@ -334,7 +334,7 @@
     "aboutTitle": "Tungkol sa pang-araw-araw na krusigrama",
     "about1": "Araw-araw nang 00:00 UTC (08:00 ng umaga sa Pilipinas), may bagong klasikong krusigrama sa pahinang ito: katamtamang laki ng grid na may may-numerong clue na Pahalang at Patayo, isinulat nang direkta sa Filipino at hindi isinalin. Pareho ang puzzle na makukuha ng lahat ng magbubukas nito sa araw na iyon.",
     "about2": "Libre ito at hindi kailangan ng account. Naka-save sa device na ito ang progress mo, kaya puwede kang huminto at bumalik mamaya, at ang pagsagot nito araw-araw ay bumubuo ng streak. Pagsapit ng bagong araw, lalabas ang mga sagot kahapon sa ibaba ng pahinang ito.",
-    "about3": "Mayroon ang krusigrama ngayong araw sa 33 wika, bawat isa may sariling mga salita at clue. Ang mga salita nito ay mula sa hiwalay na koleksyon na nakalaan para dito, kaya bihira itong lumabas sa ibang puzzle.",
+    "about3": "Mayroon ang krusigrama ngayong araw sa {languageCount} wika, bawat isa may sariling mga salita at clue. Ang mga salita nito ay mula sa hiwalay na koleksyon na nakalaan para dito, kaya bihira itong lumabas sa ibang puzzle.",
     "makeOwnTitle": "Gusto pa ng puzzle?",
     "makeOwnText": "Gumawa ng sarili mong krusigrama tungkol sa paborito mong paksa, mula sa mga hayop hanggang sa kasaysayan, sa laki at hirap na gusto mo.",
     "makeOwnCta": "Gumawa ng krusigrama",
@@ -623,7 +623,7 @@
         "items": [
           {
             "question": "Ano ang Krusigrama AI?",
-            "answer": "Ang Krusigrama AI ay isang website na gumagawa ng mga crossword at scanword sa tatlumpu't tatlong wika. Isang AI model ang sumusulat ng mga salita at clue nang native sa bawat wika, code ang gumagawa ng grid, at bawat device ay nakakakuha lamang ng mga salitang hindi pa nito nakikita."
+            "answer": "Ang Krusigrama AI ay isang website na gumagawa ng mga crossword at scanword sa {languageCount} wika. Isang AI model ang sumusulat ng mga salita at clue nang native sa bawat wika, code ang gumagawa ng grid, at bawat device ay nakakakuha lamang ng mga salitang hindi pa nito nakikita."
           },
           {
             "question": "Libre ba ang Krusigrama AI?",
@@ -1310,7 +1310,7 @@
       "faq1Question": "Puwede bang nasa ibang wika ang mga pahiwatig kaysa sa mga sagot?",
       "faq1Answer": "Oo. Dapat nasa wika ng palaisipan ang mga sagot; puwedeng nasa anumang wika ang mga pahiwatig. Klasikong pagsasanay ang pagsasalin mula sa sarili mong wika patungo sa bago.",
       "faq2Question": "Sa anong mga wika ako puwedeng gumawa ng krusigrama?",
-      "faq2Answer": "Kahit anong wika. Sinusunod ng 33 wika ng site ang sarili nilang tuntunin sa pagbaybay, at ang ibang wika ay hinahati sa mga titik ayon sa pagkakasulat. Piliin ito sa “Wika ng palaisipan”.",
+      "faq2Answer": "Kahit anong wika. Sinusunod ng {languageCount} wika ng site ang sarili nilang tuntunin sa pagbaybay, at ang ibang wika ay hinahati sa mga titik ayon sa pagkakasulat. Piliin ito sa “Wika ng palaisipan”.",
       "faq3Question": "Paano ako magta-type ng mga titik na wala sa keyboard ko?",
       "faq3Answer": "Magdagdag ng keyboard para sa wikang iyon sa phone o computer mo. Kapag nilulutas mo ang ibinahaging puzzle sa wikang walang keyboard sa site, may field na magbubukas ng sariling keyboard ng aparato mo.",
       "faq4Question": "Ano ang dapat ilagay sa krusigrama sa bokabularyo?",

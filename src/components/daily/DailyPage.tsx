@@ -4,6 +4,7 @@ import type { DailyView } from '@api/puzzles/types'
 import { CONTENT_UPDATED_AT } from '@constants/legal'
 import type { Locale } from '@constants/puzzle'
 import { puzzlePath, ROUTES } from '@constants/routes'
+import { languageValues } from '@helpers/siteLanguages'
 import { breadcrumbSchema, dailyPageSchema } from '@linkedDataSchema/index'
 import { FaqSection } from '@components/marketing/FaqSection'
 import { JsonLd } from '@components/seo/JsonLd'
@@ -125,7 +126,7 @@ export const DailyPage = async ({ locale, daily }: { locale: Locale; daily: Dail
       <Section id='about' title={t('aboutTitle')}>
         <div className='flex max-w-3xl flex-col gap-4 text-ink-700'>
           {Array.from({ length: ABOUT_PARAGRAPHS }, (_, index) => (
-            <p key={index}>{t(`about${index + 1}`)}</p>
+            <p key={index}>{t(`about${index + 1}`, languageValues(locale))}</p>
           ))}
         </div>
         <div className='mt-8 flex flex-col items-start gap-3 rounded-panel border-2 border-ink-900 bg-sun-100 p-6'>

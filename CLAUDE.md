@@ -1,6 +1,6 @@
 # Crossword AI
 
-An AI crossword and scanword generator in thirty-three languages: 11 free credits a month, then
+An AI crossword and scanword generator in thirty-six languages (forty-one as `docs/LANGUAGES_PLAN.md` goes on): 11 free credits a month, then
 credits (`docs/BILLING.md`). A Next.js App
 Router PWA and an Express/Prisma API in `server/`, in one pnpm workspace. Words and clues are
 written by Gemini natively per language and pooled in Postgres; every device excludes the
@@ -42,7 +42,7 @@ gh workflow run deploy.yml    # redeploy web + API with no code change (a change
 | What a letter is (`ու`/`և` one cell, `ё`→`е`), typing rules | `src/constants/alphabet.ts` ↔ twin `server/src/lib/alphabet.ts` |
 | Grid layout (classic, scanword), pure + seeded | `server/src/lib/layout/` — fuzzed in `tests/unit/layout/` |
 | Native prompt material: style guides, examples, subtopics | `server/src/lib/content/{en,ru,hy}.ts` |
-| Seed words (non-AI base, integration data) | hand-written `server/prisma/seed/entries.<locale>.json` (all 33) · Claude-written `seed/claude/<locale>/*.json` (`docs/WORD_SEEDING_BRIEF.md`) · reader `prisma/seedFiles.ts` · loader `prisma/seed.ts` · checker `prisma/check-seed.ts` (balance too; `tests/unit/seed.spec.ts`) |
+| Seed words (non-AI base, integration data) | hand-written `server/prisma/seed/entries.<locale>.json` (every language) · Claude-written `seed/claude/<locale>/*.json` (`docs/WORD_SEEDING_BRIEF.md`) · reader `prisma/seedFiles.ts` · loader `prisma/seed.ts` · checker `prisma/check-seed.ts` (balance too; `tests/unit/seed.spec.ts`) |
 | The daily crossword | `docs/DAILY_PLAN.md` · `server/src/services/daily.ts` · job `jobs/dailyBuild.ts` · route `routes/daily.ts` · web `src/app/[lang]/daily/` + `src/components/daily/` |
 | The custom maker (own words, any language) | `docs/CUSTOM_PLAN.md` (decisions, and what each phase built) · row checks: twin `src/constants/custom.ts` ↔ `server/src/lib/custom.ts` · layout `server/src/lib/layout/custom.ts` · route `routes/custom.ts` · web `src/app/[lang]/custom/`, `src/components/custom/`, `src/store/custom/editor/`, `src/helpers/custom/` · published puzzles: `POST /custom/publish`, page `src/app/[lang]/c/[id]/` → `CustomPuzzlePage` / `CustomBoard` (the shared board: `source` + `help` in `store/puzzle/play`, layouts in `BoardFrame`) · any-language cells: the `*In` functions in the alphabet twins · projects on the account: `src/store/custom/sync/` ↔ `/custom/projects` (`services/customProjects.ts`), guest pages move at sign-in (`startSession` in `routes/identity.ts`) · public pages, the gallery and reports: `services/customListing.ts` (checks → `indexedAt`), page `src/app/[lang]/custom/gallery/`, the admin's look at a reported page: `prisma/custom-review.ts` · use-case pages `src/app/[lang]/custom/[useCase]/` (presets `helpers/custom/presets.ts`, samples `src/content/customSamples/` laid out ahead by `scripts/custom-samples.ts`) |
 | Generation: prompt, validation, judge pass | `server/src/services/entryGen.ts`, `entryValidation.ts` |
@@ -55,12 +55,12 @@ gh workflow run deploy.yml    # redeploy web + API with no code change (a change
 | Keyboards (on-screen rows, physical-key fallback) | `src/constants/keyboards.ts` |
 | Topic colours and icons | `src/constants/topicStyles.ts` |
 | HTTP calls from the web | `src/api/puzzles/` — `endpoints`, `types`, `processors`, `main` |
-| Locales, routing, metadata, hreflang | `src/i18n/` · catalogues `src/messages/` |
+| Locales, routing, metadata, hreflang | `src/i18n/` · catalogues `src/messages/` · adding a language: `docs/LANGUAGES_PLAN.md` (what each one needs) |
 | Design tokens | `src/styles/tokens.ts` (owner) → `theme.ts` (antd) → `globals.css` §1 mirror + §2 `--ant-*` aliases |
 | UI kit (antd wrappers) | `src/components/ui/` (`bare/` and `layout/` render on the server) |
 | Guides (SEO/GEO articles, per language) | `src/content/` (typed copy, `guides/<locale>/<slug>.ts`, registry `index.ts`, languages `locales.ts`) · routes `src/app/[lang]/guides/` · `src/components/content/` · checks `tests/unit/content` · own pipeline `.github/workflows/content.yml` + `scripts/content/indexnow.mjs` (`docs/DEPLOYMENT.md`, "Content") |
 | SEO/GEO: sitemap, robots, JSON-LD, link preview, llms.txt | `src/app/sitemap.ts`, `robots.ts`, `og/` + `src/components/brand/SocialCard.tsx`, `llms.txt/`, `src/linkedDataSchema/`, `src/helpers/llms.ts` |
-| Printing a puzzle (PDF in every script, RTL mirrored) | `src/helpers/puzzle/pdf.ts` (layout) · `pdfText.ts` (script fonts, font runs, bidi, `unprintable`) · fonts `public/fonts/pdf/` (the custom maker's scripts beyond the 33 too, each fetched only by a sheet that needs it), cut by `scripts/pdf-fonts.py` (fonttools) · a custom puzzle's print: `src/hooks/useCustomPdf.ts` → paid `POST /custom/print` (receipt) |
+| Printing a puzzle (PDF in every script, RTL mirrored) | `src/helpers/puzzle/pdf.ts` (layout) · `pdfText.ts` (script fonts, font runs, bidi, `unprintable`) · fonts `public/fonts/pdf/` (the custom maker's scripts beyond the site's languages too, each fetched only by a sheet that needs it), cut by `scripts/pdf-fonts.py` (fonttools) · a custom puzzle's print: `src/hooks/useCustomPdf.ts` → paid `POST /custom/print` (receipt) |
 | Sharing a puzzle (app links, copy, share sheet) | `src/components/puzzle/ShareDialog.tsx` · `src/helpers/share.ts` |
 | PWA: manifest, service worker, offline play shell | `src/app/manifest.ts` + `src/constants/pwa.ts` (screenshots in `public/screenshots/`), `src/app/sw.js/route.ts` + `src/helpers/pwa.ts`, `src/app/[lang]/play/` |
 | Deploying | `docs/DEPLOYMENT.md` (how) · `docs/PRODUCTION_SETUP.md` (manual setup, in order) · `deployment/`, `.github/workflows/` |
@@ -81,7 +81,7 @@ Per-layer rules: `src/CLAUDE.md` (web) and `server/CLAUDE.md` (API).
   `classifyError`), the original message added in development. Never render a server's message.
   A deliberate silence goes through `reportError`.
 - **Every user-visible string** is in `src/messages/en.json`, then written natively (not
-  translated word for word) in all 33 catalogues; `pnpm check:messages` keeps them in step. Write
+  translated word for word) in every catalogue; `pnpm check:messages` keeps them in step. Write
   the copy for every language into one JSON file (scratchpad) and apply it with
   `pnpm i18n:sync --from=<file>`; read a key everywhere with `--show=`. Never open or edit the
   catalogues one by one. Copy is never machine-translated: Gemini writes only puzzle words and clues.

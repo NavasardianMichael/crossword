@@ -61,7 +61,7 @@
   },
   "Seo": {
     "homeTitle": "Free AI Crosswords and Scanwords, Always New | Crossword AI",
-    "homeDescription": "Play new crosswords and scanwords online in 33 languages. Pick a topic and a difficulty, and AI writes fresh clues every time. Free credits every month.",
+    "homeDescription": "Play new crosswords and scanwords online in {languageCount} languages. Pick a topic and a difficulty, and AI writes fresh clues every time. Free credits every month.",
     "keywords": "crossword generator, AI crossword, free crossword, crossword puzzle online, crossword maker, scanword, word puzzle, make a crossword, animals crossword, food crossword, geography crossword, history crossword, science crossword, sport crossword",
     "crosswordTitle": "Crossword Puzzles Online, Free to Try",
     "crosswordDescription": "Play crossword puzzles online, written by AI: numbered Across and Down clues, 12 topics, three difficulty levels. Your first puzzle each month is free.",
@@ -250,7 +250,7 @@
     "faq2Question": "Will I see the same words again?",
     "faq2Answer": "No. Your device keeps a list of the words it has already shown you and leaves them out of every new puzzle. If you clear your browser's site data, that list starts over. If you're signed in, your account keeps the list too, on every device.",
     "faq3Question": "Which languages can I play in?",
-    "faq3Answer": "Thirty-three languages, each with its own word pool written for its speakers, never translated from another: English, Spanish, Portuguese, French, German, Italian, Dutch, Polish, Czech, Swedish, Romanian, Hungarian, Indonesian, Malay, Filipino, Vietnamese, Swahili, Russian, Ukrainian, Greek, Arabic, Persian, Urdu, Hebrew, Hindi, Marathi, Bengali, Tamil, Thai, Japanese, Korean, Chinese and Armenian.",
+    "faq3Answer": "{languageCount} languages, each with its own word pool written for its speakers, never translated from another: {languageList}.",
     "faq4Question": "What is the difference between a crossword and a scanword?",
     "faq4Answer": "A crossword lists numbered clues next to the grid, Across and Down. A scanword prints each clue inside a grid cell with an arrow pointing to where its answer goes.",
     "faq5Question": "Can I play offline?",
@@ -334,7 +334,7 @@
     "aboutTitle": "About the daily crossword",
     "about1": "Every day at 00:00 UTC a new classic crossword appears on this page: a medium grid with numbered Across and Down clues, written natively in English, not translated. Everyone who opens it that day gets the same puzzle.",
     "about2": "It is free and needs no account. Your progress is saved on this device, so you can stop and come back later, and solving it day after day builds a streak. Once a new day begins, yesterday's answers appear further down this page.",
-    "about3": "The daily crossword comes in 33 languages, each with its own words and clues. Each day's words come from a set kept aside for the daily, so they rarely turn up in other puzzles.",
+    "about3": "The daily crossword comes in {languageCount} languages, each with its own words and clues. Each day's words come from a set kept aside for the daily, so they rarely turn up in other puzzles.",
     "makeOwnTitle": "Want another puzzle?",
     "makeOwnText": "Make your own crossword on a topic you like, from animals to history, in the size and difficulty you choose.",
     "makeOwnCta": "Make a crossword",
@@ -623,7 +623,7 @@
         "items": [
           {
             "question": "What is Crossword AI?",
-            "answer": "Crossword AI is a website that generates crosswords and scanwords in thirty-three languages. An AI model writes the words and clues natively in each language, code builds the grid, and each device only gets words it hasn't seen before."
+            "answer": "Crossword AI is a website that generates crosswords and scanwords in {languageCount} languages. An AI model writes the words and clues natively in each language, code builds the grid, and each device only gets words it hasn't seen before."
           },
           {
             "question": "Is Crossword AI free?",
@@ -1310,7 +1310,7 @@
       "faq1Question": "Can the clues be in a different language from the answers?",
       "faq1Answer": "Yes. The answers must be in the puzzle's language; the clues can be in any language. Translating from your language into the new one is a classic exercise.",
       "faq2Question": "Which languages can I make a crossword in?",
-      "faq2Answer": "Any. The site's 33 languages keep their spelling rules, and any other language is split into letters as it is written. Choose it under ‘Puzzle language’.",
+      "faq2Answer": "Any. The site's {languageCount} languages keep their spelling rules, and any other language is split into letters as it is written. Choose it under ‘Puzzle language’.",
       "faq3Question": "How do I type letters my keyboard doesn't have?",
       "faq3Answer": "Add a keyboard for that language on your phone or computer. When you solve a shared puzzle in a language the site has no keyboard for, a field opens your device's own keyboard.",
       "faq4Question": "What should go in a vocabulary crossword?",

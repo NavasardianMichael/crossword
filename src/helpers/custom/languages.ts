@@ -3,16 +3,17 @@ import { isLanguageTag } from '@constants/alphabet'
 import { isLocale, LOCALES } from '@constants/puzzle'
 
 /**
- * Languages a custom puzzle may be written in, beyond the site's 33 (`docs/CUSTOM_PLAN.md`).
+ * Languages a custom puzzle may be written in, beyond the site's own (`docs/CUSTOM_PLAN.md`).
+ * A language that becomes a site language (`LOCALES`) leaves this list.
  * `Intl` cannot list languages, so this is a hand-kept list of widely written ones; any other
  * valid BCP-47 tag typed into the picker's search is accepted too. Names come from
  * `Intl.DisplayNames`, never from here.
  */
 export const MORE_LANGUAGE_TAGS = [
   'tr', 'af', 'sq', 'am', 'ast', 'az', 'eu', 'be', 'bs', 'br', 'bg', 'my', 'ca', 'ceb', 'ckb', 'co', 'hr',
-  'da', 'dv', 'eo', 'et', 'fo', 'fi', 'fy', 'gl', 'ka', 'gu', 'ht', 'ha', 'haw', 'hmn', 'is', 'ig', 'ga',
+  'dv', 'eo', 'et', 'fo', 'fy', 'gl', 'ka', 'gu', 'ht', 'ha', 'haw', 'hmn', 'is', 'ig', 'ga',
   'jv', 'kn', 'kk', 'km', 'rw', 'ky', 'lo', 'la', 'lv', 'ln', 'lt', 'lb', 'mk', 'mg', 'ml', 'mt', 'mi', 'mn',
-  'ne', 'nb', 'nn', 'oc', 'or', 'om', 'ps', 'pa', 'qu', 'sm', 'sa', 'gd', 'sr-Cyrl', 'sr-Latn', 'st', 'sn',
+  'ne', 'nn', 'oc', 'or', 'om', 'ps', 'pa', 'qu', 'sm', 'sa', 'gd', 'sr-Cyrl', 'sr-Latn', 'st', 'sn',
   'sd', 'si', 'sk', 'sl', 'so', 'su', 'tg', 'tt', 'te', 'bo', 'ti', 'tn', 'tk', 'ug', 'uz', 'cy', 'wo', 'xh',
   'yi', 'yo', 'zu', 'zh-Hant', 'pt-BR', 'es-419', 'fr-CA', 'en-GB', 'ku', 'as', 'ks', 'lg', 'ak', 'ee', 'ff',
   'nso', 'se', 'kw', 'gv', 'sc', 'rm', 'fur', 'sat', 'mni', 'kok', 'mai', 'doi',
@@ -29,7 +30,7 @@ type LocaleWithTextInfo = Intl.Locale & {
   textInfo?: { direction?: string }
 }
 
-/** A puzzle's direction: the 33 locales' own rule, else `textDirection`. */
+/** A puzzle's direction: a site locale's own rule, else `textDirection`. */
 export const puzzleDirection = (tag: string): 'ltr' | 'rtl' => (isLocale(tag) ? getDirection(tag) : textDirection(tag))
 
 /** A tag's writing direction: `Intl.Locale#getTextInfo()` where the browser has it, else its likely script. */

@@ -61,7 +61,7 @@
   },
   "Seo": {
     "homeTitle": "Mots croisés et fléchés gratuits, inédits | Mots croisés IA",
-    "homeDescription": "Jouez à des mots croisés et fléchés en ligne, en 33 langues. Choisissez thème et niveau : l'IA écrit des définitions inédites. Crédits offerts chaque mois.",
+    "homeDescription": "Jouez à des mots croisés et fléchés en ligne, en {languageCount} langues. Choisissez thème et niveau : l'IA écrit des définitions inédites. Crédits offerts chaque mois.",
     "keywords": "mots croisés, faire des mots croisés, créer des mots croisés, mots croisés en ligne, mots croisés gratuits, générateur de mots croisés, mots fléchés, mots croisés animaux, mots croisés nourriture, mots croisés géographie, mots croisés histoire, mots croisés sciences, mots croisés sport",
     "crosswordTitle": "Mots croisés en ligne, à essayer gratuitement",
     "crosswordDescription": "Jouez aux mots croisés en ligne écrits par l'IA : définitions numérotées horizontales et verticales, 12 thèmes, trois niveaux. Première grille du mois offerte.",
@@ -250,7 +250,7 @@
     "faq2Question": "Vais-je revoir les mêmes mots ?",
     "faq2Answer": "Non. Votre appareil garde la liste des mots déjà montrés et les laisse de côté dans chaque nouvelle grille. Si vous effacez les données du site dans le navigateur, la liste repart de zéro. Si vous vous connectez, votre compte garde aussi cette liste, sur tous vos appareils.",
     "faq3Question": "Dans quelles langues puis-je jouer ?",
-    "faq3Answer": "Trente-trois langues, chacune avec son propre vocabulaire écrit pour ses locuteurs, jamais traduit d'une autre : anglais, espagnol, portugais, français, allemand, italien, néerlandais, polonais, tchèque, suédois, roumain, hongrois, indonésien, malais, filipino, vietnamien, swahili, russe, ukrainien, grec, arabe, persan, ourdou, hébreu, hindi, marathi, bengali, tamoul, thaï, japonais, coréen, chinois et arménien.",
+    "faq3Answer": "{languageCount} langues, chacune avec son propre vocabulaire écrit pour ses locuteurs, jamais traduit d'une autre : {languageList}.",
     "faq4Question": "Quelle est la différence entre des mots croisés et des mots fléchés ?",
     "faq4Answer": "Les mots croisés placent les définitions numérotées à côté de la grille, en horizontal et en vertical. Les mots fléchés impriment chaque définition dans une case, avec une flèche vers la réponse.",
     "faq5Question": "Puis-je jouer hors ligne ?",
@@ -334,7 +334,7 @@
     "aboutTitle": "À propos des mots croisés du jour",
     "about1": "Chaque jour à 00:00 UTC, une nouvelle grille de mots croisés classique apparaît sur cette page : une grille de taille moyenne avec des définitions numérotées à l'horizontale et à la verticale, écrites directement en français, pas traduites. Tous ceux qui l'ouvrent ce jour-là ont la même grille.",
     "about2": "Elle est gratuite et ne demande aucun compte. Votre progression est enregistrée sur cet appareil : vous pouvez faire une pause et reprendre plus tard, et jouer chaque jour permet de bâtir une série. Dès qu'un nouveau jour commence, les réponses d'hier apparaissent plus bas sur cette page.",
-    "about3": "Les mots croisés du jour existent en 33 langues, chacune avec ses propres mots et définitions. Les mots de chaque jour sont tirés d'une réserve à part : ils reviennent donc rarement dans les autres grilles.",
+    "about3": "Les mots croisés du jour existent en {languageCount} langues, chacune avec ses propres mots et définitions. Les mots de chaque jour sont tirés d'une réserve à part : ils reviennent donc rarement dans les autres grilles.",
     "makeOwnTitle": "Envie d'une autre grille ?",
     "makeOwnText": "Créez vos propres mots croisés sur le thème de votre choix, des animaux à l'histoire, dans la taille et le niveau que vous voulez.",
     "makeOwnCta": "Créer des mots croisés",
@@ -624,7 +624,7 @@
         "items": [
           {
             "question": "Qu'est-ce que Mots croisés IA ?",
-            "answer": "Mots croisés IA est un site qui génère des mots croisés et des mots fléchés dans trente-trois langues. Un modèle d'IA rédige les mots et les définitions de manière native dans chaque langue, le code génère la grille, et chaque appareil ne reçoit que des mots qu'il n'a encore jamais vus."
+            "answer": "Mots croisés IA est un site qui génère des mots croisés et des mots fléchés dans {languageCount} langues. Un modèle d'IA rédige les mots et les définitions de manière native dans chaque langue, le code génère la grille, et chaque appareil ne reçoit que des mots qu'il n'a encore jamais vus."
           },
           {
             "question": "Est-ce que Mots croisés IA est gratuit ?",
@@ -1311,7 +1311,7 @@
       "faq1Question": "Les définitions peuvent-elles être dans une autre langue que les réponses ?",
       "faq1Answer": "Oui. Les réponses doivent être dans la langue de la grille ; les définitions peuvent être dans n'importe quelle langue. Traduire de sa langue vers la nouvelle est un exercice classique.",
       "faq2Question": "Dans quelles langues puis-je créer des mots croisés ?",
-      "faq2Answer": "Dans toutes. Les 33 langues du site gardent leurs règles d'orthographe, et toute autre langue est découpée en lettres telle qu'elle s'écrit. Choisissez-la sous « Langue de la grille ».",
+      "faq2Answer": "Dans toutes. Les {languageCount} langues du site gardent leurs règles d'orthographe, et toute autre langue est découpée en lettres telle qu'elle s'écrit. Choisissez-la sous « Langue de la grille ».",
       "faq3Question": "Comment taper des lettres absentes de mon clavier ?",
       "faq3Answer": "Ajoutez un clavier pour cette langue sur votre téléphone ou votre ordinateur. Quand vous résolvez une grille partagée dans une langue pour laquelle le site n'a pas de clavier, un champ ouvre le clavier de votre appareil.",
       "faq4Question": "Que mettre dans des mots croisés de vocabulaire ?",

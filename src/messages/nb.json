@@ -1,0 +1,1325 @@
+{
+  "Common": {
+    "appName": "Kryssord AI",
+    "tagline": "Kryssord og svenske kryssord som AI skriver rett på ditt språk – det første hver måned er gratis. Nye ord hver gang, aldri et gjentak.",
+    "skipToContent": "Hopp til innholdet",
+    "openMenu": "Åpne menyen",
+    "menu": "Meny",
+    "close": "Lukk",
+    "retry": "Prøv igjen",
+    "chooseLanguage": "Velg språk",
+    "language": "Språk",
+    "copyright": "© {year} {appName}. Laget av ord og en klype magi.",
+    "backOnline": "Du er på nett igjen.",
+    "offline": "Du er uten nett. Kryssord du allerede har åpnet, kan du fortsatt løse.",
+    "lastUpdated": "Sist oppdatert: {date}",
+    "preferredSourceEyebrow": "Se oss oftere på Google",
+    "preferredSource": "Legg til som foretrukket kilde"
+  },
+  "Nav": {
+    "main": "Hovedmeny",
+    "footer": "Nettstedet",
+    "home": "Hjem",
+    "crossword": "Kryssord",
+    "scanword": "Svensk kryssord",
+    "topics": "Temaer",
+    "history": "Mine kryssord",
+    "credits": "Kreditter",
+    "rules": "Slik spiller du",
+    "faq": "Spørsmål og svar",
+    "about": "Om oss",
+    "privacy": "Personvern",
+    "terms": "Vilkår",
+    "contact": "Kontakt",
+    "guides": "Guider",
+    "daily": "Dagens kryssord",
+    "create": "Lag ditt eget",
+    "gallery": "Galleri"
+  },
+  "Errors": {
+    "network": "Får ikke kontakt med serveren. Sjekk tilkoblingen og prøv igjen.",
+    "rateLimited": "Det ble mange kryssord på ett minutt! Trekk pusten og prøv igjen om litt.",
+    "unauthorized": "Dette er ikke tillatt.",
+    "notFound": "Vi fant det ikke.",
+    "server": "Noe gikk galt hos oss. Prøv igjen.",
+    "generic": "Noe gikk galt. Prøv igjen.",
+    "details": "Detaljer",
+    "pageErrorTitle": "Oi, en brikke falt av",
+    "pageErrorBody": "Siden fikk en uventet feil. Som regel hjelper det å prøve igjen.",
+    "notFoundTitle": "Denne siden står ikke i rutenettet",
+    "notFoundBody": "Lenken kan være gammel eller feilskrevet. La oss finne et ferskt kryssord til deg i stedet.",
+    "goHome": "Gå til forsiden"
+  },
+  "Pwa": {
+    "install": "Installer appen",
+    "iosTitle": "Legg Kryssord AI til på Hjem-skjermen",
+    "benefit": "Åpne den som en app i fullskjerm – og fortsett å løse lagrede kryssord uten nett.",
+    "iosStep1": "Trykk på Del-knappen i verktøylinjen i Safari.",
+    "iosStep2": "Velg «Legg til på Hjem-skjerm».",
+    "iosStep3": "Trykk på «Legg til» – app-ikonet dukker opp på Hjem-skjermen.",
+    "gotIt": "Skjønner"
+  },
+  "Seo": {
+    "homeTitle": "Gratis kryssord og svenske kryssord, alltid nye | Kryssord AI",
+    "homeDescription": "Løs nye kryssord og svenske kryssord på nett på {languageCount} språk. Velg tema og vanskelighetsgrad, så skriver AI ferske stikkord hver gang. Gratis kreditter hver måned.",
+    "keywords": "kryssord, kryssord på nett, gratis kryssord, svenske kryssord, kryssordgenerator, lag kryssord, lag eget kryssord, AI kryssord, ordspill, kryssord dyr, kryssord mat, kryssord geografi, kryssord historie, kryssord vitenskap, kryssord sport",
+    "crosswordTitle": "Kryssord på nett, gratis å prøve",
+    "crosswordDescription": "Løs kryssord på nett, skrevet av AI: nummererte stikkord vannrett og loddrett, 12 temaer, tre vanskelighetsgrader. Det første kryssordet hver måned er gratis.",
+    "scanwordTitle": "Svenske kryssord på nett – stikkordene i rutene",
+    "scanwordDescription": "Løs svenske kryssord på nett: stikkordene står i rutene, med piler mot svarene. Skrevet av AI, for mobil eller PC. Det første kryssordet hver måned er gratis.",
+    "topicsTitle": "Kryssord etter tema: dyr, mat, geografi og mer",
+    "topicsDescription": "Velg tema for ditt neste kryssord eller svenske kryssord: natur, dyr, mat, geografi, historie, vitenskap, sport, kunst og mer.",
+    "topicTitle": "Kryssord: {topic} – på nett, skrevet av AI",
+    "topicDescription": "{topic}: kryssord og svenske kryssord skrevet av AI. Det første hver måned er gratis. {description}",
+    "historyTitle": "Mine kryssord",
+    "historyDescription": "Kryssord og svenske kryssord du har begynt på denne enheten og ikke fullført, med fremdriften lagret.",
+    "creditsTitle": "Kreditter og priser",
+    "creditsDescription": "11 gratis kreditter hver måned, deretter kredittpakker uten abonnement: hva hvert kryssord koster, og hvordan du kjøper kreditter.",
+    "paymentTitle": "Betaling",
+    "rulesTitle": "Slik løser du kryssord og svenske kryssord",
+    "rulesDescription": "Slik løser du et kryssord eller svensk kryssord her: skrive bokstaver, flytte deg i rutenettet, sjekke og vise bokstaver, og hurtigtaster.",
+    "faqTitle": "Spørsmål: kryssord, priser, språk og personvern",
+    "faqDescription": "Svar om Kryssord AI: er det gratis, hvordan AI skriver stikkord, størrelser, vanskelighetsgrad, ord som aldri gjentas, spill uten nett, deling og personvern.",
+    "aboutTitle": "Om oss – slik lages AI-kryssordene våre",
+    "aboutDescription": "Hvorfor vi laget en kryssordgenerator som aldri gjentar et ord, og hvordan AI skriver stikkord rett på hvert språk.",
+    "privacyTitle": "Personvernerklæring",
+    "privacyDescription": "Hva Kryssord AI lagrer, hvor og hvorfor – også kontoer og betalinger, og ingen sporing av hvem du er.",
+    "termsTitle": "Brukervilkår",
+    "termsDescription": "De enkle vilkårene for å bruke Kryssord AI.",
+    "contactTitle": "Kontakt oss",
+    "contactDescription": "Et spørsmål, en idé eller en feil i et kryssord? Skriv til oss, så svarer vi på e-post.",
+    "puzzleDescription": "Et gratis kryssord fra Kryssord AI – løs det i nettleseren.",
+    "sharedPuzzleDescription": "Et gratis {size} {format, select, scanword {svensk kryssord} other {kryssord}} · {topic} · {difficulty} · {words, plural, one {# ord} other {# ord}}. Skrevet av AI – løs det rett i nettleseren, uten registrering.",
+    "ogImageAlt": "Kryssord AI – kryssord og svenske kryssord skrevet av AI på ditt språk",
+    "ogPuzzleCta": "Klarer du det?",
+    "ogPuzzleMeta": "{size} · {words, plural, one {# ord} other {# ord}}",
+    "guidesTitle": "Kryssordguider: lag, løs og undervis",
+    "guidesDescription": "Slik lager du et kryssord, løser det raskere, spiller svenske kryssord og bruker kryssord i undervisningen: praktiske guider med eksempler og stikkord.",
+    "dailyTitle": "Dagens kryssord – gratis, nytt hver dag",
+    "dailyDescription": "Løs et gratis klassisk kryssord hver dag, nytt kl. 00:00 UTC og likt for alle. Ingen registrering. Gårsdagens svar står på samme side.",
+    "customTitle": "Lag ditt eget kryssord gratis på nett",
+    "customDescription": "Lag ditt eget kryssord eller svenske kryssord gratis: skriv inn ord og stikkord på hvilket som helst språk, så får hvert ord plass i rutenettet. Skriv det ut eller del en lenke.",
+    "customEditTitle": "Rediger kryssordet ditt",
+    "customPuzzleDescription": "Et {format, select, scanword {svensk kryssord} other {kryssord}} med {count, plural, one {# ord} other {# ord}}, laget av en spiller. Løs det gratis på nett, på mobil eller PC.",
+    "customGalleryTitle": "Kryssord laget av spillere – gratis å løse",
+    "customGalleryDescription": "Offentlige kryssord og svenske kryssord laget av spillere med egne ord og stikkord. Løs dem gratis i nettleseren, eller lag ditt eget.",
+    "ogMakerChip": "Dine ord · Alle språk",
+    "ogMakerAlt": "Kryssord AI – lag ditt eget kryssord med dine ord"
+  },
+  "Formats": {
+    "classic": {
+      "name": "Kryssord",
+      "short": "Nummererte stikkord, vannrett og loddrett",
+      "description": "Klassikeren: ordene krysser hverandre i et fritt rutenett, og alle stikkordene står i listene vannrett og loddrett ved siden av.",
+      "cta": "Løs et kryssord"
+    },
+    "scanword": {
+      "name": "Svensk kryssord",
+      "short": "Stikkord i rutene, med piler",
+      "description": "Hvert stikkord står rett i rutenettet med en pil mot svaret – raskt å lese, vanskelig å legge fra seg.",
+      "cta": "Løs et svensk kryssord"
+    }
+  },
+  "Topics": {
+    "any": "Blandede temaer",
+    "general": {
+      "name": "Hverdagsord",
+      "description": "Ordene fra dagliglivet – hjemmet, mennesker, tid og verden rundt oss."
+    },
+    "nature": {
+      "name": "Natur",
+      "description": "Skog, elver, vær, planter og årstider."
+    },
+    "animals": {
+      "name": "Dyr",
+      "description": "Ville dyr og husdyr, fugler, fisk og insekter."
+    },
+    "food": {
+      "name": "Mat og drikke",
+      "description": "Retter, råvarer, kjøkken og alt som står på bordet."
+    },
+    "geography": {
+      "name": "Geografi",
+      "description": "Land, byer, elver, fjell og kjente steder."
+    },
+    "history": {
+      "name": "Historie",
+      "description": "Epoker, oppfinnelser, håndverk og gjenstander fra fortiden."
+    },
+    "science": {
+      "name": "Vitenskap",
+      "description": "Fysikk, kjemi, biologi, verdensrommet og menneskekroppen."
+    },
+    "sport": {
+      "name": "Sport",
+      "description": "Idretter, utstyr, konkurranser og spillereglene."
+    },
+    "arts": {
+      "name": "Kunst og kultur",
+      "description": "Musikk, litteratur, teater, maleri og film."
+    },
+    "home": {
+      "name": "Hjem og hverdag",
+      "description": "Møbler, verktøy, klær og tingene vi bruker hver dag."
+    },
+    "professions": {
+      "name": "Yrker",
+      "description": "Jobber, fag, verktøyene i faget og arbeidsplasser."
+    },
+    "localCulture": {
+      "name": "Lokal kultur",
+      "description": "Tradisjoner, høytider, folkeeventyr og kjente steder i kulturen bak hvert språk."
+    }
+  },
+  "Difficulty": {
+    "1": "Lett",
+    "2": "Middels",
+    "3": "Vanskelig"
+  },
+  "Sizes": {
+    "small": "Lite",
+    "medium": "Middels",
+    "large": "Stort"
+  },
+  "Generator": {
+    "format": "Velg type",
+    "topic": "Velg tema",
+    "difficulty": "Vanskelighetsgrad",
+    "size": "Størrelse",
+    "create": "Lag kryssordet mitt",
+    "creating": "Bygger kryssordet ditt …",
+    "creatingHint": "Vi plukker ord du ikke har sett ennå. Helt nye kan ta noen sekunder.",
+    "cancel": "Avbryt",
+    "freshHint": "Hvert kryssord gir deg ord du ikke har møtt her før.",
+    "exhausted": "Du har løst alle ordene vi har for dette valget akkurat nå! Vi skriver nye – prøv et annet tema, eller kom tilbake om et minutt."
+  },
+  "Billing": {
+    "credits": "{count, plural, one {# kreditt} other {# kreditter}}",
+    "balance": "Saldoen din: {count, plural, one {# kreditt} other {# kreditter}}",
+    "cost": "Dette kryssordet: {count, plural, one {# kreditt} other {# kreditter}}",
+    "freeNow": "Dekkes av månedens gratis kreditter.",
+    "youHave": "Du har {count, plural, one {# kreditt} other {# kreditter}}.",
+    "notEnough": "Du har ikke nok kreditter til dette kryssordet.",
+    "guestUsed": "Du har brukt opp månedens gratis kreditter. Logg inn for å få {count, plural, one {# gratis kreditt til} other {# gratis kreditter til}} hver måned, og for å kjøpe kreditter.",
+    "refusedSignIn": "Gratiskredittene dine dekker ikke dette kryssordet. Logg inn for å få {count, plural, one {# gratis kreditt til} other {# gratis kreditter til}} hver måned, og for å kjøpe kreditter.",
+    "refusedCredits": "Du har ikke nok kreditter til dette kryssordet. Fyll på for å fortsette.",
+    "helpCost": "Pris: {count, plural, one {# kreditt} other {# kreditter}}",
+    "refusedHelpSignIn": "Gratiskredittene dine dekker ikke dette. Logg inn for å få {count, plural, one {# gratis kreditt til} other {# gratis kreditter til}} hver måned, og for å kjøpe kreditter.",
+    "refusedHelpCredits": "Du har ikke nok kreditter til dette. Fyll på for å fortsette.",
+    "refusedFreeBusy": "Gratiskredittene er satt på pause en liten stund: svært mange kryssord ble laget med dem den siste timen. Prøv igjen senere.",
+    "signIn": "Logg inn",
+    "buyCredits": "Kjøp kreditter",
+    "refusalTitle": "På tide med flere kreditter",
+    "seePacks": "Se kredittpakkene",
+    "notNow": "Ikke nå"
+  },
+  "Home": {
+    "hero": {
+      "eyebrow": "Gratis å prøve · Uten abonnement · Virker uten nett",
+      "title": "Kryssord som <mark>alltid er nye</mark>",
+      "subtitle": "Velg tema og vanskelighetsgrad – AI skriver stikkordene på ditt språk, og du får aldri det samme ordet to ganger.",
+      "lede": "Lag et kryssord eller svensk kryssord på nett – det første hver måned er gratis, uten registrering. Temaene spenner fra dyr, mat og geografi til historie, vitenskap, sport, kunst, hjem, yrker og lokal kultur – eller bland alt sammen."
+    },
+    "continueTitle": "Fortsett der du slapp",
+    "formatsTitle": "To måter å spille på – eller lag ditt eget",
+    "formatsSubtitle": "Et romslig klassisk kryssord med stikkordlister, et kompakt svensk kryssord med stikkordene i rutene, eller et kryssord bygd av dine egne ord.",
+    "pointsTitle": "Hva som gjør det annerledes",
+    "points": {
+      "fresh": {
+        "title": "Aldri et gjentak",
+        "text": "Enheten din husker hvert ord den har vist deg, så hvert nye kryssord gir deg ord du ikke har løst ennå."
+      },
+      "native": {
+        "title": "Skrevet på ditt språk",
+        "text": "Stikkordene skrives rett på hvert språk – slik en lokal kryssordforfatter ville formulert dem, aldri oversatt fra et annet."
+      },
+      "ai": {
+        "title": "Laget av AI, sjekket av kode",
+        "text": "AI foreslår ord og stikkord; kontrollene våre luker ut alt som er feilstavet, urettferdig eller røper svaret."
+      },
+      "offline": {
+        "title": "Spill hvor som helst",
+        "text": "Installer det som en app. Kryssord du har åpnet, virker på flyet, på T-banen, hvor som helst."
+      }
+    },
+    "topicsTitle": "Velg tema",
+    "topicsSubtitle": "Fra fuglene i hagen til kjente elver – eller bland alt sammen.",
+    "faqTitle": "Spørsmål og svar",
+    "faq1Question": "Er Kryssord AI gratis?",
+    "faq1Answer": "Hver måned får du 11 gratis kreditter – nok til et middels kryssord – uten registrering, og logger du inn, får du 11 til. Deretter koster kryssordene kreditter, som du kjøper én gang, uten abonnement. Å åpne et kryssord noen har delt med deg, er alltid gratis; å sjekke og vise bokstaver koster kreditter.",
+    "faq2Question": "Kommer jeg til å se de samme ordene igjen?",
+    "faq2Answer": "Nei. Enheten din fører en liste over ordene den allerede har vist deg, og holder dem utenfor hvert nye kryssord. Sletter du nettstedsdataene i nettleseren, begynner listen på nytt. Er du logget inn, tar kontoen vare på listen også, på alle enheter.",
+    "faq3Question": "Hvilke språk kan jeg spille på?",
+    "faq3Answer": "{languageCount} språk, hvert med sin egen ordsamling skrevet for dem som snakker det, aldri oversatt fra et annet: {languageList}.",
+    "faq4Question": "Hva er forskjellen på et kryssord og et svensk kryssord?",
+    "faq4Answer": "Et klassisk kryssord har nummererte stikkord i lister ved siden av rutenettet, vannrett og loddrett. Et svensk kryssord har hvert stikkord inne i en rute, med en pil som viser hvor svaret skal stå.",
+    "faq5Question": "Kan jeg spille uten nett?",
+    "faq5Answer": "Ja. Hvert kryssord du åpner, lagres på enheten sammen med fremdriften din, så det virker uten tilkobling. Nye kryssord krever internett.",
+    "faq6Question": "Hva om et stikkord er feil?",
+    "faq6Answer": "Åpne ⋯-menyen over rutenettet og velg «Rapporter et stikkord». Når tre forskjellige spillere har rapportert det samme stikkordet, tas det ut og dukker aldri opp igjen.",
+    "faqMore": "Se alle spørsmål og svar →",
+    "faq7Question": "Kan jeg lage et kryssord med mine egne ord?",
+    "faq7Answer": "Ja, på hvilket som helst språk: skriv inn eller lim inn ordene og stikkordene dine, så får kryssordmakeren plass til hvert ord i et klassisk kryssord eller et svensk kryssord. Å lage og redigere er gratis; å skrive det ut som PDF eller publisere det som en side andre kan løse, koster 5 kreditter hver gang, så gratiskredittene dekker to i måneden. Ingen AI skriver disse kryssordene.",
+    "ownFormat": {
+      "name": "Dine egne ord",
+      "description": "Skriv inn ord og stikkord til en skoleklasse, en bursdag eller en quiz på jobben, så får de plass i et kryssord eller svensk kryssord – på hvilket som helst språk.",
+      "cta": "Lag ditt eget"
+    }
+  },
+  "CrosswordPage": {
+    "hero": {
+      "eyebrow": "Klassisk kryssord",
+      "title": "Et klassisk kryssord, <mark>laget bare for deg</mark>",
+      "plainTitle": "AI-kryssord",
+      "subtitle": "Nummererte stikkord vannrett og loddrett, et rutenett som vokser fra midten, og ord du ikke har sett før.",
+      "lede": "Løs et klassisk kryssord på nett: nummererte stikkord vannrett og loddrett, med temaer fra dyr og mat til geografi, historie, vitenskap og sport."
+    },
+    "rulesTitle": "Slik virker et kryssord",
+    "rule1": "Hver hvit rute rommer én bokstav. Ordene går vannrett (fra venstre mot høyre) og loddrett (ovenfra og ned) og krysser hverandre.",
+    "rule2": "Hvert ord har et nummer i den første ruten og et tilhørende stikkord i listen Vannrett eller Loddrett.",
+    "rule3": "Trykk på en rute eller et stikkord for å begynne å skrive. Trykk på samme rute igjen – eller trykk mellomrom – for å bytte mellom vannrett og loddrett.",
+    "rule4": "Står du fast? Sjekk en bokstav, et ord eller hele kryssordet, eller vis en bokstav for å komme i gang igjen.",
+    "topicsTitle": "Kryssord etter tema",
+    "faqTitle": "Spørsmål om kryssord",
+    "faq1Question": "Hvor store er kryssordene?",
+    "faq1Answer": "Velg lite (opptil rundt 14 ord), middels eller stort (over 20 ord). Rutenettet beskjæres rundt ordene det inneholder, så det passer alltid på skjermen.",
+    "faq2Question": "Hva gjør et stikkord lett eller vanskelig?",
+    "faq2Answer": "Lette kryssord bruker hverdagsord med rett-frem-definisjoner. Vanskelige bruker sjeldnere ord og stikkord som får deg til å tenke deg om to ganger.",
+    "faq3Question": "Kan jeg bruke tastaturet?",
+    "faq3Answer": "Ja: skriv bokstaver, flytt deg med piltastene, trykk Enter for neste stikkord og Tilbake for å gå tilbake. På mobilen vises kryssordets eget tastatur under rutenettet.",
+    "faq4Question": "Kan jeg dele et kryssord med en venn?",
+    "faq4Answer": "Ja – trykk på Del over rutenettet for å kopiere lenken eller sende den med en app. Vennen din får nøyaktig samme rutenett og stikkord."
+  },
+  "ScanwordPage": {
+    "hero": {
+      "eyebrow": "Svensk kryssord",
+      "title": "Svenske kryssord med stikkordene <mark>i rutenettet</mark>",
+      "plainTitle": "Svensk AI-kryssord",
+      "subtitle": "Ingen lister å lete i: hvert stikkord står i sin egen rute, med en pil mot svaret.",
+      "lede": "Løs et svensk kryssord på nett: stikkordene står inne i rutenettet. Samme temaer som kryssordene – dyr, mat, geografi, historie, vitenskap, sport og mer."
+    },
+    "rulesTitle": "Slik virker et svensk kryssord",
+    "rule1": "De fargede rutene inneholder stikkordene. Pilen ved et stikkord viser hvor svaret begynner og hvilken vei det går.",
+    "rule2": "En stikkordrute kan ha to stikkord: det øverste peker som regel mot høyre, det nederste nedover.",
+    "rule3": "Trykk på en stikkordrute eller en bokstavrute for å velge et ord. Hele stikkordet vises alltid i feltet over rutenettet.",
+    "rule4": "De fargerike brikkene er bare pynt – bokstavene skal bare i de hvite rutene.",
+    "topicsTitle": "Svenske kryssord etter tema",
+    "faqTitle": "Spørsmål om svenske kryssord",
+    "faq1Question": "Hva er et svensk kryssord?",
+    "faq1Answer": "Et svensk kryssord er et kryssord der stikkordene står rett i rutenettet. Det oppsto i Sverige, og er i dag den vanligste kryssordtypen i norske aviser og kryssordblader.",
+    "faq2Question": "Stikkordene i rutene er bittesmå på mobilen. Hva gjør jeg?",
+    "faq2Answer": "Trykk på ruten: hele stikkordet vises alltid i feltet over rutenettet. Du kan også knipe for å zoome, eller åpne hele stikkordlisten.",
+    "faq3Question": "Hvorfor er noen piler bøyd?",
+    "faq3Answer": "Når det ikke er plass til stikkordet rett foran svaret, står det over eller ved siden av den første bokstaven i stedet, og pilen bøyer seg for å vise retningen.",
+    "faq4Question": "Er stikkordene annerledes i svenske kryssord?",
+    "faq4Answer": "De er kortere – et stikkord i et svensk kryssord må få plass i én rute, så det er høyst noen få ord."
+  },
+  "Daily": {
+    "eyebrow": "Dagens kryssord",
+    "title": "Dagens kryssord",
+    "subtitle": "Et nytt klassisk kryssord hver dag kl. 00:00 UTC. Gratis, uten registrering, og det samme kryssordet for alle.",
+    "today": "I dag, {date}",
+    "todayTitle": "Dagens kryssord",
+    "todaySubtitle": "{count, plural, one {# ord} other {# ord}} med nummererte stikkord vannrett og loddrett. Les dem her, og åpne så rutenettet for å løse.",
+    "gridLabel": "Dagens tomme rutenett, {width} ganger {height} ruter",
+    "play": "Løs dagens kryssord",
+    "across": "Vannrett",
+    "down": "Loddrett",
+    "unavailable": "Dagens kryssord blir gjort klart. Se innom igjen om noen minutter.",
+    "streak": "{count, plural, =0 {Løs dagens kryssord for å starte en rekke} one {# dag på rad} other {# dager på rad}}",
+    "yesterdayTitle": "Svarene på gårsdagens kryssord",
+    "yesterdayShow": "Vis svarene",
+    "yesterdayPlay": "Løs gårsdagens kryssord",
+    "previousTitle": "Tidligere dager",
+    "aboutTitle": "Om dagens kryssord",
+    "about1": "Hver dag kl. 00:00 UTC dukker et nytt klassisk kryssord opp på denne siden: et middels rutenett med nummererte stikkord vannrett og loddrett, skrevet rett på norsk, ikke oversatt. Alle som åpner det den dagen, får det samme kryssordet.",
+    "about2": "Det er gratis og krever ingen konto. Fremdriften lagres på denne enheten, så du kan ta en pause og komme tilbake senere, og løser du det dag etter dag, bygger du opp en rekke. Når en ny dag begynner, dukker gårsdagens svar opp lenger ned på siden.",
+    "about3": "Dagens kryssord finnes på {languageCount} språk, hvert med egne ord og stikkord. Ordene kommer fra et lager som holdes av til dagens kryssord, så de dukker sjelden opp i andre kryssord.",
+    "makeOwnTitle": "Lyst på et kryssord til?",
+    "makeOwnText": "Lag ditt eget kryssord om et tema du liker, fra dyr til historie, i den størrelsen og vanskelighetsgraden du velger.",
+    "makeOwnCta": "Lag et kryssord",
+    "rulesLink": "Slik løser du et kryssord",
+    "faqTitle": "Spørsmål om dagens kryssord",
+    "faq1Question": "Er dagens kryssord gratis?",
+    "faq1Answer": "Ja. Dagens kryssord er gratis hver dag, uten konto og uten kreditter.",
+    "faq2Question": "Når kommer et nytt dagens kryssord?",
+    "faq2Answer": "Et nytt kryssord dukker opp hver dag kl. 00:00 UTC, i samme øyeblikk på alle språk.",
+    "faq3Question": "Er det samme kryssord for alle?",
+    "faq3Answer": "Ja. Alle som åpner dagens kryssord på samme språk samme dag, får det samme rutenettet og de samme stikkordene.",
+    "faq4Question": "Hvor finner jeg gårsdagens svar?",
+    "faq4Answer": "På denne siden: når en ny dag begynner, dukker gårsdagens stikkord og svar opp under dagens kryssord. Kryssordene fra den siste uken kan du fortsatt løse.",
+    "faq5Question": "Kan jeg løse dagens kryssord på mobilen?",
+    "faq5Answer": "Ja. Det virker i alle nettlesere på mobil, nettbrett og PC, og appen kan installeres. Et kryssord du har åpnet, virker også uten nett.",
+    "teaserTitle": "Dagens kryssord",
+    "teaserText": "Et gratis klassisk kryssord hver dag: likt for alle, uten registrering.",
+    "teaserCta": "Løs dagens kryssord"
+  },
+  "TopicsPage": {
+    "eyebrow": "Temaer",
+    "title": "Hva skal kryssordet ditt handle om?",
+    "subtitle": "Hvert tema har sine egne ord på hvert språk. Velg ett, eller bland alle på forsiden."
+  },
+  "TopicPage": {
+    "title": "Kryssord: {topic}",
+    "samplesTitle": "En smakebit: {topic}",
+    "samplesSubtitle": "Noen stikkord fra ordsamlingen. Klarer du å gjette dem? Ekte kryssord gir deg nye hver gang.",
+    "showAnswer": "Vis svaret",
+    "moreTopics": "Flere temaer"
+  },
+  "Auth": {
+    "signIn": "Logg inn",
+    "signOut": "Logg ut",
+    "signOutConfirm": {
+      "title": "Logge ut?",
+      "text": "Du kan logge inn igjen når som helst. Kredittene og kjøpene dine blir liggende på kontoen.",
+      "confirm": "Logg ut",
+      "cancel": "Ikke nå"
+    },
+    "signInTitle": "Logg inn",
+    "signInSubtitle": "Bruk Google, eller e-postadressen og passordet til kontoen din.",
+    "signUpTitle": "Opprett en konto",
+    "signUpSubtitle": "Vi sender deg en lenke på e-post for å bekrefte adressen før du kan logge inn.",
+    "forgotTitle": "Glemt passordet?",
+    "forgotSubtitle": "Vi sender en lenke på e-post hvis en konto bruker denne adressen.",
+    "resetTitle": "Velg et nytt passord",
+    "resetSubtitle": "Dette logger deg inn og logger ut alle andre enheter.",
+    "verifyTitle": "Bekreft e-postadressen din",
+    "verifySubtitle": "Åpne lenken fra innboksen, og bekreft her. E-postskannere kan ikke bruke opp lenken.",
+    "google": "Fortsett med Google",
+    "or": "eller",
+    "name": "Navn",
+    "email": "E-post",
+    "password": "Passord",
+    "passwordHint": "Minst 8 tegn, med en bokstav og et tall. Ikke e-postadressen din.",
+    "confirmPassword": "Bekreft passordet",
+    "passwordMismatch": "Passordene er ikke like",
+    "required": "Dette feltet må fylles ut",
+    "invalidEmail": "Den e-postadressen ser ikke riktig ut",
+    "forgot": "Glemt passordet?",
+    "noAccount": "Har du ikke konto ennå?",
+    "hasAccount": "Har du allerede en konto?",
+    "submitSignIn": "Logg inn",
+    "submitSignUp": "Opprett konto",
+    "submitForgot": "Send lenken",
+    "submitReset": "Lagre passordet",
+    "submitVerify": "Bekreft e-postadressen",
+    "verifiedNotice": "E-postadressen er bekreftet. Logg inn for å fortsette.",
+    "checkInbox": "Sjekk {email}",
+    "checkInboxText": "Vi har sendt en lenke. Åpne den, og kom så tilbake og logg inn.",
+    "resend": "Send lenken på nytt",
+    "resent": "Sendt på nytt.",
+    "forgotSent": "Hvis en konto bruker den adressen, er lenken på vei.",
+    "invalidCredentials": "E-postadressen og passordet stemmer ikke overens.",
+    "tooManyAttempts": "For mange forsøk på kort tid. Vent noen minutter og prøv igjen.",
+    "googleOnly": "Denne kontoen logger inn med Google.",
+    "emailNotVerified": "Bekreft e-postadressen først. Lenken ligger i innboksen din.",
+    "emailTaken": "Det finnes allerede en konto med denne e-postadressen.",
+    "weakPassword": "Bruk minst 8 tegn, med en bokstav og et tall, og ikke e-postadressen din.",
+    "verifyInvalid": "Denne bekreftelseslenken er ugyldig eller har utløpt.",
+    "resetInvalid": "Denne lenken for å tilbakestille passordet er ugyldig eller har utløpt.",
+    "mailFailed": "Vi fikk ikke sendt e-posten. Prøv igjen.",
+    "googleErrors": {
+      "google_unavailable": "Innlogging med Google er ikke tilgjengelig akkurat nå.",
+      "google_denied": "Innloggingen med Google ble avbrutt.",
+      "google_failed": "Innloggingen med Google ble ikke fullført. Prøv igjen.",
+      "google_email_unverified": "Google har ikke bekreftet den e-postadressen."
+    }
+  },
+  "History": {
+    "title": "Mine kryssord",
+    "subtitle": "Kryssord og svenske kryssord du har begynt på og ikke fullført. Bokstavene dine ligger lagret på denne enheten, så åpne et av dem og fortsett – med eller uten nett.",
+    "empty": "Ingen uløste kryssord ennå. Begynn på et kryssord eller et svensk kryssord, så venter det her til du er ferdig.",
+    "detail": "{percent} % utfylt · {difficulty} · {size}",
+    "seeAll": "Se alle uferdige"
+  },
+  "Play": {
+    "title": "Kryssord",
+    "loading": "Åpner kryssordet ditt …",
+    "missingTitle": "Dette kryssordet er ikke her",
+    "missingText": "Det er ikke lagret på denne enheten, og vi får ikke kontakt med serveren akkurat nå. Sjekk lenken, eller prøv igjen når du er på nett.",
+    "leaveTitle": "Forlate dette kryssordet?",
+    "leaveBody": "Bokstavene dine er lagret på denne enheten, og du kan fullføre kryssordet senere fra Mine kryssord.",
+    "keepSolving": "Fortsett å løse",
+    "leave": "Forlat",
+    "newPuzzle": "Nytt kryssord",
+    "newPuzzleConfirm": {
+      "title": "Lage et nytt kryssord?",
+      "text": "Samme type, tema og vanskelighetsgrad som dette.",
+      "create": "Lag",
+      "cancel": "Ikke nå"
+    },
+    "allClues": "Alle stikkord",
+    "across": "Vannrett",
+    "down": "Loddrett",
+    "gridLabel": "Rutenettet",
+    "cell": {
+      "position": "Rad {row}, kolonne {col}",
+      "empty": "tom",
+      "wrong": "feil bokstav",
+      "revealed": "vist",
+      "clue": "Stikkord: {clue}"
+    },
+    "wordNumbered": "{number} {dir, select, across {vannrett} other {loddrett}}",
+    "wordDirection": "{dir, select, across {Vannrett} other {Loddrett}}",
+    "wordLength": "{name}, {length, plural, one {# bokstav} other {# bokstaver}}",
+    "wordLetter": "{name}, bokstav {letter} av {length}",
+    "previousWord": "Forrige stikkord",
+    "nextWord": "Neste stikkord",
+    "toggleDirection": "Bytt retning",
+    "filled": "Utfylt",
+    "keyboard": "Tastatur",
+    "ime": "Skriv et tegn",
+    "erase": "Slett",
+    "time": "Tid: {time}",
+    "check": {
+      "label": "Sjekk",
+      "cell": "Sjekk bokstaven",
+      "word": "Sjekk ordet",
+      "puzzle": "Sjekk kryssordet"
+    },
+    "reveal": {
+      "label": "Vis",
+      "cell": "Vis bokstaven",
+      "word": "Vis ordet",
+      "puzzle": "Vis hele kryssordet",
+      "confirmTitle": "Vise hele kryssordet?",
+      "confirmText": "Alle svarene fylles inn, og kryssordet avsluttes. Dette kan ikke angres.",
+      "cancel": "Fortsett å løse",
+      "confirm": "Vis alt"
+    },
+    "clearWrong": "Fjern feil bokstaver",
+    "more": "Mer",
+    "fullscreen": {
+      "enter": "Fullskjerm",
+      "exit": "Avslutt fullskjerm"
+    },
+    "zoom": {
+      "label": "Zoom",
+      "in": "Zoom inn",
+      "out": "Zoom ut",
+      "reset": "Tilpass til skjermen"
+    },
+    "settings": {
+      "label": "Innstillinger",
+      "skipFilled": "Hopp over utfylte ruter",
+      "skipFilledHint": "Når du skriver, hopper markøren over ruter som allerede har en bokstav."
+    },
+    "share": "Del kryssordet",
+    "shareShort": "Del",
+    "shareTitle": "Prøv dette kryssordet!",
+    "linkCopied": "Lenken er kopiert – send den til en venn.",
+    "shareDialog": {
+      "title": "Del dette kryssordet",
+      "description": "Vennen din får nøyaktig samme rutenett og stikkord – gratis, uten registrering.",
+      "link": "Lenke til kryssordet",
+      "copy": "Kopier",
+      "copied": "Kopiert!",
+      "copyFailed": "Fikk ikke kopiert – lenken er merket, så kopier den selv.",
+      "apps": "Send med en app",
+      "email": "E-post",
+      "more": "Flere valg …",
+      "text": "Klarer du dette {format, select, scanword {svenske kryssordet} other {kryssordet}} om {topic}? Det er gratis og nyskrevet av AI.",
+      "textAny": "Klarer du dette {format, select, scanword {svenske kryssordet} other {kryssordet}}? Det er gratis og nyskrevet av AI."
+    },
+    "pdf": {
+      "open": "Lagre som PDF",
+      "title": "Lagre som PDF",
+      "description": "Det lyselilla rutenettet, et fargerikt et, eller svart-hvitt. Det åpnes i en ny fane.",
+      "appearance": "Utseende",
+      "appearanceDefault": "Standard",
+      "appearanceColorful": "Fargerikt",
+      "appearanceMono": "Svart-hvitt",
+      "letters": "Ta med bokstavene mine",
+      "lettersHint": "Vis bokstavene du allerede har fylt inn.",
+      "answers": "Legg til svarene",
+      "answersHint": "Det løste rutenettet, på en egen side.",
+      "cancel": "Avbryt",
+      "confirm": "Åpne PDF",
+      "preparing": "Gjør klar PDF-en …",
+      "failed": "Fikk ikke laget PDF-en. Prøv igjen.",
+      "answersTitle": "Svar",
+      "playOnline": "Løs det på nett: {url}"
+    },
+    "report": {
+      "open": "Rapporter et stikkord",
+      "title": "Hva er galt med dette stikkordet?",
+      "cancel": "Avbryt",
+      "send": "Send rapporten",
+      "thanks": "Takk! Rapportene hjelper oss å luke ut dårlige stikkord.",
+      "note": "Hva bør vi vite?",
+      "notePlaceholder": "En kort kommentar, med dine egne ord",
+      "reasons": {
+        "wrongClue": "Stikkordet passer ikke til svaret",
+        "notAWord": "Svaret er ikke et ekte ord",
+        "offensive": "Det er støtende eller upassende",
+        "typo": "Det er en skrivefeil",
+        "other": "Noe annet"
+      }
+    },
+    "solved": {
+      "title": "Løst! Strålende!",
+      "titleHelped": "Løst – godt jobbet!",
+      "time": "Tid",
+      "checks": "Sjekker",
+      "reveals": "Viste",
+      "admire": "Beundre rutenettet",
+      "next": "Neste kryssord"
+    },
+    "announce": {
+      "checked": "{count, plural, one {# bokstav er feil} other {# bokstaver er feil}}",
+      "allCorrect": "Alt som ble sjekket, er riktig",
+      "revealed": "{count, plural, one {# bokstav vist} other {# bokstaver vist}}",
+      "solved": "Kryssordet løst på {seconds, plural, one {# sekund} other {# sekunder}}!"
+    },
+    "deviceKeyboard": "Skriv her med tastaturet ditt"
+  },
+  "Rules": {
+    "title": "Slik spiller du",
+    "subtitle": "Alt du trenger for å løse et kryssord eller svensk kryssord her – på mobil, nettbrett eller PC.",
+    "sections": [
+      {
+        "title": "Velge et ord",
+        "paragraphs": [
+          "Trykk eller klikk på en hvit rute. Ordet den hører til, lyser opp i gult, og stikkordet vises i feltet over rutenettet.",
+          "Der to ord krysser hverandre, trykker du på samme rute igjen for å bytte mellom vannrett og loddrett. I et svensk kryssord kan du også trykke på selve stikkordruten."
+        ]
+      },
+      {
+        "title": "Skrive",
+        "paragraphs": [
+          "På PC skriver du bare i vei – du trenger ikke bytte tastaturoppsett: står tastaturet ditt på engelsk, skriver tastene likevel kryssordets bokstaver på sine vanlige plasser.",
+          "På mobil og nettbrett vises kryssordets eget tastatur under rutenettet. Æ, Ø og Å er egne bokstaver og fyller hver sin rute, og bokstaver med aksent skrives uten: kafé blir KAFE.",
+          "Armenske kryssord har bokstavene ՈՒ og և, som fyller én rute hver; skriver du ո og så ւ, blir de automatisk til ՈՒ. I russiske kryssord skrives Ё som Е, som i trykte kryssord."
+        ]
+      },
+      {
+        "title": "Flytte seg rundt",
+        "paragraphs": [
+          "Piltastene flytter deg mellom rutene; en pil på tvers av gjeldende retning snur først markøren. Enter hopper til neste stikkord, Shift+Enter til forrige.",
+          "Tilbake-tasten sletter en bokstav og går ett steg bakover. Home og End hopper til begynnelsen og slutten av ordet. Tab forlater rutenettet."
+        ]
+      },
+      {
+        "title": "Få hjelp",
+        "paragraphs": [
+          "Sjekk markerer feil bokstaver med rød gjennomstreking og låser de riktige, for 0,1, 0,5 eller 1 kreditt (en bokstav, et ord eller hele kryssordet). Vis fyller inn en bokstav, et ord eller hele kryssordet, for 0,1, 1 eller 3 kreditter; viste bokstaver får et lite lilla flagg.",
+          "Fjern feil bokstaver (0,5 kreditter) tømmer alle bokstaver en sjekk har markert som feil. Du trenger aldri å sjekke til slutt: kryssordet avsluttes av seg selv i det øyeblikket alle bokstavene er riktige."
+        ]
+      },
+      {
+        "title": "Nye ord, hver gang",
+        "paragraphs": [
+          "Enheten din husker ordene den har vist deg, og ber aldri om dem igjen. Hvert nye kryssord består av ord du ikke har møtt her ennå. Er du logget inn, husker kontoen dem også, så et ord du møtte på mobilen, holdes utenfor kryssordene på PC-en."
+        ]
+      }
+    ]
+  },
+  "Faq": {
+    "title": "Spørsmål og svar",
+    "subtitle": "Alt om Kryssord AI på ett sted: kryssordene, hvordan AI skriver dem, spill på alle enheter og personvernet ditt.",
+    "groups": [
+      {
+        "title": "Om Kryssord AI",
+        "items": [
+          {
+            "question": "Hva er Kryssord AI?",
+            "answer": "Kryssord AI er et nettsted som lager kryssord og svenske kryssord på {languageCount} språk. En AI-modell skriver ordene og stikkordene rett på hvert språk, kode bygger rutenettet, og hver enhet får bare ord den ikke har sett før."
+          },
+          {
+            "question": "Er Kryssord AI gratis?",
+            "answer": "Delvis. Hver måned får du 11 gratis kreditter – nok til et middels kryssord – uten registrering, og logger du inn, får du 11 til hver måned. Gratiskreditter overføres ikke til neste måned. Utover det betaler du med kreditter du kjøper: en pakke kjøpes én gang – det er ikke noe abonnement, kjøpte kreditter utløper aldri, og det er ingen reklame. Å åpne et kryssord noen har delt med deg, er alltid gratis; å sjekke og vise bokstaver koster kreditter."
+          },
+          {
+            "question": "Trenger jeg en konto?",
+            "answer": "Ikke for de 11 gratis kredittene i måneden: fremdriften, innstillingene og ordene du allerede har sett, lagres i nettleseren. En konto gir deg 11 gratis kreditter til hver måned, og lar deg kjøpe kreditter og beholde dem."
+          },
+          {
+            "question": "Hva koster et kryssord?",
+            "answer": "Et lite kryssord koster 5 kreditter, et middels 10 og et stort 15; middels vanskelighetsgrad legger til 1 kreditt og vanskelig 2. De 11 gratis kredittene i måneden dekker et middels kryssord med middels vanskelighetsgrad. Kreditter selges i pakker: 200 for 4,99 USD, 600 for 11,99 USD og 2 000 for 29,99 USD. I kassen ser du prisen i din valuta, med avgift der det gjelder."
+          },
+          {
+            "question": "Hvem står bak Kryssord AI?",
+            "answer": "Det er et uavhengig prosjekt av utvikleren Michael Navasardyan: kryssord som leses som om en lokal forfatter hadde skrevet dem, på hvert språk nettstedet tilbyr – norsk, armensk, russisk og engelsk blant dem."
+          }
+        ]
+      },
+      {
+        "title": "Kryssordene",
+        "items": [
+          {
+            "question": "Hva er forskjellen på et kryssord og et svensk kryssord?",
+            "answer": "Et klassisk kryssord har nummererte stikkord i lister ved siden av rutenettet, vannrett og loddrett. Et svensk kryssord har hvert stikkord inne i en rute, med en pil mot der svaret skal stå – typen som fyller norske aviser og kryssordblader."
+          },
+          {
+            "question": "Hvor store er kryssordene?",
+            "answer": "Det finnes tre størrelser. Et klassisk kryssord fyller et rutenett på 9×9, 13×13 eller 15×15 med omtrent 8–14, 16–24 eller 22–34 ord, og beskjæres så rundt ordene. Et svensk kryssord bruker et rutenett på 8×10, 10×13 eller 13×17 – høyere enn det er bredt, fordi de fleste løses på mobilen."
+          },
+          {
+            "question": "Hva skiller vanskelighetsgradene?",
+            "answer": "Lett bruker hverdagsord med rett-frem-definisjoner. Middels henter fra et bredere ordforråd. Vanskelig gir deg sjeldnere ord og stikkord som får deg til å tenke deg om to ganger."
+          },
+          {
+            "question": "Hvilke temaer kan jeg velge?",
+            "answer": "Tolv: hverdagsord, natur, dyr, mat og drikke, geografi, historie, vitenskap, sport, kunst og kultur, hjem og hverdag, yrker og lokal kultur – eller bland alle i ett kryssord."
+          },
+          {
+            "question": "Vil jeg noen gang se det samme ordet to ganger?",
+            "answer": "Ikke på samme enhet. Den husker opptil 4 000 ord per språk – rundt 130 kryssord – og holder dem utenfor hvert nye kryssord; først etter det faller de eldste ut av listen. Sletter du nettstedsdataene i nettleseren, begynner listen på nytt. Er du logget inn, tar kontoen også vare på hvert ord du har fått, uten grense, og holder dem utenfor på alle enhetene dine."
+          },
+          {
+            "question": "Hvordan skriver AI stikkordene?",
+            "answer": "Googles Gemini-modell skriver ord og stikkord rett på hvert språk, etter en stilguide fra folk som har språket som morsmål. Deretter sjekker kode hvert eneste ett – riktig alfabet, ett ekte ord, et rettferdig stikkord som ikke røper svaret – og en ny AI-runde fungerer som redaktør. Alt som ikke består, kastes, aldri lappes. Selve rutenettet bygges av kode, ikke av AI."
+          },
+          {
+            "question": "Hva om et stikkord er feil?",
+            "answer": "Åpne ⋯-menyen over rutenettet og velg «Rapporter et stikkord». Når tre forskjellige spillere har rapportert det samme stikkordet, tas det ut og dukker aldri opp igjen."
+          }
+        ]
+      },
+      {
+        "title": "Spille",
+        "items": [
+          {
+            "question": "Hvordan skriver jeg svar på mobil eller PC?",
+            "answer": "På PC skriver du bare: selv om tastaturet står på engelsk, skriver tastene kryssordets bokstaver på sine vanlige plasser, så du trenger ikke bytte oppsett. På mobil og nettbrett vises kryssordets eget tastatur under rutenettet, og systemtastaturet dekker det aldri."
+          },
+          {
+            "question": "Kan jeg sjekke svarene eller få hjelp?",
+            "answer": "Ja. Sjekk markerer feil bokstaver i én rute, ett ord eller hele kryssordet, for 0,1, 0,5 eller 1 kreditt, og Vis fyller inn en bokstav, et ord eller alt, for 0,1, 1 eller 3 kreditter. Du trenger ikke sjekke for å bli ferdig: kryssordet avsluttes av seg selv i det øyeblikket alle bokstavene er riktige."
+          },
+          {
+            "question": "Hvordan håndteres Æ, Ø og Å – og armensk ու og և og russisk Ё?",
+            "answer": "Æ, Ø og Å er egne bokstaver og fyller hver sin rute, akkurat som i trykte norske kryssord, og bokstaver med aksent skrives uten: kafé blir KAFE. I armenske kryssord er ու og և enkeltbokstaver som fyller én rute hver; skjermtastaturet har begge, og skriver du ո og så ւ, slås de sammen til ու. I russiske kryssord skrives Ё som Е, som i trykte kryssord."
+          },
+          {
+            "question": "Blir fremdriften min lagret?",
+            "answer": "Ja, automatisk, mens du spiller. Hvert kryssord eller svensk kryssord du begynner på og ikke fullfører, står under «Mine kryssord» med bokstavene dine lagret, så du kan fortsette når du vil – også uten nett."
+          },
+          {
+            "question": "Kan jeg spille uten nett eller installere det som en app?",
+            "answer": "Ja. Kryssord AI kan installeres fra nettleseren som en app (på iPhone: Del → Legg til på Hjem-skjerm). Hvert kryssord du åpner, lagres med fremdriften din og virker uten tilkobling; bare nye kryssord krever internett."
+          },
+          {
+            "question": "Kan jeg dele et kryssord med en venn?",
+            "answer": "Ja. Trykk på Del over rutenettet for å kopiere lenken, eller send den med WhatsApp, Telegram, Facebook, X, VK eller e-post. Vennen din får nøyaktig samme rutenett og stikkord."
+          },
+          {
+            "question": "Kan jeg spille med tastatur eller skjermleser?",
+            "answer": "Ja. Rutenettet kan brukes fullt ut med tastaturet og med skjermlesere: hver rute er merket, det aktive stikkordet leses opp, og sjekker og viste bokstaver annonseres. Feil og viste bokstaver markeres med form, aldri bare med farge."
+          }
+        ]
+      },
+      {
+        "title": "Lag ditt eget kryssord",
+        "items": [
+          {
+            "question": "Kan jeg lage et kryssord med mine egne ord?",
+            "answer": "Ja, med kryssordmakeren: skriv inn eller lim inn ordene og stikkordene dine, på hvilket som helst språk, så får hvert ord plass i et klassisk kryssord eller et svensk kryssord."
+          },
+          {
+            "question": "Hva koster det å lage mitt eget kryssord?",
+            "answer": "Å lage, redigere og bygge rutenettet er gratis. En PDF-utskrift eller en publisert side koster 5 kreditter hver gang, så de 11 gratis kredittene hver måned dekker to."
+          },
+          {
+            "question": "Kan andre løse kryssordet mitt på nett?",
+            "answer": "Ja: publiser det og del lenken. Hvem som helst kan løse det i nettleseren uten konto. Du bestemmer om de får sjekke og vise bokstaver (gratis for dem), og du ser navnene og tidene deres."
+          },
+          {
+            "question": "Hva er galleriet?",
+            "answer": "Kryssord som skaperne har valgt å gjøre offentlige. En innlogget skaper med bekreftet e-postadresse kan gjøre en publisert side offentlig; når den har 10 ord eller flere og 3 løsere, dukker den opp i galleriet og i søkeresultater."
+          }
+        ]
+      },
+      {
+        "title": "Personvern",
+        "items": [
+          {
+            "question": "Hvilke data tar dere vare på?",
+            "answer": "Svært lite. Kryssordene, fremdriften, innstillingene og listen over sette ord blir i nettleseren din. Serveren lagrer kryssordene som lages (slik at en delt lenke åpner samme rutenett), rapporter om stikkord med en enveis-hash av IP-adressen, og anonyme tall for hvor mange som har løst. Ingen navn og ingen profiler. Logger du inn, tar kontoen også vare på hvilke kryssord du har fått og hvordan det gikk med hvert ord, så ingen ord kommer tilbake på en annen enhet."
+          },
+          {
+            "question": "Blir noe om meg sendt til AI-en?",
+            "answer": "Nei. Bare innstillingene for kryssordet – språk, tema, vanskelighetsgrad – og ordlister sendes til Googles Gemini-modeller, aldri noe om deg."
+          }
+        ]
+      }
+    ],
+    "ctaTitle": "Klar for et ferskt kryssord?",
+    "ctaText": "Velg tema og vanskelighetsgrad – det neste rutenettet ditt er bare noen sekunder unna.",
+    "cta": "Lag et kryssord"
+  },
+  "About": {
+    "title": "Om Kryssord AI",
+    "subtitle": "En kryssordgenerator som skriver på ditt språk og aldri gir deg det samme ordet to ganger.",
+    "sections": [
+      {
+        "title": "Hvorfor vi laget det",
+        "paragraphs": [
+          "De fleste kryssord på nett resirkulerer en kort ordliste, og de fleste oversatte kryssord leses som oversettelser. Vi ville ha kryssord som føles skrevet av en lokal forfatter – og som forblir nye, uansett hvor mange du løser."
+        ]
+      },
+      {
+        "title": "Slik skrives ordene",
+        "paragraphs": [
+          "En AI-modell skriver ord og stikkord rett på hvert språk, etter en stilguide fra folk som har språket som morsmål: bøyningsformene kryssord bruker, rettskrivningsnormen og måten stikkord formuleres på i språkets egen kryssordtradisjon.",
+          "Deretter går hvert ord gjennom automatiske kontroller – riktig alfabet, ett ekte ord, ingen stikkord som røper svaret – og en ny AI som fungerer som redaktør. Det som likevel slipper gjennom, luker spillernes rapporter ut."
+        ]
+      },
+      {
+        "title": "Slik bygges rutenettene",
+        "paragraphs": [
+          "Selve rutenettet bygges av kode, ikke av AI: en algoritme setter ordene sammen slik at hver bokstav hører til et ekte ord med et stikkord. Det er det som gjør hvert kryssord rettferdig."
+        ]
+      }
+    ]
+  },
+  "Privacy": {
+    "title": "Personvernerklæring",
+    "subtitle": "Kortversjonen: konto bare hvis du vil ha en, ingen profilering. Her er alt vi tar vare på.",
+    "sections": [
+      {
+        "title": "På enheten din",
+        "paragraphs": [
+          "Nettleseren din lagrer kryssordene du åpner, fremdriften, innstillingene og en liste over ordene du allerede har sett, slik at de aldri gjentas. Dette blir på enheten din; sletter du nettstedsdataene, forsvinner det."
+        ]
+      },
+      {
+        "title": "På serveren vår",
+        "paragraphs": [
+          "Vi lagrer kryssordene som lages, slik at en delt lenke åpner samme rutenett. Når du rapporterer et stikkord, tar vi vare på rapporten sammen med en enveis-hash av IP-adressen din, bare for at én person ikke skal kunne fjerne et stikkord alene. Vi teller også anonymt hvordan kryssordene spilles (løst, hvilke ord som ble vist) for å justere vanskelighetsgraden.",
+          "For å gi hver enhet månedens gratis kreditter setter nettstedet en informasjonskapsel med en tilfeldig identifikator. For hvert kryssord som betales med gratis kreditter, tar vi vare på denne identifikatoren og en enveis-hash av IP-adressen din.",
+          "Når du publiserer et kryssord du har laget, lagrer vi ordene, stikkordene, tittelen og annet innhold slik at lenken virker, sammen med den tilfeldige identifikatoren til enheten din (eller kontoen din), slik at bare du kan oppdatere det og se resultatene. Når du løser et publisert kryssord, tar vi vare på tiden din, om du fikk vist bokstaver og – bare hvis du skriver inn et – navnet du oppgir; skaperen ser dem. Det lagres én løsning per enhet, under en enveis-hash av enhetens identifikator.",
+          "Når du er logget inn, lagres kryssordene du lager, også på kontoen din, så de åpnes på alle enhetene dine; sletter du et, slettes det der også. Kryssord som er publisert fra en enhet før du logget inn på den, flyttes til kontoen din når du logger inn.",
+          "Gjør du et publisert kryssord offentlig, kan det vises i galleriet vårt og i søkeresultater, med tittelen og hvor mange ganger det er løst; du kan gjøre det privat igjen når som helst, og lenken fortsetter å virke. Når du rapporterer et publisert kryssord, tar vi vare på rapporten med en enveis-hash av IP-adressen din, og et rapportert kryssord kan bli fjernet fra galleriet."
+        ]
+      },
+      {
+        "title": "Kontoer og kreditter",
+        "paragraphs": [
+          "Oppretter du en konto, tar vi vare på navnet ditt, e-postadressen din og, når du logger inn med Google, profilbildet ditt fra Google. Vi tar også vare på kredittsaldoen din og historikken: hvert kjøp, hvert betalt kryssord og hver refusjon.",
+          "Mens du er logget inn, tar vi også vare på kryssordene du har fått, og hvordan det gikk med hvert ord: løst, løst med en vist bokstav, vist eller ikke løst. Slik gjentas ingen ord på noen av enhetene dine. Kryssord som er spilt på en enhet før du logget inn der, legges også til."
+        ]
+      },
+      {
+        "title": "Betalinger",
+        "paragraphs": [
+          "Betalinger behandles av Paddle.com, vår Merchant of Record (forhandler). Paddle samler inn betalingsopplysningene og faktureringslandet ditt etter sin egen personvernerklæring; vi ser aldri kortnummeret ditt. Fra Paddle får vi beløp, valuta, avgift og type betalingsmåte for hvert kjøp."
+        ]
+      },
+      {
+        "title": "AI-leverandør",
+        "paragraphs": [
+          "Nye ord og stikkord skrives av Googles Gemini-modeller. Bare innstillingene for kryssordet (språk, tema, vanskelighetsgrad) og ordlister sendes – aldri noe om deg."
+        ]
+      },
+      {
+        "title": "Statistikk og feilrapporter",
+        "paragraphs": [
+          "Google Analytics teller sidevisninger og setter sine informasjonskapsler for å skille besøk fra hverandre. I EU og EØS, Storbritannia og Sveits (avgjort ut fra tidssonen på enheten din) spør nettstedet først: til du godtar, eller lukker meldingen, som regnes som å godta, kjører statistikken uten informasjonskapsler. Andre steder settes informasjonskapslene fra første besøk. Uansett hvor du er, kan du slå dem av når som helst under «Innstillinger for informasjonskapsler» nederst på hver side. Sentry mottar feilrapporter uten personopplysninger. Ingen av dem brukes til reklame eller profilering.",
+          "Sider på noen språk henter skrifttypen fra Google Fonts, som da mottar IP-adressen din."
+        ]
+      }
+    ]
+  },
+  "Terms": {
+    "title": "Brukervilkår",
+    "subtitle": "Kryssord AI er til moro og læring. Disse vilkårene gjelder for å spille og for å kjøpe kreditter.",
+    "sections": [
+      {
+        "title": "Bruk av tjenesten",
+        "paragraphs": [
+          "Du kan løse, dele og skrive ut kryssordene til personlig bruk og i undervisning. Ikke overbelast tjenesten med automatiserte forespørsler."
+        ]
+      },
+      {
+        "title": "Gratis og kjøpte kreditter",
+        "paragraphs": [
+          "Hver enhet får 11 gratis kreditter hver kalendermåned, og hver konto 11 til. Gratiskreditter brukes før kjøpte og overføres ikke til neste måned. Kryssord betales med kreditter, til prisen som vises før du lager det; et kryssord belastes når det bygges. Hjelp i et kryssord koster kreditter, som belastes når du bruker den: å sjekke koster 0,1 kreditt for en bokstav, 0,5 for et ord og 1 for hele kryssordet; å vise 0,1 for en bokstav, 1 for et ord og 3 for hele kryssordet; å fjerne feil bokstaver 0,5. Å åpne et lagret kryssord er gratis.",
+          "Kreditter kjøpes i pakker med en engangsbetaling – det er ikke noe abonnement – og kjøpte kreditter utløper aldri. Kreditter har ingen kontantverdi og kan ikke overføres."
+        ]
+      },
+      {
+        "title": "Betalinger",
+        "paragraphs": [
+          "Bestillingene våre håndteres av vår nettforhandler Paddle.com. Paddle.com er Merchant of Record (forhandler) for alle bestillingene våre. Paddle tar seg av alle kundeservicehenvendelser og håndterer returer."
+        ]
+      },
+      {
+        "title": "Refusjon",
+        "paragraphs": [
+          "Du kan be om refusjon for en kredittpakke innen 14 dager etter kjøpet, via Paddle eller ved å skrive til oss. En refusjon trekker pakkens kreditter fra saldoen din. Kreditter du allerede har brukt, kan ikke returneres, så en pakke som er delvis brukt, kan bli refundert delvis."
+        ]
+      },
+      {
+        "title": "Innhold skrevet av AI",
+        "paragraphs": [
+          "Ord og stikkord skrives av AI og sjekkes automatisk, men feil kan skje. Finner du en, så rapporter den – det er slik dårlige stikkord fjernes."
+        ]
+      },
+      {
+        "title": "Ingen garanti",
+        "paragraphs": [
+          "Tjenesten leveres som den er, uten garanti for tilgjengelighet eller riktighet. Vi kan endre eller fjerne funksjoner når som helst."
+        ]
+      }
+    ]
+  },
+  "Credits": {
+    "title": "Kreditter",
+    "subtitle": "11 gratis kreditter hver måned – nok til et middels kryssord. Deretter betaler du bare for kryssordene du lager: ikke noe abonnement, og kjøpte kreditter utløper aldri.",
+    "balanceTitle": "Saldoen din",
+    "freeAvailable": "Inkludert {count, plural, one {# gratis kreditt} other {# gratis kreditter}} for denne måneden. Gratiskredittene fornyes {date}.",
+    "freeUsed": "Månedens gratis kreditter er brukt opp. {count, plural, one {# ny gratis kreditt kommer} other {# nye gratis kreditter kommer}} {date}.",
+    "guestText": "Logg inn for å få {count, plural, one {# gratis kreditt til} other {# gratis kreditter til}} hver måned på kontoen din, og for å kjøpe kreditter.",
+    "pricesTitle": "Hva et kryssord koster",
+    "pricesText": "I kreditter, etter størrelse og vanskelighetsgrad. Å åpne et kryssord noen har delt med deg, eller et fra historikken din, er alltid gratis.",
+    "helpTitle": "Hva hjelp koster",
+    "helpText": "Står du fast? Sjekk eller vis en bokstav, et ord eller hele rutenettet i alle kryssord, også dagens kryssord og delte kryssord.",
+    "size": "Størrelse",
+    "packsTitle": "Kredittpakker",
+    "packs": {
+      "starter": "Start",
+      "popular": "Populær",
+      "big": "Stor"
+    },
+    "popularBadge": "Mest populær",
+    "bestValueBadge": "Best verdi",
+    "packPuzzles": "Rundt {count} middels kryssord",
+    "buy": "Kjøp",
+    "signInToBuy": "Logg inn for å kjøpe",
+    "shopClosed": "Det går ikke an å kjøpe kreditter akkurat nå. Se innom igjen snart.",
+    "checkoutFailed": "Vi fikk ikke åpnet kassen. Prøv igjen.",
+    "paddleNote": "Betalinger behandles av Paddle.com, vår forhandler og Merchant of Record. Prisene inkluderer mva. eller omsetningsavgift der det gjelder; den endelige prisen i din valuta vises i kassen.",
+    "refundsNote": "Refusjon er beskrevet i brukervilkårene.",
+    "customTitle": "Ditt eget kryssord",
+    "customText": "Å lage og redigere ditt eget kryssord er gratis. Hver PDF-utskrift og hver publisering koster {count, plural, one {# kreditt} other {# kreditter}}, så gratiskredittene dekker to i måneden.",
+    "customLink": "Lag et kryssord →"
+  },
+  "Payments": {
+    "checkoutTitle": "Kasse",
+    "opening": "Åpner den sikre kassen …",
+    "checkoutUnavailable": "Kassen kunne ikke åpnes. Prøv igjen fra kredittsiden.",
+    "backToCredits": "Tilbake til kreditter",
+    "verifying": "Bekrefter betalingen din …",
+    "successTitle": "Takk!",
+    "successText": "{count, plural, one {# kreditt er} other {# kreditter er}} lagt til saldoen din.",
+    "pendingText": "Betalingen gikk gjennom. Kredittene dukker opp på saldoen din i løpet av noen minutter.",
+    "verifyError": "Vi fikk ikke bekreftet betalingen akkurat nå. Hvis du er blitt belastet, kommer kredittene likevel – sjekk saldoen om noen minutter.",
+    "lateHelp": "Du trenger ikke vente på denne siden. Hvis kredittene ikke har kommet innen en time, skriv til oss, så ordner vi det.",
+    "contactUs": "Kontakt oss",
+    "makePuzzle": "Lag et kryssord"
+  },
+  "Contact": {
+    "title": "Kontakt oss",
+    "subtitle": "Et spørsmål, en idé eller noe som gikk galt? Skriv til oss, så svarer vi på e-post.",
+    "fullName": "Navn",
+    "email": "E-post",
+    "message": "Melding",
+    "messagePlaceholder": "Hva kan vi hjelpe deg med?",
+    "required": "Dette feltet må fylles ut",
+    "invalidEmail": "Den e-postadressen ser ikke riktig ut",
+    "submit": "Send",
+    "sent": "Meldingen er sendt",
+    "sentText": "Takk. Vi svarer på e-post så snart vi kan.",
+    "sendAnother": "Skriv en ny melding",
+    "tooMany": "Det var mange meldinger. Prøv igjen litt senere."
+  },
+  "Consent": {
+    "label": "Samtykke til informasjonskapsler",
+    "text": "Vi vil gjerne bruke informasjonskapsler fra Google Analytics for å se hvordan nettstedet brukes. Ingen reklame, ingen profilering. Til du svarer, kjører statistikken uten informasjonskapsler; lukker du denne meldingen, regnes det som at du godtar.",
+    "privacy": "Personvernerklæring",
+    "accept": "Godta",
+    "decline": "Avslå",
+    "settings": "Innstillinger for informasjonskapsler"
+  },
+  "Content": {
+    "hubTitle": "Kryssordguider",
+    "hubSubtitle": "Slik lager du et kryssord, løser det, skriver gode stikkord og bruker kryssord i undervisningen: praktiske råd med eksempler.",
+    "languagesTitle": "Kryssord på andre språk",
+    "languagesSubtitle": "Hvert språk her har egne ord og stikkord, skrevet rett på språket. Hva som gjør hvert av dem særegent, og hvordan du kommer i gang.",
+    "breadcrumb": "Brødsmulesti",
+    "toc": "På denne siden",
+    "faqTitle": "Spørsmål",
+    "tip": "Tips",
+    "weak": "Svakt",
+    "strong": "Bedre",
+    "showAnswer": "Vis svaret",
+    "byline": "Av <link>{name}</link>",
+    "updated": "Oppdatert <date></date>",
+    "readingTime": "{minutes, plural, one {# min lesetid} other {# min lesetid}}",
+    "relatedTitle": "Flere guider",
+    "ctaTitle": "Lag ditt eget kryssord nå",
+    "ctaText": "Velg tema og vanskelighetsgrad, så skriver AI nye ord og stikkord hver gang. Det første kryssordet hver måned er gratis.",
+    "ctaCrossword": "Lag et kryssord",
+    "ctaScanword": "Lag et svensk kryssord",
+    "languageCtaTitle": "Lag et kryssord på dette språket",
+    "languageCtaText": "Nettstedets versjon på {language} skriver hvert ord og stikkord rett på språket, og menyene bytter også til {language}."
+  },
+  "Custom": {
+    "hero": {
+      "eyebrow": "Kryssordmaker",
+      "title": "Lag ditt eget kryssord, <mark>gratis</mark>",
+      "subtitle": "Skriv inn ordene og stikkordene dine, så får hvert eneste ett plass i et rutenett – på hvilket som helst språk.",
+      "lede": "Til skoleklassen, en bursdag, en quiz på jobben eller språket du lærer: et klassisk kryssord eller et svensk kryssord, laget av din egen liste."
+    },
+    "editor": {
+      "language": "Språket i kryssordet",
+      "languageHint": "Språket ordene dine er på. Det kan være et annet enn nettstedets.",
+      "siteLanguages": "Nettstedets språk",
+      "moreLanguages": "Flere språk",
+      "otherTag": "Bruk {name}",
+      "noLanguage": "Fant ikke noe språk med det navnet",
+      "format": "Type",
+      "wordsTitle": "Ord og stikkord",
+      "wordsHint": "{min} til {max} ord. Ett ord per svar, bare bokstaver.",
+      "count": "{count, plural, one {# ord} other {# ord}}",
+      "word": "Ord",
+      "clue": "Stikkord",
+      "wordLabel": "Ord {number}",
+      "clueLabel": "Stikkord til ord {number}",
+      "cells": "{count, plural, one {# bokstav} other {# bokstaver}}",
+      "removeRow": "Fjern ord {number}",
+      "addRow": "Legg til et ord",
+      "paste": "Lim inn en liste",
+      "upload": "Last opp en fil",
+      "new": "Nytt kryssord",
+      "saved": "Lagret på denne enheten",
+      "languageHintLearning": "Språket du lærer. Stikkordene kan være på ditt eget."
+    },
+    "issues": {
+      "answerMissing": "Skriv inn ordet til dette stikkordet.",
+      "letters": "Ett ord, bare bokstaver: ingen mellomrom, bindestreker, apostrofer eller sifre.",
+      "script": "Bruk bokstaver fra språket i kryssordet.",
+      "tooShort": "Minst {min} bokstaver.",
+      "tooLong": "Høyst {max} bokstaver.",
+      "duplicate": "Dette ordet står allerede i listen.",
+      "clueMissing": "Skriv nå stikkordet.",
+      "clueTooLong": "Hold stikkordet innenfor {max} tegn.",
+      "clueTooLongScanword": "Et stikkord i et svensk kryssord må få plass i ruten sin: høyst {max} tegn.",
+      "clueHasAnswer": "Stikkordet røper svaret.",
+      "tooFew": "Legg til {count, plural, one {# ord til} other {# ord til}} for å bygge et rutenett.",
+      "tooMany": "Høyst {max} ord: fjern {count, plural, one {# ord} other {# ord}}.",
+      "unconnectable": "Har ingen bokstaver felles med de andre ordene. Legg til et ord som krysser det, eller endre det.",
+      "noFit": "Dette ordet fikk ikke plass i rutenettet."
+    },
+    "import": {
+      "pasteTitle": "Lim inn en ordliste",
+      "pasteHelp": "Ett ord og stikkordet til det på hver linje, skilt med tabulator (kopiert fra Excel eller Google Sheets), bindestrek eller kolon.",
+      "pasteLabel": "Listen din",
+      "pastePlaceholder": "planet - Jorden er en\nbane: Veien rundt en stjerne",
+      "fileTitle": "Ord fra {file}",
+      "header": "Den første raden har kolonneoverskrifter",
+      "found": "{count, plural, =0 {Ingen ord funnet ennå} one {# ord funnet} other {# ord funnet}}",
+      "rejected": "{count, plural, one {# linje hoppet over: ingen ord i den} other {# linjer hoppet over: ingen ord i dem}}",
+      "line": "Linje {line}:",
+      "more": "og {count} til",
+      "add": "{count, plural, =0 {Legg til ord} one {Legg til # ord} other {Legg til # ord}}",
+      "cancel": "Avbryt",
+      "added": "{count, plural, one {# ord lagt til.} other {# ord lagt til.}}",
+      "skipped": "{count, plural, one {# ord fikk ikke plass: et kryssord rommer høyst {max}.} other {# ord fikk ikke plass: et kryssord rommer høyst {max}.}}",
+      "tooLarge": "Den filen er for stor til en ordliste.",
+      "unsupported": "Last opp en .csv- eller .xlsx-fil.",
+      "unreadable": "Vi klarte ikke å lese den filen. Lagre den som .csv eller .xlsx og prøv igjen."
+    },
+    "extras": {
+      "title": "Tittel og ekstra",
+      "puzzleTitle": "Tittel",
+      "titlePlaceholder": "Turen vår til sjøen",
+      "instructions": "Instruksjoner",
+      "instructionsPlaceholder": "Alle svarene er noe fra ukens time.",
+      "wordBank": "Ordbank",
+      "wordBankHint": "Vis svarene i en liste under kryssordet, så blir det lettere.",
+      "answerKey": "Fasit",
+      "answerKeyHint": "Legg til en side med det løste rutenettet i PDF-en.",
+      "help": "La løserne sjekke og vise bokstaver",
+      "helpHint": "Gratis for dem. Gjelder når du deler kryssordet.",
+      "message": "Melding når det er løst",
+      "messagePlaceholder": "Gratulerer med dagen, Anna!",
+      "messageNote": "Alle som ser på sidens kode, kan lese den, så ikke skriv hemmeligheter her.",
+      "messagePlaceholderGift": "Gratulerer med dagen, Anna! Gaven din er gjemt bak sofaen."
+    },
+    "preview": {
+      "title": "Rutenettet ditt",
+      "hint": "Med svarene fylt inn, slik bare du ser det.",
+      "build": "Bygg rutenettet",
+      "rebuild": "Bygg på nytt",
+      "shuffle": "Stokk om",
+      "building": "Får plass til ordene dine …",
+      "empty": "Legg til minst {min} ord med stikkord, og bygg så rutenettet.",
+      "notReady": "Rett opp de markerte radene, og bygg så rutenettet.",
+      "unconnectable": "{count, plural, one {# ord har} other {# ord har}} ingen bokstaver felles med resten, så ingen rutenett kan få {count, plural, one {det} other {dem}} med på kryss. Legg til et ord som binder dem sammen, eller endre de markerte.",
+      "stale": "Ordene dine er endret siden dette rutenettet ble bygd.",
+      "size": "{words, plural, one {# ord} other {# ord}} · {width} × {height}",
+      "label": "Kryssordet ditt med svarene fylt inn",
+      "noFit": "Disse ordene fikk ikke plass: {words}.",
+      "noFitHintClassic": "Prøv Stokk om, legg til et ord som binder dem til de andre, eller fjern ett.",
+      "noFitHintScanword": "Prøv Stokk om, legg til et ord som binder dem sammen, eller bytt til klassisk kryssord: et svensk kryssord trenger en stikkordrute foran hvert ord.",
+      "publish": "Publiser",
+      "publishAgain": "Publiser på nytt",
+      "published": "Publisert · versjon {version}",
+      "behind": "Endret siden du publiserte. Publiser på nytt for å oppdatere siden: lenken forblir den samme.",
+      "share": "Del",
+      "results": "Resultater",
+      "open": "Åpne siden"
+    },
+    "projects": {
+      "title": "Kryssordene dine",
+      "hint": "Lagret i denne nettleseren på denne enheten.",
+      "untitled": "Kryssord uten tittel",
+      "meta": "{words, plural, one {# ord} other {# ord}} · {format} · {language}",
+      "edited": "Redigert {date}",
+      "delete": "Slett «{title}»",
+      "deleteTitle": "Slette dette kryssordet?",
+      "deleteText": "«{title}» fjernes fra denne enheten for godt.",
+      "cancel": "Behold det",
+      "confirmDelete": "Slett",
+      "missing": "Dette kryssordet finnes ikke på denne enheten. Prosjekter blir i nettleseren de ble laget i.",
+      "startNew": "Begynn på et nytt kryssord",
+      "hintAccount": "Lagret på kontoen din: på alle enheter du logger inn på.",
+      "deleteTextAccount": "«{title}» fjernes fra kontoen din og alle enheter, for godt.",
+      "missingAccount": "Dette kryssordet finnes ikke på kontoen din eller på denne enheten. Det kan ha blitt slettet på en annen enhet."
+    },
+    "how": {
+      "title": "Slik fungerer det",
+      "step1Title": "Velg språk og type",
+      "step1": "Språket i kryssordet kan være et annet enn nettstedets. Velg et klassisk kryssord eller et svensk kryssord.",
+      "step2Title": "Legg til ord og stikkord",
+      "step2": "Skriv dem inn, lim inn en liste eller last opp en CSV- eller Excel-fil: 5 til 50 ord.",
+      "step3Title": "Bygg rutenettet",
+      "step3": "Hvert ord får en plass. Stokk om til du liker oppsettet.",
+      "step4Title": "Gjør det ferdig",
+      "step4": "Legg til en tittel, instruksjoner, en ordbank og en melding til den som løser det."
+    },
+    "faqTitle": "Spørsmål om kryssordmakeren",
+    "faq1Question": "Hvilke språk kan jeg skrive kryssordet mitt på?",
+    "faq1Answer": "Alle. Nettstedets egne språk følger sine rettskrivningsregler (på norsk er Æ, Ø og Å egne bokstaver, og på armensk tar ու én rute), og alle andre språk deles opp i bokstaver slik de skrives. Velg språket under «Språket i kryssordet».",
+    "faq2Question": "Hvorfor får ikke et av ordene mine plass?",
+    "faq2Answer": "Ordene i et rutenett må krysse hverandre, så hvert ord trenger en bokstav felles med et annet. Legg til et ord som binder det sammen, trykk på Stokk om, eller bytt til klassisk kryssord: et svensk kryssord trenger også plass til en stikkordrute foran hvert ord.",
+    "faq3Question": "Hvor lagres kryssordene mine?",
+    "faq3Answer": "I denne nettleseren mens du skriver, og når du logger inn, også på kontoen din, så de dukker opp på de andre enhetene dine. Kryssord laget før du logget inn, flyttes til kontoen.",
+    "faq4Question": "Kan et svar ha mellomrom eller bindestrek?",
+    "faq4Answer": "Nei: hvert svar er ett ord av bokstaver, fordi hver rute rommer én bokstav. Slå sammen et uttrykk til ett ord (ISKREMBIL), eller velg et enkelt ord i stedet.",
+    "print": {
+      "description": "En PDF du kan skrive ut eller sende, åpnet i en ny fane. Å lage og redigere er fortsatt gratis.",
+      "cost": "Utskrift: {count, plural, one {# kreditt} other {# kreditter}}",
+      "retryFree": "Allerede betalt: forrige utskrift ble ikke fullført, så denne er gratis.",
+      "unsupported": "Disse bokstavene kan ikke skrives ut ennå: {letters}. Du kan fortsatt lage og redigere kryssordet.",
+      "footer": "Lag ditt eget kryssord: {url}"
+    },
+    "faq5Question": "Hva koster kryssordmakeren?",
+    "faq5Answer": "Å lage, redigere og bygge rutenettet er gratis. Hver PDF-utskrift og hver publisering (en side andre løser på nett) koster 5 kreditter, så de 11 gratis kredittene du får hver måned, dekker to.",
+    "publish": {
+      "title": "Publiser kryssordet ditt",
+      "titleAgain": "Oppdater det publiserte kryssordet",
+      "description": "En side alle med lenken kan løse, på mobil eller PC. Publiserer du på nytt senere, forblir lenken den samme.",
+      "descriptionAgain": "Siden på samme lenke får endringene dine. De som er midt i kryssordet, må begynne på nytt.",
+      "helpHint": "Gratis for løserne. Er det slått av, kan de verken sjekke eller vise.",
+      "visible": "Svarene og meldingen din følger med siden, som i alle kryssord på nett: den som leser sidens kode, kan finne dem.",
+      "cost": "Publisering: {count, plural, one {# kreditt} other {# kreditter}}",
+      "cancel": "Avbryt",
+      "confirm": "Publiser",
+      "confirmAgain": "Publiser på nytt",
+      "notYours": "Denne siden ble publisert fra en annen enhet eller konto, så den kan ikke oppdateres herfra. Publiserer du nå, lages en ny side med egen lenke."
+    },
+    "results": {
+      "title": "Resultater",
+      "started": "Startet",
+      "solved": "Løst",
+      "empty": "Ingen har løst det ennå. Del lenken!",
+      "earlier": "{count, plural, one {# løsning} other {# løsninger}} av tidligere versjoner",
+      "name": "Navn",
+      "time": "Tid",
+      "anonymous": "Uten navn",
+      "helped": "med hjelp",
+      "refresh": "Oppdater",
+      "loading": "Laster inn resultatene …"
+    },
+    "play": {
+      "kind": "{format, select, scanword {Svensk kryssord} other {Kryssord}} · {count, plural, one {# ord} other {# ord}}",
+      "language": "på {language}",
+      "start": "Løs",
+      "continue": "Fortsett",
+      "reopen": "Se det løste rutenettet",
+      "share": "Del",
+      "helpOn": "Sjekk og vis er gratis i dette kryssordet.",
+      "helpOff": "Ingen sjekk eller vis her: bare du og stikkordene.",
+      "updated": "Dette kryssordet er oppdatert siden du begynte, så det starter på nytt.",
+      "back": "Tilbake til kryssordsiden",
+      "gridLabel": "Det tomme rutenettet, {width} ganger {height} ruter",
+      "makeOwnTitle": "Lag ditt eget kryssord",
+      "makeOwnText": "Dine ord, dine stikkord, hvilket som helst språk. Det er gratis å lage; skriv det ut eller del det på noen minutter.",
+      "makeOwnCta": "Lag et kryssord",
+      "messageTitle": "En melding fra skaperen",
+      "nameLabel": "Navnet ditt i skaperens resultater (valgfritt)",
+      "namePlaceholder": "Navnet ditt",
+      "nameSave": "Legg til navnet mitt",
+      "nameSaved": "Ferdig: skaperen ser navnet og tiden din.",
+      "shareText": "Klarer du å løse dette kryssordet?",
+      "shareTextTitled": "Klarer du å løse «{title}»?"
+    },
+    "report": {
+      "open": "Rapporter dette kryssordet",
+      "title": "Hva er galt med dette kryssordet?",
+      "reasons": {
+        "spam": "Det er spam eller reklame",
+        "personal": "Det deler noens personopplysninger"
+      },
+      "thanks": "Takk! Vi tar en titt."
+    },
+    "listing": {
+      "label": "Offentlig",
+      "hint": "Offentlige kryssord kan vises i galleriet og i søkeresultater. Lenken virker uansett.",
+      "signIn": "Vil du ha det med i galleriet med offentlige kryssord?",
+      "signInCta": "Logg inn",
+      "listed": "Det ligger i galleriet.",
+      "galleryLink": "Se galleriet",
+      "unlisted": "Tatt ut av galleriet etter rapporter. Lenken virker fortsatt.",
+      "verify": "Bekreft e-postadressen din, så kan det komme med i galleriet.",
+      "words": "Galleriet tar imot kryssord med {min} ord eller flere.",
+      "reported": "Noen har rapportert det, så det venter til vi har tatt en titt.",
+      "solves": "Det kommer med i galleriet når {min, plural, one {# person har} other {# personer har}} løst denne versjonen (så langt: {count})."
+    },
+    "gallery": {
+      "eyebrow": "Galleri",
+      "title": "Kryssord laget av spillere",
+      "intro": "Offentlige kryssord laget med kryssordmakeren vår, på alle språk. Velg et og løs det gratis i nettleseren.",
+      "here": "På norsk",
+      "empty": "Ingen offentlige kryssord på norsk ennå. Lag et, gjør det offentlig, så kan det bli det første.",
+      "other": "På andre språk",
+      "solves": "{count, plural, one {Løst # gang} other {Løst # ganger}}",
+      "cta": "Se kryssord andre har laget"
+    },
+    "useCases": {
+      "title": "Ideer å starte med",
+      "subtitle": "Den samme kryssordmakeren, satt opp for skoleklassen, for barn, som gave eller for et nytt språk – hver med et eksempel å begynne med.",
+      "sampleCta": "Begynn med disse ordene",
+      "sampleGridLabel": "Eksempelkryssord: {title}",
+      "sampleScanwordNote": "I et svensk kryssord står stikkordene inne i rutenettet: hver skyggelagt rute har et stikkord, og pilen peker mot svaret.",
+      "moreTitle": "Andre måter å bruke kryssordmakeren på",
+      "toMaker": "Åpne kryssordmakeren"
+    }
+  },
+  "CustomUseCases": {
+    "teachers": {
+      "metaTitle": "Lag kryssord til undervisningen, gratis og med fasit",
+      "metaDescription": "Lag et glosekryssord til klassen fra din egen ordliste: en PDF du kan skrive ut, med fasit og ordbank, eller en lenke elevene løser på nett.",
+      "cardTitle": "For lærere",
+      "cardText": "Ukens gloser, et ark å skrive ut og en fasit.",
+      "hero": {
+        "eyebrow": "Kryssordmaker for lærere",
+        "title": "Gjør ukens ord til et <mark>kryssord for klassen</mark>",
+        "subtitle": "Lim inn ordlisten med et stikkord til hvert ord, og skriv ut et arbeidsark med fasit eller send en lenke.",
+        "lede": "Det starter som et klassisk kryssord med fasit og ordbank slått på, og uten sjekk for løserne. Alt kan endres. Like nyttig for privatlærere, foreldre og alle som holder quiz."
+      },
+      "sampleTitle": "Et kryssord laget til en time",
+      "sampleText": "Ti ord fra en time om de norske polarferdene, med stikkordene en lærer ville skrevet. Begynn med dem og bytt inn dine egne.",
+      "whyTitle": "Hvorfor det fungerer i klasserommet",
+      "why1Title": "Dine ord, dine stikkord",
+      "why1": "Elevene øver på nøyaktig de ordene du har undervist i, forklart slik du forklarte dem – ikke en tilfeldig liste.",
+      "why2Title": "Skriv ut eller del",
+      "why2": "En PDF med rutenettet, stikkordene, en ordbank og en egen fasitside, eller en lenke hver elev løser på mobil eller PC.",
+      "why3Title": "Alle fag, alle språk",
+      "why3": "Naturfagbegreper, historiske personer, gloser på et fremmedspråk: alle språk og alfabeter fungerer, med 5 til 50 ord.",
+      "faq1Question": "Kan jeg skrive ut et kryssord med fasit?",
+      "faq1Answer": "Ja. PDF-en har rutenettet og stikkordene til elevene, og med fasit slått på (som den er på denne siden) en siste side med det løste rutenettet. En utskrift koster 5 kreditter; de 11 gratis kredittene hver måned dekker to.",
+      "faq2Question": "Hvor mange ord bør et kryssord for klassen ha?",
+      "faq2Answer": "Mellom 10 og 20 passer til de fleste timer: nok til å øve, kort nok til å bli ferdig i timen. Kryssordmakeren tar 5 til 50, og lange ord krysser lettere enn korte.",
+      "faq3Question": "Kan elevene løse det på nett?",
+      "faq3Answer": "Ja: publiser det og del lenken. Elevene løser det i nettleseren uten konto, og du ser navnene og tidene deres. Sjekk og vis er slått av fra start på denne siden, så jobben er deres; du kan slå dem på.",
+      "faq4Question": "Kan jeg bruke et kryssord igjen neste år?",
+      "faq4Answer": "Kryssordene dine lagres mens du skriver, i denne nettleseren, og på kontoen din når du logger inn. Åpne et, bytt ut noen ord, og skriv det ut eller publiser det på nytt."
+    },
+    "kids": {
+      "metaTitle": "Kryssord for barn: lette kryssord med dine egne ord",
+      "metaDescription": "Lag et lett kryssord for barn med ord de kan: navn, kjæledyr, yndlingsdyr eller ukens staveord. Gratis å lage; skriv det ut eller løs det på mobilen.",
+      "cardTitle": "For barn",
+      "cardText": "Lette kryssord med ord barnet kan, og en ordbank til hjelp.",
+      "hero": {
+        "eyebrow": "Kryssord for barn",
+        "title": "Et lett kryssord laget av <mark>ord de kan</mark>",
+        "subtitle": "Navnene på vennene, familiens kjæledyr, ukens staveord: skriv dem inn med et enkelt stikkord til hvert.",
+        "lede": "Det starter som et klassisk kryssord med ordbanken slått på, så de yngste kan velge fra listen, og med sjekk og vis tillatt. Voksne som liker et lett kryssord, er også velkomne."
+      },
+      "sampleTitle": "Et kryssord for unge løsere",
+      "sampleText": "Ti ord fra gården med stikkord et barn kan lese. Bruk dem som de er, eller bytt inn dine egne.",
+      "whyTitle": "Hvorfor barn liker det",
+      "why1Title": "Ord fra deres egen verden",
+      "why1": "Et kryssord om deres egen familie, klasse eller yndlingsting er mye morsommere enn et om fremmede.",
+      "why2Title": "Hjelp når de trenger det",
+      "why2": "Ordbanken viser alle svarene, og med en delt lenke kan de sjekke en bokstav eller vise et ord, gratis.",
+      "why3Title": "På papir eller nettbrett",
+      "why3": "Skriv det ut til bilturen eller en regnværsettermiddag, eller send en lenke de kan løse på mobil eller nettbrett.",
+      "faq1Question": "Hvilken alder passer det for?",
+      "faq1Answer": "Alle barn som kan lese korte ord, omtrent fra seksårsalderen. Bruk korte, kjente ord og enkle stikkord for de minste, og legg til lengre ord etter hvert som de vokser.",
+      "faq2Question": "Hvordan gjør jeg det lettere?",
+      "faq2Answer": "Færre ord (8 til 12), korte stikkord, ordbanken slått på, og sjekk og vis tillatt. Et klassisk kryssord er lettere å lese enn et svensk kryssord.",
+      "faq3Question": "Trenger barna en konto for å spille?",
+      "faq3Answer": "Nei. Alle med lenken kan løse det i nettleseren, gratis og uten registrering.",
+      "faq4Question": "Kan jeg ta med navnet til barnet mitt?",
+      "faq4Answer": "Ja, men svar og meldinger kan leses av alle med lenken, så hold etternavn, adresser og skolenavn utenfor et kryssord du deler."
+    },
+    "gifts": {
+      "metaTitle": "Bursdagskryssord: lag et personlig kryssord i gave",
+      "metaDescription": "Lag et personlig kryssord til bursdag, jubileum eller fest, fullt av minner og interne vitser, med en melding som dukker opp når det er løst.",
+      "cardTitle": "Til gaver og fester",
+      "cardText": "Minner og interne vitser, med en melding som vises når det er løst.",
+      "hero": {
+        "eyebrow": "Et kryssord i gave",
+        "title": "Et kryssord om <mark>noen du er glad i</mark>",
+        "subtitle": "Fyll det med felles minner, kallenavn og interne vitser, og legg igjen en melding som dukker opp i det øyeblikket det er løst.",
+        "lede": "Til bursdager, jubileer, bryllup, avskjed på jobben eller en skattejakt. Meldingsfeltet er åpent fra start: skriv det de skal se til slutt."
+      },
+      "sampleTitle": "Et bursdagskryssord",
+      "sampleText": "Et svensk kryssord til en bursdag, der meldingen sender løseren til den ekte gaven. Begynn med det, og gjør det til ditt eget om personen din.",
+      "whyTitle": "Hvorfor det er en god gave",
+      "why1Title": "Bare de kan løse det",
+      "why1": "Stikkord som «Der vi møttes» eller «Din første bil» gir et kryssord ingen andre kunne ha laget.",
+      "why2Title": "En overraskelse til slutt",
+      "why2": "Meldingen dukker opp når den siste bokstaven er på plass: en bursdagshilsen, en gåte, eller hvor gaven er gjemt.",
+      "why3Title": "Pakk det inn eller send det",
+      "why3": "Skriv det ut til et kort eller en ramme, eller send en lenke de løser på mobilen, uansett hvor de er.",
+      "faq1Question": "Kan jeg legge til en melding som vises når det er løst?",
+      "faq1Answer": "Ja: skriv den under «Melding når det er løst». Den vises på den delte siden når kryssordet er ferdig. Den følger med siden, så den er ingen hemmelighet for den som leser sidens kode.",
+      "faq2Question": "Hva gir gode stikkord til et personlig kryssord?",
+      "faq2Answer": "Øyeblikk bare dere to kjenner til: steder, kallenavn, en yndlingsrett, navnet på et kjæledyr. Bland inn noen lette, så løseren kommer i gang.",
+      "faq3Question": "Kan jeg skrive det ut til et kort?",
+      "faq3Answer": "Ja, som en PDF med rutenettet og stikkordene, og en fasitside om du vil. En utskrift koster 5 kreditter; gratiskredittene hver måned dekker to utskrifter eller lenker.",
+      "faq4Question": "Kan en gruppe løse det på en fest?",
+      "faq4Answer": "Del lenken, så løser alle på sin egen mobil, og du ser hvem som ble ferdig og hvor raskt. Eller skriv ut kopier og konkurrer på papir."
+    },
+    "learners": {
+      "metaTitle": "Glosekryssord: lag kryssord til språklæring",
+      "metaDescription": "Lag et glosekryssord på språket du lærer: svar på engelsk, spansk, tysk eller et hvilket som helst annet språk, stikkord på norsk. Gratis å lage.",
+      "cardTitle": "For dem som lærer språk",
+      "cardText": "Nye ord på språket du lærer, med stikkord på ditt eget.",
+      "hero": {
+        "eyebrow": "Glosekryssord",
+        "title": "Lær nye ord med et <mark>kryssord du har laget selv</mark>",
+        "subtitle": "Svar på språket du lærer, stikkord på norsk eller på det samme språket. Alle språk og alfabeter fungerer.",
+        "lede": "Velg kryssordets språk først: det kan være hvilket som helst språk, ikke bare nettstedets. Ordbanken og sjekk og vis er slått på fra start, så hver feil blir til øving. For elever, lærere og selvlærte."
+      },
+      "sampleTitle": "Et glosekryssord",
+      "sampleText": "Ti engelske kjøkkenord med norske stikkord. Begynn med dem, eller skriv inn glosene fra ditt eget kurs.",
+      "whyTitle": "Hvorfor ordene sitter bedre",
+      "why1Title": "Hente frem, ikke bare kjenne igjen",
+      "why1": "Å skrive et ord bokstav for bokstav ut fra betydningen fester stavemåten mye bedre enn å krysse det av på en liste.",
+      "why2Title": "Alle språk, alle alfabeter",
+      "why2": "Aksenter, kyrillisk, arabisk, devanagari, japansk kana: bokstavene telles slik språket skriver dem.",
+      "why3Title": "Bytt kryssord med en partner",
+      "why3": "Lag et kryssord til en klassekamerat eller en språkpartner, og løs deres. Del det med en lenke.",
+      "faq1Question": "Kan stikkordene være på et annet språk enn svarene?",
+      "faq1Answer": "Ja. Svarene må være på kryssordets språk; stikkordene kan være på hvilket som helst språk. Å oversette fra ditt eget språk til det nye er en klassisk øvelse.",
+      "faq2Question": "Hvilke språk kan jeg lage kryssord på?",
+      "faq2Answer": "Alle. Nettstedets {languageCount} språk følger sine rettskrivningsregler, og alle andre språk deles opp i bokstaver slik de skrives. Velg språket under «Språket i kryssordet».",
+      "faq3Question": "Hvordan skriver jeg bokstaver tastaturet mitt ikke har?",
+      "faq3Answer": "Legg til et tastatur for det språket på mobilen eller PC-en. Når du løser et delt kryssord på et språk nettstedet ikke har tastatur for, åpner et felt enhetens eget tastatur.",
+      "faq4Question": "Hva bør et glosekryssord inneholde?",
+      "faq4Answer": "Ord fra én time eller ett tema, 10 til 20 stykker, hvert et enkelt ord uten mellomrom. Bland lengdene: lange ord krysser lettere."
+    }
+  },
+  "MakeModes": {
+    "label": "Slik vil du lage kryssordet",
+    "ai": "AI velger ordene",
+    "own": "Bruk mine egne ord"
+  }
+}

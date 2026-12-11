@@ -1,0 +1,4002 @@
+[
+  {
+    "word": "viha",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kiivas tunne, kun jokin tuntuu väärältä",
+    "shortClue": "Kiukku"
+  },
+  {
+    "word": "pelko",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Tunne, joka herää vaaran edessä",
+    "shortClue": "Kammo"
+  },
+  {
+    "word": "kateus",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Paha mieli toisen menestyksestä",
+    "shortClue": "Karsas mieli"
+  },
+  {
+    "word": "häpeä",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Polttava tunne, kun on toiminut väärin",
+    "shortClue": "Nolo olo"
+  },
+  {
+    "word": "ylpeys",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Tyytyväisyys omiin saavutuksiin",
+    "shortClue": "Oma kunnia"
+  },
+  {
+    "word": "kaipaus",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Haikea halu nähdä poissa oleva läheinen",
+    "shortClue": "Haikea halu"
+  },
+  {
+    "word": "ikävä",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Tunne, kun läheinen on kaukana",
+    "shortClue": "Kaipuu"
+  },
+  {
+    "word": "rakkaus",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Syvä kiintymys toiseen ihmiseen",
+    "shortClue": "Syvä kiintymys"
+  },
+  {
+    "word": "onni",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Sattuma, joka kääntyy parhain päin",
+    "shortClue": "Hyvä tuuri"
+  },
+  {
+    "word": "riemu",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Kuohuva, äänekäs ilo",
+    "shortClue": "Hurja ilo"
+  },
+  {
+    "word": "tylsyys",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Olo, kun mikään ei kiinnosta",
+    "shortClue": "Pitkästyminen"
+  },
+  {
+    "word": "tapa",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Toistuva, totuttu toimintamalli",
+    "shortClue": "Tottumus"
+  },
+  {
+    "word": "kiitos",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kohtelias sana avun tai lahjan jälkeen",
+    "shortClue": "Hyvän tavan sana"
+  },
+  {
+    "word": "tervehdys",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Sanat tai ele kohdatessa",
+    "shortClue": "Hei tai moi"
+  },
+  {
+    "word": "hetki",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Lyhyt ajanjakso",
+    "shortClue": "Tuokio"
+  },
+  {
+    "word": "vuosi",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kahdentoista kuukauden jakso",
+    "shortClue": "Kaksitoista kuukautta"
+  },
+  {
+    "word": "ilta",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Vuorokauden aika ennen yötä",
+    "shortClue": "Päivän loppu"
+  },
+  {
+    "word": "tunti",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kuudenkymmenen minuutin jakso",
+    "shortClue": "Kuusikymmentä minuuttia"
+  },
+  {
+    "word": "kuukausi",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Vuoden kahdestoista osa",
+    "shortClue": "Vuoden osa"
+  },
+  {
+    "word": "huominen",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Tätä päivää seuraava päivä",
+    "shortClue": "Seuraava päivä"
+  },
+  {
+    "word": "arki",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Tavallinen päivä ilman juhlaa",
+    "shortClue": "Tavallinen elo"
+  },
+  {
+    "word": "aatto",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Juhlaa edeltävä päivä tai ilta",
+    "shortClue": "Juhlan kynnys"
+  },
+  {
+    "word": "syy",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Asia, josta jokin seuraa",
+    "shortClue": "Aiheuttaja"
+  },
+  {
+    "word": "vastaus",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Sanat, jotka seuraavat kysymystä",
+    "shortClue": "Kysymyksen pari"
+  },
+  {
+    "word": "neuvo",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Ohje siitä, miten kannattaa toimia",
+    "shortClue": "Ohje"
+  },
+  {
+    "word": "apu",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Tuki, jota annetaan hädässä olevalle",
+    "shortClue": "Tuki"
+  },
+  {
+    "word": "lepo",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Tauko työstä, jolloin keho palautuu",
+    "shortClue": "Hengähdys"
+  },
+  {
+    "word": "uni",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Tila, jossa ihminen nukkuu yöllä",
+    "shortClue": "Nukkuminen"
+  },
+  {
+    "word": "nälkä",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Tunne, kun vatsa vaatii ruokaa",
+    "shortClue": "Ruoan tarve"
+  },
+  {
+    "word": "jano",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Tarve saada juotavaa",
+    "shortClue": "Juoman tarve"
+  },
+  {
+    "word": "raha",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kolikot ja setelit",
+    "shortClue": "Maksuväline"
+  },
+  {
+    "word": "lahja",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Paketti, joka annetaan juhlassa",
+    "shortClue": "Paketti"
+  },
+  {
+    "word": "juhla",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Iloinen tilaisuus vieraineen",
+    "shortClue": "Kekkerit"
+  },
+  {
+    "word": "vieras",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Henkilö, joka tulee kylään",
+    "shortClue": "Kylässä kävijä"
+  },
+  {
+    "word": "naapuri",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Ihminen, joka asuu viereisessä talossa",
+    "shortClue": "Lähin asukas"
+  },
+  {
+    "word": "perhe",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Vanhemmat ja lapset yhdessä",
+    "shortClue": "Kotiväki"
+  },
+  {
+    "word": "äiti",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Nainen, joka on synnyttänyt lapsen",
+    "shortClue": "Emo"
+  },
+  {
+    "word": "isä",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Lapsen miespuolinen vanhempi",
+    "shortClue": "Vanhempi"
+  },
+  {
+    "word": "sisko",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Tyttö, jolla on samat vanhemmat",
+    "shortClue": "Perheen tytär"
+  },
+  {
+    "word": "veli",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Poika, jolla on samat vanhemmat",
+    "shortClue": "Perheen poika"
+  },
+  {
+    "word": "lapsi",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Nuori ihminen ennen aikuisuutta",
+    "shortClue": "Pienokainen"
+  },
+  {
+    "word": "vauva",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Vastasyntynyt pieni ihminen",
+    "shortClue": "Imeväinen"
+  },
+  {
+    "word": "ääni",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Se, minkä korva kuulee",
+    "shortClue": "Kuultava"
+  },
+  {
+    "word": "sana",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kielen yksikkö välilyöntien välissä",
+    "shortClue": "Kielen yksikkö"
+  },
+  {
+    "word": "kirje",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kuoressa postitettu viesti",
+    "shortClue": "Postiviesti"
+  },
+  {
+    "word": "tarina",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kertomus, joka alkaa olipa kerran",
+    "shortClue": "Kertomus"
+  },
+  {
+    "word": "vitsi",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Hauska juttu, jolle nauretaan",
+    "shortClue": "Hauska juttu"
+  },
+  {
+    "word": "leikki",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Lasten hauska ajanviete",
+    "shortClue": "Lasten puuha"
+  },
+  {
+    "word": "peli",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Ajanviete, jossa on säännöt ja voittaja",
+    "shortClue": "Kisailu"
+  },
+  {
+    "word": "työ",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Tehtävä, josta saa palkkaa",
+    "shortClue": "Ansiotehtävä"
+  },
+  {
+    "word": "loma",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Vapaa-aika töistä tai koulusta",
+    "shortClue": "Vapaa-aika"
+  },
+  {
+    "word": "matka",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Siirtyminen paikasta toiseen",
+    "shortClue": "Reissu"
+  },
+  {
+    "word": "tie",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kulkuväylä, jota pitkin ajetaan",
+    "shortClue": "Kulkuväylä"
+  },
+  {
+    "word": "raja",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Viiva, joka erottaa kaksi aluetta",
+    "shortClue": "Erotusviiva"
+  },
+  {
+    "word": "alku",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kohta, josta kaikki käynnistyy",
+    "shortClue": "Lähtökohta"
+  },
+  {
+    "word": "loppu",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kohta, johon kaikki päättyy",
+    "shortClue": "Viimeinen kohta"
+  },
+  {
+    "word": "keskusta",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Kaupungin vilkas sydän",
+    "shortClue": "Kaupungin sydän"
+  },
+  {
+    "word": "totuus",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Se, mikä pitää paikkansa",
+    "shortClue": "Valheen vastakohta"
+  },
+  {
+    "word": "valhe",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Tahallaan sanottu perätön väite",
+    "shortClue": "Perätön väite"
+  },
+  {
+    "word": "salaisuus",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Asia, jota ei kerrota muille",
+    "shortClue": "Kätketty asia"
+  },
+  {
+    "word": "yllätys",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Odottamaton tapahtuma",
+    "shortClue": "Odottamaton asia"
+  },
+  {
+    "word": "sääntö",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Ohje, jota pelissä noudatetaan",
+    "shortClue": "Ohjenuora"
+  },
+  {
+    "word": "vapaus",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Mahdollisuus toimia oman tahdon mukaan",
+    "shortClue": "Oma tahto"
+  },
+  {
+    "word": "rauha",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Tila ilman riitoja",
+    "shortClue": "Riidaton tila"
+  },
+  {
+    "word": "riita",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kiivas erimielisyys",
+    "shortClue": "Kina"
+  },
+  {
+    "word": "voitto",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kilpailun paras lopputulos",
+    "shortClue": "Ykkössija"
+  },
+  {
+    "word": "tappio",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Häviö kilpailussa tai kaupassa",
+    "shortClue": "Häviö"
+  },
+  {
+    "word": "tahto",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Kyky päättää ja pysyä päätöksessä",
+    "shortClue": "Päättäväisyys"
+  },
+  {
+    "word": "voima",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kyky nostaa ja liikuttaa raskasta",
+    "shortClue": "Väkevyys"
+  },
+  {
+    "word": "nopeus",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Kuinka pian matka taittuu",
+    "shortClue": "Vauhti"
+  },
+  {
+    "word": "paino",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kilojen määrä vaa'alla",
+    "shortClue": "Kilomäärä"
+  },
+  {
+    "word": "hinta",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Summa, joka pitää maksaa",
+    "shortClue": "Maksun summa"
+  },
+  {
+    "word": "osa",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kappale kokonaisuudesta",
+    "shortClue": "Pala"
+  },
+  {
+    "word": "ryhmä",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Joukko yhdessä toimivia",
+    "shortClue": "Joukko"
+  },
+  {
+    "word": "jono",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Ihmiset odottamassa peräkkäin",
+    "shortClue": "Odottajien rivi"
+  },
+  {
+    "word": "muutos",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Siirtymä entisestä uuteen",
+    "shortClue": "Vaihdos"
+  },
+  {
+    "word": "taito",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Opittu kyky tehdä jotakin hyvin",
+    "shortClue": "Osaaminen"
+  },
+  {
+    "word": "ajatus",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Mielessä syntynyt idea",
+    "shortClue": "Idea"
+  },
+  {
+    "word": "luottamus",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Usko toisen rehellisyyteen",
+    "shortClue": "Usko toiseen"
+  },
+  {
+    "word": "maine",
+    "topics": ["general"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Se, mitä muut ihmisestä ajattelevat",
+    "shortClue": "Julkinen kuva"
+  },
+  {
+    "word": "kohtalo",
+    "topics": ["general"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Ennalta määrätty elämän kulku",
+    "shortClue": "Elämän arpa"
+  },
+  {
+    "word": "sattuma",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Tapahtuma ilman suunnitelmaa",
+    "shortClue": "Arpa"
+  },
+  {
+    "word": "haaste",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Tehtävä, joka koettelee kykyjä",
+    "shortClue": "Koetus"
+  },
+  {
+    "word": "tavoite",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Päämäärä, johon pyritään",
+    "shortClue": "Päämäärä"
+  },
+  {
+    "word": "päätös",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Valinta, jonka jälkeen toimitaan",
+    "shortClue": "Ratkaisu"
+  },
+  {
+    "word": "harmi",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Pieni mielipaha tai vahinko",
+    "shortClue": "Mielipaha"
+  },
+  {
+    "word": "vimma",
+    "topics": ["general"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Kiihkeä, hillitön into",
+    "shortClue": "Kiihko"
+  },
+  {
+    "word": "ahkeruus",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Taipumus tehdä paljon työtä",
+    "shortClue": "Uutteruus"
+  },
+  {
+    "word": "laiskuus",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Haluttomuus tehdä mitään",
+    "shortClue": "Vetelyys"
+  },
+  {
+    "word": "äly",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Kyky ajatella ja ymmärtää nopeasti",
+    "shortClue": "Ymmärrys"
+  },
+  {
+    "word": "sopu",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Rauhallinen yhteisymmärrys",
+    "shortClue": "Yksimielisyys"
+  },
+  {
+    "word": "nuoruus",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Elämänvaihe lapsuuden jälkeen",
+    "shortClue": "Elämän kevät"
+  },
+  {
+    "word": "vanhuus",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Elämän viimeinen vaihe",
+    "shortClue": "Elämän ehtoo"
+  },
+  {
+    "word": "syntymäpäivä",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Vuosittainen juhla, jolloin täytetään vuosia",
+    "shortClue": "Merkkipäivä"
+  },
+  {
+    "word": "hymy",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Ilme, jossa suupielet nousevat",
+    "shortClue": "Iloinen ilme"
+  },
+  {
+    "word": "itku",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kyynelten vuodattaminen",
+    "shortClue": "Kyynelet"
+  },
+  {
+    "word": "huuto",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kovaa ääneen sanottu",
+    "shortClue": "Kova ääni"
+  },
+  {
+    "word": "kuiskaus",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Hiljainen, hengähtävä puhe",
+    "shortClue": "Hiljainen puhe"
+  },
+  {
+    "word": "halaus",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Toisen ympärille kietoutuvat kädet",
+    "shortClue": "Syleily"
+  },
+  {
+    "word": "suudelma",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Hellä kosketus huulilla",
+    "shortClue": "Suukko"
+  },
+  {
+    "word": "askel",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Yksi jalan siirto kävellessä",
+    "shortClue": "Jalan siirto"
+  },
+  {
+    "word": "hyppy",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Ponnistus ilmaan",
+    "shortClue": "Loikka"
+  },
+  {
+    "word": "elämä",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Aika syntymästä kuolemaan",
+    "shortClue": "Olemassaolo"
+  },
+  {
+    "word": "kaupunki",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Suuri asutuskeskus katuineen",
+    "shortClue": "Asutuskeskus"
+  },
+  {
+    "word": "kylä",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Pieni maaseudun asutus",
+    "shortClue": "Pieni asutus"
+  },
+  {
+    "word": "koulu",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Paikka, jossa lapset oppivat",
+    "shortClue": "Oppilaitos"
+  },
+  {
+    "word": "väri",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Punainen, sininen tai keltainen",
+    "shortClue": "Sävy"
+  },
+  {
+    "word": "muoto",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Esineen ääriviivat, kuten pyöreä",
+    "shortClue": "Hahmo"
+  },
+  {
+    "word": "lista",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Allekkain kirjoitettu luettelo",
+    "shortClue": "Luettelo"
+  },
+  {
+    "word": "ongelma",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Vaikeus, joka pitää ratkaista",
+    "shortClue": "Pulma"
+  },
+  {
+    "word": "vaara",
+    "topics": ["general"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Uhka, josta voi seurata vahinkoa",
+    "shortClue": "Uhka"
+  },
+  {
+    "word": "turva",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Suoja vaaroja vastaan",
+    "shortClue": "Suoja"
+  },
+  {
+    "word": "uhma",
+    "topics": ["general"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Kapinallinen vastustus",
+    "shortClue": "Niskurointi"
+  },
+  {
+    "word": "vivahde",
+    "topics": ["general"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Hienoinen ero sävyssä",
+    "shortClue": "Sävyero"
+  },
+  {
+    "word": "lumous",
+    "topics": ["general"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Taianomainen vetovoima",
+    "shortClue": "Taika"
+  },
+  {
+    "word": "kaiho",
+    "topics": ["general"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Haikea, epämääräinen kaipuu",
+    "shortClue": "Haikeus"
+  },
+  {
+    "word": "hurma",
+    "topics": ["general"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Lumoava viehätys, joka vie mukanaan",
+    "shortClue": "Viehätys"
+  },
+  {
+    "word": "nöyryys",
+    "topics": ["general"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Vaatimaton asenne omiin kykyihin",
+    "shortClue": "Vaatimattomuus"
+  },
+  {
+    "word": "harkinta",
+    "topics": ["general"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Huolellinen punnitseminen ennen valintaa",
+    "shortClue": "Punninta"
+  },
+  {
+    "word": "aavistus",
+    "topics": ["general"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Epämääräinen tunne tulevasta",
+    "shortClue": "Arvelu"
+  },
+  {
+    "word": "välimatka",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Kahden paikan erotus kilometreinä",
+    "shortClue": "Etäisyys"
+  },
+  {
+    "word": "ennakkoluulo",
+    "topics": ["general"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Valmiiksi lukittu mielipide",
+    "shortClue": "Asenne"
+  },
+  {
+    "word": "tyyneys",
+    "topics": ["general"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Rauhallinen, järkkymätön mieli",
+    "shortClue": "Mielenrauha"
+  },
+  {
+    "word": "tuhlaus",
+    "topics": ["general"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Varojen holtiton käyttö",
+    "shortClue": "Haaskaus"
+  },
+  {
+    "word": "pettymys",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Tunne, kun odotukset eivät täyty",
+    "shortClue": "Harmistus"
+  },
+  {
+    "word": "helpotus",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Olo, kun huoli väistyy",
+    "shortClue": "Huojennus"
+  },
+  {
+    "word": "odotus",
+    "topics": ["general"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Aika ennen kuin jotakin tapahtuu",
+    "shortClue": "Vartoaminen"
+  },
+  {
+    "word": "kärsivällisyys",
+    "topics": ["general"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Kyky odottaa hermostumatta",
+    "shortClue": "Pitkä pinna"
+  },
+  {
+    "word": "alakulo",
+    "topics": ["general"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Lievä, pitkään jatkuva apeus",
+    "shortClue": "Haikea mieli"
+  },
+  {
+    "word": "mänty",
+    "topics": ["nature"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Ikivihreä havupuu, jonka kaarna punertaa",
+    "shortClue": "Petäjä"
+  },
+  {
+    "word": "kukka",
+    "topics": ["nature"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kasvin värikäs ja tuoksuva terälehtinen osa",
+    "shortClue": "Niityn kaunistus"
+  },
+  {
+    "word": "ruoho",
+    "topics": ["nature"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Nurmikon vihreä kasvusto",
+    "shortClue": "Nurmi"
+  },
+  {
+    "word": "lehti",
+    "topics": ["nature"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Puun vihreä, syksyllä kellastuva osa",
+    "shortClue": "Puun osa"
+  },
+  {
+    "word": "kivi",
+    "topics": ["nature"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kova kappale maankuoren ainesta",
+    "shortClue": "Kova kappale"
+  },
+  {
+    "word": "hiekka",
+    "topics": ["nature"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Rannan pieniä jyväsiä",
+    "shortClue": "Rannan jyväset"
+  },
+  {
+    "word": "jää",
+    "topics": ["nature"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kova kylmä kansi talven järvellä",
+    "shortClue": "Järven kansi"
+  },
+  {
+    "word": "sumu",
+    "topics": ["nature"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Maan pinnalla leijuva harmaa pilvi",
+    "shortClue": "Usva"
+  },
+  {
+    "word": "aurinko",
+    "topics": ["nature"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Päivätaivaan kirkas tähti",
+    "shortClue": "Päivän tähti"
+  },
+  {
+    "word": "taivas",
+    "topics": ["nature"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Sininen kansi pään yllä",
+    "shortClue": "Sininen kansi"
+  },
+  {
+    "word": "kevät",
+    "topics": ["nature"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Vuodenaika talven ja kesän välissä",
+    "shortClue": "Sulamisen aika"
+  },
+  {
+    "word": "syksy",
+    "topics": ["nature"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Vuodenaika, jolloin lehdet putoavat",
+    "shortClue": "Ruskan aika"
+  },
+  {
+    "word": "talvi",
+    "topics": ["nature"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Vuoden kylmin aika",
+    "shortClue": "Pakkasten aika"
+  },
+  {
+    "word": "kesä",
+    "topics": ["nature"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Vuoden lämpimin aika",
+    "shortClue": "Lämmin aika"
+  },
+  {
+    "word": "helle",
+    "topics": ["nature"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Tukahduttavan kuuma sää",
+    "shortClue": "Kova kuumuus"
+  },
+  {
+    "word": "pakkanen",
+    "topics": ["nature"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Lämpötila nollan alapuolella",
+    "shortClue": "Nollan alla"
+  },
+  {
+    "word": "salama",
+    "topics": ["nature"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Kirkas sähköinen välähdys ukkosella",
+    "shortClue": "Taivaan välähdys"
+  },
+  {
+    "word": "kuura",
+    "topics": ["nature"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Ohut valkoinen huurre aamuisin",
+    "shortClue": "Aamuhuurre"
+  },
+  {
+    "word": "kaste",
+    "topics": ["nature"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Aamuisin ruohoon tiivistyvät vesipisarat",
+    "shortClue": "Aamun pisarat"
+  },
+  {
+    "word": "tulva",
+    "topics": ["nature"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Veden nousu yli rantojen",
+    "shortClue": "Ylivesi"
+  },
+  {
+    "word": "kanerva",
+    "topics": ["nature"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Violetti varpu kangasmetsässä",
+    "shortClue": "Violetti varpu"
+  },
+  {
+    "word": "kielo",
+    "topics": ["nature"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Valkoinen tuoksuva alkukesän kukka, Suomen kansalliskukka",
+    "shortClue": "Valkea kevätkukka"
+  },
+  {
+    "word": "kataja",
+    "topics": ["nature"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Pistävä havupensas, jonka marjat maustavat",
+    "shortClue": "Piikkinen pensas"
+  },
+  {
+    "word": "leppä",
+    "topics": ["nature"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Rantojen lehtipuu, jolla on pienet kävyt",
+    "shortClue": "Rantapuu"
+  },
+  {
+    "word": "haapa",
+    "topics": ["nature"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Lehtipuu, jonka lehdet värisevät tuulessa",
+    "shortClue": "Värisevä puu"
+  },
+  {
+    "word": "pihlaja",
+    "topics": ["nature"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Puu, jonka oranssit marjat ovat lintujen ruokaa",
+    "shortClue": "Marjapuu"
+  },
+  {
+    "word": "turve",
+    "topics": ["nature"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Suolle kertynyt maatunut kasviaines",
+    "shortClue": "Suon aines"
+  },
+  {
+    "word": "lähde",
+    "topics": ["nature"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Paikka, josta pohjavesi pulppuaa esiin",
+    "shortClue": "Pulppuava vesi"
+  },
+  {
+    "word": "puro",
+    "topics": ["nature"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Pieni virtaava vesi metsässä",
+    "shortClue": "Pikkujoki"
+  },
+  {
+    "word": "kaisla",
+    "topics": ["nature"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Rantaveden korkea heinämäinen kasvi",
+    "shortClue": "Rantakasvi"
+  },
+  {
+    "word": "kelo",
+    "topics": ["nature"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Pystyyn kuollut, harmaaksi kuivunut mänty",
+    "shortClue": "Kuiva runko"
+  },
+  {
+    "word": "luoto",
+    "topics": ["nature"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Pieni kallioinen saareke merellä",
+    "shortClue": "Pikku kari"
+  },
+  {
+    "word": "harju",
+    "topics": ["nature"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Jääkauden kasaama pitkä soraselänne",
+    "shortClue": "Soraselänne"
+  },
+  {
+    "word": "rakka",
+    "topics": ["nature"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Lohkareinen kivikko tunturin rinteellä",
+    "shortClue": "Kivikko"
+  },
+  {
+    "word": "hanki",
+    "topics": ["nature"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Talvinen kova lumipeite, jolla voi kulkea",
+    "shortClue": "Lumipeite"
+  },
+  {
+    "word": "tykky",
+    "topics": ["nature"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Puiden oksille kertynyt paksu lumi ja huurre",
+    "shortClue": "Oksien lumi"
+  },
+  {
+    "word": "kaamos",
+    "topics": ["nature"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Pohjoisen talven aurinkoton aika",
+    "shortClue": "Talven pimeys"
+  },
+  {
+    "word": "kissa",
+    "topics": ["animals"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kehräävä lemmikki",
+    "shortClue": "Kehrääjä"
+  },
+  {
+    "word": "koira",
+    "topics": ["animals"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Haukkuva lemmikki",
+    "shortClue": "Hauva"
+  },
+  {
+    "word": "hevonen",
+    "topics": ["animals"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Ratsastajan kavioeläin",
+    "shortClue": "Ratsu"
+  },
+  {
+    "word": "lammas",
+    "topics": ["animals"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Villaa antava kotieläin",
+    "shortClue": "Villan antaja"
+  },
+  {
+    "word": "sika",
+    "topics": ["animals"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Röhkivä maatilan eläin",
+    "shortClue": "Possu"
+  },
+  {
+    "word": "kana",
+    "topics": ["animals"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kotkottava maatilan lintu",
+    "shortClue": "Munija"
+  },
+  {
+    "word": "hiiri",
+    "topics": ["animals"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Pieni harmaa jyrsijä",
+    "shortClue": "Jyrsijä"
+  },
+  {
+    "word": "lintu",
+    "topics": ["animals"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Siivekäs, höyhenpeitteinen eläin",
+    "shortClue": "Siivekäs"
+  },
+  {
+    "word": "kala",
+    "topics": ["animals"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kiduksilla hengittävä vesieläin",
+    "shortClue": "Vesieläin"
+  },
+  {
+    "word": "perhonen",
+    "topics": ["animals"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Hyönteinen, jolla on värikkäät siivet",
+    "shortClue": "Värisiipi"
+  },
+  {
+    "word": "mehiläinen",
+    "topics": ["animals"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Hunajaa keräävä pörriäinen",
+    "shortClue": "Hunajan tekijä"
+  },
+  {
+    "word": "varis",
+    "topics": ["animals"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Harmaamusta äänekäs kaupunkilintu",
+    "shortClue": "Raakkuja"
+  },
+  {
+    "word": "ilves",
+    "topics": ["animals"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Suomen ainoa luonnonvarainen kissaeläin",
+    "shortClue": "Tupsukorva"
+  },
+  {
+    "word": "majava",
+    "topics": ["animals"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Patoja rakentava jyrsijä",
+    "shortClue": "Padon rakentaja"
+  },
+  {
+    "word": "saukko",
+    "topics": ["animals"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Vedessä viihtyvä kalastava näätäeläin",
+    "shortClue": "Jokien uimari"
+  },
+  {
+    "word": "näätä",
+    "topics": ["animals"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Ketterä ruskea petoeläin puissa",
+    "shortClue": "Puiden peto"
+  },
+  {
+    "word": "ahma",
+    "topics": ["animals"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Lapin vahva ja sitkeä näätäeläin",
+    "shortClue": "Lapin peto"
+  },
+  {
+    "word": "tikka",
+    "topics": ["animals"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Lintu, joka hakkaa puuta nokallaan",
+    "shortClue": "Puun hakkaaja"
+  },
+  {
+    "word": "kotka",
+    "topics": ["animals"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Suuri petolintu, jolla on terävät kynnet",
+    "shortClue": "Petolintu"
+  },
+  {
+    "word": "kurki",
+    "topics": ["animals"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Pitkäjalkainen muuttolintu, joka tanssii keväällä",
+    "shortClue": "Tanssiva lintu"
+  },
+  {
+    "word": "sorsa",
+    "topics": ["animals"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Lammissa ja järvissä uiva vesilintu",
+    "shortClue": "Vesilintu"
+  },
+  {
+    "word": "ahven",
+    "topics": ["animals"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Raidallinen järvikala, Suomen kansalliskala",
+    "shortClue": "Raitakala"
+  },
+  {
+    "word": "muikku",
+    "topics": ["animals"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Pieni järvikala, jota paistetaan toreilla",
+    "shortClue": "Pikkukala"
+  },
+  {
+    "word": "sammakko",
+    "topics": ["animals"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Kurnuttava loikkija lammella",
+    "shortClue": "Kurnuttaja"
+  },
+  {
+    "word": "kyy",
+    "topics": ["animals"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Suomen ainoa myrkkykäärme",
+    "shortClue": "Myrkkykäärme"
+  },
+  {
+    "word": "hylje",
+    "topics": ["animals"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Merinisäkäs, joka lepää luodoilla",
+    "shortClue": "Merinisäkäs"
+  },
+  {
+    "word": "kärppä",
+    "topics": ["animals"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Talvella valkoinen pieni näätäeläin",
+    "shortClue": "Valkoturkki"
+  },
+  {
+    "word": "kuovi",
+    "topics": ["animals"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Kaarevanokkainen kahlaajalintu",
+    "shortClue": "Kahlaaja"
+  },
+  {
+    "word": "tiainen",
+    "topics": ["animals"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Pieni lintu, joka vierailee lintulaudalla",
+    "shortClue": "Talipallon vieras"
+  },
+  {
+    "word": "kuha",
+    "topics": ["animals"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Arvostettu petokala, jolla on piikkiset evät",
+    "shortClue": "Järvien petokala"
+  },
+  {
+    "word": "lepakko",
+    "topics": ["animals"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Siivillä lentävä yön nisäkäs",
+    "shortClue": "Yön lentäjä"
+  },
+  {
+    "word": "kimalainen",
+    "topics": ["animals"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Pörröinen ja pullea pistiäinen",
+    "shortClue": "Pörriäinen"
+  },
+  {
+    "word": "sääski",
+    "topics": ["animals"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Ininällään yöunta häiritsevä hyönteinen",
+    "shortClue": "Hyttynen"
+  },
+  {
+    "word": "metso",
+    "topics": ["animals"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Suurin kanalintu, jonka koiras soidintaa keväällä",
+    "shortClue": "Soidintava lintu"
+  },
+  {
+    "word": "vasa",
+    "topics": ["animals"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Hirven tai poron poikanen",
+    "shortClue": "Poikanen"
+  },
+  {
+    "word": "varsa",
+    "topics": ["animals"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Hevosen poikanen",
+    "shortClue": "Nuori ratsu"
+  },
+  {
+    "word": "tee",
+    "topics": ["food"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kuuma juoma kuivatuista lehdistä",
+    "shortClue": "Kuppi kuumaa"
+  },
+  {
+    "word": "muna",
+    "topics": ["food"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kanan antama aamiaisruoka",
+    "shortClue": "Kanan antama"
+  },
+  {
+    "word": "liha",
+    "topics": ["food"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Eläimestä saatava ruoka-aine",
+    "shortClue": "Paisti"
+  },
+  {
+    "word": "makkara",
+    "topics": ["food"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Grillissä paistettava kuorellinen herkku",
+    "shortClue": "Grillin herkku"
+  },
+  {
+    "word": "sokeri",
+    "topics": ["food"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Makea valkoinen ruoka-aine",
+    "shortClue": "Makeutus"
+  },
+  {
+    "word": "suola",
+    "topics": ["food"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Merivedestä saatava valkoinen mauste",
+    "shortClue": "Mauste"
+  },
+  {
+    "word": "kakku",
+    "topics": ["food"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kerroksellinen juhlaleivonnainen",
+    "shortClue": "Juhlaherkku"
+  },
+  {
+    "word": "mansikka",
+    "topics": ["food"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Punainen kesän marja",
+    "shortClue": "Kesän marja"
+  },
+  {
+    "word": "banaani",
+    "topics": ["food"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Keltainen kaareva hedelmä",
+    "shortClue": "Kaareva hedelmä"
+  },
+  {
+    "word": "porkkana",
+    "topics": ["food"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Oranssi juures",
+    "shortClue": "Oranssi juures"
+  },
+  {
+    "word": "mehu",
+    "topics": ["food"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Hedelmistä puristettu juoma",
+    "shortClue": "Puristettu juoma"
+  },
+  {
+    "word": "jäätelö",
+    "topics": ["food"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kylmä makea herkku tötterössä",
+    "shortClue": "Tötterön herkku"
+  },
+  {
+    "word": "vadelma",
+    "topics": ["food"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Punainen pehmeä marja piikkisestä pensaasta",
+    "shortClue": "Pensaan marja"
+  },
+  {
+    "word": "lakka",
+    "topics": ["food"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Oranssi suomarja, joka tunnetaan myös hillana",
+    "shortClue": "Hilla"
+  },
+  {
+    "word": "karpalo",
+    "topics": ["food"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Hapan punainen marja, joka kerätään suolta",
+    "shortClue": "Suomarja"
+  },
+  {
+    "word": "piirakka",
+    "topics": ["food"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Täytteellä leivottu taikinakuori",
+    "shortClue": "Täytetty leivonnainen"
+  },
+  {
+    "word": "lettu",
+    "topics": ["food"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Ohut paistinpannulla paistettu herkku",
+    "shortClue": "Ohukainen"
+  },
+  {
+    "word": "korvapuusti",
+    "topics": ["food", "localCulture"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Kanelilla maustettu kierretty pulla",
+    "shortClue": "Kanelileivonnainen"
+  },
+  {
+    "word": "silakka",
+    "topics": ["food"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Itämeren pieni kala, jota paistetaan",
+    "shortClue": "Itämeren kala"
+  },
+  {
+    "word": "kiisseli",
+    "topics": ["food"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Marjoista keitetty paksu jälkiruoka",
+    "shortClue": "Paksu jälkiruoka"
+  },
+  {
+    "word": "rusina",
+    "topics": ["food"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Kuivattu viinirypäle",
+    "shortClue": "Kuivattu rypäle"
+  },
+  {
+    "word": "kurkku",
+    "topics": ["food"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Vihreä vetinen vihannes salaatissa",
+    "shortClue": "Vihreä vihannes"
+  },
+  {
+    "word": "sipuli",
+    "topics": ["food"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Kirpeä kerroksellinen kasvi, joka kirvelee silmiä",
+    "shortClue": "Itkettäjä"
+  },
+  {
+    "word": "piparkakku",
+    "topics": ["food"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Jouluinen mausteinen ohut keksi",
+    "shortClue": "Joulukeksi"
+  },
+  {
+    "word": "kinkku",
+    "topics": ["food"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Uunissa paistettu sianreisi",
+    "shortClue": "Joulupöydän paisti"
+  },
+  {
+    "word": "rosolli",
+    "topics": ["food"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Punajuuresta tehty jouluinen salaatti",
+    "shortClue": "Punajuurisalaatti"
+  },
+  {
+    "word": "lanttu",
+    "topics": ["food"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Kellertävä juures, josta tehdään laatikkoa",
+    "shortClue": "Kellertävä juures"
+  },
+  {
+    "word": "talkkuna",
+    "topics": ["food"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Itäsuomalainen jauho kaurasta, ohrasta ja herneestä",
+    "shortClue": "Jauhoseos"
+  },
+  {
+    "word": "kalakukko",
+    "topics": ["food", "localCulture"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Savolainen muikuista ja silavasta leivottu herkku",
+    "shortClue": "Savon herkku"
+  },
+  {
+    "word": "viili",
+    "topics": ["food"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Hyytelömäinen hapanmaitotuote",
+    "shortClue": "Venyvä herkku"
+  },
+  {
+    "word": "piimä",
+    "topics": ["food"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Hapan maitojuoma",
+    "shortClue": "Hapan juoma"
+  },
+  {
+    "word": "kotikalja",
+    "topics": ["food"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Kotona pantu mieto mallasjuoma",
+    "shortClue": "Mallasjuoma"
+  },
+  {
+    "word": "vispipuuro",
+    "topics": ["food"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Puolukoista ja mannasuurimoista vatkattu vaaleanpunainen jälkiruoka",
+    "shortClue": "Vatkattu herkku"
+  },
+  {
+    "word": "maa",
+    "topics": ["geography"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Valtio, jolla on omat rajansa",
+    "shortClue": "Valtio"
+  },
+  {
+    "word": "ranta",
+    "topics": ["geography"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kohta, jossa vesi ja maa kohtaavat",
+    "shortClue": "Vesiraja"
+  },
+  {
+    "word": "mäki",
+    "topics": ["geography"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Pieni kohouma maastossa",
+    "shortClue": "Kumpu"
+  },
+  {
+    "word": "laakso",
+    "topics": ["geography"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kahden mäen välinen alanko",
+    "shortClue": "Notko"
+  },
+  {
+    "word": "valtio",
+    "topics": ["geography"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Itsenäinen maa omine rajoineen",
+    "shortClue": "Itsenäinen maa"
+  },
+  {
+    "word": "pohjoinen",
+    "topics": ["geography"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Ilmansuunta, jota neula näyttää",
+    "shortClue": "Ilmansuunta"
+  },
+  {
+    "word": "tulivuori",
+    "topics": ["geography"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Laavaa ja tuhkaa syöksevä huippu",
+    "shortClue": "Laavan lähde"
+  },
+  {
+    "word": "aalto",
+    "topics": ["geography", "nature"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Tuulen nostama vesivalli",
+    "shortClue": "Laine"
+  },
+  {
+    "word": "manner",
+    "topics": ["geography"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Suuri yhtenäinen maa-alue, kuten Afrikka",
+    "shortClue": "Maanosa"
+  },
+  {
+    "word": "saaristo",
+    "topics": ["geography"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Kymmenien luotojen ja karien rykelmä",
+    "shortClue": "Luotojen ryhmä"
+  },
+  {
+    "word": "delta",
+    "topics": ["geography"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Joen suuhun kasautunut haarautuva alue",
+    "shortClue": "Jokisuisto"
+  },
+  {
+    "word": "vuono",
+    "topics": ["geography"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Jyrkkärantainen syvä merenlahti",
+    "shortClue": "Norjan lahti"
+  },
+  {
+    "word": "lampi",
+    "topics": ["geography"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Pieni metsän keskellä oleva järvi",
+    "shortClue": "Pieni järvi"
+  },
+  {
+    "word": "salmi",
+    "topics": ["geography"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Kapea vesi kahden maan välissä",
+    "shortClue": "Kapea väylä"
+  },
+  {
+    "word": "ylänkö",
+    "topics": ["geography"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Korkealla sijaitseva laaja tasainen alue",
+    "shortClue": "Korkea seutu"
+  },
+  {
+    "word": "rotko",
+    "topics": ["geography"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Syvä ja kapea kalliohalkeama",
+    "shortClue": "Kuilu"
+  },
+  {
+    "word": "preeria",
+    "topics": ["geography"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Pohjois-Amerikan laaja ruohotasanko",
+    "shortClue": "Amerikan aro"
+  },
+  {
+    "word": "viidakko",
+    "topics": ["geography"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Tiheä trooppinen kasvillisuus",
+    "shortClue": "Sademetsä"
+  },
+  {
+    "word": "atolli",
+    "topics": ["geography"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Rengasmainen koralliriutta laguunin ympärillä",
+    "shortClue": "Koralliriutta"
+  },
+  {
+    "word": "tundra",
+    "topics": ["geography"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Puuton arktinen kasvillisuusvyöhyke",
+    "shortClue": "Puuton lakeus"
+  },
+  {
+    "word": "savanni",
+    "topics": ["geography"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Afrikan harvapuustoinen ruohoaro",
+    "shortClue": "Ruohoaro"
+  },
+  {
+    "word": "aro",
+    "topics": ["geography"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Puuton kuiva ruohotasanko Aasiassa",
+    "shortClue": "Kuiva tasanko"
+  },
+  {
+    "word": "jäätikkö",
+    "topics": ["geography"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Napaseutujen ja vuoriston ikuinen kylmä kuori",
+    "shortClue": "Ikuinen hanki"
+  },
+  {
+    "word": "laguuni",
+    "topics": ["geography"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Riutan erottama matala merenlahti",
+    "shortClue": "Matala lahti"
+  },
+  {
+    "word": "Oulu",
+    "topics": ["geography"],
+    "difficulty": 1,
+    "kind": "proper",
+    "clue": "Perämeren rannan suuri kaupunki",
+    "shortClue": "Perämeren kaupunki"
+  },
+  {
+    "word": "Vantaa",
+    "topics": ["geography"],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "Kaupunki, jossa sijaitsee Suomen päälentoasema",
+    "shortClue": "Lentoaseman kaupunki"
+  },
+  {
+    "word": "Jyväskylä",
+    "topics": ["geography"],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "Keski-Suomen suurin kaupunki järvien keskellä",
+    "shortClue": "Keski-Suomen kaupunki"
+  },
+  {
+    "word": "Rovaniemi",
+    "topics": ["geography"],
+    "difficulty": 1,
+    "kind": "proper",
+    "clue": "Lapin pääkaupunki napapiirillä",
+    "shortClue": "Napapiirin kaupunki"
+  },
+  {
+    "word": "Inari",
+    "topics": ["geography"],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "Pinta-alaltaan Suomen suurin kunta Lapissa",
+    "shortClue": "Lapin kunta"
+  },
+  {
+    "word": "Päijänne",
+    "topics": ["geography"],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "Suomen syvin järvi Lahden ja Jyväskylän välillä",
+    "shortClue": "Syvin järvi"
+  },
+  {
+    "word": "Kemijoki",
+    "topics": ["geography"],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "Suomen pisin virta, joka laskee Perämereen",
+    "shortClue": "Lapin virta"
+  },
+  {
+    "word": "Pohjanmaa",
+    "topics": ["geography"],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "Länsirannikon lakeuksien seutu",
+    "shortClue": "Lakeuksien seutu"
+  },
+  {
+    "word": "Tukholma",
+    "topics": ["geography"],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "Ruotsin pääkaupunki",
+    "shortClue": "Ruotsin pääkaupunki"
+  },
+  {
+    "word": "Viro",
+    "topics": ["geography"],
+    "difficulty": 1,
+    "kind": "proper",
+    "clue": "Suomenlahden eteläpuolella oleva naapurimaa",
+    "shortClue": "Etelänaapuri"
+  },
+  {
+    "word": "Norja",
+    "topics": ["geography"],
+    "difficulty": 1,
+    "kind": "proper",
+    "clue": "Vuonojen maa Suomen luoteispuolella",
+    "shortClue": "Vuonojen maa"
+  },
+  {
+    "word": "Ruotsi",
+    "topics": ["geography"],
+    "difficulty": 1,
+    "kind": "proper",
+    "clue": "Länsinaapuri Pohjanlahden takana",
+    "shortClue": "Länsinaapuri"
+  },
+  {
+    "word": "Islanti",
+    "topics": ["geography"],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "Tulivuorten ja kuumien lähteiden saarivaltio pohjoisessa",
+    "shortClue": "Geysirien saari"
+  },
+  {
+    "word": "Niili",
+    "topics": ["geography"],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "Afrikan suuri joki, joka laskee Välimereen",
+    "shortClue": "Egyptin virta"
+  },
+  {
+    "word": "Pariisi",
+    "topics": ["geography"],
+    "difficulty": 1,
+    "kind": "proper",
+    "clue": "Ranskan pääkaupunki Seinen varrella",
+    "shortClue": "Ranskan pääkaupunki"
+  },
+  {
+    "word": "muuri",
+    "topics": ["history"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Paksu kivinen suojaseinä linnan ympärillä",
+    "shortClue": "Suojaseinä"
+  },
+  {
+    "word": "torni",
+    "topics": ["history"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Korkea kapea rakennus tai linnan osa",
+    "shortClue": "Korkea rakennelma"
+  },
+  {
+    "word": "laiva",
+    "topics": ["history"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Suuri vesillä kulkeva alus",
+    "shortClue": "Alus"
+  },
+  {
+    "word": "aarre",
+    "topics": ["history"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kätketty kulta ja jalokivet",
+    "shortClue": "Kätketty kulta"
+  },
+  {
+    "word": "prinsessa",
+    "topics": ["history"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kuninkaan tytär",
+    "shortClue": "Kuninkaan tytär"
+  },
+  {
+    "word": "rautatie",
+    "topics": ["history"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kiskojen muodostama junarata",
+    "shortClue": "Junarata"
+  },
+  {
+    "word": "palatsi",
+    "topics": ["history"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Hallitsijan komea asuinrakennus",
+    "shortClue": "Hallitsijan koti"
+  },
+  {
+    "word": "purjelaiva",
+    "topics": ["history"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Tuulen voimalla kulkeva alus",
+    "shortClue": "Tuulen alus"
+  },
+  {
+    "word": "pyörä",
+    "topics": ["history"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Vanha keksintö, jonka varassa kärryt liikkuvat",
+    "shortClue": "Kärryjen osa"
+  },
+  {
+    "word": "haarniska",
+    "topics": ["history"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Ritarin metallinen suojapuku",
+    "shortClue": "Suojapuku"
+  },
+  {
+    "word": "valtikka",
+    "topics": ["history"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Hallitsijan koristeltu sauva kruunun rinnalla",
+    "shortClue": "Hallitsijan sauva"
+  },
+  {
+    "word": "valtaistuin",
+    "topics": ["history"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Hallitsijan juhlava tuoli salissa",
+    "shortClue": "Hallitsijan tuoli"
+  },
+  {
+    "word": "ruhtinas",
+    "topics": ["history"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Hallitsija, joka on arvoltaan kuninkaan alapuolella",
+    "shortClue": "Pikkuhallitsija"
+  },
+  {
+    "word": "aatelinen",
+    "topics": ["history"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Säätyläinen, jolla on perinnöllinen arvonimi",
+    "shortClue": "Säätyläinen"
+  },
+  {
+    "word": "talonpoika",
+    "topics": ["history"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Maata viljelevä vanhan säätyyhteiskunnan jäsen",
+    "shortClue": "Maanviljelijä"
+  },
+  {
+    "word": "orja",
+    "topics": ["history"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Ihminen, joka on toisen omaisuutta",
+    "shortClue": "Vapaudeton"
+  },
+  {
+    "word": "savupirtti",
+    "topics": ["history"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Vanha tupa, jonka uunissa ei ollut piippua",
+    "shortClue": "Räppänätupa"
+  },
+  {
+    "word": "rukki",
+    "topics": ["history"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Jalalla poljettava langan kehruulaite",
+    "shortClue": "Kehruulaite"
+  },
+  {
+    "word": "soihtu",
+    "topics": ["history"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Palava keppi valona pimeässä",
+    "shortClue": "Palava valaisin"
+  },
+  {
+    "word": "gladiaattori",
+    "topics": ["history"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Rooman areenoiden taistelija",
+    "shortClue": "Areenan taistelija"
+  },
+  {
+    "word": "temppeli",
+    "topics": ["history"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Antiikin jumalille omistettu rakennus",
+    "shortClue": "Pyhättö"
+  },
+  {
+    "word": "muumio",
+    "topics": ["history"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Egyptissä palsamoitu ja kääritty vainaja",
+    "shortClue": "Kääritty vainaja"
+  },
+  {
+    "word": "faarao",
+    "topics": ["history"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Muinaisen Egyptin hallitsija",
+    "shortClue": "Egyptin hallitsija"
+  },
+  {
+    "word": "höyrykone",
+    "topics": ["history"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Teollisen vallankumouksen voimanlähde",
+    "shortClue": "Teollisuuden sydän"
+  },
+  {
+    "word": "ahjo",
+    "topics": ["history"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Sepän tulisija, jossa rauta kuumennetaan",
+    "shortClue": "Sepän tulisija"
+  },
+  {
+    "word": "ruukki",
+    "topics": ["history"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Vanha rautatehdas maaseudulla",
+    "shortClue": "Rautatehdas"
+  },
+  {
+    "word": "torppa",
+    "topics": ["history"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Vuokralle annettu pieni maatila",
+    "shortClue": "Vuokratila"
+  },
+  {
+    "word": "papyrus",
+    "topics": ["history"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Egyptiläisten paperi ruo'osta",
+    "shortClue": "Muinaispaperi"
+  },
+  {
+    "word": "astrolabi",
+    "topics": ["history"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Vanha tähtien korkeuden mittari merenkulkuun",
+    "shortClue": "Tähtimittari"
+  },
+  {
+    "word": "sarka",
+    "topics": ["history"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Karkea villakangas, josta tehtiin talonpoikien vaatteet",
+    "shortClue": "Villakangas"
+  },
+  {
+    "word": "aura",
+    "topics": ["history"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Vanha maanmuokkausväline, jota härkä tai hevonen veti",
+    "shortClue": "Kyntöväline"
+  },
+  {
+    "word": "päre",
+    "topics": ["history"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Ohut puusäle, joka valaisi tupaa",
+    "shortClue": "Puusäle"
+  },
+  {
+    "word": "piilu",
+    "topics": ["history"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Leveäteräinen veistokirves hirsien tasoittamiseen",
+    "shortClue": "Veistokirves"
+  },
+  {
+    "word": "veri",
+    "topics": ["science"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Suonissa virtaava punainen neste",
+    "shortClue": "Punainen neste"
+  },
+  {
+    "word": "maapallo",
+    "topics": ["science"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Planeetta, jolla ihmiset asuvat",
+    "shortClue": "Asuttu planeetta"
+  },
+  {
+    "word": "hammas",
+    "topics": ["science"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Suun kova pureskeluväline",
+    "shortClue": "Pureskelija"
+  },
+  {
+    "word": "silmä",
+    "topics": ["science"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Elin, jolla näemme",
+    "shortClue": "Näköelin"
+  },
+  {
+    "word": "nenä",
+    "topics": ["science"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kasvojen keskellä oleva haistamisen elin",
+    "shortClue": "Hajuelin"
+  },
+  {
+    "word": "lihas",
+    "topics": ["science"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Supistuva kudos, joka liikuttaa kehoa",
+    "shortClue": "Voimakudos"
+  },
+  {
+    "word": "sähkö",
+    "topics": ["science"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Johdoissa kulkeva energia, joka sytyttää lampun",
+    "shortClue": "Virta"
+  },
+  {
+    "word": "hopea",
+    "topics": ["science"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kiiltävä valkoinen jalometalli",
+    "shortClue": "Jalometalli"
+  },
+  {
+    "word": "vesi",
+    "topics": ["science"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Juotava kirkas neste, jota sataa pilvistä",
+    "shortClue": "Juotava neste"
+  },
+  {
+    "word": "ilma",
+    "topics": ["science"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Näkymätön kaasuseos ympärillämme",
+    "shortClue": "Kaasuseos"
+  },
+  {
+    "word": "lämpö",
+    "topics": ["science"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Energia, joka tuntuu kuumana",
+    "shortClue": "Kuumuus"
+  },
+  {
+    "word": "atomi",
+    "topics": ["science"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Aineen pieni rakenneosa ytimineen",
+    "shortClue": "Aineen osanen"
+  },
+  {
+    "word": "molekyyli",
+    "topics": ["science"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Atomien yhdessä muodostama hiukkanen",
+    "shortClue": "Atomiryhmä"
+  },
+  {
+    "word": "solu",
+    "topics": ["science"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Eliön pienin elävä rakenneyksikkö",
+    "shortClue": "Elämän yksikkö"
+  },
+  {
+    "word": "geeni",
+    "topics": ["science"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Perimän yksikkö, joka siirtyy vanhemmilta",
+    "shortClue": "Perimän yksikkö"
+  },
+  {
+    "word": "hiili",
+    "topics": ["science"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Alkuaine, jota on timantissa ja grafiitissa",
+    "shortClue": "Musta alkuaine"
+  },
+  {
+    "word": "typpi",
+    "topics": ["science"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Ilman yleisin kaasu",
+    "shortClue": "Ilmakaasu"
+  },
+  {
+    "word": "vety",
+    "topics": ["science"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Kevein alkuaine",
+    "shortClue": "Kevein aine"
+  },
+  {
+    "word": "elohopea",
+    "topics": ["science"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Huoneenlämmössä nestemäinen metalli",
+    "shortClue": "Nestemäinen metalli"
+  },
+  {
+    "word": "meteori",
+    "topics": ["science"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Ilmakehässä palava avaruuskappale",
+    "shortClue": "Tähdenlento"
+  },
+  {
+    "word": "galaksi",
+    "topics": ["science"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Miljardien tähtien järjestelmä, kuten Linnunrata",
+    "shortClue": "Tähtijärjestelmä"
+  },
+  {
+    "word": "maksa",
+    "topics": ["science"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Suuri elin, joka puhdistaa verta",
+    "shortClue": "Elimistön suodatin"
+  },
+  {
+    "word": "luuranko",
+    "topics": ["science"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Ihmisen kova tukirunko",
+    "shortClue": "Tukirunko"
+  },
+  {
+    "word": "prisma",
+    "topics": ["science"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Lasikappale, joka hajottaa valon väreiksi",
+    "shortClue": "Valon hajottaja"
+  },
+  {
+    "word": "linssi",
+    "topics": ["science"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Kaareva lasi, joka taittaa valoa",
+    "shortClue": "Taittava lasi"
+  },
+  {
+    "word": "napa",
+    "topics": ["science"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Maapallon pohjoisin tai eteläisin piste",
+    "shortClue": "Akselin pää"
+  },
+  {
+    "word": "entsyymi",
+    "topics": ["science"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Valkuaisaine, joka nopeuttaa kemiallista reaktiota",
+    "shortClue": "Biokatalyytti"
+  },
+  {
+    "word": "isotooppi",
+    "topics": ["science"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Alkuaineen muoto, jonka ytimessä on eri määrä neutroneja",
+    "shortClue": "Atomin muunnos"
+  },
+  {
+    "word": "hormoni",
+    "topics": ["science"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Veren mukana kulkeva viestiaine",
+    "shortClue": "Viestiaine"
+  },
+  {
+    "word": "fotoni",
+    "topics": ["science"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Valon pienin hiukkanen",
+    "shortClue": "Valohiukkanen"
+  },
+  {
+    "word": "tähtisumu",
+    "topics": ["science"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Avaruuden kaasu- ja pölypilvi",
+    "shortClue": "Kaasupilvi"
+  },
+  {
+    "word": "kide",
+    "topics": ["science"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Säännöllisen muotoinen jähmeä rakenne, kuten lumihiutale",
+    "shortClue": "Säännöllinen rakenne"
+  },
+  {
+    "word": "otsoni",
+    "topics": ["science"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Kolmesta happiatomista koostuva kaasu",
+    "shortClue": "Yläilmakehän kaasu"
+  },
+  {
+    "word": "rusto",
+    "topics": ["science"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Joustava tukikudos nenässä ja korvassa",
+    "shortClue": "Tukikudos"
+  },
+  {
+    "word": "ioni",
+    "topics": ["science"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Sähköisesti varautunut atomi",
+    "shortClue": "Varattu hiukkanen"
+  },
+  {
+    "word": "hiihto",
+    "topics": ["sport"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Talvinen liikunta suksilla laduilla",
+    "shortClue": "Talviliikunta"
+  },
+  {
+    "word": "jalkapallo",
+    "topics": ["sport"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Joukkuepeli, jossa nahkakuula potkitaan maaliin",
+    "shortClue": "Nurmikentän laji"
+  },
+  {
+    "word": "jääkiekko",
+    "topics": ["sport"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kaukalossa luistimilla pelattava joukkuelaji",
+    "shortClue": "Kaukalopeli"
+  },
+  {
+    "word": "joukkue",
+    "topics": ["sport"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Yhdessä pelaava ryhmä urheilijoita",
+    "shortClue": "Pelaajaryhmä"
+  },
+  {
+    "word": "ottelu",
+    "topics": ["sport"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kahden joukkueen välinen kamppailu",
+    "shortClue": "Kamppailu"
+  },
+  {
+    "word": "lenkki",
+    "topics": ["sport"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kuntoileva kävely- tai juoksukierros",
+    "shortClue": "Kuntokierros"
+  },
+  {
+    "word": "tennis",
+    "topics": ["sport"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Mailapeli, jossa pallo lyödään verkon yli",
+    "shortClue": "Mailapeli"
+  },
+  {
+    "word": "rata",
+    "topics": ["sport"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Juoksijoiden soikea kilpailureitti",
+    "shortClue": "Juoksureitti"
+  },
+  {
+    "word": "verkko",
+    "topics": ["sport"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Lentopalloa ja tennistä jakava punos",
+    "shortClue": "Jakava punos"
+  },
+  {
+    "word": "valmentaja",
+    "topics": ["sport"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Urheilijan ohjaaja ja harjoittaja",
+    "shortClue": "Urheilijan ohjaaja"
+  },
+  {
+    "word": "uimahalli",
+    "topics": ["sport"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Sisätiloissa oleva altaiden rakennus",
+    "shortClue": "Allasrakennus"
+  },
+  {
+    "word": "golf",
+    "topics": ["sport"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Laji, jossa pieni pallo lyödään reikään",
+    "shortClue": "Reikäpeli"
+  },
+  {
+    "word": "sauvakävely",
+    "topics": ["sport", "localCulture"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Kahden kepin avulla harrastettu kuntoilu",
+    "shortClue": "Keppiliikunta"
+  },
+  {
+    "word": "ennätys",
+    "topics": ["sport"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Paras koskaan saavutettu tulos",
+    "shortClue": "Paras tulos"
+  },
+  {
+    "word": "lentopallo",
+    "topics": ["sport"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Joukkuepeli, jossa käsin lyödään verkon yli",
+    "shortClue": "Verkkopeli"
+  },
+  {
+    "word": "keihäs",
+    "topics": ["sport"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Yleisurheilun pitkä heittoväline",
+    "shortClue": "Heittoväline"
+  },
+  {
+    "word": "moukari",
+    "topics": ["sport"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Vaijerin päässä oleva kuula, jota heitetään pyörien",
+    "shortClue": "Heittokuula"
+  },
+  {
+    "word": "maraton",
+    "topics": ["sport"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Pitkä, yli neljänkymmenen kilometrin juoksu",
+    "shortClue": "Pitkä juoksu"
+  },
+  {
+    "word": "mäkihyppy",
+    "topics": ["sport"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Talvilaji, jossa suksilla liidetään pitkälle",
+    "shortClue": "Suksilento"
+  },
+  {
+    "word": "seiväs",
+    "topics": ["sport"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Pitkä taipuisa keppi korkeushypyssä",
+    "shortClue": "Hyppykeppi"
+  },
+  {
+    "word": "pokaali",
+    "topics": ["sport"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Voittajan koristeellinen palkintomalja",
+    "shortClue": "Palkintomalja"
+  },
+  {
+    "word": "rangaistus",
+    "topics": ["sport"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Säännön rikkomisesta seuraava sanktio",
+    "shortClue": "Sanktio"
+  },
+  {
+    "word": "sarja",
+    "topics": ["sport"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Joukkueiden kauden mittainen kilpailu",
+    "shortClue": "Liiga"
+  },
+  {
+    "word": "areena",
+    "topics": ["sport"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Suuri katsomollinen urheiluhalli",
+    "shortClue": "Urheiluhalli"
+  },
+  {
+    "word": "soutu",
+    "topics": ["sport"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Kilpailu veneillä airojen voimin",
+    "shortClue": "Airokisa"
+  },
+  {
+    "word": "pujottelu",
+    "topics": ["sport"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Alppilaji, jossa lasketaan porttien välistä",
+    "shortClue": "Porttilaji"
+  },
+  {
+    "word": "ampumahiihto",
+    "topics": ["sport"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Talvilaji, jossa yhdistyvät latu ja kivääri",
+    "shortClue": "Latu ja kivääri"
+  },
+  {
+    "word": "nojapuut",
+    "topics": ["sport"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Telinevoimistelun kaksi rinnakkaista puomia",
+    "shortClue": "Rinnakkaiset puomit"
+  },
+  {
+    "word": "puomi",
+    "topics": ["sport"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Kapea pitkä tasapainoteline",
+    "shortClue": "Tasapainoteline"
+  },
+  {
+    "word": "ratsastus",
+    "topics": ["sport"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Hevosen selässä harjoitettu laji",
+    "shortClue": "Hevoslaji"
+  },
+  {
+    "word": "melonta",
+    "topics": ["sport"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Kajakilla tai kanootilla liikkuminen",
+    "shortClue": "Kanoottiurheilu"
+  },
+  {
+    "word": "latu",
+    "topics": ["sport"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Hiihtäjän uurtama ura lumessa",
+    "shortClue": "Hiihtoura"
+  },
+  {
+    "word": "piano",
+    "topics": ["arts"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Mustavalkoisin koskettimin soitettava soitin",
+    "shortClue": "Flyygelin sukulainen"
+  },
+  {
+    "word": "kitara",
+    "topics": ["arts"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kuusikielinen näppäilysoitin",
+    "shortClue": "Näppäilysoitin"
+  },
+  {
+    "word": "huilu",
+    "topics": ["arts"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Puhallettava hopeanvärinen soitin",
+    "shortClue": "Puhallinsoitin"
+  },
+  {
+    "word": "musiikki",
+    "topics": ["arts"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Sävelten taide",
+    "shortClue": "Sävelten taide"
+  },
+  {
+    "word": "taulu",
+    "topics": ["arts"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kehystetty maalaus seinällä",
+    "shortClue": "Seinän koriste"
+  },
+  {
+    "word": "satu",
+    "topics": ["arts"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kertomus prinsessoista ja peikoista",
+    "shortClue": "Lasten kertomus"
+  },
+  {
+    "word": "näytelmä",
+    "topics": ["arts"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Lavalla esitettävä tarina",
+    "shortClue": "Lavatarina"
+  },
+  {
+    "word": "valokuva",
+    "topics": ["arts"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kameralla tallennettu näkymä",
+    "shortClue": "Otos"
+  },
+  {
+    "word": "piirros",
+    "topics": ["arts"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Lyijykynällä tehty kuva",
+    "shortClue": "Luonnos"
+  },
+  {
+    "word": "taiteilija",
+    "topics": ["arts"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Maalari, kuvanveistäjä tai muu luova tekijä",
+    "shortClue": "Luova tekijä"
+  },
+  {
+    "word": "galleria",
+    "topics": ["arts"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Taideteosten esittelytila",
+    "shortClue": "Taidetila"
+  },
+  {
+    "word": "ooppera",
+    "topics": ["arts"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Laulettu näyttämöteos orkesterin kera",
+    "shortClue": "Laulettu näytelmä"
+  },
+  {
+    "word": "sinfonia",
+    "topics": ["arts"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Orkesterille sävelletty laaja teos",
+    "shortClue": "Laaja orkesteriteos"
+  },
+  {
+    "word": "orkesteri",
+    "topics": ["arts"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Suuri soittajien yhtye kapellimestarin johdolla",
+    "shortClue": "Soittajien yhtye"
+  },
+  {
+    "word": "baletti",
+    "topics": ["arts"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Varpaillaan tanssittu klassinen näyttämötaide",
+    "shortClue": "Klassinen tanssi"
+  },
+  {
+    "word": "romaani",
+    "topics": ["arts"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Pitkä proosakertomus kirjan kansissa",
+    "shortClue": "Proosateos"
+  },
+  {
+    "word": "novelli",
+    "topics": ["arts"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Lyhyt proosakertomus",
+    "shortClue": "Lyhyttarina"
+  },
+  {
+    "word": "säe",
+    "topics": ["arts"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Runon yksi rivi",
+    "shortClue": "Runon rivi"
+  },
+  {
+    "word": "freski",
+    "topics": ["arts"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Märkään rappaukseen maalattu seinäkuva",
+    "shortClue": "Seinäkuva"
+  },
+  {
+    "word": "mosaiikki",
+    "topics": ["arts"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Pienistä kivistä tai laseista koottu kuva",
+    "shortClue": "Palakuva"
+  },
+  {
+    "word": "harppu",
+    "topics": ["arts"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Suuri kolmionmuotoinen kielisoitin",
+    "shortClue": "Enkelten soitin"
+  },
+  {
+    "word": "sello",
+    "topics": ["arts"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Istualtaan soitettava suuri jousisoitin",
+    "shortClue": "Iso jousisoitin"
+  },
+  {
+    "word": "lavastus",
+    "topics": ["arts"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Näyttämön kulissit ja rakenteet",
+    "shortClue": "Kulissit"
+  },
+  {
+    "word": "aaria",
+    "topics": ["arts"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Oopperan yksinlaulu",
+    "shortClue": "Yksinlaulu"
+  },
+  {
+    "word": "sonetti",
+    "topics": ["arts"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Neljätoistariviinen runomuoto",
+    "shortClue": "Runomuoto"
+  },
+  {
+    "word": "akvarelli",
+    "topics": ["arts"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Vesiväreillä maalattu teos",
+    "shortClue": "Vesivärityö"
+  },
+  {
+    "word": "fagotti",
+    "topics": ["arts"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Matalaääninen puupuhallin",
+    "shortClue": "Puupuhallin"
+  },
+  {
+    "word": "grafiikka",
+    "topics": ["arts"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Painamalla vedostettu taide",
+    "shortClue": "Vedostaide"
+  },
+  {
+    "word": "pastelli",
+    "topics": ["arts"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Liitumainen värikynä ja sillä tehty kuva",
+    "shortClue": "Liitukuva"
+  },
+  {
+    "word": "pantomiimi",
+    "topics": ["arts"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Sanaton esitys eleillä",
+    "shortClue": "Elehdintä"
+  },
+  {
+    "word": "libretto",
+    "topics": ["arts"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Oopperan tekstikirja",
+    "shortClue": "Oopperateksti"
+  },
+  {
+    "word": "reliefi",
+    "topics": ["arts"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Pinnasta koholle veistetty kuva",
+    "shortClue": "Kohokuva"
+  },
+  {
+    "word": "veitsi",
+    "topics": ["home"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Terävä leikkuuväline ruokapöydässä",
+    "shortClue": "Leikkuuväline"
+  },
+  {
+    "word": "lautanen",
+    "topics": ["home"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Pyöreä astia, jolta syödään",
+    "shortClue": "Ruoka-astia"
+  },
+  {
+    "word": "muki",
+    "topics": ["home"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kahvallinen juoma-astia",
+    "shortClue": "Kahvikuppi"
+  },
+  {
+    "word": "pannu",
+    "topics": ["home"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Paistamiseen käytetty matala astia",
+    "shortClue": "Paistoastia"
+  },
+  {
+    "word": "uuni",
+    "topics": ["home"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Keittiön kuuma paistolaite",
+    "shortClue": "Paistolaite"
+  },
+  {
+    "word": "hylly",
+    "topics": ["home"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Seinälle kiinnitetty taso kirjoille",
+    "shortClue": "Kirjataso"
+  },
+  {
+    "word": "sohva",
+    "topics": ["home"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Pehmeä usean hengen istuin",
+    "shortClue": "Olohuoneen istuin"
+  },
+  {
+    "word": "lattia",
+    "topics": ["home"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Huoneen alin pinta, jolla kävellään",
+    "shortClue": "Alin pinta"
+  },
+  {
+    "word": "seinä",
+    "topics": ["home"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Huoneen pystysuora rajapinta",
+    "shortClue": "Pystypinta"
+  },
+  {
+    "word": "suihku",
+    "topics": ["home"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Laite, josta vesi valuu peseytyjän päälle",
+    "shortClue": "Pesupaikka"
+  },
+  {
+    "word": "pyyhe",
+    "topics": ["home"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kangas, jolla kuivataan kädet",
+    "shortClue": "Kuivauskangas"
+  },
+  {
+    "word": "saippua",
+    "topics": ["home"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Vaahtoava pesuaine käsille",
+    "shortClue": "Pesuaine"
+  },
+  {
+    "word": "harja",
+    "topics": ["home"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Varrellinen lakaisuväline",
+    "shortClue": "Lakaisuväline"
+  },
+  {
+    "word": "pesukone",
+    "topics": ["home"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Laite, joka pesee likaiset vaatteet",
+    "shortClue": "Pyykinpesijä"
+  },
+  {
+    "word": "verho",
+    "topics": ["home"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Ikkunan edessä riippuva kangas",
+    "shortClue": "Ikkunakangas"
+  },
+  {
+    "word": "tapetti",
+    "topics": ["home"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Seinään liimattu kuviollinen paperi",
+    "shortClue": "Seinäpaperi"
+  },
+  {
+    "word": "vati",
+    "topics": ["home"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Matala ja leveä astia pesuun tai tarjoiluun",
+    "shortClue": "Matala astia"
+  },
+  {
+    "word": "saha",
+    "topics": ["home"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Hammasteräinen työkalu puun katkaisuun",
+    "shortClue": "Katkaisutyökalu"
+  },
+  {
+    "word": "naula",
+    "topics": ["home"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Vasaralla lyötävä terävä metallipuikko",
+    "shortClue": "Metallipuikko"
+  },
+  {
+    "word": "lapio",
+    "topics": ["home"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Kaivamiseen käytetty varsityökalu",
+    "shortClue": "Kaivuuväline"
+  },
+  {
+    "word": "harava",
+    "topics": ["home"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Piikikäs väline lehtien keräämiseen",
+    "shortClue": "Lehtien kerääjä"
+  },
+  {
+    "word": "neula",
+    "topics": ["home"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Ompelun terävä ohut väline silmineen",
+    "shortClue": "Ompeluväline"
+  },
+  {
+    "word": "lanka",
+    "topics": ["home"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Ohut säie ompeluun ja neulomiseen",
+    "shortClue": "Ompelusäie"
+  },
+  {
+    "word": "sakset",
+    "topics": ["home"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Kaksiteräinen leikkuuväline",
+    "shortClue": "Leikkuri"
+  },
+  {
+    "word": "rasia",
+    "topics": ["home"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Pieni kannellinen säilytysastia",
+    "shortClue": "Pikku purkki"
+  },
+  {
+    "word": "ullakko",
+    "topics": ["home"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Talon katon alla oleva varastotila",
+    "shortClue": "Vintti"
+  },
+  {
+    "word": "liesi",
+    "topics": ["home"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Keittiön keittotaso levyineen",
+    "shortClue": "Keittotaso"
+  },
+  {
+    "word": "nojatuoli",
+    "topics": ["home"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Pehmeä yhden hengen istuin olohuoneessa",
+    "shortClue": "Lepoistuin"
+  },
+  {
+    "word": "huhmar",
+    "topics": ["home"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Kulho, jossa mausteet survotaan",
+    "shortClue": "Survinastia"
+  },
+  {
+    "word": "lipasto",
+    "topics": ["home"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Laatikoilla varustettu matala säilytyskaluste",
+    "shortClue": "Laatikkokaluste"
+  },
+  {
+    "word": "räsymatto",
+    "topics": ["home", "localCulture"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Kangaskaistaleista kudottu perinteinen lattian peite",
+    "shortClue": "Kudottu peite"
+  },
+  {
+    "word": "talikko",
+    "topics": ["home"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Piikkinen hanko heinän ja lannan siirtoon",
+    "shortClue": "Heinähanko"
+  },
+  {
+    "word": "sairaanhoitaja",
+    "topics": ["professions"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Potilaiden parissa työskentelevä terveydenhuollon ammattilainen",
+    "shortClue": "Potilaiden auttaja"
+  },
+  {
+    "word": "hammaslääkäri",
+    "topics": ["professions"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Suun ja purukaluston terveyden ammattilainen",
+    "shortClue": "Suun huoltaja"
+  },
+  {
+    "word": "siivooja",
+    "topics": ["professions"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Tilojen puhtaudesta huolehtiva työntekijä",
+    "shortClue": "Puhtauden ylläpitäjä"
+  },
+  {
+    "word": "tarjoilija",
+    "topics": ["professions"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Ravintolan työntekijä, joka tuo annokset pöytään",
+    "shortClue": "Ruoan tuoja"
+  },
+  {
+    "word": "johtaja",
+    "topics": ["professions"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Yrityksen tai joukon päällikkö",
+    "shortClue": "Päällikkö"
+  },
+  {
+    "word": "rehtori",
+    "topics": ["professions"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Koulun johtaja",
+    "shortClue": "Koulun päällikkö"
+  },
+  {
+    "word": "putkimies",
+    "topics": ["professions"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Vesijohtojen ja viemärien korjaaja",
+    "shortClue": "Viemärien korjaaja"
+  },
+  {
+    "word": "tutkija",
+    "topics": ["professions"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Uutta tietoa etsivä tieteen ammattilainen",
+    "shortClue": "Tieteen tekijä"
+  },
+  {
+    "word": "vartija",
+    "topics": ["professions"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kohdetta valvova ja suojaava työntekijä",
+    "shortClue": "Valvoja"
+  },
+  {
+    "word": "insinööri",
+    "topics": ["professions"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Tekniikan korkeasti koulutettu suunnittelija",
+    "shortClue": "Tekniikan osaaja"
+  },
+  {
+    "word": "arkkitehti",
+    "topics": ["professions"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Rakennusten suunnittelija",
+    "shortClue": "Talojen suunnittelija"
+  },
+  {
+    "word": "sihteeri",
+    "topics": ["professions"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Toimiston asiakirjoista ja kalenterista huolehtiva",
+    "shortClue": "Toimistotyöntekijä"
+  },
+  {
+    "word": "toimittaja",
+    "topics": ["professions"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Lehteen juttuja kirjoittava ammattilainen",
+    "shortClue": "Uutisten tekijä"
+  },
+  {
+    "word": "kätilö",
+    "topics": ["professions"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Synnytyksessä avustava ammattilainen",
+    "shortClue": "Synnytysavustaja"
+  },
+  {
+    "word": "asianajaja",
+    "topics": ["professions"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Oikeudessa päämiehensä puolesta puhuva lakimies",
+    "shortClue": "Lakimies"
+  },
+  {
+    "word": "seppä",
+    "topics": ["professions"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Rautaa takova käsityöläinen",
+    "shortClue": "Takoja"
+  },
+  {
+    "word": "suutari",
+    "topics": ["professions"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Kenkien korjaaja",
+    "shortClue": "Kenkien korjaaja"
+  },
+  {
+    "word": "räätäli",
+    "topics": ["professions"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Vaatteita mittojen mukaan ompeleva käsityöläinen",
+    "shortClue": "Pukujen tekijä"
+  },
+  {
+    "word": "paimen",
+    "topics": ["professions"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Lauman vartija laitumella",
+    "shortClue": "Lauman vartija"
+  },
+  {
+    "word": "luotsi",
+    "topics": ["professions"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Laivan opastaja vaikeilla vesillä",
+    "shortClue": "Väylän opas"
+  },
+  {
+    "word": "merimies",
+    "topics": ["professions"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Laivalla työskentelevä ammattilainen",
+    "shortClue": "Laivan väki"
+  },
+  {
+    "word": "arkeologi",
+    "topics": ["professions"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Muinaisjäänteitä kaivava tutkija",
+    "shortClue": "Muinaistutkija"
+  },
+  {
+    "word": "tulkki",
+    "topics": ["professions"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Kielestä toiseen suullisesti kääntävä",
+    "shortClue": "Puheen kääntäjä"
+  },
+  {
+    "word": "metsuri",
+    "topics": ["professions"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Moottorisahalla puita kaatava työmies",
+    "shortClue": "Puunkaataja"
+  },
+  {
+    "word": "puutarhuri",
+    "topics": ["professions"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Kasvien hoitoon erikoistunut ammattilainen",
+    "shortClue": "Kasvien hoitaja"
+  },
+  {
+    "word": "nuohooja",
+    "topics": ["professions"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Savupiippujen puhdistaja",
+    "shortClue": "Piippujen puhdistaja"
+  },
+  {
+    "word": "urkuri",
+    "topics": ["professions"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Kirkon suuren soittimen soittaja",
+    "shortClue": "Kirkkosoittaja"
+  },
+  {
+    "word": "airut",
+    "topics": ["professions"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Tärkeän viestin tuova lähetti",
+    "shortClue": "Sanansaattaja"
+  },
+  {
+    "word": "meteorologi",
+    "topics": ["professions", "science"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Sään ennustaja ja tutkija",
+    "shortClue": "Sääennustaja"
+  },
+  {
+    "word": "nikkari",
+    "topics": ["professions"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Huonekaluja valmistava taitava puutyöläinen",
+    "shortClue": "Puutyöläinen"
+  },
+  {
+    "word": "turkkuri",
+    "topics": ["professions"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Eläinten nahkoista lämpimiä vaatteita tekevä",
+    "shortClue": "Nahkavaatteiden tekijä"
+  },
+  {
+    "word": "kultaseppä",
+    "topics": ["professions"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Koruja valmistava jalometallien mestari",
+    "shortClue": "Korujen tekijä"
+  },
+  {
+    "word": "joulu",
+    "topics": ["localCulture"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Talven suuri juhla kuusineen ja lahjoineen",
+    "shortClue": "Talven juhla"
+  },
+  {
+    "word": "pääsiäinen",
+    "topics": ["localCulture"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kevään juhla mämmeineen ja pajunkissoineen",
+    "shortClue": "Kevään pyhät"
+  },
+  {
+    "word": "avanto",
+    "topics": ["localCulture"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Jäähän sahattu uintiaukko",
+    "shortClue": "Talviuimarin aukko"
+  },
+  {
+    "word": "löyly",
+    "topics": ["localCulture"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kiukaalle heitetystä vedestä nouseva höyry",
+    "shortClue": "Saunan höyry"
+  },
+  {
+    "word": "ruska",
+    "topics": ["localCulture", "nature"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Syksyn punainen ja keltainen lehtiloisto Lapissa",
+    "shortClue": "Syksyn väriloisto"
+  },
+  {
+    "word": "salmiakki",
+    "topics": ["localCulture"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Suolainen musta makeinen",
+    "shortClue": "Musta makeinen"
+  },
+  {
+    "word": "marjastus",
+    "topics": ["localCulture"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Mustikoiden ja puolukoiden poiminta metsässä",
+    "shortClue": "Poimintaretki"
+  },
+  {
+    "word": "sienestys",
+    "topics": ["localCulture"],
+    "difficulty": 1,
+    "kind": "common",
+    "clue": "Kanttarellien ja herkkutattien keruu",
+    "shortClue": "Metsän keruuretki"
+  },
+  {
+    "word": "sisu",
+    "topics": ["localCulture"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Suomalainen sitkeys vaikeuksien edessä",
+    "shortClue": "Sitkeys"
+  },
+  {
+    "word": "virpominen",
+    "topics": ["localCulture"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Palmusunnuntain tapa, jossa lapset loruavat oksineen",
+    "shortClue": "Oksien lorutus"
+  },
+  {
+    "word": "Ilmarinen",
+    "topics": ["localCulture"],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "Kalevalan seppä, joka takoi ihmemyllyn",
+    "shortClue": "Taitava takoja"
+  },
+  {
+    "word": "sampo",
+    "topics": ["localCulture"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Kalevalan ihmemylly, joka jauhoi vaurautta",
+    "shortClue": "Ihmemylly"
+  },
+  {
+    "word": "Sibelius",
+    "topics": ["localCulture"],
+    "difficulty": 2,
+    "kind": "proper",
+    "clue": "Säveltäjä, jonka Finlandia tunnetaan kaikkialla",
+    "shortClue": "Finlandian säveltäjä"
+  },
+  {
+    "word": "ylioppilas",
+    "topics": ["localCulture"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Valkolakin saanut lukion päättäjä",
+    "shortClue": "Valkolakkinen"
+  },
+  {
+    "word": "puukko",
+    "topics": ["localCulture"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Lyhyt suomalainen tuppiveitsi",
+    "shortClue": "Tuppiveitsi"
+  },
+  {
+    "word": "kuksa",
+    "topics": ["localCulture"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Lapin puinen juoma-astia",
+    "shortClue": "Puumuki"
+  },
+  {
+    "word": "talkoot",
+    "topics": ["localCulture"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Yhteinen vapaaehtoinen työrupeama",
+    "shortClue": "Yhteinen työ"
+  },
+  {
+    "word": "rieska",
+    "topics": ["localCulture"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Pohjoisen ohut happamaton leipä",
+    "shortClue": "Ohut leipä"
+  },
+  {
+    "word": "joulutorttu",
+    "topics": ["localCulture", "food"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Tähden muotoinen luumutäytteinen leivonnainen",
+    "shortClue": "Tähtileivos"
+  },
+  {
+    "word": "kota",
+    "topics": ["localCulture"],
+    "difficulty": 2,
+    "kind": "common",
+    "clue": "Saamelaisten kartiomainen asumus",
+    "shortClue": "Kartiomaja"
+  },
+  {
+    "word": "jouhikko",
+    "topics": ["localCulture", "arts"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Jousella soitettava vanha suomalainen kielisoitin",
+    "shortClue": "Kansansoitin"
+  },
+  {
+    "word": "kekri",
+    "topics": ["localCulture"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Muinaissuomalainen sadonkorjuun juhla syksyllä",
+    "shortClue": "Sadonkorjuujuhla"
+  },
+  {
+    "word": "Louhi",
+    "topics": ["localCulture"],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "Pohjolan emäntä Kalevalassa",
+    "shortClue": "Pohjolan emäntä"
+  },
+  {
+    "word": "hiisi",
+    "topics": ["localCulture"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Kansanuskon pyhä metsä tai sen paha henki",
+    "shortClue": "Metsän henki"
+  },
+  {
+    "word": "loitsu",
+    "topics": ["localCulture"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Taikasanoja sisältävä muinainen runo",
+    "shortClue": "Taikasana"
+  },
+  {
+    "word": "noita",
+    "topics": ["localCulture"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Kansanperinteen taikoja tekevä tietäjä",
+    "shortClue": "Taikoja"
+  },
+  {
+    "word": "tonttu",
+    "topics": ["localCulture"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Saunan tai talon pieni haltija",
+    "shortClue": "Joulun apulainen"
+  },
+  {
+    "word": "haltija",
+    "topics": ["localCulture"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Paikkaa suojeleva kansanuskon olento",
+    "shortClue": "Suojelusolento"
+  },
+  {
+    "word": "tuohi",
+    "topics": ["localCulture"],
+    "difficulty": 3,
+    "kind": "common",
+    "clue": "Koivun valkoinen kuori, josta punottiin virsuja",
+    "shortClue": "Koivun kuori"
+  },
+  {
+    "word": "Tuonela",
+    "topics": ["localCulture"],
+    "difficulty": 3,
+    "kind": "proper",
+    "clue": "Kalevalan vainajien valtakunta",
+    "shortClue": "Manala"
+  }
+]

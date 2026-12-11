@@ -61,7 +61,7 @@
   },
   "Seo": {
     "homeTitle": "Gratis korsord och rutkorsord, alltid nya | Korsord AI",
-    "homeDescription": "Lös nya korsord och rutkorsord online på 33 språk. Välj ämne och svårighet, så skriver AI färska ledtrådar varje gång. Gratiskrediter varje månad.",
+    "homeDescription": "Lös nya korsord och rutkorsord online på {languageCount} språk. Välj ämne och svårighet, så skriver AI färska ledtrådar varje gång. Gratiskrediter varje månad.",
     "keywords": "korsord, svenskt korsord, göra ett korsord, korsord online gratis, rutkorsord, korsord djur, korsord mat, korsord geografi, korsord historia, korsord vetenskap, korsord sport",
     "crosswordTitle": "Klassiska korsord online, gratis att testa",
     "crosswordDescription": "Lös klassiska korsord online, skrivna av AI: numrerade ledtrådar vågrätt och lodrätt, 12 ämnen, tre svårighetsgrader. Ditt första korsord varje månad är gratis.",
@@ -250,7 +250,7 @@
     "faq2Question": "Får jag samma ord igen?",
     "faq2Answer": "Nej. Enheten har en lista över ord den redan visat och lämnar dem utanför varje nytt korsord. Rensar du webbplatsens data börjar listan om. Är du inloggad sparar ditt konto listan också, på alla dina enheter.",
     "faq3Question": "Vilka språk kan jag spela på?",
-    "faq3Answer": "Trettiotre språk, vart och ett med en egen ordskatt skriven för sina talare, aldrig översatt från ett annat: engelska, spanska, portugisiska, franska, tyska, italienska, nederländska, polska, tjeckiska, svenska, rumänska, ungerska, indonesiska, malajiska, filippinska, vietnamesiska, swahili, ryska, ukrainska, grekiska, arabiska, persiska, urdu, hebreiska, hindi, marathi, bengali, tamil, thailändska, japanska, koreanska, kinesiska och armeniska.",
+    "faq3Answer": "{languageCount} språk, vart och ett med en egen ordskatt skriven för sina talare, aldrig översatt från ett annat: {languageList}.",
     "faq4Question": "Vad är skillnaden mellan ett korsord och ett rutkorsord?",
     "faq4Answer": "Ett korsord har numrerade ledtrådar bredvid rutnätet, vågrätt och lodrätt. Ett rutkorsord trycker varje ledtråd i en ruta, med en pil mot svaret.",
     "faq5Question": "Kan jag spela offline?",
@@ -334,7 +334,7 @@
     "aboutTitle": "Om dagens korsord",
     "about1": "Varje dag klockan 00:00 UTC kommer ett nytt korsord hit: ett rutnät i mellanstorlek med numrerade ledtrådar för vågrätt och lodrätt, skrivna direkt på svenska och inte översatta. Alla som öppnar det den dagen får samma korsord.",
     "about2": "Det är gratis och kräver inget konto. Dina framsteg sparas på den här enheten, så du kan lägga undan det och fortsätta senare, och löser du varje dag växer din svit. När en ny dag börjar dyker gårdagens svar upp längre ner på sidan.",
-    "about3": "Dagens korsord finns på 33 språk, vart och ett med egna ord och ledtrådar. Orden hämtas ur ett separat förråd och dyker därför sällan upp i andra korsord.",
+    "about3": "Dagens korsord finns på {languageCount} språk, vart och ett med egna ord och ledtrådar. Orden hämtas ur ett separat förråd och dyker därför sällan upp i andra korsord.",
     "makeOwnTitle": "Vill du ha fler?",
     "makeOwnText": "Gör ett eget korsord om ett ämne du gillar, från djur till historia, i den storlek och svårighet du väljer.",
     "makeOwnCta": "Skapa ett korsord",
@@ -623,7 +623,7 @@
         "items": [
           {
             "question": "Vad är Korsord AI?",
-            "answer": "Korsord AI är en webbplats som skapar korsord och krysord på trettiotre språk. En AI-modell skriver orden och ledtrådarna direkt på varje språk, kod bygger rutnätet, och varje enhet får bara ord som den inte har sett tidigare."
+            "answer": "Korsord AI är en webbplats som skapar korsord och krysord på {languageCount} språk. En AI-modell skriver orden och ledtrådarna direkt på varje språk, kod bygger rutnätet, och varje enhet får bara ord som den inte har sett tidigare."
           },
           {
             "question": "Är Korsord AI gratis?",
@@ -1310,7 +1310,7 @@
       "faq1Question": "Kan ledtrådarna vara på ett annat språk än svaren?",
       "faq1Answer": "Ja. Svaren måste vara på korsordets språk; ledtrådarna kan vara på vilket språk som helst. Att översätta från sitt eget språk till det nya är en klassisk övning.",
       "faq2Question": "Vilka språk kan jag göra korsord på?",
-      "faq2Answer": "Vilket som helst. Webbplatsens 33 språk behåller sina stavningsregler, och alla andra språk delas upp i bokstäver som de skrivs. Välj språket under ”Korsordets språk”.",
+      "faq2Answer": "Vilket som helst. Webbplatsens {languageCount} språk behåller sina stavningsregler, och alla andra språk delas upp i bokstäver som de skrivs. Välj språket under ”Korsordets språk”.",
       "faq3Question": "Hur skriver jag bokstäver som mitt tangentbord saknar?",
       "faq3Answer": "Lägg till ett tangentbord för språket på din mobil eller dator. När du löser ett delat korsord på ett språk som webbplatsen saknar tangentbord för, öppnar ett inmatningsfält enhetens eget tangentbord.",
       "faq4Question": "Vad ska ett gloskorsord innehålla?",

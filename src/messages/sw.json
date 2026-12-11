@@ -61,7 +61,7 @@
   },
   "Seo": {
     "homeTitle": "Chemshabongo na Skanwodi Bure, Mpya Daima | Chemshabongo AI",
-    "homeDescription": "Cheza chemshabongo na skanwodi mpya mtandaoni kwa lugha 33. Chagua mada na ugumu, na AI huandika vidokezo vipya kila mara. Mikopo ya bure kila mwezi.",
+    "homeDescription": "Cheza chemshabongo na skanwodi mpya mtandaoni kwa lugha {languageCount}. Chagua mada na ugumu, na AI huandika vidokezo vipya kila mara. Mikopo ya bure kila mwezi.",
     "keywords": "chemshabongo, tengeneza chemshabongo, chemshabongo ya kiswahili, chemshabongo bure, chemshabongo mtandaoni, wanyama, chakula, jiografia, historia, sayansi, michezo, chemshabongo ya wanyama, chemshabongo ya chakula, chemshabongo ya jiografia, chemshabongo ya historia, chemshabongo ya sayansi, chemshabongo ya michezo",
     "crosswordTitle": "Chemshabongo Mtandaoni, Jaribu Bure",
     "crosswordDescription": "Cheza chemshabongo mtandaoni zilizoandikwa na AI: vidokezo vyenye namba kwa mlalo na wima, mada 12, viwango vitatu. Fumbo la kwanza kila mwezi ni bure.",
@@ -250,7 +250,7 @@
     "faq2Question": "Je, nitaona maneno yale yale tena?",
     "faq2Answer": "Hapana. Kifaa chako huhifadhi orodha ya maneno ambayo tayari yameonyeshwa na kuyaacha nje ya kila mchezo mpya. Ukifuta data ya tovuti kwenye kivinjari, orodha huanza upya. Ukiwa umeingia, akaunti yako pia huhifadhi orodha hiyo, kwenye kila kifaa.",
     "faq3Question": "Naweza kucheza kwa lugha zipi?",
-    "faq3Answer": "Lugha thelathini na tatu, kila moja ikiwa na hazina yake ya maneno kwa wazungumzaji wake, bila kutafsiriwa kutoka nyingine: Kiingereza, Kihispania, Kireno, Kifaransa, Kijerumani, Kiitaliano, Kiholanzi, Kipolandi, Kicheki, Kiswidi, Kiromania, Kihungaria, Kiindonesia, Kimalei, Kifilipino, Kivietinamu, Kiswahili, Kirusi, Kiukreni, Kigiriki, Kiarabu, Kiajemi, Kiurdu, Kiebrania, Kihindi, Kimarathi, Kibengali, Kitamil, Kithai, Kijapani, Kikorea, Kichina na Kiarmenia. Kiswahili hapa ni cha Kenya na Tanzania.",
+    "faq3Answer": "Lugha {languageCount}, kila moja ikiwa na hazina yake ya maneno kwa wazungumzaji wake, bila kutafsiriwa kutoka nyingine: {languageList}. Kiswahili hapa ni cha Kenya na Tanzania.",
     "faq4Question": "Kuna tofauti gani kati ya chemshabongo na skanwodi?",
     "faq4Answer": "Chemshabongo huorodhesha vidokezo vyenye namba kando ya gridi, Mlalo na Wima. Skanwodi huchapisha kila kidokezo ndani ya kisanduku, pamoja na mshale unaoelekeza jibu.",
     "faq5Question": "Naweza kucheza nje ya mtandao?",
@@ -334,7 +334,7 @@
     "aboutTitle": "Kuhusu chemshabongo ya kila siku",
     "about1": "Kila siku saa 00:00 UTC (saa 3:00 asubuhi Afrika Mashariki), chemshabongo mpya ya kawaida huonekana kwenye ukurasa huu: gridi ya ukubwa wa kati yenye vidokezo vya Mlalo na Wima vilivyopewa namba, vilivyoandikwa moja kwa moja kwa Kiswahili, si vilivyotafsiriwa. Kila anayeifungua siku hiyo hupata chemshabongo ile ile.",
     "about2": "Ni bure na haihitaji akaunti. Maendeleo yako huhifadhiwa kwenye kifaa hiki, hivyo unaweza kuacha na kurudi baadaye, na kuitatua kila siku hujenga mfululizo wa siku. Siku mpya inapoanza, majibu ya jana huonekana chini zaidi kwenye ukurasa huu.",
-    "about3": "Chemshabongo ya kila siku inapatikana kwa lugha 33, kila moja ikiwa na maneno na vidokezo vyake. Maneno yake huchukuliwa kutoka akiba iliyotengwa kwa ajili yake, kwa hiyo mara chache huonekana kwenye chemshabongo nyingine.",
+    "about3": "Chemshabongo ya kila siku inapatikana kwa lugha {languageCount}, kila moja ikiwa na maneno na vidokezo vyake. Maneno yake huchukuliwa kutoka akiba iliyotengwa kwa ajili yake, kwa hiyo mara chache huonekana kwenye chemshabongo nyingine.",
     "makeOwnTitle": "Unataka nyingine?",
     "makeOwnText": "Tengeneza chemshabongo yako mwenyewe kuhusu mada unayopenda, kuanzia wanyama hadi historia, kwa ukubwa na ugumu unaouchagua.",
     "makeOwnCta": "Tengeneza chemshabongo",
@@ -623,7 +623,7 @@
         "items": [
           {
             "question": "Chemshabongo AI ni nini?",
-            "answer": "Chemshabongo AI ni tovuti inayotengeneza mafumbo ya maneno (crosswords na scanwords) katika lugha thelathini na tatu. Mfumo wa AI huandika maneno na maelezo yake asilia kwa kila lugha, msimbo wa kompyuta unajenga fremu, na kila kifaa kinapata tu maneno ambacho hakijawahi kuyaona kabla."
+            "answer": "Chemshabongo AI ni tovuti inayotengeneza mafumbo ya maneno (crosswords na scanwords) katika lugha {languageCount}. Mfumo wa AI huandika maneno na maelezo yake asilia kwa kila lugha, msimbo wa kompyuta unajenga fremu, na kila kifaa kinapata tu maneno ambacho hakijawahi kuyaona kabla."
           },
           {
             "question": "Je, Chemshabongo AI ni bure?",
@@ -1310,7 +1310,7 @@
       "faq1Question": "Vidokezo vinaweza kuwa kwa lugha tofauti na majibu?",
       "faq1Answer": "Ndiyo. Majibu lazima yawe katika lugha ya mchezo; vidokezo vinaweza kuwa kwa lugha yoyote. Kutafsiri kutoka lugha yako kwenda lugha mpya ni zoezi la zamani lenye manufaa.",
       "faq2Question": "Naweza kutunga chemshabongo kwa lugha zipi?",
-      "faq2Answer": "Lugha yoyote. Lugha 33 za tovuti hii hufuata kanuni zake za tahajia, na lugha nyingine yoyote hugawanywa katika herufi kama inavyoandikwa. Ichague kwenye “Lugha ya mchezo”.",
+      "faq2Answer": "Lugha yoyote. Lugha {languageCount} za tovuti hii hufuata kanuni zake za tahajia, na lugha nyingine yoyote hugawanywa katika herufi kama inavyoandikwa. Ichague kwenye “Lugha ya mchezo”.",
       "faq3Question": "Ninaandikaje herufi ambazo kibodi yangu haina?",
       "faq3Answer": "Ongeza kibodi ya lugha hiyo kwenye simu au kompyuta yako. Unapotatua fumbo lililoshirikiwa katika lugha ambayo tovuti haina kibodi yake, kisanduku cha kuandika kinafungua kibodi ya kifaa chako.",
       "faq4Question": "Chemshabongo ya msamiati iwe na nini?",

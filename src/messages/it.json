@@ -61,7 +61,7 @@
   },
   "Seo": {
     "homeTitle": "Cruciverba e schemi svedesi nuovi, gratis | Cruciverba IA",
-    "homeDescription": "Gioca a cruciverba e schemi svedesi online in 33 lingue. Scegli tema e difficoltà: l’IA scrive ogni volta definizioni nuove. Crediti gratis ogni mese.",
+    "homeDescription": "Gioca a cruciverba e schemi svedesi online in {languageCount} lingue. Scegli tema e difficoltà: l’IA scrive ogni volta definizioni nuove. Crediti gratis ogni mese.",
     "keywords": "cruciverba, cruciverba online, crea un cruciverba, cruciverba italiano, parole crociate, generatore di cruciverba, cruciverba gratis, schema svedese, cruciverba animali, cruciverba cibo, cruciverba geografia, cruciverba storia, cruciverba scienza, cruciverba sport",
     "crosswordTitle": "Cruciverba online, prova gratis",
     "crosswordDescription": "Gioca a cruciverba online scritti dall’IA: definizioni numerate in orizzontale e verticale, 12 temi, tre livelli. Il primo schema di ogni mese è gratis.",
@@ -250,7 +250,7 @@
     "faq2Question": "Rivedrò le stesse parole?",
     "faq2Answer": "No. Il dispositivo tiene l’elenco delle parole già mostrate e le lascia fuori da ogni schema nuovo. Se cancelli i dati del sito nel browser, l’elenco ricomincia. Se hai effettuato l’accesso, anche il tuo account tiene l’elenco, su ogni dispositivo.",
     "faq3Question": "In quali lingue si può giocare?",
-    "faq3Answer": "Trentatré lingue, ciascuna con il proprio vocabolario scritto per chi la parla, mai tradotto da un’altra: inglese, spagnolo, portoghese, francese, tedesco, italiano, olandese, polacco, ceco, svedese, rumeno, ungherese, indonesiano, malese, filippino, vietnamita, swahili, russo, ucraino, greco, arabo, persiano, urdu, ebraico, hindi, marathi, bengalese, tamil, thailandese, giapponese, coreano, cinese e armeno.",
+    "faq3Answer": "{languageCount} lingue, ciascuna con il proprio vocabolario scritto per chi la parla, mai tradotto da un’altra: {languageList}.",
     "faq4Question": "Che differenza c’è tra cruciverba e schema svedese?",
     "faq4Answer": "Il cruciverba elenca le definizioni numerate accanto alla griglia, in orizzontale e in verticale. Lo schema svedese stampa ogni definizione in una casella, con una freccia che indica dove va la soluzione.",
     "faq5Question": "Si può giocare offline?",
@@ -334,7 +334,7 @@
     "aboutTitle": "Il cruciverba del giorno",
     "about1": "Ogni giorno alle 00:00 UTC su questa pagina compare un nuovo cruciverba classico: uno schema di dimensioni medie con definizioni numerate in orizzontale e in verticale, scritte direttamente in italiano, non tradotte. Chi lo apre quel giorno trova lo stesso schema.",
     "about2": "È gratis e non serve un account. I tuoi progressi restano salvati su questo dispositivo, così puoi fermarti e riprendere più tardi, e risolverlo giorno dopo giorno costruisce una serie. Quando comincia un nuovo giorno, le soluzioni di ieri compaiono più in basso su questa pagina.",
-    "about3": "Il cruciverba del giorno esce in 33 lingue, ognuna con le sue parole e le sue definizioni. Le parole di ogni giorno vengono da una riserva a parte, quindi di rado compaiono negli altri cruciverba.",
+    "about3": "Il cruciverba del giorno esce in {languageCount} lingue, ognuna con le sue parole e le sue definizioni. Le parole di ogni giorno vengono da una riserva a parte, quindi di rado compaiono negli altri cruciverba.",
     "makeOwnTitle": "Ne vuoi un altro?",
     "makeOwnText": "Crea il tuo cruciverba su un tema che ti piace, dagli animali alla storia, nella dimensione e con la difficoltà che scegli tu.",
     "makeOwnCta": "Crea un cruciverba",
@@ -623,7 +623,7 @@
         "items": [
           {
             "question": "Cos'è Cruciverba IA?",
-            "answer": "Cruciverba IA è un sito web che genera cruciverba e scansionati in trentatré lingue. Un modello di IA scrive le parole e le definizioni in modo naturale in ciascuna lingua, un codice genera la griglia e ogni dispositivo riceve solo parole che non ha mai visto prima."
+            "answer": "Cruciverba IA è un sito web che genera cruciverba e scansionati in {languageCount} lingue. Un modello di IA scrive le parole e le definizioni in modo naturale in ciascuna lingua, un codice genera la griglia e ogni dispositivo riceve solo parole che non ha mai visto prima."
           },
           {
             "question": "Cruciverba IA è gratuito?",
@@ -1310,7 +1310,7 @@
       "faq1Question": "Le definizioni possono essere in una lingua diversa dalle soluzioni?",
       "faq1Answer": "Sì. Le soluzioni devono essere nella lingua dello schema; le definizioni possono essere in qualsiasi lingua. Tradurre dalla propria lingua a quella nuova è un esercizio classico.",
       "faq2Question": "In quali lingue posso creare un cruciverba?",
-      "faq2Answer": "In tutte. Le 33 lingue del sito mantengono le loro regole di scrittura, e ogni altra lingua viene divisa in lettere così come si scrive. Sceglila in «Lingua dello schema».",
+      "faq2Answer": "In tutte. Le {languageCount} lingue del sito mantengono le loro regole di scrittura, e ogni altra lingua viene divisa in lettere così come si scrive. Sceglila in «Lingua dello schema».",
       "faq3Question": "Come scrivo le lettere che la mia tastiera non ha?",
       "faq3Answer": "Aggiungi una tastiera per quella lingua sul telefono o sul computer. Quando risolvi un cruciverba condiviso in una lingua per cui il sito non ha una tastiera, un campo apre la tastiera del tuo dispositivo.",
       "faq4Question": "Cosa mettere in un cruciverba di vocabolario?",

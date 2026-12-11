@@ -11,6 +11,7 @@ import { CHECK_CREDITS, CLEAR_WRONG_CREDITS, CREDIT_PACKS, CUSTOM_ACTION_CREDITS
 import { CUSTOM_USE_CASES, customUseCasePath, guidePath, ROUTES, topicPath } from '@constants/routes'
 import { guidesFor } from '@content/index'
 import { hasGuides } from '@content/locales'
+import { languageValues, withLanguageValues } from '@helpers/siteLanguages'
 import { absoluteUrl } from '@helpers/url'
 
 /**
@@ -60,7 +61,7 @@ const pageLinks = (locale: Locale): string[] => {
   const link = (title: string, path: string, description: string) =>
     `- [${title}](${url(locale, path)}): ${description}`
   return [
-    link(t('Seo.homeTitle'), ROUTES.home, t('Seo.homeDescription')),
+    link(t('Seo.homeTitle'), ROUTES.home, t('Seo.homeDescription', languageValues(locale))),
     link(t('Seo.dailyTitle'), ROUTES.daily, t('Seo.dailyDescription')),
     link(t('Seo.crosswordTitle'), ROUTES.crossword, t('Seo.crosswordDescription')),
     link(t('Seo.scanwordTitle'), ROUTES.scanword, t('Seo.scanwordDescription')),
@@ -127,7 +128,7 @@ const longForm = (locale: Locale): string[] => {
   const faq = (t.raw('Faq.groups') as FaqGroup[]).flatMap(({ title, items }) => [
     `#### ${title}`,
     '',
-    ...items.flatMap(({ question, answer }) => [`**${question}**`, '', answer, '']),
+    ...items.flatMap(({ question, answer }) => [`**${question}**`, '', withLanguageValues(answer, locale), '']),
   ])
   const daily = DAILY_FAQ.flatMap((n) => [`**${t(`Daily.faq${n}Question`)}**`, '', t(`Daily.faq${n}Answer`), ''])
   const maker = MAKER_FAQ.flatMap((n) => [`**${t(`Custom.faq${n}Question`)}**`, '', t(`Custom.faq${n}Answer`), ''])

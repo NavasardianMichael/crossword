@@ -61,7 +61,7 @@
   },
   "Seo": {
     "homeTitle": "Nowe krzyżówki i szwedzkie z AI, za darmo | Krzyżówki AI",
-    "homeDescription": "Rozwiązuj nowe krzyżówki klasyczne i szwedzkie w 33 językach. Wybierz temat i poziom, a AI za każdym razem napisze nowe hasła. Co miesiąc darmowe kredyty.",
+    "homeDescription": "Rozwiązuj nowe krzyżówki klasyczne i szwedzkie w {languageCount} językach. Wybierz temat i poziom, a AI za każdym razem napisze nowe hasła. Co miesiąc darmowe kredyty.",
     "keywords": "krzyżówka, krzyżówki online, stwórz krzyżówkę, krzyżówka polska, generator krzyżówek, krzyżówka za darmo, krzyżówka szwedzka, krzyżówka zwierzęta, krzyżówka jedzenie, krzyżówka geografia, krzyżówka historia, krzyżówka nauka, krzyżówka sport",
     "crosswordTitle": "Krzyżówki online — wypróbuj za darmo",
     "crosswordDescription": "Rozwiązuj krzyżówki online pisane przez AI: numerowane hasła poziomo i pionowo, 12 tematów, trzy poziomy trudności. Pierwsza krzyżówka w miesiącu za darmo.",
@@ -250,7 +250,7 @@
     "faq2Question": "Czy zobaczę te same słowa jeszcze raz?",
     "faq2Answer": "Nie. Urządzenie trzyma listę słów już pokazanych i pomija je w każdym nowym diagramie. Jeśli wyczyścisz dane strony w przeglądarce, lista zaczyna się od nowa. Po zalogowaniu tę listę prowadzi też twoje konto, na każdym urządzeniu.",
     "faq3Question": "W jakich językach można grać?",
-    "faq3Answer": "W trzydziestu trzech językach, każdy z własnym zbiorem słów pisanym dla jego użytkowników, nigdy przekładanym: angielski, hiszpański, portugalski, francuski, niemiecki, włoski, niderlandzki, polski, czeski, szwedzki, rumuński, węgierski, indonezyjski, malajski, filipiński, wietnamski, suahili, rosyjski, ukraiński, grecki, arabski, perski, urdu, hebrajski, hindi, marathi, bengalski, tamilski, tajski, japoński, koreański, chiński i ormiański.",
+    "faq3Answer": "W {languageCount} językach, każdy z własnym zbiorem słów pisanym dla jego użytkowników, nigdy przekładanym: {languageList}.",
     "faq4Question": "Czym krzyżówka różni się od szwedzkiej?",
     "faq4Answer": "Krzyżówka podaje numerowane hasła obok diagramu, poziomo i pionowo. Krzyżówka szwedzka drukuje każde hasło w polu diagramu, a strzałka pokazuje, gdzie wpisać odpowiedź.",
     "faq5Question": "Czy da się grać offline?",
@@ -334,7 +334,7 @@
     "aboutTitle": "O krzyżówce dnia",
     "about1": "Codziennie o 00:00 UTC pojawia się tu nowa krzyżówka: diagram średniej wielkości z ponumerowanymi definicjami poziomo i pionowo, napisanymi od razu po polsku, a nie przetłumaczonymi. Każdy, kto otworzy ją tego dnia, dostaje tę samą krzyżówkę.",
     "about2": "Jest darmowa i nie wymaga konta. Postępy zapisują się na tym urządzeniu, więc możesz przerwać i wrócić później, a rozwiązywanie dzień po dniu buduje serię. Gdy zaczyna się nowy dzień, odpowiedzi do wczorajszej krzyżówki pojawiają się niżej na tej stronie.",
-    "about3": "Krzyżówka dnia jest dostępna w 33 językach, każda z własnymi hasłami i definicjami. Hasła pochodzą z osobnej puli, dlatego rzadko trafiają się w innych krzyżówkach.",
+    "about3": "Krzyżówka dnia jest dostępna w {languageCount} językach, każda z własnymi hasłami i definicjami. Hasła pochodzą z osobnej puli, dlatego rzadko trafiają się w innych krzyżówkach.",
     "makeOwnTitle": "Chcesz więcej?",
     "makeOwnText": "Ułóż własną krzyżówkę na wybrany temat, od zwierząt po historię, w rozmiarze i na poziomie, jaki wybierzesz.",
     "makeOwnCta": "Stwórz krzyżówkę",
@@ -623,7 +623,7 @@
         "items": [
           {
             "question": "Czym są Krzyżówki AI?",
-            "answer": "Krzyżówki AI to strona internetowa generująca krzyżówki i panamerykanki w trzydziestu trzech językach. Model AI tworzy słowa i hasła naturalnie w każdym języku, kod buduje siatkę, a każde urządzenie otrzymuje tylko te słowa, których wcześniej nie widziało."
+            "answer": "Krzyżówki AI to strona internetowa generująca krzyżówki i panamerykanki w {languageCount} językach. Model AI tworzy słowa i hasła naturalnie w każdym języku, kod buduje siatkę, a każde urządzenie otrzymuje tylko te słowa, których wcześniej nie widziało."
           },
           {
             "question": "Czy Krzyżówki AI są darmowe?",
@@ -1310,7 +1310,7 @@
       "faq1Question": "Czy hasła mogą być w innym języku niż odpowiedzi?",
       "faq1Answer": "Tak. Odpowiedzi muszą być w języku krzyżówki, a hasła w dowolnym. Tłumaczenie z własnego języka na nowy to klasyczne ćwiczenie.",
       "faq2Question": "W jakich językach mogę ułożyć krzyżówkę?",
-      "faq2Answer": "W każdym. 33 języki strony zachowują swoje zasady pisowni, a każdy inny język dzieli się na litery tak, jak się go zapisuje. Wybierz go w polu „Język krzyżówki”.",
+      "faq2Answer": "W każdym. {languageCount, plural, one {# język strony zachowuje} few {# języki strony zachowują} many {# języków strony zachowuje} other {# języka strony zachowuje}} swoje zasady pisowni, a każdy inny język dzieli się na litery tak, jak się go zapisuje. Wybierz go w polu „Język krzyżówki”.",
       "faq3Question": "Jak wpisać litery, których nie ma na mojej klawiaturze?",
       "faq3Answer": "Dodaj klawiaturę tego języka w telefonie lub komputerze. Gdy rozwiązujesz udostępnioną krzyżówkę w języku, dla którego strona nie ma klawiatury, pole otworzy klawiaturę twojego urządzenia.",
       "faq4Question": "Co wpisać do krzyżówki ze słówkami?",

@@ -1,0 +1,1326 @@
+{
+  "Common": {
+    "appName": "Ristikko AI",
+    "tagline": "Sanaristikoita ja nuoliristikoita, jotka tekoäly kirjoittaa tuoreeltaan omalla kielelläsi – kuukauden ensimmäinen on ilmainen. Joka pelissä uudet sanat, ei koskaan toistoja.",
+    "skipToContent": "Siirry sisältöön",
+    "openMenu": "Avaa valikko",
+    "menu": "Valikko",
+    "close": "Sulje",
+    "retry": "Yritä uudelleen",
+    "chooseLanguage": "Valitse kieli",
+    "language": "Kieli",
+    "copyright": "© {year} {appName}. Tehty sanoista ja ripauksesta taikaa.",
+    "backOnline": "Olet taas verkossa.",
+    "offline": "Olet offline-tilassa. Avaamasi ristikot toimivat silti.",
+    "lastUpdated": "Päivitetty viimeksi: {date}",
+    "preferredSourceEyebrow": "Näe meidät useammin Googlessa",
+    "preferredSource": "Lisää ensisijaiseksi lähteeksi"
+  },
+  "Nav": {
+    "main": "Päävalikko",
+    "footer": "Sivusto",
+    "home": "Etusivu",
+    "crossword": "Sanaristikko",
+    "scanword": "Nuoliristikko",
+    "topics": "Aiheet",
+    "history": "Omat ristikot",
+    "credits": "Krediitit",
+    "rules": "Näin pelaat",
+    "faq": "UKK",
+    "about": "Tietoa meistä",
+    "privacy": "Tietosuoja",
+    "terms": "Käyttöehdot",
+    "contact": "Yhteystiedot",
+    "guides": "Oppaat",
+    "daily": "Päivän ristikko",
+    "create": "Tee oma",
+    "gallery": "Galleria"
+  },
+  "Errors": {
+    "network": "Palvelimeen ei saada yhteyttä. Tarkista verkkoyhteys ja yritä uudelleen.",
+    "rateLimited": "Olipa minuutissa paljon ristikoita! Vedä henkeä ja yritä hetken päästä uudelleen.",
+    "unauthorized": "Tämä toiminto ei ole sallittu.",
+    "notFound": "Emme löytäneet etsimääsi.",
+    "server": "Jotain meni vikaan meidän päässämme. Yritä uudelleen.",
+    "generic": "Jotain meni vikaan. Yritä uudelleen.",
+    "details": "Lisätiedot",
+    "pageErrorTitle": "Hups, ruutu putosi paikaltaan",
+    "pageErrorBody": "Sivulla tapahtui odottamaton virhe. Uusi yritys auttaa yleensä.",
+    "notFoundTitle": "Tätä sivua ei löydy ruudukosta",
+    "notFoundBody": "Linkki voi olla vanha tai kirjoitettu väärin. Etsitään sinulle mieluummin tuore ristikko.",
+    "goHome": "Siirry etusivulle"
+  },
+  "Pwa": {
+    "install": "Asenna sovellus",
+    "iosTitle": "Lisää Ristikko AI Koti-valikkoon",
+    "benefit": "Avaa se kuin sovellus, koko näytölle – ja jatka tallennettujen ristikoiden ratkomista ilman verkkoa.",
+    "iosStep1": "Napauta Safarin työkalupalkin Jaa-painiketta.",
+    "iosStep2": "Valitse ”Lisää Koti-valikkoon”.",
+    "iosStep3": "Napauta ”Lisää” – sovelluksen kuvake ilmestyy Koti-valikkoon.",
+    "gotIt": "Selvä"
+  },
+  "Seo": {
+    "homeTitle": "Ilmaiset sanaristikot ja nuoliristikot, aina uusia | Ristikko AI",
+    "homeDescription": "Ratko uusia sanaristikoita ja nuoliristikoita {languageCount} kielellä. Valitse aihe ja taso, niin tekoäly kirjoittaa tuoreet vihjeet. Ilmaisia krediittejä joka kuukausi.",
+    "keywords": "ristikkogeneraattori, tekoälyristikko, ilmainen ristikko, sanaristikko verkossa, ristikot netissä, nuoliristikko, tee oma ristikko, ristikon tekeminen, sanapeli, eläinristikko, ruokaristikko, maantietoristikko, historiaristikko, tiederistikko, urheiluristikko",
+    "crosswordTitle": "Sanaristikot verkossa, kokeile ilmaiseksi",
+    "crosswordDescription": "Ratko tekoälyn kirjoittamia sanaristikoita: numeroidut vihjeet vaaka- ja pystysuoraan, 12 aihetta, kolme tasoa. Kuukauden ensimmäinen ristikko on ilmainen.",
+    "scanwordTitle": "Nuoliristikot verkossa – vihjeet ruudukon sisällä",
+    "scanwordDescription": "Ratko nuoliristikoita verkossa: vihjeet ovat ruuduissa ja nuolet osoittavat vastauksiin. Tekoälyn kirjoittamia. Kuukauden ensimmäinen ristikko on ilmainen.",
+    "topicsTitle": "Ristikoiden aiheet: eläimet, ruoka, maantieto",
+    "topicsDescription": "Valitse aihe seuraavaan sanaristikkoon tai nuoliristikkoon: luonto, eläimet, ruoka, maantieto, historia, tiede, urheilu, taide ja paljon muuta.",
+    "topicTitle": "{topic} – tekoälyristikot verkossa",
+    "topicDescription": "{topic}: tekoälyn sanaristikot ja nuoliristikot. Kuukauden ensimmäinen ilmaiseksi. {description}",
+    "historyTitle": "Omat ristikot",
+    "historyDescription": "Sanaristikot ja nuoliristikot, jotka aloitit tällä laitteella etkä ole vielä ratkaissut, edistymisesi tallessa.",
+    "creditsTitle": "Krediitit ja hinnat",
+    "creditsDescription": "11 ilmaista krediittiä joka kuukausi, sen jälkeen krediittipaketteja ilman tilausta: mitä kukin ristikko maksaa ja miten krediittejä ostetaan.",
+    "paymentTitle": "Maksu",
+    "rulesTitle": "Näin ratkaiset sanaristikon ja nuoliristikon",
+    "rulesDescription": "Näin ratkaiset ristikon täällä: kirjoittaminen, ruudukossa liikkuminen, kirjainten tarkistaminen ja paljastaminen sekä pikanäppäimet.",
+    "faqTitle": "UKK: tekoälyristikot, hinnat, kielet ja tietosuoja",
+    "faqDescription": "Vastauksia Ristikko AI:sta: hinta, miten tekoäly kirjoittaa vihjeet, koot, tasot, sanat jotka eivät toistu, offline-pelaaminen, jakaminen ja tietosuoja.",
+    "aboutTitle": "Tietoa meistä – näin tekoälyristikkomme syntyvät",
+    "aboutDescription": "Miksi teimme ristikkogeneraattorin, joka ei koskaan toista sanaa, ja miten tekoäly kirjoittaa vihjeet suoraan kullakin kielellä.",
+    "privacyTitle": "Tietosuojaseloste",
+    "privacyDescription": "Mitä Ristikko AI tallentaa, minne ja miksi – myös tilit ja maksut. Sinua ei seurata.",
+    "termsTitle": "Käyttöehdot",
+    "termsDescription": "Ristikko AI:n yksinkertaiset käyttöehdot.",
+    "contactTitle": "Ota yhteyttä",
+    "contactDescription": "Kysymys, idea tai ongelma ristikossa? Kirjoita meille, niin vastaamme sähköpostiisi.",
+    "puzzleDescription": "Ristikko AI:n tekemä ilmainen ristikko – ratkaise se selaimessasi.",
+    "sharedPuzzleDescription": "Ilmainen {size} {format, select, scanword {nuoliristikko} other {sanaristikko}} · {topic} · {difficulty} · {words, plural, one {# sana} other {# sanaa}}. Tekoälyn kirjoittama – ratkaise se suoraan selaimessa ilman rekisteröitymistä.",
+    "ogImageAlt": "Ristikko AI – tekoälyn kirjoittamia sanaristikoita ja nuoliristikoita omalla kielelläsi",
+    "ogPuzzleCta": "Osaatko ratkaista tämän?",
+    "ogPuzzleMeta": "{size} · {words, plural, one {# sana} other {# sanaa}}",
+    "guidesTitle": "Ristikko-oppaat: tee, ratkaise ja opeta",
+    "guidesDescription": "Miten teet ristikon, ratkaiset nopeammin, pelaat nuoliristikoita ja käytät ristikoita opetuksessa: käytännön oppaita esimerkkeineen ja mallivihjeineen.",
+    "dailyTitle": "Päivän ristikko – ilmainen, uusi joka päivä",
+    "dailyDescription": "Ratko joka päivä ilmainen perinteinen sanaristikko. Uusi ilmestyy klo 00.00 UTC ja on sama kaikille. Ei rekisteröitymistä. Eilisen vastaukset löytyvät samalta sivulta.",
+    "customTitle": "Tee oma ristikko ilmaiseksi – ristikkotyökalu",
+    "customDescription": "Tee oma sanaristikko tai nuoliristikko verkossa ilmaiseksi: kirjoita sanat ja vihjeet millä kielellä tahansa, niin jokainen sana sovitetaan ruudukkoon. Tulosta tai jaa linkki.",
+    "customEditTitle": "Muokkaa ristikkoasi",
+    "customPuzzleDescription": "{count, plural, one {# sanan} other {# sanan}} {format, select, scanword {nuoliristikko} other {sanaristikko}}, jonka sen tekijä on laatinut itse. Ratkaise se ilmaiseksi verkossa puhelimella tai tietokoneella.",
+    "customGalleryTitle": "Pelaajien tekemiä ristikoita – ratkaise ilmaiseksi",
+    "customGalleryDescription": "Julkisia sanaristikoita ja nuoliristikoita, jotka pelaajat ovat tehneet omista sanoistaan ja vihjeistään. Ratkaise niitä ilmaiseksi selaimessa tai tee oma.",
+    "ogMakerChip": "Omat sanasi · Mikä tahansa kieli",
+    "ogMakerAlt": "Ristikko AI – tee oma ristikko omista sanoistasi"
+  },
+  "Formats": {
+    "classic": {
+      "name": "Sanaristikko",
+      "short": "Numeroidut vihjeet, vaaka- ja pystysuoraan",
+      "description": "Klassikko: sanat risteävät vapaamuotoisessa ruudukossa, ja jokainen vihje odottaa vieressä vaaka- ja pystysuorien vihjeiden listoissa.",
+      "cta": "Ratko sanaristikko"
+    },
+    "scanword": {
+      "name": "Nuoliristikko",
+      "short": "Vihjeet ruudukossa, nuolin",
+      "description": "Jokainen vihje on suoraan ruudukossa, ja nuoli osoittaa vastaukseen – nopea lukea, vaikea laskea käsistä.",
+      "cta": "Ratko nuoliristikko"
+    }
+  },
+  "Topics": {
+    "any": "Sekalaiset aiheet",
+    "general": {
+      "name": "Arkiset sanat",
+      "description": "Arjen sanat – koti, ihmiset, aika ja ympäröivä maailma."
+    },
+    "nature": {
+      "name": "Luonto",
+      "description": "Metsät, joet, sää, kasvit ja vuodenajat."
+    },
+    "animals": {
+      "name": "Eläimet",
+      "description": "Villi- ja kotieläimet, linnut, kalat ja hyönteiset."
+    },
+    "food": {
+      "name": "Ruoka ja juoma",
+      "description": "Ruokalajit, raaka-aineet, keittiö ja kaikki, mitä pöytään katetaan."
+    },
+    "geography": {
+      "name": "Maantieto",
+      "description": "Maat, kaupungit, joet, vuoret ja nähtävyydet."
+    },
+    "history": {
+      "name": "Historia",
+      "description": "Aikakaudet, keksinnöt, käsityöt ja menneen ajan esineet."
+    },
+    "science": {
+      "name": "Tiede",
+      "description": "Fysiikka, kemia, biologia, avaruus ja ihmiskeho."
+    },
+    "sport": {
+      "name": "Urheilu",
+      "description": "Lajit, urheiluvälineet, kilpailut ja pelisäännöt."
+    },
+    "arts": {
+      "name": "Taide",
+      "description": "Musiikki, kirjallisuus, teatteri, maalaustaide ja elokuva."
+    },
+    "home": {
+      "name": "Koti ja arki",
+      "description": "Huonekalut, työkalut, vaatteet ja jokapäiväiset tavarat."
+    },
+    "professions": {
+      "name": "Ammatit",
+      "description": "Työt, ammattitaidot, työvälineet ja työpaikat."
+    },
+    "localCulture": {
+      "name": "Paikallinen kulttuuri",
+      "description": "Perinteet, juhlapyhät, kansanperinne ja tunnetut paikat kielen kotimaasta."
+    }
+  },
+  "Difficulty": {
+    "1": "Helppo",
+    "2": "Keskitaso",
+    "3": "Vaikea"
+  },
+  "Sizes": {
+    "small": "Pieni",
+    "medium": "Keskikokoinen",
+    "large": "Suuri"
+  },
+  "Generator": {
+    "format": "Valitse muoto",
+    "topic": "Valitse aihe",
+    "difficulty": "Vaikeustaso",
+    "size": "Koko",
+    "create": "Luo ristikko",
+    "creating": "Ristikkoasi rakennetaan…",
+    "creatingHint": "Valitsemme sanoja, joita et ole vielä nähnyt. Tuoreiden sanojen kanssa voi kestää muutama sekunti.",
+    "cancel": "Peruuta",
+    "freshHint": "Jokainen ristikko tuo sanoja, joita et ole täällä vielä kohdannut.",
+    "exhausted": "Olet pelannut kaikki sanat, jotka meillä on tälle valinnalle juuri nyt! Kirjoitamme uusia – kokeile toista aihetta tai palaa hetken päästä."
+  },
+  "Billing": {
+    "credits": "{count, plural, one {# krediitti} other {# krediittiä}}",
+    "balance": "Saldosi: {count, plural, one {# krediitti} other {# krediittiä}}",
+    "cost": "Tämä ristikko: {count, plural, one {# krediitti} other {# krediittiä}}",
+    "freeNow": "Kuuluu tämän kuun ilmaisiin krediitteihisi.",
+    "youHave": "Sinulla on {count, plural, one {# krediitti} other {# krediittiä}}.",
+    "notEnough": "Krediitit eivät riitä tähän ristikkoon.",
+    "guestUsed": "Olet käyttänyt tämän kuun ilmaiset krediitit. Kirjaudu sisään, niin saat joka kuukausi {count, plural, one {# ilmaisen krediitin lisää} other {# ilmaista krediittiä lisää}} ja voit ostaa krediittejä.",
+    "refusedSignIn": "Ilmaiset krediittisi eivät riitä tähän ristikkoon. Kirjaudu sisään, niin saat joka kuukausi {count, plural, one {# ilmaisen krediitin lisää} other {# ilmaista krediittiä lisää}} ja voit ostaa krediittejä.",
+    "refusedCredits": "Krediitit eivät riitä tähän ristikkoon. Lataa lisää, niin voit jatkaa pelaamista.",
+    "helpCost": "Hinta: {count, plural, one {# krediitti} other {# krediittiä}}",
+    "refusedHelpSignIn": "Ilmaiset krediittisi eivät riitä tähän. Kirjaudu sisään, niin saat joka kuukausi {count, plural, one {# ilmaisen krediitin lisää} other {# ilmaista krediittiä lisää}} ja voit ostaa krediittejä.",
+    "refusedHelpCredits": "Krediitit eivät riitä tähän. Lataa lisää, niin voit jatkaa pelaamista.",
+    "refusedFreeBusy": "Ilmaiset krediitit ovat hetken tauolla: niillä tehtiin viime tunnin aikana paljon ristikoita. Yritä myöhemmin uudelleen.",
+    "signIn": "Kirjaudu sisään",
+    "buyCredits": "Osta krediittejä",
+    "refusalTitle": "Aika hankkia lisää krediittejä",
+    "seePacks": "Katso krediittipaketit",
+    "notNow": "Ei nyt"
+  },
+  "Home": {
+    "hero": {
+      "eyebrow": "Kokeile ilmaiseksi · Ei tilausta · Toimii ilman verkkoa",
+      "title": "Ristikoita, jotka ovat <mark>aina uusia</mark>",
+      "subtitle": "Valitse aihe ja vaikeustaso – tekoäly kirjoittaa vihjeet omalla kielelläsi, eikä sama sana tule vastaan kahdesti.",
+      "lede": "Tee sanaristikko tai nuoliristikko verkossa – kuukauden ensimmäinen on ilmainen, eikä rekisteröitymistä tarvita. Aiheita on eläimistä, ruoasta ja maantiedosta historiaan, tieteeseen, urheiluun, taiteeseen, kotiin, ammatteihin ja paikalliseen kulttuuriin – tai sekoita ne kaikki."
+    },
+    "continueTitle": "Jatka siitä, mihin jäit",
+    "formatsTitle": "Kaksi tapaa pelata – tai tee oma",
+    "formatsSubtitle": "Väljä perinteinen ristikko vihjelistoineen, tiivis nuoliristikko, jonka vihjeet ovat ruudukossa, tai omista sanoistasi rakennettu ristikko.",
+    "pointsTitle": "Mikä tästä tekee erilaisen",
+    "points": {
+      "fresh": {
+        "title": "Ei koskaan toistoja",
+        "text": "Laitteesi muistaa jokaisen näyttämänsä sanan, joten jokainen uusi ristikko tuo sanoja, joita et ole vielä ratkaissut."
+      },
+      "native": {
+        "title": "Kirjoitettu sinun kielelläsi",
+        "text": "Vihjeet kirjoitetaan suoraan kullakin kielellä – niin kuin paikallinen ristikkolaatija ne muotoilisi, ei koskaan toisesta kielestä käännettyinä."
+      },
+      "ai": {
+        "title": "Tekoälyn tekemä, koodin tarkistama",
+        "text": "Tekoäly ehdottaa sanat ja vihjeet; tarkistuksemme karsivat kaiken, mikä on kirjoitettu väärin, on epäreilua tai paljastaa vastauksen."
+      },
+      "offline": {
+        "title": "Toimii missä vain",
+        "text": "Asenna se kuin sovellus. Avaamasi ristikot toimivat lentokoneessa, metrossa, missä tahansa."
+      }
+    },
+    "topicsTitle": "Valitse aihe",
+    "topicsSubtitle": "Pihan linnuista kuuluisiin jokiin – tai sekoita kaikki.",
+    "faqTitle": "Kysymyksiä ja vastauksia",
+    "faq1Question": "Onko Ristikko AI ilmainen?",
+    "faq1Answer": "Saat joka kuukausi 11 ilmaista krediittiä – keskikokoiseen ristikkoon riittävästi – ilman rekisteröitymistä, ja sisäänkirjautuminen tuo 11 lisää. Sen jälkeen ristikot maksavat krediittejä, jotka ostetaan kertamaksulla ilman tilausta. Sinulle jaetun ristikon avaaminen on aina ilmaista; kirjainten tarkistaminen ja paljastaminen maksaa krediittejä.",
+    "faq2Question": "Näenkö samat sanat uudelleen?",
+    "faq2Answer": "Et. Laitteesi pitää listaa sanoista, jotka se on jo näyttänyt sinulle, ja jättää ne pois jokaisesta uudesta ristikosta. Jos tyhjennät selaimen sivustotiedot, lista alkaa alusta. Kun olet kirjautunut sisään, myös tilisi pitää listaa, kaikilla laitteillasi.",
+    "faq3Question": "Millä kielillä voin pelata?",
+    "faq3Answer": "{languageCount} kielellä, ja jokaisella on oma sanavarastonsa, joka on kirjoitettu sen puhujille eikä koskaan käännetty toisesta kielestä: {languageList}.",
+    "faq4Question": "Mitä eroa on sanaristikolla ja nuoliristikolla?",
+    "faq4Answer": "Sanaristikossa numeroidut vihjeet ovat ruudukon vieressä, vaaka- ja pystysuoraan. Nuoliristikossa jokainen vihje on ruudukon omassa ruudussa, ja nuoli osoittaa, mihin vastaus tulee.",
+    "faq5Question": "Voinko pelata ilman verkkoyhteyttä?",
+    "faq5Answer": "Voit. Jokainen avaamasi ristikko tallentuu laitteellesi edistymisesi kanssa, joten se toimii ilman yhteyttä. Uudet ristikot tarvitsevat internetin.",
+    "faq6Question": "Entä jos vihje on väärin?",
+    "faq6Answer": "Avaa ruudukon yläpuolelta ⋯-valikko ja valitse ”Ilmoita vihjeestä”. Kun kolme eri pelaajaa on ilmoittanut samasta vihjeestä, se poistetaan käytöstä eikä näy enää koskaan.",
+    "faqMore": "Katso kaikki kysymykset ja vastaukset →",
+    "faq7Question": "Voinko tehdä ristikon omista sanoistani?",
+    "faq7Answer": "Voit, millä kielellä tahansa: kirjoita tai liitä sanat ja vihjeet, niin ristikkotyökalu sovittaa jokaisen sanan perinteiseen sanaristikkoon tai nuoliristikkoon. Tekeminen ja muokkaaminen ovat ilmaisia; PDF-tulostus tai julkaiseminen sivuna, jolla muut voivat ratkaista sen, maksaa joka kerta 5 krediittiä, joten ilmaiset krediitit riittävät kahteen kuukaudessa. Näitä ristikoita ei kirjoita tekoäly.",
+    "ownFormat": {
+      "name": "Omat sanasi",
+      "description": "Kirjoita sanat ja vihjeet luokalle, syntymäpäiville tai tiimin tietovisaan, niin ne sovitetaan sanaristikkoon tai nuoliristikkoon millä kielellä tahansa.",
+      "cta": "Tee oma"
+    }
+  },
+  "CrosswordPage": {
+    "hero": {
+      "eyebrow": "Perinteinen sanaristikko",
+      "title": "Perinteinen sanaristikko, <mark>tehty juuri sinulle</mark>",
+      "plainTitle": "Tekoälyn sanaristikko",
+      "subtitle": "Numeroidut vihjeet vaaka- ja pystysuoraan, keskeltä kasvava ruudukko ja sanoja, joita et ole ennen nähnyt.",
+      "lede": "Ratko perinteinen sanaristikko verkossa: numeroidut vihjeet vaaka- ja pystysuoraan, aiheina eläimistä ja ruoasta maantietoon, historiaan, tieteeseen ja urheiluun."
+    },
+    "rulesTitle": "Näin sanaristikko toimii",
+    "rule1": "Jokaiseen valkoiseen ruutuun tulee yksi kirjain. Sanat kulkevat vaakasuoraan (vasemmalta oikealle) ja pystysuoraan (ylhäältä alas) ja risteävät toistensa kanssa.",
+    "rule2": "Jokaisen sanan ensimmäisessä ruudussa on numero, ja sitä vastaava vihje löytyy vaakasuorien tai pystysuorien vihjeiden listasta.",
+    "rule3": "Napauta ruutua tai vihjettä ja ala kirjoittaa. Napauta samaa ruutua uudelleen – tai paina välilyöntiä – niin suunta vaihtuu vaaka- ja pystysuoran välillä.",
+    "rule4": "Jumissa? Tarkista kirjain, sana tai koko ristikko, tai paljasta kirjain päästäksesi taas vauhtiin.",
+    "topicsTitle": "Sanaristikot aiheittain",
+    "faqTitle": "Kysymyksiä sanaristikoista",
+    "faq1Question": "Kuinka suuria ristikot ovat?",
+    "faq1Answer": "Valitse pieni (noin 14 sanaan asti), keskikokoinen tai suuri (yli 20 sanaa). Ruudukko rajataan siinä olevien sanojen mukaan, joten se mahtuu aina näytöllesi.",
+    "faq2Question": "Mikä tekee vihjeestä helpon tai vaikean?",
+    "faq2Answer": "Helpoissa ristikoissa on arkisia sanoja ja suoria määritelmiä. Vaikeissa on harvinaisempia sanoja ja vihjeitä, joita saa miettiä kahdesti.",
+    "faq3Question": "Voinko käyttää näppäimistöä?",
+    "faq3Answer": "Voit: kirjoita kirjaimia, liiku nuolinäppäimillä, siirry seuraavaan vihjeeseen Enterillä ja palaa askelpalauttimella. Puhelimessa ristikon oma näppäimistö näkyy ruudukon alla.",
+    "faq4Question": "Voinko jakaa sanaristikon kaverille?",
+    "faq4Answer": "Voit – napauta ruudukon yläpuolelta Jaa ja kopioi linkki tai lähetä se sovelluksella. Kaverisi saa täsmälleen saman ruudukon ja samat vihjeet."
+  },
+  "ScanwordPage": {
+    "hero": {
+      "eyebrow": "Nuoliristikko",
+      "title": "Nuoliristikot, joiden vihjeet ovat <mark>ruudukon sisällä</mark>",
+      "plainTitle": "Tekoälyn nuoliristikko",
+      "subtitle": "Ei listoja selattavaksi: jokainen vihje on omassa ruudussaan, ja nuoli näyttää tien vastaukseen.",
+      "lede": "Ratko nuoliristikko verkossa: vihjeet ovat ruudukon sisällä. Samat aiheet kuin sanaristikoissa – eläimet, ruoka, maantieto, historia, tiede, urheilu ja paljon muuta."
+    },
+    "rulesTitle": "Näin nuoliristikko toimii",
+    "rule1": "Sävytetyissä ruuduissa ovat vihjeet. Vihjeen vieressä oleva nuoli näyttää, mistä vastaus alkaa ja mihin suuntaan se kulkee.",
+    "rule2": "Vihjeruudussa voi olla kaksi vihjettä: ylempi osoittaa yleensä oikealle, alempi alas.",
+    "rule3": "Valitse sana napauttamalla vihjeruutua tai mitä tahansa kirjainruutua. Koko vihje näkyy aina ruudukon yläpuolella olevassa palkissa.",
+    "rule4": "Värikkäät laatat ovat pelkkää koristetta – kirjaimet tulevat vain valkoisiin ruutuihin.",
+    "topicsTitle": "Nuoliristikot aiheittain",
+    "faqTitle": "Kysymyksiä nuoliristikoista",
+    "faq1Question": "Mikä on nuoliristikko?",
+    "faq1Answer": "Nuoliristikko on ristikko, jonka vihjeet on painettu suoraan ruudukkoon. Se on lähtöisin Skandinaviasta, ja Suomessa se on ristikkolehtien ja sanomalehtien rakastetuin ristikkotyyppi.",
+    "faq2Question": "Ruutujen vihjeet ovat puhelimessa pieniä. Mitä voin tehdä?",
+    "faq2Answer": "Napauta ruutua: koko vihje näkyy aina ruudukon yläpuolella olevassa palkissa. Voit myös zoomata nipistämällä tai avata koko vihjelistan.",
+    "faq3Question": "Miksi jotkin nuolet kääntyvät?",
+    "faq3Answer": "Kun vihjeelle ei ole tilaa juuri vastauksen edessä, se on ensimmäisen kirjaimen yläpuolella tai vieressä, ja taittuva nuoli näyttää suunnan.",
+    "faq4Question": "Ovatko nuoliristikon vihjeet erilaisia?",
+    "faq4Answer": "Ne ovat lyhyempiä – nuoliristikon vihjeen on mahduttava yhteen ruutuun, joten siinä on enintään muutama sana."
+  },
+  "Daily": {
+    "eyebrow": "Päivän ristikko",
+    "title": "Päivän ristikko",
+    "subtitle": "Uusi perinteinen sanaristikko joka päivä klo 00.00 UTC. Ilmainen, ilman rekisteröitymistä ja sama kaikille.",
+    "today": "Tänään {date}",
+    "todayTitle": "Tämän päivän ristikko",
+    "todaySubtitle": "{count, plural, one {# sana} other {# sanaa}} ja numeroidut vihjeet vaaka- ja pystysuoraan. Lue ne tästä ja avaa sitten ruudukko ratkaistaksesi.",
+    "gridLabel": "Tämän päivän tyhjä ruudukko, {width} × {height} ruutua",
+    "play": "Ratko tämän päivän ristikko",
+    "across": "Vaakasuoraan",
+    "down": "Pystysuoraan",
+    "unavailable": "Tämän päivän ristikkoa valmistellaan. Katso uudelleen muutaman minuutin päästä.",
+    "streak": "{count, plural, =0 {Ratkaise tämän päivän ristikko, niin putki alkaa} one {# päivä putkeen} other {# päivää putkeen}}",
+    "yesterdayTitle": "Eilisen ristikon vastaukset",
+    "yesterdayShow": "Näytä vastaukset",
+    "yesterdayPlay": "Ratko eilinen ristikko",
+    "previousTitle": "Aiemmat päivät",
+    "aboutTitle": "Tietoa päivän ristikosta",
+    "about1": "Joka päivä klo 00.00 UTC tälle sivulle ilmestyy uusi perinteinen sanaristikko: keskikokoinen ruudukko, jossa on numeroidut vihjeet vaaka- ja pystysuoraan, kirjoitettu suoraan suomeksi eikä käännetty. Kaikki, jotka avaavat sen saman päivän aikana, saavat saman ristikon.",
+    "about2": "Se on ilmainen eikä vaadi tiliä. Edistymisesi tallentuu tälle laitteelle, joten voit lopettaa ja palata myöhemmin, ja päivästä toiseen ratkaiseminen kasvattaa putkea. Kun uusi päivä alkaa, eilisen vastaukset ilmestyvät tämän sivun alaosaan.",
+    "about3": "Päivän ristikko ilmestyy {languageCount} kielellä, ja jokaisella on omat sanansa ja vihjeensä. Päivän sanat tulevat päivän ristikolle varatusta joukosta, joten niitä tulee harvoin vastaan muissa ristikoissa.",
+    "makeOwnTitle": "Haluatko toisen ristikon?",
+    "makeOwnText": "Tee oma ristikko mieleisestäsi aiheesta eläimistä historiaan, valitsemasi kokoisena ja vaikeustasoisena.",
+    "makeOwnCta": "Tee ristikko",
+    "rulesLink": "Näin ratkaiset sanaristikon",
+    "faqTitle": "Kysymyksiä päivän ristikosta",
+    "faq1Question": "Onko päivän ristikko ilmainen?",
+    "faq1Answer": "On. Päivän ristikko on ilmainen joka päivä, eikä siihen tarvita tiliä tai krediittejä.",
+    "faq2Question": "Milloin uusi päivän ristikko ilmestyy?",
+    "faq2Answer": "Uusi ristikko ilmestyy joka päivä klo 00.00 UTC, samalla hetkellä kaikilla kielillä.",
+    "faq3Question": "Onko ristikko sama kaikille?",
+    "faq3Answer": "On. Kaikki, jotka avaavat päivän ristikon samalla kielellä samana päivänä, saavat saman ruudukon ja samat vihjeet.",
+    "faq4Question": "Mistä löydän eilisen vastaukset?",
+    "faq4Answer": "Tältä sivulta: kun uusi päivä alkaa, eilisen vihjeet ja niiden vastaukset ilmestyvät tämän päivän ristikon alle. Myös viime viikon ristikot ovat yhä pelattavissa.",
+    "faq5Question": "Voinko ratkaista päivän ristikon puhelimella?",
+    "faq5Answer": "Voit. Se toimii millä tahansa selaimella puhelimessa, tabletissa tai tietokoneessa, ja sovelluksen voi asentaa. Kerran avattu ristikko toimii myös ilman verkkoa.",
+    "teaserTitle": "Tämän päivän ristikko",
+    "teaserText": "Ilmainen perinteinen sanaristikko joka päivä: sama kaikille, ei rekisteröitymistä.",
+    "teaserCta": "Ratko tämän päivän ristikko"
+  },
+  "TopicsPage": {
+    "eyebrow": "Aiheet",
+    "title": "Mistä ristikkosi kertoo?",
+    "subtitle": "Jokaisella aiheella on omat sanansa joka kielellä. Valitse yksi tai sekoita kaikki etusivulla."
+  },
+  "TopicPage": {
+    "title": "{topic} – ristikot",
+    "samplesTitle": "Maistiainen aiheesta {topic}",
+    "samplesSubtitle": "Muutama vihje sanavarastosta. Arvaatko vastaukset? Oikeat ristikot tuovat joka kerta uusia.",
+    "showAnswer": "Näytä vastaus",
+    "moreTopics": "Lisää aiheita"
+  },
+  "Auth": {
+    "signIn": "Kirjaudu sisään",
+    "signOut": "Kirjaudu ulos",
+    "signOutConfirm": {
+      "title": "Kirjaudutaanko ulos?",
+      "text": "Voit kirjautua takaisin milloin tahansa. Krediittisi ja ostoksesi pysyvät tililläsi.",
+      "confirm": "Kirjaudu ulos",
+      "cancel": "Ei nyt"
+    },
+    "signInTitle": "Kirjaudu sisään",
+    "signInSubtitle": "Käytä Googlea tai tilisi sähköpostiosoitetta ja salasanaa.",
+    "signUpTitle": "Luo tili",
+    "signUpSubtitle": "Lähetämme sähköpostiisi linkin, jolla vahvistat osoitteen ennen kuin voit kirjautua sisään.",
+    "forgotTitle": "Unohditko salasanasi?",
+    "forgotSubtitle": "Lähetämme linkin, jos tämä osoite on jonkin tilin käytössä.",
+    "resetTitle": "Valitse uusi salasana",
+    "resetSubtitle": "Tämä kirjaa sinut sisään ja kaikki muut laitteet ulos.",
+    "verifyTitle": "Vahvista sähköpostiosoitteesi",
+    "verifySubtitle": "Avaa linkki saapuneista viesteistäsi ja vahvista se sitten täällä. Sähköpostin tarkistusohjelmat eivät voi käyttää linkkiä.",
+    "google": "Jatka Googlella",
+    "or": "tai",
+    "name": "Nimi",
+    "email": "Sähköposti",
+    "password": "Salasana",
+    "passwordHint": "Vähintään 8 merkkiä, joista ainakin yksi kirjain ja yksi numero. Ei sähköpostiosoitettasi.",
+    "confirmPassword": "Vahvista salasana",
+    "passwordMismatch": "Salasanat eivät täsmää",
+    "required": "Tämä kenttä on pakollinen",
+    "invalidEmail": "Sähköpostiosoite ei näytä oikealta",
+    "forgot": "Unohditko salasanan?",
+    "noAccount": "Eikö sinulla ole vielä tiliä?",
+    "hasAccount": "Onko sinulla jo tili?",
+    "submitSignIn": "Kirjaudu sisään",
+    "submitSignUp": "Luo tili",
+    "submitForgot": "Lähetä linkki",
+    "submitReset": "Tallenna salasana",
+    "submitVerify": "Vahvista sähköposti",
+    "verifiedNotice": "Sähköposti vahvistettu. Kirjaudu sisään jatkaaksesi.",
+    "checkInbox": "Tarkista {email}",
+    "checkInboxText": "Lähetimme linkin. Avaa se, palaa sitten tänne ja kirjaudu sisään.",
+    "resend": "Lähetä linkki uudelleen",
+    "resent": "Lähetetty uudelleen.",
+    "forgotSent": "Jos osoite on jonkin tilin käytössä, linkki on matkalla.",
+    "invalidCredentials": "Sähköposti ja salasana eivät täsmää.",
+    "tooManyAttempts": "Liian monta yritystä lyhyessä ajassa. Odota muutama minuutti ja yritä uudelleen.",
+    "googleOnly": "Tälle tilille kirjaudutaan Googlella.",
+    "emailNotVerified": "Vahvista ensin sähköpostiosoitteesi. Linkki on saapuneissa viesteissäsi.",
+    "emailTaken": "Tällä sähköpostiosoitteella on jo tili.",
+    "weakPassword": "Käytä vähintään 8 merkkiä, joista ainakin yksi kirjain ja yksi numero, äläkä käytä sähköpostiosoitettasi.",
+    "verifyInvalid": "Tämä vahvistuslinkki on virheellinen tai vanhentunut.",
+    "resetInvalid": "Tämä palautuslinkki on virheellinen tai vanhentunut.",
+    "mailFailed": "Sähköpostin lähettäminen ei onnistunut. Yritä uudelleen.",
+    "googleErrors": {
+      "google_unavailable": "Google-kirjautuminen ei ole juuri nyt käytettävissä.",
+      "google_denied": "Google-kirjautuminen peruttiin.",
+      "google_failed": "Google-kirjautuminen ei onnistunut. Yritä uudelleen.",
+      "google_email_unverified": "Google ei ole vahvistanut tätä sähköpostiosoitetta."
+    }
+  },
+  "History": {
+    "title": "Omat ristikot",
+    "subtitle": "Sanaristikot ja nuoliristikot, jotka aloitit etkä ole vielä ratkaissut. Kirjaimesi pysyvät tällä laitteella, joten avaa mikä tahansa ja jatka – verkossa tai ilman.",
+    "empty": "Keskeneräisiä ristikoita ei vielä ole. Aloita sanaristikko tai nuoliristikko, niin se odottaa täällä, kunnes ratkaiset sen.",
+    "detail": "{percent} % täytetty · {difficulty} · {size}",
+    "seeAll": "Näytä kaikki keskeneräiset"
+  },
+  "Play": {
+    "title": "Ristikko",
+    "loading": "Avataan ristikkoasi…",
+    "missingTitle": "Ristikkoa ei löydy",
+    "missingText": "Sitä ei ole tallennettu tälle laitteelle, eikä palvelimeen saada juuri nyt yhteyttä. Tarkista linkki tai yritä uudelleen, kun olet verkossa.",
+    "leaveTitle": "Poistutaanko ristikosta?",
+    "leaveBody": "Kirjaimesi pysyvät tallessa tällä laitteella, ja voit ratkaista ristikon loppuun myöhemmin Omista ristikoista.",
+    "keepSolving": "Jatka ratkomista",
+    "leave": "Poistu",
+    "newPuzzle": "Uusi ristikko",
+    "newPuzzleConfirm": {
+      "title": "Tehdäänkö uusi ristikko?",
+      "text": "Sama muoto, aihe ja vaikeustaso kuin tässä.",
+      "create": "Luo",
+      "cancel": "Ei nyt"
+    },
+    "allClues": "Kaikki vihjeet",
+    "across": "Vaakasuoraan",
+    "down": "Pystysuoraan",
+    "gridLabel": "Ristikon ruudukko",
+    "cell": {
+      "position": "Rivi {row}, sarake {col}",
+      "empty": "tyhjä",
+      "wrong": "väärä kirjain",
+      "revealed": "paljastettu",
+      "clue": "Vihje: {clue}"
+    },
+    "wordNumbered": "{number} {dir, select, across {vaakasuoraan} other {pystysuoraan}}",
+    "wordDirection": "{dir, select, across {Vaakasuoraan} other {Pystysuoraan}}",
+    "wordLength": "{name}, {length, plural, one {# kirjain} other {# kirjainta}}",
+    "wordLetter": "{name}, kirjain {letter}/{length}",
+    "previousWord": "Edellinen vihje",
+    "nextWord": "Seuraava vihje",
+    "toggleDirection": "Vaihda suuntaa",
+    "filled": "Täytetty",
+    "keyboard": "Näppäimistö",
+    "ime": "Kirjoita merkki",
+    "erase": "Pyyhi",
+    "time": "Aika: {time}",
+    "check": {
+      "label": "Tarkista",
+      "cell": "Tarkista kirjain",
+      "word": "Tarkista sana",
+      "puzzle": "Tarkista ristikko"
+    },
+    "reveal": {
+      "label": "Paljasta",
+      "cell": "Paljasta kirjain",
+      "word": "Paljasta sana",
+      "puzzle": "Paljasta ristikko",
+      "confirmTitle": "Paljastetaanko koko ristikko?",
+      "confirmText": "Kaikki vastaukset täytetään ja ristikko päättyy. Tätä ei voi perua.",
+      "cancel": "Jatka ratkomista",
+      "confirm": "Paljasta kaikki"
+    },
+    "clearWrong": "Tyhjennä väärät kirjaimet",
+    "more": "Lisää",
+    "fullscreen": {
+      "enter": "Koko näyttö",
+      "exit": "Poistu koko näytöstä"
+    },
+    "zoom": {
+      "label": "Zoomaus",
+      "in": "Lähennä",
+      "out": "Loitonna",
+      "reset": "Sovita koko ristikko näkyviin"
+    },
+    "settings": {
+      "label": "Asetukset",
+      "skipFilled": "Ohita täytetyt ruudut",
+      "skipFilledHint": "Kirjoittaessa hypätään niiden ruutujen yli, joissa on jo kirjain."
+    },
+    "share": "Jaa ristikko",
+    "shareShort": "Jaa",
+    "shareTitle": "Kokeile tätä ristikkoa!",
+    "linkCopied": "Linkki kopioitu – lähetä se kaverille.",
+    "shareDialog": {
+      "title": "Jaa tämä ristikko",
+      "description": "Kaverisi saa täsmälleen saman ruudukon ja samat vihjeet – ilmaiseksi, ilman rekisteröitymistä.",
+      "link": "Ristikon linkki",
+      "copy": "Kopioi",
+      "copied": "Kopioitu!",
+      "copyFailed": "Kopiointi ei onnistunut – linkki on valittuna, joten kopioi se itse.",
+      "apps": "Lähetä sovelluksella",
+      "email": "Sähköposti",
+      "more": "Lisää vaihtoehtoja…",
+      "text": "Osaatko ratkaista tämän {format, select, scanword {nuoliristikon} other {ristikon}} aiheesta {topic}? Se on ilmainen, ja tekoäly kirjoitti sen tuoreeltaan.",
+      "textAny": "Osaatko ratkaista tämän {format, select, scanword {nuoliristikon} other {ristikon}}? Se on ilmainen, ja tekoäly kirjoitti sen tuoreeltaan."
+    },
+    "pdf": {
+      "open": "Tallenna PDF:nä",
+      "title": "Tallenna PDF:nä",
+      "description": "Vaaleanvioletti ruudukko, värikäs tai mustavalkoinen. Avautuu uuteen välilehteen.",
+      "appearance": "Ulkoasu",
+      "appearanceDefault": "Oletus",
+      "appearanceColorful": "Värikäs",
+      "appearanceMono": "Mustavalkoinen",
+      "letters": "Ota mukaan kirjaimeni",
+      "lettersHint": "Näytä kirjaimet, jotka olet jo täyttänyt.",
+      "answers": "Lisää vastaukset",
+      "answersHint": "Ratkaistu ruudukko omalla sivullaan.",
+      "cancel": "Peruuta",
+      "confirm": "Avaa PDF",
+      "preparing": "PDF:ää valmistellaan…",
+      "failed": "PDF:n tekeminen ei onnistunut. Yritä uudelleen.",
+      "answersTitle": "Vastaukset",
+      "playOnline": "Ratko verkossa: {url}"
+    },
+    "report": {
+      "open": "Ilmoita vihjeestä",
+      "title": "Mikä tässä vihjeessä on vialla?",
+      "cancel": "Peruuta",
+      "send": "Lähetä ilmoitus",
+      "thanks": "Kiitos! Ilmoitukset auttavat meitä poistamaan huonot vihjeet.",
+      "note": "Mitä meidän pitäisi tietää?",
+      "notePlaceholder": "Lyhyt huomautus omin sanoin",
+      "reasons": {
+        "wrongClue": "Vihje ei sovi vastaukseen",
+        "notAWord": "Vastaus ei ole oikea sana",
+        "offensive": "Se on loukkaava tai sopimaton",
+        "typo": "Siinä on kirjoitusvirhe",
+        "other": "Jokin muu"
+      }
+    },
+    "solved": {
+      "title": "Ratkaistu! Loistavaa!",
+      "titleHelped": "Ratkaistu – hienosti tehty!",
+      "time": "Aika",
+      "checks": "Tarkistukset",
+      "reveals": "Paljastukset",
+      "admire": "Ihaile ruudukkoa",
+      "next": "Seuraava ristikko"
+    },
+    "announce": {
+      "checked": "{count, plural, one {# kirjain on väärin} other {# kirjainta on väärin}}",
+      "allCorrect": "Kaikki tarkistettu on oikein",
+      "revealed": "{count, plural, one {# kirjain paljastettu} other {# kirjainta paljastettu}}",
+      "solved": "Ristikko ratkaistu {seconds, plural, one {# sekunnissa} other {# sekunnissa}}!"
+    },
+    "deviceKeyboard": "Kirjoita tähän näppäimistölläsi"
+  },
+  "Rules": {
+    "title": "Näin pelaat",
+    "subtitle": "Kaikki, mitä tarvitset sanaristikon tai nuoliristikon ratkaisemiseen täällä – puhelimella, tabletilla tai tietokoneella.",
+    "sections": [
+      {
+        "title": "Sanan valitseminen",
+        "paragraphs": [
+          "Napauta tai klikkaa mitä tahansa valkoista ruutua. Sana, johon ruutu kuuluu, korostuu keltaisena, ja sen vihje näkyy ruudukon yläpuolella olevassa palkissa.",
+          "Kun kaksi sanaa risteää, vaihda vaaka- ja pystysuoran välillä napauttamalla samaa ruutua uudelleen. Nuoliristikossa voit napauttaa myös itse vihjeruutua."
+        ]
+      },
+      {
+        "title": "Kirjoittaminen",
+        "paragraphs": [
+          "Tietokoneella vain kirjoitat – näppäimistöasettelua ei tarvitse vaihtaa: vaikka näppäimistösi olisi asetettu englanniksi, näppäimet kirjoittavat ristikon kielen kirjaimia tutuilla paikoillaan.",
+          "Suomenkielisissä ristikoissa å, ä ja ö ovat omia kirjaimiaan, ja jokainen vie oman ruutunsa.",
+          "Puhelimella tai tabletilla ristikon oma näppäimistö näkyy ruudukon alla. Armeniankielisissä ristikoissa siinä on yksittäiset kirjaimet ՈՒ ja և, jotka täyttävät kumpikin yhden ruudun; kun kirjoitat ո ja sitten ւ, ne yhdistyvät automaattisesti kirjaimeksi ՈՒ.",
+          "Venäjänkielisissä ristikoissa kirjain Ё kirjoitetaan muodossa Е, kuten painetuissa ristikoissa."
+        ]
+      },
+      {
+        "title": "Liikkuminen",
+        "paragraphs": [
+          "Nuolinäppäimet siirtävät ruudusta toiseen; nykyistä suuntaa vastaan painettu nuoli kääntää ensin kursorin. Enter hyppää seuraavaan vihjeeseen, Vaihto+Enter edelliseen.",
+          "Askelpalautin pyyhkii kirjaimen ja siirtyy taaksepäin. Home ja End hyppäävät sanan alkuun ja loppuun. Sarkain vie pois ruudukosta."
+        ]
+      },
+      {
+        "title": "Avun saaminen",
+        "paragraphs": [
+          "Tarkistus merkitsee väärät kirjaimet punaisella yliviivauksella ja lukitsee oikeat: kirjaimen tarkistus maksaa 0,1, sanan 0,5 ja koko ristikon 1 krediitin. Paljastus täyttää kirjaimen, sanan tai koko ristikon 0,1, 1 tai 3 krediitin hintaan; paljastetuissa kirjaimissa on pieni violetti lippu.",
+          "Väärien kirjainten tyhjennys (0,5 krediittiä) tyhjentää kaikki kirjaimet, jotka tarkistus on merkinnyt vääriksi. Lopuksi ei tarvitse tarkistaa: ristikko päättyy itsestään heti, kun jokainen kirjain on oikein."
+        ]
+      },
+      {
+        "title": "Tuoreet sanat joka kerta",
+        "paragraphs": [
+          "Laitteesi muistaa sanat, jotka se on näyttänyt sinulle, eikä kysy niitä enää uudelleen. Jokainen uusi ristikko koostuu sanoista, joita et ole täällä vielä kohdannut. Kun olet kirjautunut sisään, myös tilisi muistaa ne, joten puhelimella nähty sana ei tule vastaan läppärin ristikoissa."
+        ]
+      }
+    ]
+  },
+  "Faq": {
+    "title": "Kysymyksiä ja vastauksia",
+    "subtitle": "Kaikki Ristikko AI:sta yhdessä paikassa: ristikot, miten tekoäly ne kirjoittaa, pelaaminen millä laitteella tahansa ja tietosuojasi.",
+    "groups": [
+      {
+        "title": "Tietoa Ristikko AI:sta",
+        "items": [
+          {
+            "question": "Mikä Ristikko AI on?",
+            "answer": "Ristikko AI on verkkosivusto, joka luo sanaristikoita ja nuoliristikoita {languageCount} kielellä. Tekoälymalli kirjoittaa sanat ja vihjeet suoraan kullakin kielellä, koodi rakentaa ruudukon, ja jokainen laite saa vain sanoja, joita se ei ole ennen nähnyt."
+          },
+          {
+            "question": "Onko Ristikko AI ilmainen?",
+            "answer": "Osittain. Saat joka kuukausi 11 ilmaista krediittiä – keskikokoiseen ristikkoon riittävästi – ilman rekisteröitymistä, ja sisäänkirjautuminen tuo joka kuukausi 11 lisää. Ilmaiset krediitit eivät siirry seuraavalle kuukaudelle. Sen jälkeen ristikot maksetaan ostetuilla krediiteillä: paketti ostetaan kertamaksulla – tilausta ei ole, ostetut krediitit eivät vanhene, eikä mainoksia ole. Sinulle jaetun ristikon avaaminen on aina ilmaista; kirjainten tarkistaminen ja paljastaminen maksaa krediittejä."
+          },
+          {
+            "question": "Tarvitsenko tilin?",
+            "answer": "Et kuukauden 11 ilmaiseen krediittiin: edistymisesi, asetuksesi ja jo näkemäsi sanat säilyvät selaimessasi. Tili tuo joka kuukausi 11 ilmaista krediittiä lisää, ja sillä voit ostaa krediittejä ja säilyttää ne."
+          },
+          {
+            "question": "Paljonko ristikko maksaa?",
+            "answer": "Pieni ristikko maksaa 5 krediittiä, keskikokoinen 10 ja suuri 15; keskitason vaikeus lisää hintaan 1 krediitin ja vaikea 2. Kuukauden 11 ilmaista krediittiä riittävät keskikokoiseen ristikkoon keskitason vaikeudella. Krediittejä myydään paketteina: 200 hintaan 4,99 $, 600 hintaan 11,99 $ ja 2 000 hintaan 29,99 $. Kassalla hinta näkyy omassa valuutassasi, ja siihen sisältyy vero, jos sitä sovelletaan."
+          },
+          {
+            "question": "Kuka tekee Ristikko AI:ta?",
+            "answer": "Se on kehittäjä Michael Navasardyanin itsenäinen projekti: ristikoita, jotka kuulostavat paikallisen laatijan kirjoittamilta kaikilla sivuston kielillä – muun muassa armeniaksi, venäjäksi ja englanniksi."
+          }
+        ]
+      },
+      {
+        "title": "Ristikot",
+        "items": [
+          {
+            "question": "Mitä eroa on sanaristikolla ja nuoliristikolla?",
+            "answer": "Sanaristikossa numeroidut vihjeet on lueteltu ruudukon vieressä, vaaka- ja pystysuoraan. Nuoliristikossa jokainen vihje on painettu ruudukon ruutuun, ja nuoli osoittaa, mihin vastaus tulee – juuri tällaisia suomalaiset ristikkolehdet ovat pullollaan."
+          },
+          {
+            "question": "Kuinka suuria ristikot ovat?",
+            "answer": "Kokoja on kolme. Perinteinen sanaristikko täyttää 9×9-, 13×13- tai 15×15-ruudukon noin 8–14, 16–24 tai 22–34 sanalla, ja sitten ruudukko rajataan sanojen mukaan. Nuoliristikko käyttää 8×10-, 10×13- tai 13×17-ruudukkoa – korkeampaa kuin leveää, koska useimmat ratkaistaan puhelimella."
+          },
+          {
+            "question": "Miten vaikeustasot eroavat?",
+            "answer": "Helppo käyttää arkisia sanoja ja suoria määritelmiä. Keskitaso ammentaa laajemmasta sanastosta. Vaikea tuo harvinaisempia sanoja ja vihjeitä, joita saa miettiä kahdesti."
+          },
+          {
+            "question": "Mitä aiheita voin valita?",
+            "answer": "Kaksitoista: arkiset sanat, luonto, eläimet, ruoka ja juoma, maantieto, historia, tiede, urheilu, taide, koti ja arki, ammatit sekä paikallinen kulttuuri – tai sekoita ne kaikki samaan ristikkoon."
+          },
+          {
+            "question": "Näenkö koskaan saman sanan kahdesti?",
+            "answer": "Et samalla laitteella. Se muistaa enintään 4 000 sanaa kieltä kohden – noin 130 ristikon verran – ja jättää ne pois jokaisesta uudesta ristikosta; vasta sen jälkeen vanhimmat putoavat listalta. Selaimen sivustotietojen tyhjentäminen aloittaa listan alusta. Kun olet kirjautunut sisään, myös tilisi säilyttää jokaisen sinulle näytetyn sanan ilman ylärajaa ja jättää ne pois kaikilla laitteillasi."
+          },
+          {
+            "question": "Miten tekoäly kirjoittaa vihjeet?",
+            "answer": "Googlen Gemini-malli kirjoittaa sanat ja vihjeet suoraan kullakin kielellä äidinkielisten laatiman tyylioppaan mukaan. Sen jälkeen koodi tarkistaa jokaisen – oikea aakkosto, yksi oikea sana, reilu vihje, joka ei paljasta vastausta – ja toinen tekoälykierros toimii toimittajana. Kaikki, mikä ei läpäise tarkistusta, hylätään eikä sitä paikata. Ruudukon rakentaa koodi, ei tekoäly."
+          },
+          {
+            "question": "Entä jos vihje on väärin?",
+            "answer": "Avaa ruudukon yläpuolelta ⋯-valikko ja valitse ”Ilmoita vihjeestä”. Kun kolme eri pelaajaa on ilmoittanut samasta vihjeestä, se poistetaan käytöstä eikä näy enää koskaan."
+          }
+        ]
+      },
+      {
+        "title": "Pelaaminen",
+        "items": [
+          {
+            "question": "Miten kirjoitan vastauksia puhelimella tai tietokoneella?",
+            "answer": "Tietokoneella vain kirjoitat: vaikka näppäimistösi olisi asetettu englanniksi, näppäimet kirjoittavat ristikon kirjaimia tutuilla paikoillaan, joten asettelua ei tarvitse vaihtaa. Puhelimella tai tabletilla ristikon oma näppäimistö näkyy ruudukon alla, eikä järjestelmän näppäimistö peitä sitä."
+          },
+          {
+            "question": "Voinko tarkistaa vastaukseni tai saada apua?",
+            "answer": "Voit. Tarkistus merkitsee väärät kirjaimet yhdestä ruudusta, yhdestä sanasta tai koko ristikosta 0,1, 0,5 tai 1 krediitin hintaan, ja Paljastus täyttää kirjaimen, sanan tai kaiken 0,1, 1 tai 3 krediitin hintaan. Lopuksi ei tarvitse tarkistaa: ristikko päättyy itsestään heti, kun jokainen kirjain on oikein."
+          },
+          {
+            "question": "Miten armenian ու ja և sekä venäjän Ё käsitellään?",
+            "answer": "Armeniankielisissä ristikoissa ու ja և ovat yksittäisiä kirjaimia ja vievät kumpikin yhden ruudun, kuten painetuissa armenialaisissa ristikoissa; näyttönäppäimistössä on molemmat, ja kun kirjoitat ո ja sitten ւ, ne yhdistyvät muotoon ու. Venäjänkielisissä ristikoissa Ё kirjoitetaan muodossa Е, kuten painetuissa ristikoissa."
+          },
+          {
+            "question": "Tallentuuko edistymiseni?",
+            "answer": "Tallentuu, automaattisesti pelatessasi. Jokainen aloittamasi ja kesken jättämäsi sanaristikko tai nuoliristikko näkyy kohdassa ”Omat ristikot” kirjaimesi tallessa, joten voit jatkaa mitä tahansa niistä myöhemmin – myös ilman verkkoa."
+          },
+          {
+            "question": "Voinko pelata ilman verkkoa tai asentaa sen sovellukseksi?",
+            "answer": "Voit. Ristikko AI asentuu selaimesta kuin sovellus (iPhonessa: Jaa → Lisää Koti-valikkoon). Jokainen avaamasi ristikko tallentuu edistymisesi kanssa ja toimii ilman yhteyttä; vain uudet ristikot tarvitsevat internetin."
+          },
+          {
+            "question": "Voinko jakaa ristikon kaverille?",
+            "answer": "Voit. Napauta ruudukon yläpuolelta Jaa ja kopioi linkki tai lähetä se WhatsAppissa, Telegramissa, Facebookissa, X:ssä, VK:ssa tai sähköpostilla. Kaverisi saa täsmälleen saman ruudukon ja samat vihjeet."
+          },
+          {
+            "question": "Voinko pelata näppäimistöllä tai ruudunlukijalla?",
+            "answer": "Voit. Ruudukkoa voi käyttää kokonaan näppäimistöllä ja ruudunlukijoilla: jokaisella ruudulla on nimi, aktiivinen vihje luetaan ääneen, samoin tarkistukset ja paljastukset. Väärät ja paljastetut kirjaimet merkitään muodolla, ei koskaan pelkällä värillä."
+          }
+        ]
+      },
+      {
+        "title": "Oman ristikon tekeminen",
+        "items": [
+          {
+            "question": "Voinko tehdä ristikon omista sanoistani?",
+            "answer": "Voit, ristikkotyökalulla: kirjoita tai liitä sanat ja vihjeet millä kielellä tahansa, niin jokainen sana sovitetaan perinteiseen sanaristikkoon tai nuoliristikkoon."
+          },
+          {
+            "question": "Mitä oman ristikon tekeminen maksaa?",
+            "answer": "Tekeminen, muokkaaminen ja ruudukon rakentaminen ovat ilmaisia. PDF-tulostus tai julkaistu sivu maksaa joka kerta 5 krediittiä, joten kuukauden 11 ilmaista krediittiä riittävät kahteen."
+          },
+          {
+            "question": "Voivatko muut ratkaista ristikkoni verkossa?",
+            "answer": "Voivat: julkaise se ja jaa linkki. Kuka tahansa ratkaisee sen selaimessa ilman tiliä. Sinä päätät, saavatko he tarkistaa ja paljastaa kirjaimia (heille ilmaista), ja näet heidän nimensä ja aikansa."
+          },
+          {
+            "question": "Mikä on galleria?",
+            "answer": "Ristikoita, jotka niiden tekijät ovat halunneet julkisiksi. Kirjautunut tekijä, jonka sähköposti on vahvistettu, voi tehdä julkaistusta sivusta julkisen; kun siinä on vähintään 10 sanaa ja 3 ratkaisijaa, se näkyy galleriassa ja hakutuloksissa."
+          }
+        ]
+      },
+      {
+        "title": "Tietosuoja",
+        "items": [
+          {
+            "question": "Mitä tietoja säilytätte?",
+            "answer": "Hyvin vähän. Ristikkosi, edistymisesi, asetuksesi ja nähtyjen sanojen listasi pysyvät selaimessasi. Palvelin tallentaa luodut ristikot (jotta jaettu linkki avaa saman ruudukon), vihjeistä tehdyt ilmoitukset IP-osoitteen yksisuuntaisen tiivisteen kanssa sekä anonyymit ratkaisumäärät. Ei nimiä eikä profiileja. Jos kirjaudut sisään, tilisi säilyttää myös tiedon siitä, mitkä ristikot sinulle näytettiin ja miten kunkin sanan kanssa kävi, jotta mikään sana ei palaa toisella laitteella."
+          },
+          {
+            "question": "Lähetetäänkö tekoälylle mitään minusta?",
+            "answer": "Ei. Googlen Gemini-malleille lähtevät vain ristikon asetukset – kieli, aihe, vaikeustaso – ja sanalistat, ei koskaan mitään sinusta."
+          }
+        ]
+      }
+    ],
+    "ctaTitle": "Valmiina tuoreeseen ristikkoon?",
+    "ctaText": "Valitse aihe ja vaikeustaso – seuraava ruudukkosi on muutaman sekunnin päässä.",
+    "cta": "Tee ristikko"
+  },
+  "About": {
+    "title": "Tietoa Ristikko AI:sta",
+    "subtitle": "Ristikkogeneraattori, joka kirjoittaa sinun kielelläsi eikä koskaan tarjoa samaa sanaa kahdesti.",
+    "sections": [
+      {
+        "title": "Miksi teimme sen",
+        "paragraphs": [
+          "Useimmat verkkoristikot kierrättävät pientä sanalistaa, ja useimmat käännetyt ristikot kuulostavat käännöksiltä. Halusimme ristikoita, jotka tuntuvat paikallisen laatijan kirjoittamilta – ja pysyvät uusina, vaikka ratkaisisit niitä kuinka monta tahansa."
+        ]
+      },
+      {
+        "title": "Miten sanat kirjoitetaan",
+        "paragraphs": [
+          "Tekoälymalli kirjoittaa sanat ja vihjeet suoraan kullakin kielellä äidinkielisten laatiman tyylioppaan mukaan: ristikoissa käytetyt kieliopilliset muodot, oikeinkirjoitusnormi ja tapa, jolla vihjeet muotoillaan kyseisen kielen ristikkoperinteessä.",
+          "Sen jälkeen jokainen sana käy läpi automaattiset tarkistukset – oikea aakkosto, yksi oikea sana, ei vastausta paljastavaa vihjettä – sekä toisen, toimittajana toimivan tekoälyn. Pelaajien ilmoitukset poistavat käytöstä kaiken, mikä pääsee läpi."
+        ]
+      },
+      {
+        "title": "Miten ruudukot rakennetaan",
+        "paragraphs": [
+          "Ruudukon rakentaa koodi, ei tekoäly: algoritmi sovittaa sanat yhteen niin, että jokainen kirjain kuuluu oikeaan sanaan, jolla on vihje. Juuri se pitää jokaisen ristikon reiluna."
+        ]
+      }
+    ]
+  },
+  "Privacy": {
+    "title": "Tietosuojaseloste",
+    "subtitle": "Lyhyesti: tili vain, jos haluat sellaisen, eikä profilointia. Tässä kaikki, mitä säilytämme.",
+    "sections": [
+      {
+        "title": "Laitteellasi",
+        "paragraphs": [
+          "Selaimesi tallentaa avaamasi ristikot, edistymisesi, asetuksesi ja listan jo näkemistäsi sanoista, jotta niitä ei koskaan toisteta. Tämä pysyy laitteellasi; sivustotietojen tyhjentäminen poistaa sen."
+        ]
+      },
+      {
+        "title": "Palvelimellamme",
+        "paragraphs": [
+          "Tallennamme luodut ristikot, jotta jaettu linkki avaa saman ruudukon. Kun ilmoitat vihjeestä, säilytämme ilmoituksen IP-osoitteesi yksisuuntaisen tiivisteen kanssa, vain jotta yksi ihminen ei voi yksin poistaa vihjettä käytöstä. Lisäksi laskemme anonyymisti, miten ristikoita pelataan (ratkaistiinko ne, mitkä sanat paljastettiin), vaikeustason hienosäätämiseksi.",
+          "Jotta jokainen laite saisi kuukauden ilmaiset krediittinsä, sivusto asettaa evästeen, jossa on satunnainen tunniste. Jokaisesta ilmaisilla krediiteillä maksetusta ristikosta säilytämme tämän tunnisteen ja IP-osoitteesi yksisuuntaisen tiivisteen.",
+          "Kun julkaiset tekemäsi ristikon, tallennamme sen sanat, vihjeet, otsikon ja muut lisät, jotta sen linkki toimii, sekä laitteesi (tai tilisi) satunnaisen tunnisteen, jotta vain sinä voit päivittää ristikkoa ja nähdä sen tulokset. Kun ratkaiset julkaistun ristikon, säilytämme aikasi, tiedon siitä, paljastitko kirjaimia, ja antamasi nimen, jos kirjoitat sellaisen; ristikon tekijä näkee ne. Laitetta kohden säilytetään yksi ratkaisu laitteen tunnisteen yksisuuntaisen tiivisteen alla.",
+          "Kun olet kirjautunut sisään, tekeillä olevat ristikkosi säilyvät myös tililläsi, joten ne avautuvat kaikilla laitteillasi; ristikon poistaminen poistaa sen myös sieltä. Ristikot, jotka on julkaistu laitteelta ennen kuin kirjauduit sillä sisään, siirtyvät tilillesi, kun kirjaudut.",
+          "Jos teet julkaistusta ristikosta julkisen, se voi näkyä galleriassamme ja hakutuloksissa otsikkonsa ja ratkaisukertojensa kanssa; voit tehdä siitä taas yksityisen milloin tahansa, ja sen linkki toimii edelleen. Kun ilmoitat julkaistusta ristikosta, säilytämme ilmoituksen IP-osoitteesi yksisuuntaisen tiivisteen kanssa, ja ilmoitettu ristikko voidaan poistaa galleriasta."
+        ]
+      },
+      {
+        "title": "Tilit ja krediitit",
+        "paragraphs": [
+          "Jos luot tilin, säilytämme nimesi, sähköpostiosoitteesi ja, jos kirjaudut Googlella, Google-profiilikuvasi. Säilytämme myös krediittisaldosi ja sen historian: jokaisen oston, jokaisen maksetun ristikon ja jokaisen hyvityksen.",
+          "Kun olet kirjautunut sisään, säilytämme myös sinulle näytetyt ristikot ja tiedon siitä, miten niiden kunkin sanan kanssa kävi: ratkaistu, ratkaistu paljastetun kirjaimen avulla, paljastettu tai ratkaisematta. Näin mikään sana ei toistu millään laitteellasi. Myös ristikot, joita pelasit laitteella ennen kuin kirjauduit sillä sisään, lisätään."
+        ]
+      },
+      {
+        "title": "Maksut",
+        "paragraphs": [
+          "Maksut käsittelee Paddle.com, joka toimii myyjänämme (Merchant of Record). Paddle kerää maksutietosi ja laskutusmaasi oman tietosuojaselosteensa mukaisesti; me emme koskaan näe korttisi numeroa. Paddlelta saamme kunkin oston summan, valuutan, veron ja maksutavan tyypin."
+        ]
+      },
+      {
+        "title": "Tekoälyn tarjoaja",
+        "paragraphs": [
+          "Uudet sanat ja vihjeet kirjoittavat Googlen Gemini-mallit. Niille lähetetään vain ristikon asetukset (kieli, aihe, vaikeustaso) ja sanalistat – ei koskaan mitään sinusta."
+        ]
+      },
+      {
+        "title": "Analytiikka ja virheraportit",
+        "paragraphs": [
+          "Google Analytics laskee sivujen katselut ja asettaa evästeensä erottaakseen käynnit toisistaan. EU:ssa ja ETA:ssa, Isossa-Britanniassa ja Sveitsissä (päätellään laitteesi aikavyöhykkeestä) sivusto kysyy ensin: kunnes hyväksyt tai suljet ilmoituksen, mikä katsotaan hyväksymiseksi, analytiikka toimii ilman evästeitä. Muualla evästeet asetetaan ensimmäisestä käynnistä alkaen. Missä oletkin, voit poistaa ne käytöstä milloin tahansa kohdasta ”Evästeasetukset” jokaisen sivun alareunassa. Sentry vastaanottaa virheraportteja ilman henkilötietoja. Kumpaakaan ei käytetä mainontaan tai profilointiin.",
+          "Joidenkin kielten sivut lataavat fonttinsa Google Fontsista, joka saa tämän pyynnön mukana IP-osoitteesi."
+        ]
+      }
+    ]
+  },
+  "Terms": {
+    "title": "Käyttöehdot",
+    "subtitle": "Ristikko AI on tarkoitettu hauskanpitoon ja oppimiseen. Nämä ehdot koskevat pelaamista ja krediittien ostamista.",
+    "sections": [
+      {
+        "title": "Palvelun käyttö",
+        "paragraphs": [
+          "Saat pelata, jakaa ja tulostaa ristikoita henkilökohtaiseen ja opetuskäyttöön. Älä kuormita palvelua automaattisilla pyynnöillä."
+        ]
+      },
+      {
+        "title": "Ilmaiset ja ostetut krediitit",
+        "paragraphs": [
+          "Jokainen laite saa 11 ilmaista krediittiä joka kalenterikuukausi ja jokainen tili 11 lisää. Ilmaiset krediitit käytetään ennen ostettuja, eivätkä ne siirry seuraavalle kuukaudelle. Ristikot maksetaan krediiteillä hintaan, joka näytetään ennen ristikon luomista; ristikko veloitetaan, kun se rakennetaan. Apu missä tahansa ristikossa maksaa krediittejä, jotka veloitetaan käytettäessä: tarkistus maksaa kirjaimelta 0,1 krediittiä, sanalta 0,5 ja koko ristikolta 1; paljastus kirjaimelta 0,1, sanalta 1 ja koko ristikolta 3; väärien kirjainten tyhjennys 0,5. Tallennetun ristikon avaaminen on ilmaista.",
+          "Krediitit ostetaan paketteina kertamaksulla – tilausta ei ole – eivätkä ostetut krediitit vanhene. Krediiteillä ei ole rahallista arvoa, eikä niitä voi siirtää toiselle."
+        ]
+      },
+      {
+        "title": "Maksut",
+        "paragraphs": [
+          "Tilausprosessimme hoitaa verkkojälleenmyyjämme Paddle.com. Paddle.com on kaikkien tilaustemme myyjä (Merchant of Record). Paddle hoitaa kaikki asiakaspalvelukyselyt ja palautukset."
+        ]
+      },
+      {
+        "title": "Hyvitykset",
+        "paragraphs": [
+          "Voit pyytää krediittipaketin hyvitystä 14 päivän kuluessa ostosta Paddlen kautta tai kirjoittamalla meille. Hyvitys vähentää paketin krediitit saldostasi. Jo käytettyjä krediittejä ei voi palauttaa, joten osittain käytetty paketti voidaan hyvittää osittain."
+        ]
+      },
+      {
+        "title": "Tekoälyn kirjoittama sisältö",
+        "paragraphs": [
+          "Sanat ja vihjeet kirjoittaa tekoäly, ja ne tarkistetaan automaattisesti, mutta virheitä voi sattua. Jos löydät sellaisen, ilmoita siitä – niin huonot vihjeet poistetaan."
+        ]
+      },
+      {
+        "title": "Ei takuuta",
+        "paragraphs": [
+          "Palvelu tarjotaan sellaisenaan, ilman takuita saatavuudesta tai virheettömyydestä. Voimme muuttaa ominaisuuksia tai lopettaa niitä milloin tahansa."
+        ]
+      }
+    ]
+  },
+  "Credits": {
+    "title": "Krediitit",
+    "subtitle": "11 ilmaista krediittiä joka kuukausi – keskikokoiseen ristikkoon riittävästi. Sen jälkeen maksat vain tekemistäsi ristikoista: ei tilausta, eivätkä ostetut krediitit vanhene.",
+    "balanceTitle": "Saldosi",
+    "freeAvailable": "Sisältää tämän kuun {count, plural, one {# ilmaisen krediitin} other {# ilmaista krediittiä}}. Ilmaiset krediitit uusiutuvat {date}.",
+    "freeUsed": "Tämän kuun ilmaiset krediitit on käytetty. {count, plural, one {# uusi ilmainen krediitti tulee} other {# uutta ilmaista krediittiä tulee}} {date}.",
+    "guestText": "Kirjaudu sisään, niin saat tilillesi joka kuukausi {count, plural, one {# ilmaisen krediitin lisää} other {# ilmaista krediittiä lisää}} ja voit ostaa krediittejä.",
+    "pricesTitle": "Mitä ristikko maksaa",
+    "pricesText": "Krediitteinä koon ja vaikeustason mukaan. Sinulle jaetun tai historiastasi löytyvän ristikon avaaminen on aina ilmaista.",
+    "helpTitle": "Mitä apu maksaa",
+    "helpText": "Jumissa? Tarkista tai paljasta kirjain, sana tai koko ruudukko missä tahansa ristikossa, myös päivän ristikossa ja jaetuissa.",
+    "size": "Koko",
+    "packsTitle": "Krediittipaketit",
+    "packs": {
+      "starter": "Aloitus",
+      "popular": "Suosittu",
+      "big": "Iso"
+    },
+    "popularBadge": "Suosituin",
+    "bestValueBadge": "Edullisin",
+    "packPuzzles": "Noin {count} keskikokoista ristikkoa",
+    "buy": "Osta",
+    "signInToBuy": "Kirjaudu ja osta",
+    "shopClosed": "Krediittien ostaminen ei ole juuri nyt mahdollista. Palaa pian uudelleen.",
+    "checkoutFailed": "Kassan avaaminen ei onnistunut. Yritä uudelleen.",
+    "paddleNote": "Maksut käsittelee Paddle.com, jälleenmyyjämme ja myyjämme (Merchant of Record). Hinnat sisältävät arvonlisäveron tai myyntiveron, jos sitä sovelletaan; lopullinen hinta omassa valuutassasi näkyy kassalla.",
+    "refundsNote": "Hyvityksistä kerrotaan käyttöehdoissa.",
+    "customTitle": "Oma ristikkosi",
+    "customText": "Oman ristikon tekeminen ja muokkaaminen on ilmaista. Jokainen PDF-tulostus ja jokainen julkaisu maksaa {count, plural, one {# krediitin} other {# krediittiä}}, joten ilmaiset krediitit riittävät kahteen kuukaudessa.",
+    "customLink": "Tee ristikko →"
+  },
+  "Payments": {
+    "checkoutTitle": "Kassa",
+    "opening": "Avataan suojattua kassaa…",
+    "checkoutUnavailable": "Kassa ei avautunut. Yritä uudelleen krediittisivulta.",
+    "backToCredits": "Takaisin krediitteihin",
+    "verifying": "Vahvistetaan maksuasi…",
+    "successTitle": "Kiitos!",
+    "successText": "{count, plural, one {# krediitti lisättiin} other {# krediittiä lisättiin}} saldoosi.",
+    "pendingText": "Maksusi meni läpi. Krediitit näkyvät saldossasi muutaman minuutin kuluessa.",
+    "verifyError": "Emme pystyneet vahvistamaan maksua juuri nyt. Jos sinua on veloitettu, krediitit tulevat silti – tarkista saldosi muutaman minuutin päästä.",
+    "lateHelp": "Tällä sivulla ei tarvitse odottaa. Jos krediitit eivät ole tulleet tunnin kuluessa, kirjoita meille, niin selvitämme asian.",
+    "contactUs": "Ota yhteyttä",
+    "makePuzzle": "Tee ristikko"
+  },
+  "Contact": {
+    "title": "Ota yhteyttä",
+    "subtitle": "Kysymys, idea tai jokin meni vikaan? Kirjoita meille, niin vastaamme sähköpostiisi.",
+    "fullName": "Nimi",
+    "email": "Sähköposti",
+    "message": "Viesti",
+    "messagePlaceholder": "Miten voimme auttaa?",
+    "required": "Tämä kenttä on pakollinen",
+    "invalidEmail": "Sähköpostiosoite ei näytä oikealta",
+    "submit": "Lähetä",
+    "sent": "Viesti lähetetty",
+    "sentText": "Kiitos. Vastaamme sähköpostiisi niin pian kuin voimme.",
+    "sendAnother": "Kirjoita uusi viesti",
+    "tooMany": "Viestejä tuli aika monta. Yritä vähän myöhemmin uudelleen."
+  },
+  "Consent": {
+    "label": "Evästesuostumus",
+    "text": "Haluaisimme käyttää Google Analyticsin evästeitä nähdäksemme, miten sivustoa käytetään. Ei mainoksia, ei profilointia. Kunnes vastaat, analytiikka toimii ilman evästeitä; tämän ilmoituksen sulkeminen katsotaan hyväksymiseksi.",
+    "privacy": "Tietosuojaseloste",
+    "accept": "Hyväksy",
+    "decline": "Hylkää",
+    "settings": "Evästeasetukset"
+  },
+  "Content": {
+    "hubTitle": "Ristikko-oppaat",
+    "hubSubtitle": "Miten teet ristikon, ratkaiset sen, kirjoitat hyviä vihjeitä ja käytät ristikoita opetuksessa: käytännön neuvoja esimerkkeineen.",
+    "languagesTitle": "Ristikot muilla kielillä",
+    "languagesSubtitle": "Jokaisella sivuston kielellä on omat sanansa ja vihjeensä, jotka on kirjoitettu suoraan sillä kielellä. Mikä tekee kustakin erilaisen ja miten pääset alkuun.",
+    "breadcrumb": "Murupolku",
+    "toc": "Tällä sivulla",
+    "faqTitle": "Kysymyksiä",
+    "tip": "Vinkki",
+    "weak": "Heikko",
+    "strong": "Parempi",
+    "showAnswer": "Näytä vastaus",
+    "byline": "Kirjoittanut <link>{name}</link>",
+    "updated": "Päivitetty <date></date>",
+    "readingTime": "{minutes, plural, one {# min lukuaika} other {# min lukuaika}}",
+    "relatedTitle": "Lisää oppaita",
+    "ctaTitle": "Tee oma ristikko nyt",
+    "ctaText": "Valitse aihe ja vaikeustaso, niin tekoäly kirjoittaa joka kerta uudet sanat ja vihjeet. Kuukauden ensimmäinen ristikko on ilmainen.",
+    "ctaCrossword": "Tee sanaristikko",
+    "ctaScanword": "Tee nuoliristikko",
+    "languageCtaTitle": "Tee ristikko tällä kielellä",
+    "languageCtaText": "Sivuston kieliversio ”{language}” kirjoittaa jokaisen sanan ja vihjeen suoraan tällä kielellä, ja myös sen valikot ovat samalla kielellä."
+  },
+  "Custom": {
+    "hero": {
+      "eyebrow": "Ristikkotyökalu",
+      "title": "Tee oma ristikko <mark>ilmaiseksi</mark>",
+      "subtitle": "Kirjoita sanat ja vihjeet, niin jokainen niistä sovitetaan ruudukkoon, millä kielellä tahansa.",
+      "lede": "Luokalle, syntymäpäiville, tiimin tietovisaan tai opiskelemallesi kielelle: perinteinen sanaristikko tai nuoliristikko omasta listastasi."
+    },
+    "editor": {
+      "language": "Ristikon kieli",
+      "languageHint": "Sanojesi kieli. Se voi olla eri kuin sivuston kieli.",
+      "siteLanguages": "Sivuston kielet",
+      "moreLanguages": "Lisää kieliä",
+      "otherTag": "Käytä: {name}",
+      "noLanguage": "Sen nimistä kieltä ei löydy",
+      "format": "Muoto",
+      "wordsTitle": "Sanat ja vihjeet",
+      "wordsHint": "{min}–{max} sanaa. Yksi sana vastausta kohden, vain kirjaimia.",
+      "count": "{count, plural, one {# sana} other {# sanaa}}",
+      "word": "Sana",
+      "clue": "Vihje",
+      "wordLabel": "Sana {number}",
+      "clueLabel": "Vihje sanalle {number}",
+      "cells": "{count, plural, one {# kirjain} other {# kirjainta}}",
+      "removeRow": "Poista sana {number}",
+      "addRow": "Lisää sana",
+      "paste": "Liitä lista",
+      "upload": "Lataa tiedosto",
+      "new": "Uusi ristikko",
+      "saved": "Tallennettu tälle laitteelle",
+      "languageHintLearning": "Kieli, jota opiskelet. Vihjeet voivat olla omalla kielelläsi."
+    },
+    "issues": {
+      "answerMissing": "Kirjoita tämän vihjeen sana.",
+      "letters": "Yksi sana, vain kirjaimia: ei välilyöntejä, yhdysmerkkejä, heittomerkkejä eikä numeroita.",
+      "script": "Käytä ristikon kielen kirjaimia.",
+      "tooShort": "Vähintään {min} kirjainta.",
+      "tooLong": "Enintään {max} kirjainta.",
+      "duplicate": "Tämä sana on jo listalla.",
+      "clueMissing": "Kirjoita nyt sen vihje.",
+      "clueTooLong": "Pidä vihje enintään {max} merkissä.",
+      "clueTooLongScanword": "Nuoliristikon vihjeen on mahduttava ruutuunsa: enintään {max} merkkiä.",
+      "clueHasAnswer": "Vihje paljastaa vastauksen.",
+      "tooFew": "Lisää vielä {count, plural, one {# sana} other {# sanaa}}, niin ruudukko voidaan rakentaa.",
+      "tooMany": "Enintään {max} sanaa: poista {count, plural, one {# sana} other {# sanaa}}.",
+      "unconnectable": "Ei yhtään yhteistä kirjainta muiden sanojen kanssa. Lisää sana, joka risteää sen kanssa, tai muuta sitä.",
+      "noFit": "Tämä sana ei mahtunut ruudukkoon."
+    },
+    "import": {
+      "pasteTitle": "Liitä sanalista",
+      "pasteHelp": "Yksi sana ja sen vihje riviä kohden, erotettuina sarkaimella (kopioituna Excelistä tai Google Sheetsistä), viivalla tai kaksoispisteellä.",
+      "pasteLabel": "Listasi",
+      "pastePlaceholder": "planeetta - Maa on yksi niistä\nkiertorata: Reitti tähden ympäri",
+      "fileTitle": "Sanat tiedostosta {file}",
+      "header": "Ensimmäisellä rivillä on sarakkeiden otsikot",
+      "found": "{count, plural, =0 {Sanoja ei vielä löytynyt} one {# sana löytyi} other {# sanaa löytyi}}",
+      "rejected": "{count, plural, one {# rivi ohitettiin: siinä ei ole sanaa} other {# riviä ohitettiin: niissä ei ole sanaa}}",
+      "line": "Rivi {line}:",
+      "more": "ja {count} muuta",
+      "add": "{count, plural, =0 {Lisää sanoja} one {Lisää # sana} other {Lisää # sanaa}}",
+      "cancel": "Peruuta",
+      "added": "{count, plural, one {# sana lisätty.} other {# sanaa lisätty.}}",
+      "skipped": "{count, plural, one {# sana ei mahtunut: ristikkoon mahtuu enintään {max}.} other {# sanaa ei mahtunut: ristikkoon mahtuu enintään {max}.}}",
+      "tooLarge": "Tiedosto on liian suuri sanalistaksi.",
+      "unsupported": "Lataa .csv- tai .xlsx-tiedosto.",
+      "unreadable": "Tiedostoa ei voitu lukea. Tallenna se .csv- tai .xlsx-muodossa ja yritä uudelleen."
+    },
+    "extras": {
+      "title": "Otsikko ja lisät",
+      "puzzleTitle": "Otsikko",
+      "titlePlaceholder": "Meidän reissumme meren rantaan",
+      "instructions": "Ohjeet",
+      "instructionsPlaceholder": "Jokainen vastaus liittyy tämän viikon oppituntiin.",
+      "wordBank": "Sanapankki",
+      "wordBankHint": "Luettele vastaukset ristikon alla, niin siitä tulee helpompi.",
+      "answerKey": "Ratkaisusivu",
+      "answerKeyHint": "Lisää PDF:ään sivu, jossa on ratkaistu ruudukko.",
+      "help": "Anna ratkaisijoiden tarkistaa ja paljastaa",
+      "helpHint": "Heille ilmaista. Tulee voimaan, kun jaat ristikon.",
+      "message": "Viesti ratkaisun jälkeen",
+      "messagePlaceholder": "Hyvää syntymäpäivää, Anna!",
+      "messageNote": "Kuka tahansa sivun koodia katsova voi lukea sen, joten älä kirjoita siihen salaisuuksia.",
+      "messagePlaceholderGift": "Hyvää syntymäpäivää, Anna! Lahjasi on piilossa sohvan takana."
+    },
+    "preview": {
+      "title": "Ruudukkosi",
+      "hint": "Vastaukset täytettyinä, niin kuin vain sinä sen näet.",
+      "build": "Rakenna ruudukko",
+      "rebuild": "Rakenna uudelleen",
+      "shuffle": "Sekoita",
+      "building": "Sovitetaan sanojasi…",
+      "empty": "Lisää vähintään {min} sanaa vihjeineen ja rakenna sitten ruudukko.",
+      "notReady": "Korjaa korostetut rivit ja rakenna sitten ruudukko.",
+      "unconnectable": "{count, plural, one {# sanalla} other {# sanalla}} ei ole yhtään yhteistä kirjainta muiden kanssa, joten {count, plural, one {sitä} other {niitä}} ei voi risteyttää ruudukkoon. Lisää sana, joka yhdistää ne, tai muuta korostettuja sanoja.",
+      "stale": "Sanasi ovat muuttuneet sen jälkeen, kun ruudukko rakennettiin.",
+      "size": "{words, plural, one {# sana} other {# sanaa}} · {width} × {height}",
+      "label": "Ristikkosi vastaukset täytettyinä",
+      "noFit": "Nämä sanat eivät mahtuneet: {words}.",
+      "noFitHintClassic": "Kokeile Sekoita-painiketta, lisää sana, joka yhdistää ne muihin, tai poista yksi.",
+      "noFitHintScanword": "Kokeile Sekoita-painiketta, lisää niitä yhdistävä sana tai vaihda perinteiseen sanaristikkoon: nuoliristikko tarvitsee vihjeruudun jokaisen sanan eteen.",
+      "publish": "Julkaise",
+      "publishAgain": "Julkaise uudelleen",
+      "published": "Julkaistu · versio {version}",
+      "behind": "Muutettu julkaisun jälkeen. Päivitä sivu julkaisemalla uudelleen: linkki pysyy samana.",
+      "share": "Jaa",
+      "results": "Tulokset",
+      "open": "Avaa sivu"
+    },
+    "projects": {
+      "title": "Ristikkosi",
+      "hint": "Tallennettu tämän laitteen selaimeen.",
+      "untitled": "Nimetön ristikko",
+      "meta": "{words, plural, one {# sana} other {# sanaa}} · {format} · {language}",
+      "edited": "Muokattu {date}",
+      "delete": "Poista ”{title}”",
+      "deleteTitle": "Poistetaanko tämä ristikko?",
+      "deleteText": "”{title}” poistetaan tältä laitteelta lopullisesti.",
+      "cancel": "Säilytä",
+      "confirmDelete": "Poista",
+      "missing": "Tätä ristikkoa ei ole tällä laitteella. Projektit pysyvät siinä selaimessa, jossa ne tehtiin.",
+      "startNew": "Aloita uusi ristikko",
+      "hintAccount": "Tallennettu tilillesi: näkyy kaikilla laitteilla, joilla kirjaudut sisään.",
+      "deleteTextAccount": "”{title}” poistetaan tililtäsi ja kaikilta laitteilta lopullisesti.",
+      "missingAccount": "Tätä ristikkoa ei ole tililläsi eikä tällä laitteella. Se on ehkä poistettu toisella laitteella."
+    },
+    "how": {
+      "title": "Näin se toimii",
+      "step1Title": "Valitse kieli ja muoto",
+      "step1": "Ristikkosi kieli voi olla eri kuin sivuston. Valitse perinteinen sanaristikko tai nuoliristikko.",
+      "step2Title": "Lisää sanat ja vihjeet",
+      "step2": "Kirjoita ne, liitä lista tai lataa CSV- tai Excel-tiedosto: 5–50 sanaa.",
+      "step3Title": "Rakenna ruudukko",
+      "step3": "Jokainen sana saa paikkansa. Sekoita, kunnes asettelu miellyttää.",
+      "step4Title": "Viimeistele",
+      "step4": "Lisää otsikko, ohjeet, sanapankki ja viesti ratkaisijalle."
+    },
+    "faqTitle": "Kysymyksiä ristikkotyökalusta",
+    "faq1Question": "Millä kielillä voin kirjoittaa ristikkoni?",
+    "faq1Answer": "Millä tahansa. Sivuston omat kielet noudattavat omia oikeinkirjoitussääntöjään (armenian kielessä ու vie yhden ruudun), ja mikä tahansa muu kieli jaetaan kirjaimiin juuri niin kuin se kirjoitetaan. Valitse kieli kohdasta ”Ristikon kieli”.",
+    "faq2Question": "Miksi yksi sanoistani ei mahdu?",
+    "faq2Answer": "Ruudukon sanojen on risteävä, joten jokaisella on oltava yhteinen kirjain jonkin toisen sanan kanssa. Lisää sana, joka yhdistää sen muihin, paina Sekoita tai vaihda perinteiseen sanaristikkoon: nuoliristikko tarvitsee lisäksi tilaa vihjeruudulle jokaisen sanan edessä.",
+    "faq3Question": "Mihin ristikkoni tallentuvat?",
+    "faq3Answer": "Tähän selaimeen kirjoittaessasi ja, kun kirjaudut sisään, myös tilillesi, joten ne näkyvät muillakin laitteillasi. Ennen sisäänkirjautumista tehdyt ristikot siirtyvät tilille.",
+    "faq4Question": "Voiko vastauksessa olla välilyönti tai yhdysmerkki?",
+    "faq4Answer": "Ei: jokainen vastaus on yksi kirjaimista koostuva sana, koska jokaiseen ruutuun tulee yksi kirjain. Yhdistä ilmaus yhdeksi sanaksi (HYVÄÄYÖTÄ) tai valitse yksittäinen sana.",
+    "print": {
+      "description": "PDF tulostettavaksi tai lähetettäväksi, avautuu uuteen välilehteen. Tekeminen ja muokkaaminen pysyvät ilmaisina.",
+      "cost": "Tulostus: {count, plural, one {# krediitti} other {# krediittiä}}",
+      "retryFree": "Jo maksettu: edellinen tulostuksesi ei valmistunut, joten tämä on ilmainen.",
+      "unsupported": "Näitä kirjaimia ei vielä voi tulostaa: {letters}. Voit silti tehdä ja muokata ristikkoa.",
+      "footer": "Tee oma ristikko: {url}"
+    },
+    "faq5Question": "Mitä ristikkotyökalu maksaa?",
+    "faq5Answer": "Tekeminen, muokkaaminen ja ruudukon rakentaminen ovat ilmaisia. Jokainen PDF-tulostus ja jokainen julkaisu (sivu, jolla muut ratkaisevat ristikon verkossa) maksaa 5 krediittiä, joten joka kuukausi saamasi 11 ilmaista krediittiä riittävät kahteen.",
+    "publish": {
+      "title": "Julkaise ristikkosi",
+      "titleAgain": "Päivitä julkaistu ristikkosi",
+      "description": "Sivu, jonka kuka tahansa linkin saanut voi ratkaista puhelimella tai tietokoneella. Kun julkaiset myöhemmin uudelleen, linkki pysyy samana.",
+      "descriptionAgain": "Saman linkin sivu päivittyy muutoksillasi. Kesken olevat ratkaisijat aloittavat alusta.",
+      "helpHint": "Ratkaisijoille ilmaista. Pois päältä ei ole tarkistusta eikä paljastusta.",
+      "visible": "Vastaukset ja viestisi kulkevat sivun mukana kuten missä tahansa verkkoristikossa: sivun koodia lukeva voi löytää ne.",
+      "cost": "Julkaisu: {count, plural, one {# krediitti} other {# krediittiä}}",
+      "cancel": "Peruuta",
+      "confirm": "Julkaise",
+      "confirmAgain": "Julkaise uudelleen",
+      "notYours": "Tämä sivu julkaistiin toiselta laitteelta tai tililtä, joten sitä ei voi päivittää täältä. Jos julkaiset nyt, syntyy uusi sivu omalla linkillään."
+    },
+    "results": {
+      "title": "Tulokset",
+      "started": "Aloitettu",
+      "solved": "Ratkaistu",
+      "empty": "Kukaan ei ole vielä ratkaissut sitä. Jaa linkki!",
+      "earlier": "{count, plural, one {# ratkaisu} other {# ratkaisua}} aiemmista versioista",
+      "name": "Nimi",
+      "time": "Aika",
+      "anonymous": "Ei nimeä",
+      "helped": "avun kanssa",
+      "refresh": "Päivitä",
+      "loading": "Ladataan tuloksia…"
+    },
+    "play": {
+      "kind": "{format, select, scanword {Nuoliristikko} other {Sanaristikko}} · {count, plural, one {# sana} other {# sanaa}}",
+      "language": "kieli: {language}",
+      "start": "Ratko",
+      "continue": "Jatka",
+      "reopen": "Katso ratkaistu ruudukkosi",
+      "share": "Jaa",
+      "helpOn": "Tarkistus ja paljastus ovat tässä ristikossa ilmaisia.",
+      "helpOff": "Tässä ei ole tarkistusta eikä paljastusta: vain sinä ja vihjeet.",
+      "updated": "Ristikkoa on päivitetty sen jälkeen, kun aloitit, joten se alkaa alusta.",
+      "back": "Takaisin ristikon sivulle",
+      "gridLabel": "Tyhjä ruudukko, {width} × {height} ruutua",
+      "makeOwnTitle": "Tee oma ristikko",
+      "makeOwnText": "Omat sanasi, omat vihjeesi, mikä tahansa kieli. Tekeminen on ilmaista; tulosta tai jaa ristikko muutamassa minuutissa.",
+      "makeOwnCta": "Tee ristikko",
+      "messageTitle": "Viesti ristikon tekijältä",
+      "nameLabel": "Nimesi tekijän tuloksiin (vapaaehtoinen)",
+      "namePlaceholder": "Nimesi",
+      "nameSave": "Lisää nimeni",
+      "nameSaved": "Valmis: tekijä näkee nimesi ja aikasi.",
+      "shareText": "Osaatko ratkaista tämän ristikon?",
+      "shareTextTitled": "Osaatko ratkaista ristikon ”{title}”?"
+    },
+    "report": {
+      "open": "Ilmoita tästä ristikosta",
+      "title": "Mikä tässä ristikossa on vialla?",
+      "reasons": {
+        "spam": "Se on roskapostia tai mainontaa",
+        "personal": "Siinä paljastetaan jonkun henkilötietoja"
+      },
+      "thanks": "Kiitos! Katsomme asiaa."
+    },
+    "listing": {
+      "label": "Julkinen",
+      "hint": "Julkiset ristikot voivat näkyä galleriassa ja hakutuloksissa. Linkki toimii kummassakin tapauksessa.",
+      "signIn": "Haluatko sen julkisten ristikoiden galleriaan?",
+      "signInCta": "Kirjaudu sisään",
+      "listed": "Se on galleriassa.",
+      "galleryLink": "Katso galleria",
+      "unlisted": "Poistettu galleriasta ilmoitusten vuoksi. Linkki toimii edelleen.",
+      "verify": "Vahvista sähköpostiosoitteesi, niin ristikko voi päästä galleriaan.",
+      "words": "Galleriaan pääsevät ristikot, joissa on vähintään {min} sanaa.",
+      "reported": "Siitä on tehty ilmoitus, joten se odottaa, kunnes olemme katsoneet sen.",
+      "solves": "Se pääsee galleriaan, kun {min, plural, one {# ihminen on} other {# ihmistä on}} ratkaissut tämän version (tähän mennessä: {count})."
+    },
+    "gallery": {
+      "eyebrow": "Galleria",
+      "title": "Pelaajien tekemiä ristikoita",
+      "intro": "Työkalullamme tehtyjä julkisia ristikoita kaikilla kielillä. Valitse yksi ja ratkaise se selaimessa ilmaiseksi.",
+      "here": "Suomeksi",
+      "empty": "Suomenkielisiä julkisia ristikoita ei vielä ole. Tee sellainen, tee siitä julkinen, niin se voi olla ensimmäinen.",
+      "other": "Muilla kielillä",
+      "solves": "{count, plural, one {Ratkaistu # kerran} other {Ratkaistu # kertaa}}",
+      "cta": "Katso muiden tekemiä ristikoita"
+    },
+    "useCases": {
+      "title": "Ideoita alkuun",
+      "subtitle": "Sama ristikkotyökalu valmiiksi säädettynä luokalle, lapsille, lahjaksi tai uuden kielen opiskeluun, ja jokaisessa on malli, josta aloittaa.",
+      "sampleCta": "Aloita näillä sanoilla",
+      "sampleGridLabel": "Malliristikko: {title}",
+      "sampleScanwordNote": "Nuoliristikossa vihjeet ovat ruudukon sisällä: jokaisessa sävytetyssä ruudussa on vihje, ja sen nuoli osoittaa vastaukseen.",
+      "moreTitle": "Muita tapoja käyttää ristikkotyökalua",
+      "toMaker": "Avaa ristikkotyökalu"
+    }
+  },
+  "CustomUseCases": {
+    "teachers": {
+      "metaTitle": "Ristikkotyökalu opettajille: ilmainen, ratkaisusivu mukana",
+      "metaDescription": "Tee luokallesi sanastoristikko omasta sanalistastasi: tulostettava PDF ratkaisusivuineen ja sanapankkeineen tai linkki, jonka oppilaat ratkaisevat verkossa.",
+      "cardTitle": "Opettajille",
+      "cardText": "Viikon sanasto, tulostettava tehtävämoniste ja ratkaisusivu.",
+      "hero": {
+        "eyebrow": "Ristikkotyökalu opettajille",
+        "title": "Tee viikon sanoista <mark>luokan oma ristikko</mark>",
+        "subtitle": "Liitä sanastolistasi ja vihje jokaiselle sanalle, ja tulosta sitten tehtävämoniste ratkaisuineen tai lähetä linkki.",
+        "lede": "Alussa se on perinteinen sanaristikko, jossa ratkaisusivu ja sanapankki ovat päällä ja ratkaisijoiden tarkistus pois. Muuta mitä tahansa. Yhtä kätevä tukiopettajille, vanhemmille ja kaikille, jotka järjestävät tietovisan."
+      },
+      "sampleTitle": "Oppitunnille tehty ristikko",
+      "sampleText": "Kymmenen sanaa äidinkielen tunnin Kalevala-jaksosta opettajan kirjoittamin vihjein. Aloita niillä ja vaihda tilalle omasi.",
+      "whyTitle": "Miksi se toimii luokassa",
+      "why1Title": "Sinun sanasi, sinun vihjeesi",
+      "why1": "Oppilaat harjoittelevat juuri niitä sanoja, joita opetit, määriteltyinä niin kuin sinä ne selitit – ei satunnaista listaa.",
+      "why2Title": "Tulosta tai jaa",
+      "why2": "PDF, jossa on ruudukko, vihjeet, sanapankki ja ratkaisusivu, tai linkki, jonka jokainen oppilas ratkaisee puhelimella tai tietokoneella.",
+      "why3Title": "Mikä tahansa aine, mikä tahansa kieli",
+      "why3": "Luonnontieteen käsitteet, historian henkilöt, vieraan kielen sanasto: mikä tahansa kieli ja aakkosto käy, 5–50 sanaa.",
+      "faq1Question": "Voinko tulostaa ristikon ratkaisuineen?",
+      "faq1Answer": "Voit. PDF:ssä on ruudukko ja vihjeet oppilaille ja, kun ratkaisusivu on päällä (tällä sivulla se on), viimeisenä sivuna ratkaistu ruudukko. Tulostus maksaa 5 krediittiä; kuukauden 11 ilmaista krediittiä riittävät kahteen.",
+      "faq2Question": "Montako sanaa luokan ristikossa kannattaa olla?",
+      "faq2Answer": "10–20 sanaa sopii useimmille tunneille: tarpeeksi harjoitteluun ja tarpeeksi vähän, jotta ristikko valmistuu tunnin aikana. Työkaluun mahtuu 5–50 sanaa, ja pitkät sanat risteävät helpommin kuin lyhyet.",
+      "faq3Question": "Voivatko oppilaat ratkaista sen verkossa?",
+      "faq3Answer": "Voivat: julkaise se ja jaa linkki. Oppilaat ratkaisevat sen selaimessa ilman tiliä, ja näet heidän nimensä ja aikansa. Tarkistus ja paljastus ovat tällä sivulla aluksi pois päältä, jotta työ on oppilaiden omaa; voit kytkeä ne päälle.",
+      "faq4Question": "Voinko käyttää ristikkoa uudelleen ensi vuonna?",
+      "faq4Answer": "Ristikkosi tallentuvat kirjoittaessasi tähän selaimeen ja sisäänkirjautumisen jälkeen tilillesi. Avaa ristikko, vaihda muutama sana ja tulosta tai julkaise se uudelleen."
+    },
+    "kids": {
+      "metaTitle": "Ristikot lapsille: helppoja ristikoita omista sanoista",
+      "metaDescription": "Tee lapsille helppo ristikko sanoista, jotka he tuntevat: nimistä, lemmikeistä, lempieläimistä tai sanelusanoista. Ilmainen tehdä; tulosta tai pelaa puhelimella.",
+      "cardTitle": "Lapsille",
+      "cardText": "Helppoja ristikoita lapselle tutuista sanoista ja sanapankki avuksi.",
+      "hero": {
+        "eyebrow": "Ristikot lapsille",
+        "title": "Helppo ristikko <mark>tutuista sanoista</mark>",
+        "subtitle": "Kavereiden nimet, perheen lemmikki, viikon sanelusanat: kirjoita ne ja jokaiselle yksinkertainen vihje.",
+        "lede": "Alussa se on perinteinen sanaristikko, jossa sanapankki on päällä, jotta nuoret ratkaisijat voivat valita listasta, ja tarkistus ja paljastus ovat sallittuja. Myös helpoista ristikoista pitävät aikuiset ovat tervetulleita."
+      },
+      "sampleTitle": "Ristikko nuorille ratkaisijoille",
+      "sampleText": "Kymmenen kesäistä mökkisanaa vihjein, jotka lapsi osaa lukea. Käytä niitä sellaisenaan tai vaihda tilalle omasi.",
+      "whyTitle": "Miksi lapset pitävät siitä",
+      "why1Title": "Sanoja heidän omasta maailmastaan",
+      "why1": "Ristikko omasta perheestä, luokasta tai lempiasioista on paljon hauskempi kuin ristikko vieraista asioista.",
+      "why2Title": "Apua, kun sitä tarvitaan",
+      "why2": "Sanapankissa ovat kaikki vastaukset, ja jaetussa linkissä lapsi voi tarkistaa kirjaimen tai paljastaa sanan ilmaiseksi.",
+      "why3Title": "Paperilla tai tabletilla",
+      "why3": "Tulosta se automatkalle tai sateiseen iltapäivään, tai lähetä linkki pelattavaksi puhelimella tai tabletilla.",
+      "faq1Question": "Minkä ikäisille tämä sopii?",
+      "faq1Answer": "Jokaiselle lapselle, joka osaa lukea lyhyitä sanoja, suunnilleen kuusivuotiaasta alkaen. Käytä pienimmille lyhyitä, tuttuja sanoja ja yksinkertaisia vihjeitä, ja lisää pidempiä sanoja lapsen kasvaessa.",
+      "faq2Question": "Miten teen siitä helpomman?",
+      "faq2Answer": "Vähemmän sanoja (8–12), lyhyet vihjeet, sanapankki päällä sekä tarkistus ja paljastus sallittuina. Perinteinen sanaristikko on helpompi lukea kuin nuoliristikko.",
+      "faq3Question": "Tarvitsevatko lapset tilin pelatakseen?",
+      "faq3Answer": "Eivät. Kuka tahansa linkin saanut pelaa ristikkoa selaimessa ilmaiseksi ilman rekisteröitymistä.",
+      "faq4Question": "Voinko laittaa siihen lapseni nimen?",
+      "faq4Answer": "Voit, mutta vastaukset ja viestit voi lukea kuka tahansa, jolla on linkki, joten jätä sukunimet, osoitteet ja koulujen nimet pois ristikosta, jonka jaat."
+    },
+    "gifts": {
+      "metaTitle": "Syntymäpäiväristikko: henkilökohtainen ristikko lahjaksi",
+      "metaDescription": "Tee henkilökohtainen ristikko syntymäpäiville, hääpäivälle tai juhliin: täynnä muistoja ja sisäpiirin vitsejä, ja viesti, joka ilmestyy, kun ristikko on ratkaistu.",
+      "cardTitle": "Lahjoiksi ja juhliin",
+      "cardText": "Muistoja ja sisäpiirin vitsejä sekä viesti, joka näkyy, kun ristikko on ratkaistu.",
+      "hero": {
+        "eyebrow": "Ristikko lahjaksi",
+        "title": "Ristikko <mark>rakkaasta ihmisestä</mark>",
+        "subtitle": "Täytä se yhteisillä muistoilla, lempinimillä ja sisäpiirin vitseillä, ja jätä viesti, joka ilmestyy heti, kun ristikko on ratkaistu.",
+        "lede": "Syntymäpäiville, vuosipäiville, häihin, työkaverin läksiäisiin tai aarteenetsintään. Viestikenttä on auki alusta asti: kirjoita, mitä hän näkee lopussa."
+      },
+      "sampleTitle": "Syntymäpäiväristikko",
+      "sampleText": "Syntymäpäivän nuoliristikko, jonka viesti ohjaa ratkaisijan oikean lahjan luo. Aloita siitä ja muokkaa se omalle ihmisellesi sopivaksi.",
+      "whyTitle": "Miksi se on hyvä lahja",
+      "why1Title": "Vain hän voi ratkaista sen",
+      "why1": "Vihjeet kuten ”Missä tapasimme” tai ”Ensimmäinen autosi” tekevät ristikosta sellaisen, jota kukaan muu ei olisi voinut tehdä.",
+      "why2Title": "Yllätys lopussa",
+      "why2": "Viesti ilmestyy, kun viimeinen kirjain on paikallaan: onnittelu, arvoitus tai lahjan piilopaikka.",
+      "why3Title": "Paketoi tai lähetä",
+      "why3": "Tulosta se korttiin tai kehyksiin, tai lähetä linkki, jonka hän ratkaisee puhelimellaan, missä ikinä onkin.",
+      "faq1Question": "Voinko lisätä viestin, joka ilmestyy ratkaisun jälkeen?",
+      "faq1Answer": "Voit: kirjoita se kohtaan ”Viesti ratkaisun jälkeen”. Se ilmestyy jaetulle sivulle, kun ristikko on valmis. Viesti kulkee sivun mukana, joten se ei ole salaisuus kenellekään, joka lukee sivun koodia.",
+      "faq2Question": "Millaiset vihjeet sopivat henkilökohtaiseen ristikkoon?",
+      "faq2Answer": "Hetket, jotka vain te kaksi tiedätte: paikat, lempinimet, lempiruoka, lemmikin nimi. Sekoita joukkoon muutama helppo, jotta ratkaisija pääsee vauhtiin.",
+      "faq3Question": "Voinko tulostaa sen korttiin?",
+      "faq3Answer": "Voit, PDF:nä, jossa on ruudukko ja vihjeet sekä halutessasi ratkaisusivu. Tulostus maksaa 5 krediittiä; kuukauden ilmaiset krediitit riittävät kahteen tulostukseen tai linkkiin.",
+      "faq4Question": "Voiko porukka ratkaista sen juhlissa?",
+      "faq4Answer": "Jaa linkki, niin jokainen pelaa omalla puhelimellaan, ja näet, kuka ehti valmiiksi ja kuinka nopeasti. Tai tulosta kopioita ja kilpailkaa paperilla."
+    },
+    "learners": {
+      "metaTitle": "Sanastoristikot kielen opiskeluun – tee oma ristikko",
+      "metaDescription": "Tee sanastoristikko opiskelemallasi kielellä: vastaukset englanniksi, ruotsiksi, espanjaksi tai millä tahansa kielellä, vihjeet suomeksi. Ilmainen tehdä.",
+      "cardTitle": "Kielenopiskelijoille",
+      "cardText": "Uusia sanoja opiskelemallasi kielellä, vihjeet omalla kielelläsi.",
+      "hero": {
+        "eyebrow": "Sanastoristikot",
+        "title": "Opi uusia sanoja <mark>itse tekemälläsi ristikolla</mark>",
+        "subtitle": "Vastaukset opiskelemallasi kielellä, vihjeet omallasi tai samalla kielellä. Mikä tahansa kieli ja aakkosto käy.",
+        "lede": "Valitse ensin ristikon kieli: se voi olla mikä tahansa kieli, ei vain sivuston kieliä. Sanapankki sekä tarkistus ja paljastus ovat alussa päällä, joten jokainen virhe muuttuu harjoitukseksi. Opiskelijoille, opettajille ja itseopiskelijoille."
+      },
+      "sampleTitle": "Sanastoristikko",
+      "sampleText": "Kymmenen englanninkielistä ruokasanaa suomenkielisin vihjein. Aloita niillä tai vaihda tilalle oman kurssisi sanat.",
+      "whyTitle": "Miksi sanat jäävät mieleen",
+      "why1Title": "Muistamista, ei pelkkää tunnistamista",
+      "why1": "Kun kirjoitat sanan kirjain kirjaimelta sen merkityksen perusteella, kirjoitusasu painuu mieleen paljon paremmin kuin listasta rastittamalla.",
+      "why2Title": "Mikä tahansa kieli, mikä tahansa aakkosto",
+      "why2": "Tarkkeet, kyrillinen kirjaimisto, arabialainen kirjoitus, devanagari, japanin kana: kirjaimet lasketaan niin kuin kieli ne kirjoittaa.",
+      "why3Title": "Vaihda ristikoita parin kanssa",
+      "why3": "Tee ristikko luokkatoverille tai tandemkaverille ja ratkaise hänen ristikkonsa. Jaa se linkillä.",
+      "faq1Question": "Voivatko vihjeet olla eri kielellä kuin vastaukset?",
+      "faq1Answer": "Voivat. Vastausten on oltava ristikon kielellä; vihjeet voivat olla millä kielellä tahansa. Kääntäminen omasta kielestä uuteen on klassinen harjoitus.",
+      "faq2Question": "Millä kielillä voin tehdä ristikon?",
+      "faq2Answer": "Millä tahansa. Sivuston {languageCount} kielellä on käytössä niiden omat oikeinkirjoitussäännöt, ja mikä tahansa muu kieli jaetaan kirjaimiin niin kuin se kirjoitetaan. Valitse kieli kohdasta ”Ristikon kieli”.",
+      "faq3Question": "Miten kirjoitan kirjaimia, joita näppäimistössäni ei ole?",
+      "faq3Answer": "Lisää puhelimeesi tai tietokoneeseesi kyseisen kielen näppäimistö. Kun ratkaiset jaettua ristikkoa kielellä, jolle sivustolla ei ole omaa näppäimistöä, kenttä avaa laitteesi oman näppäimistön.",
+      "faq4Question": "Mitä sanastoristikkoon kannattaa laittaa?",
+      "faq4Answer": "Yhden oppitunnin tai teeman sanoja, 10–20 kappaletta, kukin yksittäinen sana ilman välilyöntejä. Sekoita pituuksia: pitkät sanat risteävät helpommin."
+    }
+  },
+  "MakeModes": {
+    "label": "Miten ristikko tehdään",
+    "ai": "Tekoäly valitsee sanat",
+    "own": "Käytä omia sanojani"
+  }
+}

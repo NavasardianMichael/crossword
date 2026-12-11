@@ -61,7 +61,7 @@
   },
   "Seo": {
     "homeTitle": "Új keresztrejtvény és skandináv, ingyen | Keresztrejtvény AI",
-    "homeDescription": "Fejts új keresztrejtvényt és skandináv rejtvényt online, 33 nyelven. Válassz témát és nehézséget, az AI mindig friss meghatározást ír. Havonta ingyenes kredit.",
+    "homeDescription": "Fejts új keresztrejtvényt és skandináv rejtvényt online, {languageCount} nyelven. Válassz témát és nehézséget, az AI mindig friss meghatározást ír. Havonta ingyenes kredit.",
     "keywords": "keresztrejtvény, magyar keresztrejtvény, keresztrejtvény készítése, keresztrejtvény online ingyen, skandináv rejtvény, keresztrejtvény állatok, keresztrejtvény étel, keresztrejtvény földrajz, keresztrejtvény történelem, keresztrejtvény tudomány, keresztrejtvény sport",
     "crosswordTitle": "Keresztrejtvények online, ingyen kipróbálható",
     "crosswordDescription": "Fejts online keresztrejtvényt, amelyet az AI ír: számozott meghatározások vízszintesen és függőlegesen, 12 téma, három nehézség. Havonta az első ingyenes.",
@@ -250,7 +250,7 @@
     "faq2Question": "Ugyanazokat a szavakat látom újra?",
     "faq2Answer": "Nem. Az eszköz listát vezet a már mutatott szavakról, és kihagyja őket az új rejtvényekből. Ha törlöd a webhely adatait, a lista elölről kezdődik. Ha be vagy jelentkezve, a fiókod is vezeti ezt a listát, minden eszközödön.",
     "faq3Question": "Milyen nyelveken lehet fejteni?",
-    "faq3Answer": "Harminchárom nyelven, mindegyik a saját szókincsével, a beszélőinek írva, soha nem egy másik nyelvről fordítva: angol, spanyol, portugál, francia, német, olasz, holland, lengyel, cseh, svéd, román, magyar, indonéz, maláj, filippínó, vietnámi, szuahéli, orosz, ukrán, görög, arab, perzsa, urdu, héber, hindi, maráthi, bengáli, tamil, thai, japán, koreai, kínai és örmény.",
+    "faq3Answer": "{languageCount} nyelven, mindegyik a saját szókincsével, a beszélőinek írva, soha nem egy másik nyelvről fordítva: {languageList}.",
     "faq4Question": "Mi a különbség a keresztrejtvény és a skandináv között?",
     "faq4Answer": "A keresztrejtvény számozott meghatározásokat sorol a rács mellé, vízszintesen és függőlegesen. A skandináv minden meghatározást egy mezőbe nyomtat, nyíllal a megfejtés felé.",
     "faq5Question": "Lehet offline fejteni?",
@@ -334,7 +334,7 @@
     "aboutTitle": "A napi keresztrejtvényről",
     "about1": "Minden nap 00:00-kor (UTC) új keresztrejtvény jelenik meg itt: közepes méretű rács számozott vízszintes és függőleges meghatározásokkal, amelyeket eleve magyarul írtak, nem fordítottak. Aki aznap megnyitja, ugyanazt a rejtvényt kapja.",
     "about2": "Ingyenes, és nem kell hozzá fiók. Az előrehaladásod ezen az eszközön mentődik, így bármikor abbahagyhatod, és később folytathatod, a napról napra fejtés pedig sorozatot épít. Amint új nap kezdődik, a tegnapi megfejtések lejjebb jelennek meg ezen az oldalon.",
-    "about3": "A napi keresztrejtvény 33 nyelven készül, mindegyiknek saját szavaival és meghatározásaival. A szavak külön készletből származnak, ezért más rejtvényekben ritkán bukkannak fel.",
+    "about3": "A napi keresztrejtvény {languageCount} nyelven készül, mindegyiknek saját szavaival és meghatározásaival. A szavak külön készletből származnak, ezért más rejtvényekben ritkán bukkannak fel.",
     "makeOwnTitle": "Kérsz még egyet?",
     "makeOwnText": "Készíts saját keresztrejtvényt kedvenc témádban, az állatoktól a történelemig, a választott méretben és nehézségben.",
     "makeOwnCta": "Keresztrejtvény készítése",
@@ -623,7 +623,7 @@
         "items": [
           {
             "question": "Mi az a Keresztrejtvény AI?",
-            "answer": "A Keresztrejtvény AI egy weboldal, amely keresztrejtvényeket és skandináv rejtvényeket generál harminchárom nyelven. Egy AI modell írja a szavakat és a meghatározásokat anyanyelvi szinten mindegyik nyelven, a kód építi fel a rácsot, és minden eszköz csak olyan szavakat kap, amiket még nem látott."
+            "answer": "A Keresztrejtvény AI egy weboldal, amely keresztrejtvényeket és skandináv rejtvényeket generál {languageCount} nyelven. Egy AI modell írja a szavakat és a meghatározásokat anyanyelvi szinten mindegyik nyelven, a kód építi fel a rácsot, és minden eszköz csak olyan szavakat kap, amiket még nem látott."
           },
           {
             "question": "Ingyenes a Keresztrejtvény AI?",
@@ -1310,7 +1310,7 @@
       "faq1Question": "Lehetnek a meghatározások más nyelven, mint a megfejtések?",
       "faq1Answer": "Igen. A megfejtéseknek a rejtvény nyelvén kell lenniük, a meghatározások bármilyen nyelven lehetnek. A saját nyelvedről az új nyelvre fordítás klasszikus gyakorlat.",
       "faq2Question": "Milyen nyelven készíthetek keresztrejtvényt?",
-      "faq2Answer": "Bármilyenen. Az oldal 33 nyelve megtartja a helyesírási szabályait, minden más nyelv pedig úgy bomlik betűkre, ahogy írják. „A rejtvény nyelve” alatt választhatod ki.",
+      "faq2Answer": "Bármilyenen. Az oldal {languageCount} nyelve megtartja a helyesírási szabályait, minden más nyelv pedig úgy bomlik betűkre, ahogy írják. „A rejtvény nyelve” alatt választhatod ki.",
       "faq3Question": "Hogyan írjak be olyan betűket, amelyek nincsenek a billentyűzetemen?",
       "faq3Answer": "Adj hozzá egy billentyűzetet az adott nyelvhez a telefonodon vagy a számítógépeden. Ha olyan nyelvű megosztott rejtvényt fejtesz, amelyhez az oldalnak nincs billentyűzete, egy mező megnyitja az eszközöd saját billentyűzetét.",
       "faq4Question": "Mi kerüljön egy szókincs-keresztrejtvénybe?",

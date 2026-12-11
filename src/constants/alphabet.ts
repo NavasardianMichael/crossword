@@ -6,7 +6,8 @@ import { isLocale, type Locale } from './puzzle'
  *
  * - Russian folds `ё` into `е`. Armenian `ու` is two code points and one cell; `և` stays `և`.
  * - Latin crosswords that ignore accents (Spanish `ñ` kept, German `äöü` kept, `ß` written `ss`)
- *   fold the marks. Polish, Czech, Hungarian, Romanian, Swedish and Vietnamese keep theirs.
+ *   fold the marks. Polish, Czech, Hungarian, Romanian, Swedish, Finnish and Vietnamese keep theirs;
+ *   Danish and Norwegian keep `æøå` and fold any other accent.
  * - Dutch `ij` is one cell. Greek tonos is dropped and final `ς` is `σ`.
  * - Hindi, Marathi, Bengali, Tamil and Thai cells are Unicode grapheme clusters, so a vowel
  *   sign shares its consonant's cell. Chinese is one Han character per cell; Korean is one
@@ -59,6 +60,9 @@ export const ALPHABETS: Record<Locale, readonly string[]> = {
   ta: LETTERS('அஆஇஈஉஊஎஏஐஒஓஔகஙசஜஞடணதநபமயரலவழளறனஷஸஹ'),
   sw: LETTERS('abcdefghijklmnopqrstuvwxyz'),
   mr: LETTERS('अआइईउऊएऐओऔऋॲऑकखगघङचछजझञटठडढणतथदधनपफबभमयरलवशषसहळ'),
+  fi: LETTERS('abcdefghijklmnopqrstuvwxyzåäö'),
+  da: LETTERS('abcdefghijklmnopqrstuvwxyzæøå'),
+  nb: LETTERS('abcdefghijklmnopqrstuvwxyzæøå'),
 }
 
 /**
@@ -113,6 +117,9 @@ const TOKENS: Record<Locale, ReadonlySet<string>> = {
   th: new Set(ALPHABETS.th),
   ta: new Set(ALPHABETS.ta),
   sw: new Set(ALPHABETS.sw),
+  fi: new Set(ALPHABETS.fi),
+  da: new Set(ALPHABETS.da),
+  nb: new Set(ALPHABETS.nb),
 }
 
 /**
@@ -171,6 +178,9 @@ const CLUE_PIECES: Record<Locale, readonly CluePiece[]> = {
   th: ['thai'],
   ta: ['tamil'],
   sw: ['latin'],
+  fi: ['latin'],
+  da: ['latin'],
+  nb: ['latin'],
 }
 
 const characterClass = (pieces: readonly CluePiece[]): RegExp =>
@@ -211,6 +221,9 @@ export const SCRIPTS: Record<Locale, RegExp> = {
   th: characterClass(CLUE_PIECES.th),
   ta: characterClass(CLUE_PIECES.ta),
   sw: characterClass(CLUE_PIECES.sw),
+  fi: characterClass(CLUE_PIECES.fi),
+  da: characterClass(CLUE_PIECES.da),
+  nb: characterClass(CLUE_PIECES.nb),
 }
 
 const ALL_PIECES = Object.keys(CLUE_PIECE) as CluePiece[]
@@ -250,6 +263,9 @@ export const CLUE_FOREIGN: Record<Locale, RegExp> = {
   th: characterClass(ALL_PIECES.filter((piece) => !CLUE_PIECES.th.includes(piece))),
   ta: characterClass(ALL_PIECES.filter((piece) => !CLUE_PIECES.ta.includes(piece))),
   sw: characterClass(ALL_PIECES.filter((piece) => !CLUE_PIECES.sw.includes(piece))),
+  fi: characterClass(ALL_PIECES.filter((piece) => !CLUE_PIECES.fi.includes(piece))),
+  da: characterClass(ALL_PIECES.filter((piece) => !CLUE_PIECES.da.includes(piece))),
+  nb: characterClass(ALL_PIECES.filter((piece) => !CLUE_PIECES.nb.includes(piece))),
 }
 
 /**
@@ -320,6 +336,9 @@ const GREEK_TONE: Record<string, string> = {
   ώ: 'ω',
 }
 
+/** Danish and Norwegian keep `æ ø å`; an accent elsewhere (allé, idé, fôr) is printed as the plain letter. */
+const NORDIC_ACCENTS: Record<string, string> = { é: 'e', è: 'e', ê: 'e', ó: 'o', ò: 'o', ô: 'o', à: 'a', á: 'a', ü: 'u' }
+
 const ALEF: Record<string, string> = { أ: 'ا', إ: 'ا', آ: 'ا', ٱ: 'ا', ؤ: 'و', ئ: 'ي' }
 
 const CHO = LETTERS('ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ')
@@ -366,6 +385,7 @@ const foldWord = (word: string, locale: Locale): string => {
   if (locale === 'uk') word = word.replace(/['’ʼ]/g, '')
   if (locale === 'el') word = mapChars(word, GREEK_TONE).replaceAll('ς', 'σ')
   if (locale === 'ro') word = word.replaceAll('ş', 'ș').replaceAll('ţ', 'ț')
+  if (locale === 'da' || locale === 'nb') word = mapChars(word, NORDIC_ACCENTS)
   if (locale === 'ar' || locale === 'fa' || locale === 'ur') {
     word = mapChars(word.replace(/[\u064B-\u065F\u0670\u0640]/g, ''), ALEF)
     if (locale === 'fa') word = mapChars(word, { ي: 'ی', ك: 'ک', ى: 'ی', ة: 'ه' })
@@ -534,7 +554,7 @@ export const compositionOpen = (token: string, locale: Locale): boolean =>
 
 /**
  * A custom puzzle's language (`docs/CUSTOM_PLAN.md`) is any BCP-47 tag. A tag whose language is
- * one of the 33 locales follows that locale's exact rules (`pt-BR` → `pt`). Any other tag is split
+ * one of the site's locales follows that locale's exact rules (`pt-BR` → `pt`). Any other tag is split
  * into grapheme cells by `Intl.Segmenter` and keeps every mark — its rules are unknown here, and a
  * tone or a diacritic may be a letter of its own — dropping only invisibles.
  */

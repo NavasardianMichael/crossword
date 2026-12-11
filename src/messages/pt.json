@@ -61,7 +61,7 @@
   },
   "Seo": {
     "homeTitle": "Palavras cruzadas novas e grátis | Palavras Cruzadas IA",
-    "homeDescription": "Jogue palavras cruzadas e autodefinidos online em 33 idiomas. Escolha tema e dificuldade, e a IA escreve dicas novas toda vez. Créditos grátis todo mês.",
+    "homeDescription": "Jogue palavras cruzadas e autodefinidos online em {languageCount} idiomas. Escolha tema e dificuldade, e a IA escreve dicas novas toda vez. Créditos grátis todo mês.",
     "keywords": "palavras cruzadas, fazer palavras cruzadas, criar palavras cruzadas, palavras cruzadas online, palavras cruzadas grátis, gerador de palavras cruzadas, autodefinido, palavras cruzadas suecas, palavras cruzadas de animais, palavras cruzadas de comida, palavras cruzadas de geografia, palavras cruzadas de história, palavras cruzadas de ciência, palavras cruzadas de esporte",
     "crosswordTitle": "Palavras cruzadas online, grátis para testar",
     "crosswordDescription": "Resolva palavras cruzadas online feitas por IA: dicas numeradas na horizontal e na vertical, 12 temas e três níveis. A primeira grade de cada mês é grátis.",
@@ -250,7 +250,7 @@
     "faq2Question": "Vou ver as mesmas palavras de novo?",
     "faq2Answer": "Não. Seu aparelho guarda a lista das palavras que já mostrou e deixa elas de fora de cada grade nova. Se você limpar os dados do site no navegador, a lista começa do zero. Se você entrar na sua conta, ela também guarda essa lista, em todos os seus aparelhos.",
     "faq3Question": "Em quais idiomas posso jogar?",
-    "faq3Answer": "Em trinta e três idiomas, cada um com o próprio vocabulário escrito para quem fala essa língua, nunca traduzido de outra: inglês, espanhol, português, francês, alemão, italiano, neerlandês, polonês, tcheco, sueco, romeno, húngaro, indonésio, malaio, filipino, vietnamita, suaíli, russo, ucraniano, grego, árabe, persa, urdu, hebraico, hindi, marata, bengali, tâmil, tailandês, japonês, coreano, chinês e armênio.",
+    "faq3Answer": "Em {languageCount} idiomas, cada um com o próprio vocabulário escrito para quem fala essa língua, nunca traduzido de outra: {languageList}.",
     "faq4Question": "Qual é a diferença entre palavras cruzadas e autodefinido?",
     "faq4Answer": "Nas palavras cruzadas, as dicas numeradas ficam ao lado da grade, na horizontal e na vertical. No autodefinido, cada dica está dentro de uma casa, com uma seta mostrando onde a resposta entra. É o formato das palavras cruzadas suecas.",
     "faq5Question": "Posso jogar offline?",
@@ -334,7 +334,7 @@
     "aboutTitle": "Sobre as palavras cruzadas do dia",
     "about1": "Todo dia, às 00:00 UTC, aparece nesta página um novo jogo de palavras cruzadas clássico: uma grade de tamanho médio com dicas numeradas na horizontal e na vertical, escritas direto em português, não traduzidas. Quem abre o jogo nesse dia recebe o mesmo desafio.",
     "about2": "É grátis e não precisa de conta. Seu progresso fica salvo neste dispositivo, então você pode parar e voltar depois, e resolver dia após dia forma uma sequência. Quando começa um novo dia, as respostas de ontem aparecem mais abaixo nesta página.",
-    "about3": "As palavras cruzadas do dia saem em 33 idiomas, cada um com suas próprias palavras e dicas. As palavras de cada dia vêm de uma reserva separada, por isso quase não aparecem em outros jogos.",
+    "about3": "As palavras cruzadas do dia saem em {languageCount} idiomas, cada um com suas próprias palavras e dicas. As palavras de cada dia vêm de uma reserva separada, por isso quase não aparecem em outros jogos.",
     "makeOwnTitle": "Quer mais um jogo?",
     "makeOwnText": "Crie suas próprias palavras cruzadas sobre o tema que preferir, de animais a história, no tamanho e na dificuldade que escolher.",
     "makeOwnCta": "Criar palavras cruzadas",
@@ -624,7 +624,7 @@
         "items": [
           {
             "question": "O que é o Palavras Cruzadas IA?",
-            "answer": "O Palavras Cruzadas IA é um site que gera palavras cruzadas e diretas em trinta e três idiomas. Um modelo de IA escreve as palavras e dicas nativamente em cada idioma, o código monta a grade, e cada dispositivo só recebe palavras que ainda não viu."
+            "answer": "O Palavras Cruzadas IA é um site que gera palavras cruzadas e diretas em {languageCount} idiomas. Um modelo de IA escreve as palavras e dicas nativamente em cada idioma, o código monta a grade, e cada dispositivo só recebe palavras que ainda não viu."
           },
           {
             "question": "O Palavras Cruzadas IA é gratuito?",
@@ -1311,7 +1311,7 @@
       "faq1Question": "As dicas podem estar em outro idioma que não o das respostas?",
       "faq1Answer": "Sim. As respostas precisam estar no idioma da grade; as dicas podem estar em qualquer idioma. Traduzir do seu idioma para o novo é um exercício clássico.",
       "faq2Question": "Em que idiomas posso montar palavras cruzadas?",
-      "faq2Answer": "Em qualquer um. Os 33 idiomas do site mantêm as próprias regras de escrita, e qualquer outro idioma é dividido em letras do jeito que se escreve. Escolha em «Idioma da grade».",
+      "faq2Answer": "Em qualquer um. Os {languageCount} idiomas do site mantêm as próprias regras de escrita, e qualquer outro idioma é dividido em letras do jeito que se escreve. Escolha em «Idioma da grade».",
       "faq3Question": "Como digito letras que meu teclado não tem?",
       "faq3Answer": "Adicione um teclado desse idioma no celular ou no computador. Ao resolver uma grade compartilhada num idioma que não tem teclado no site, um campo abre o teclado do seu próprio aparelho.",
       "faq4Question": "O que colocar em cruzadas de vocabulário?",

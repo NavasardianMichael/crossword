@@ -1,4 +1,6 @@
 import { getTranslations } from 'next-intl/server'
+import { currentLocale } from '@i18n/metadata'
+import { languageValues } from '@helpers/siteLanguages'
 import { faqSchema } from '@linkedDataSchema/index'
 import { JsonLd } from '@components/seo/JsonLd'
 import { FaqAccordion } from './FaqAccordion'
@@ -9,9 +11,10 @@ import { FaqAccordion } from './FaqAccordion'
  */
 export const FaqSection = async ({ namespace, count }: { namespace: string; count: number }) => {
   const t = await getTranslations(namespace)
+  const values = languageValues(await currentLocale())
   const items = Array.from({ length: count }, (_, index) => ({
     question: t(`faq${index + 1}Question`),
-    answer: t(`faq${index + 1}Answer`),
+    answer: t(`faq${index + 1}Answer`, values),
   }))
 
   return (

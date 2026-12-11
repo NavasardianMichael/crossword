@@ -72,7 +72,7 @@ const sticker = (stamp: number) => STICKERS[Math.abs(stamp) % STICKERS.length]!
 /**
  * Static TrueType instances (OFL), in `public/fonts/pdf/`: Rubik and Nunito for Latin and
  * Cyrillic, and a Noto cut per other script (`scripts/pdf-fonts.py`) — the custom maker's
- * languages beyond the 33 included, each fetched only by a sheet with text in it. Chinese,
+ * languages beyond the site's languages included, each fetched only by a sheet with text in it. Chinese,
  * Japanese and Korean are megabytes each, so they come in one weight that serves every face.
  */
 const BASE_FONT_FILES = { display: 'rubik-bold', body: 'nunito-regular', bodyBold: 'nunito-bold' } as const
@@ -245,7 +245,7 @@ export const buildPuzzlePdf = async (input: PdfInput, fonts: PdfFonts): Promise<
   // pdf-lib draws no GPOS offsets, and Noto Sans Arabic's `ccmp` splits letters into a dotless
   // body plus dots placed by offset (final ي would lose its dots); without it the letters stay whole.
   // The same unused offsets crash fontkit on some cuts (Gurmukhi and Malayalam marks: an anchor
-  // with no coordinates), so the custom maker's scripts beyond the 33 shape without them.
+  // with no coordinates), so the custom maker's scripts beyond the site's languages shape without them.
   const POSITIONING_OFF = { ...LIGATURES_OFF, abvm: false, blwm: false, mark: false, mkmk: false, dist: false }
   const FEATURES: Partial<Record<PdfScript, Record<string, boolean>>> = {
     arabic: { ...LIGATURES_OFF, ccmp: false },

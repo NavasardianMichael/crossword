@@ -61,7 +61,7 @@
   },
   "Seo": {
     "homeTitle": "Crucigramas y autodefinidos gratis y nuevos | Crucigramas IA",
-    "homeDescription": "Juega crucigramas y autodefinidos online en 33 idiomas. Elige tema y dificultad, y la IA escribe definiciones nuevas cada vez. Créditos gratis cada mes.",
+    "homeDescription": "Juega crucigramas y autodefinidos online en {languageCount} idiomas. Elige tema y dificultad, y la IA escribe definiciones nuevas cada vez. Créditos gratis cada mes.",
     "keywords": "crucigrama, crucigramas, hacer un crucigrama, hacer crucigramas, crear un crucigrama, crear crucigrama, crucigrama online, crucigrama gratis, generador de crucigramas, autodefinido, crucigrama de animales, crucigrama de comida, crucigrama de geografía, crucigrama de historia, crucigrama de ciencia, crucigrama de deportes",
     "crosswordTitle": "Crucigramas online para resolver: pruébalos gratis",
     "crosswordDescription": "Resuelve crucigramas online escritos por IA: definiciones numeradas en horizontal y vertical, 12 temas y tres niveles. El primero de cada mes es gratis.",
@@ -250,7 +250,7 @@
     "faq2Question": "¿Voy a ver las mismas palabras otra vez?",
     "faq2Answer": "No. Tu dispositivo guarda la lista de palabras que ya te mostró y las deja fuera de cada crucigrama nuevo. Si borras los datos del sitio en el navegador, la lista empieza de cero. Si inicias sesión, tu cuenta también guarda esa lista, en todos tus dispositivos.",
     "faq3Question": "¿En qué idiomas puedo jugar?",
-    "faq3Answer": "En treinta y tres idiomas, cada uno con su propio vocabulario escrito para quienes lo hablan, nunca traducido de otro: inglés, español, portugués, francés, alemán, italiano, neerlandés, polaco, checo, sueco, rumano, húngaro, indonesio, malayo, filipino, vietnamita, suajili, ruso, ucraniano, griego, árabe, persa, urdu, hebreo, hindi, maratí, bengalí, tamil, tailandés, japonés, coreano, chino y armenio.",
+    "faq3Answer": "En {languageCount} idiomas, cada uno con su propio vocabulario escrito para quienes lo hablan, nunca traducido de otro: {languageList}.",
     "faq4Question": "¿En qué se diferencia un crucigrama de un autodefinido?",
     "faq4Answer": "El crucigrama pone las definiciones numeradas junto a la cuadrícula, en horizontal y vertical. El autodefinido imprime cada definición dentro de una casilla, con una flecha que indica dónde va la respuesta.",
     "faq5Question": "¿Puedo jugar sin conexión?",
@@ -334,7 +334,7 @@
     "aboutTitle": "Sobre el crucigrama del día",
     "about1": "Cada día a las 00:00 UTC aparece en esta página un crucigrama clásico nuevo: una cuadrícula de tamaño medio con definiciones numeradas en horizontal y vertical, escritas directamente en español, no traducidas. Quien lo abre ese día recibe el mismo pasatiempo.",
     "about2": "Es gratis y no hace falta cuenta. Tu progreso se guarda en este dispositivo, así que puedes dejarlo y retomarlo más tarde, y si lo resuelves día tras día se forma una racha. Cuando empieza un nuevo día, las respuestas de ayer aparecen más abajo en esta página.",
-    "about3": "El crucigrama del día sale en 33 idiomas, cada uno con sus propias palabras y definiciones. Las palabras de cada día salen de una reserva aparte, por eso casi nunca aparecen en otros crucigramas.",
+    "about3": "El crucigrama del día sale en {languageCount} idiomas, cada uno con sus propias palabras y definiciones. Las palabras de cada día salen de una reserva aparte, por eso casi nunca aparecen en otros crucigramas.",
     "makeOwnTitle": "¿Quieres más?",
     "makeOwnText": "Crea tu propio crucigrama sobre el tema que prefieras, de los animales a la historia, con el tamaño y la dificultad que elijas.",
     "makeOwnCta": "Crear un crucigrama",
@@ -624,7 +624,7 @@
         "items": [
           {
             "question": "¿Qué es Crucigramas IA?",
-            "answer": "Crucigramas IA es una web que genera crucigramas y autodefinidos en 33 idiomas. Un modelo de IA escribe las palabras y las pistas de forma nativa en cada idioma, el código genera la cuadrícula y cada dispositivo recibe solo palabras que no ha visto antes."
+            "answer": "Crucigramas IA es una web que genera crucigramas y autodefinidos en {languageCount} idiomas. Un modelo de IA escribe las palabras y las pistas de forma nativa en cada idioma, el código genera la cuadrícula y cada dispositivo recibe solo palabras que no ha visto antes."
           },
           {
             "question": "¿Crucigramas IA es gratis?",
@@ -1311,7 +1311,7 @@
       "faq1Question": "¿Pueden ir las definiciones en otro idioma que las respuestas?",
       "faq1Answer": "Sí. Las respuestas tienen que estar en el idioma del crucigrama; las definiciones pueden ir en cualquier idioma. Traducir de tu idioma al nuevo es un ejercicio clásico.",
       "faq2Question": "¿En qué idiomas puedo hacer un crucigrama?",
-      "faq2Answer": "En cualquiera. Los 33 idiomas del sitio mantienen sus reglas de escritura, y cualquier otro idioma se divide en letras tal como se escribe. Elígelo en «Idioma del crucigrama».",
+      "faq2Answer": "En cualquiera. Los {languageCount} idiomas del sitio mantienen sus reglas de escritura, y cualquier otro idioma se divide en letras tal como se escribe. Elígelo en «Idioma del crucigrama».",
       "faq3Question": "¿Cómo escribo letras que mi teclado no tiene?",
       "faq3Answer": "Añade un teclado de ese idioma en tu móvil u ordenador. Cuando resuelves un crucigrama compartido en un idioma para el que el sitio no tiene teclado, un campo abre el teclado de tu propio dispositivo.",
       "faq4Question": "¿Qué palabras poner en un crucigrama de vocabulario?",

@@ -12,7 +12,7 @@
 /**
  * The languages puzzles are written in. Each has its own word pool, never translated.
  * `en`, `ru` and `hy` stay first: English is the default, and the other two were here from the start.
- * Marathi (`mr`) stands in for Turkish. `zh` is Simplified Chinese.
+ * Marathi (`mr`) stands in for Turkish. `zh` is Simplified Chinese; `nb` is Norwegian Bokmål.
  */
 export const LOCALES = [
   'en',
@@ -48,6 +48,9 @@ export const LOCALES = [
   'th',
   'ta',
   'sw',
+  'fi',
+  'da',
+  'nb',
 ] as const
 export type Locale = (typeof LOCALES)[number]
 

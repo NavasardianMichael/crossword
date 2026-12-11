@@ -61,7 +61,7 @@
   },
   "Seo": {
     "homeTitle": "Cuvinte încrucișate și rebusuri gratis, mereu noi | Rebus AI",
-    "homeDescription": "Rezolvă online cuvinte încrucișate și rebusuri scandinave noi, în 33 de limbi. Alegi tema și dificultatea, iar AI scrie definiții noi. Credite gratuite lunar.",
+    "homeDescription": "Rezolvă online cuvinte încrucișate și rebusuri scandinave noi, în {languageCount, plural, one {# limbă} few {# limbi} other {# de limbi}}. Alegi tema și dificultatea, iar AI scrie definiții noi. Credite gratuite lunar.",
     "keywords": "cuvinte încrucișate, rebus, fă un rebus, rebus în română, cuvinte încrucișate online, rebus scandinav, rebus animale, rebus mâncare, rebus geografie, rebus istorie, rebus știință, rebus sport",
     "crosswordTitle": "Cuvinte încrucișate online, gratuit de încercat",
     "crosswordDescription": "Joacă cuvinte încrucișate online, scrise de AI: definiții numerotate pe orizontală și verticală, 12 teme, trei niveluri. Primul careu al lunii e gratuit.",
@@ -250,7 +250,7 @@
     "faq2Question": "O să văd aceleași cuvinte?",
     "faq2Answer": "Nu. Aparatul ține o listă a cuvintelor arătate și le lasă afară din fiecare careu nou. Dacă ștergi datele site-ului, lista o ia de la capăt. Dacă ești în cont, lista o ține și contul tău, pe orice aparat.",
     "faq3Question": "În ce limbi pot juca?",
-    "faq3Answer": "În treizeci și trei de limbi, fiecare cu propriile cuvinte, scrise pentru vorbitorii ei, niciodată traduse: engleză, spaniolă, portugheză, franceză, germană, italiană, neerlandeză, poloneză, cehă, suedeză, română, maghiară, indoneziană, malaeză, filipineză, vietnameză, swahili, rusă, ucraineană, greacă, arabă, persană, urdu, ebraică, hindi, marathi, bengaleză, tamilă, thailandeză, japoneză, coreeană, chineză și armeană.",
+    "faq3Answer": "În {languageCount, plural, one {# limbă} few {# limbi} other {# de limbi}}, fiecare cu propriile cuvinte, scrise pentru vorbitorii ei, niciodată traduse: {languageList}.",
     "faq4Question": "Care e diferența dintre cuvintele încrucișate și rebusul scandinav?",
     "faq4Answer": "La cuvintele încrucișate, definițiile numerotate stau lângă careu, pe orizontală și pe verticală. La rebusul scandinav, fiecare definiție e înscrisă într-o căsuță, cu o săgeată spre răspuns.",
     "faq5Question": "Pot juca offline?",
@@ -334,7 +334,7 @@
     "aboutTitle": "Despre cuvintele încrucișate zilnice",
     "about1": "În fiecare zi la 00:00 UTC apare pe această pagină un nou careu clasic de cuvinte încrucișate: o grilă de mărime medie, cu definiții numerotate pe orizontală și pe verticală, scrise direct în română, nu traduse. Cine îl deschide în ziua respectivă primește același careu.",
     "about2": "Este gratuit și nu cere cont. Progresul tău se salvează pe acest dispozitiv, așa că poți lăsa careul și te poți întoarce mai târziu, iar dacă rezolvi în fiecare zi, se formează o serie. Când începe o zi nouă, răspunsurile de ieri apar mai jos, pe această pagină.",
-    "about3": "Cuvintele încrucișate zilnice apar în 33 de limbi, fiecare cu cuvintele și definițiile ei. Cuvintele fiecărei zile vin dintr-o rezervă separată, așa că apar rar în alte careuri.",
+    "about3": "Cuvintele încrucișate zilnice apar în {languageCount, plural, one {# limbă} few {# limbi} other {# de limbi}}, fiecare cu cuvintele și definițiile ei. Cuvintele fiecărei zile vin dintr-o rezervă separată, așa că apar rar în alte careuri.",
     "makeOwnTitle": "Vrei încă unul?",
     "makeOwnText": "Creează-ți propriul careu pe o temă care îți place, de la animale la istorie, în dimensiunea și cu dificultatea pe care le alegi tu.",
     "makeOwnCta": "Creează cuvinte încrucișate",
@@ -624,7 +624,7 @@
         "items": [
           {
             "question": "Ce este Rebus AI?",
-            "answer": "Rebus AI este un site web care generează rebusuri și scanworduri în treizeci și trei de limbi. Un model AI scrie cuvintele și indiciile nativ în fiecare limbă, codul construiește grila, iar fiecare dispozitiv primește doar cuvinte pe care nu le-a mai văzut."
+            "answer": "Rebus AI este un site web care generează rebusuri și scanworduri în {languageCount, plural, one {# limbă} few {# limbi} other {# de limbi}}. Un model AI scrie cuvintele și indiciile nativ în fiecare limbă, codul construiește grila, iar fiecare dispozitiv primește doar cuvinte pe care nu le-a mai văzut."
           },
           {
             "question": "Este Rebus AI gratuit?",
@@ -1311,7 +1311,7 @@
       "faq1Question": "Pot fi definițiile în altă limbă decât răspunsurile?",
       "faq1Answer": "Da. Răspunsurile trebuie să fie în limba rebusului; definițiile pot fi în orice limbă. Traducerea din limba ta în cea nouă e un exercițiu clasic.",
       "faq2Question": "În ce limbi pot face un rebus?",
-      "faq2Answer": "În oricare. Cele 33 de limbi ale site-ului își păstrează regulile de scriere, iar orice altă limbă e împărțită în litere așa cum se scrie. Alege-o la „Limba rebusului”.",
+      "faq2Answer": "În oricare. {languageCount, plural, one {Limba site-ului își păstrează} few {Cele # limbi ale site-ului își păstrează} other {Cele # de limbi ale site-ului își păstrează}} regulile de scriere, iar orice altă limbă e împărțită în litere așa cum se scrie. Alege-o la „Limba rebusului”.",
       "faq3Question": "Cum scriu litere pe care tastatura mea nu le are?",
       "faq3Answer": "Adaugă o tastatură pentru limba respectivă pe telefon sau pe calculator. Când rezolvi un rebus primit într-o limbă pentru care site-ul nu are tastatură, un câmp deschide tastatura dispozitivului tău.",
       "faq4Question": "Ce să pun într-un rebus de vocabular?",

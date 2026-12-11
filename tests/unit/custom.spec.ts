@@ -29,7 +29,7 @@ describe('custom row checks', () => {
     expect(issues("м'ята", 'Mint', 'ru')).toEqual(['letters'])
   })
 
-  it('refuses letters a language of the 33 cannot hold, but takes any script for other tags', () => {
+  it('refuses letters a site language cannot hold, but takes any script for other tags', () => {
     expect(issues('house', 'Дом', 'ru')).toEqual(['script'])
     expect(issues('დედა', 'Mother', 'ka')).toEqual([])
     expect(issues('İstanbul', 'Bir şehir', 'tr')).toEqual([])

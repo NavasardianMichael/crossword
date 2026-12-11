@@ -1,10 +1,10 @@
 /**
- * Text on the PDF, in any language: the site's 33, and every other the custom maker takes. Rubik
+ * Text on the PDF, in any language: the site's languages, and every other the custom maker takes. Rubik
  * and Nunito draw Latin (Vietnamese included, in Nunito) and Cyrillic; every other script has a
  * Noto font of its own (`scripts/pdf-fonts.py`), loaded only when the sheet has text in it. A line
  * is drawn as runs, one font each; a right-to-left line is put in visual order first (`visualRuns`).
  *
- * Functions take a BCP-47 tag (a locale of the 33 is one): it picks the Han font and the line
+ * Functions take a BCP-47 tag (a site locale is one): it picks the Han font and the line
  * breaking. Callers pass a valid tag.
  */
 export const PDF_SCRIPTS = [
@@ -19,7 +19,7 @@ export const PDF_SCRIPTS = [
   'sc',
   'jp',
   'kr',
-  // The custom maker's languages beyond the 33.
+  // The custom maker's languages beyond the site's languages.
   'extended',
   'georgian',
   'ethiopic',

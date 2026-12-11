@@ -80,7 +80,7 @@ describe.each(FORMATS)('%s custom layout', (format) => {
     if (result.ok) placesAll(result.layout, words, format)
   })
 
-  it('lays out a script outside the 33 locales, in grapheme cells', () => {
+  it('lays out a script outside the site locales, in grapheme cells', () => {
     const words = ['სახლი', 'წყალი', 'ქალაქი', 'წიგნი', 'სკოლა', 'ძაღლი', 'კალამი', 'ლიმონი'].map((word) => toCellsIn(word, 'ka'))
     const result = layoutCustom(format, words, { seed: 3 })
     expect(result.ok).toBe(true)

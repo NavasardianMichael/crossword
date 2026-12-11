@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { getTranslations } from 'next-intl/server'
 import { currentLocale, pageMetadata } from '@i18n/metadata'
 import { ROUTES } from '@constants/routes'
+import { languageValues } from '@helpers/siteLanguages'
 import { gameSchema, organizationSchema, websiteSchema } from '@linkedDataSchema/index'
 import { DailyTeaser } from '@components/daily/DailyTeaser'
 import { GeneratorForm } from '@components/generator/GeneratorForm'
@@ -21,7 +22,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return pageMetadata({
     path: ROUTES.home,
     title: t('homeTitle'),
-    description: t('homeDescription'),
+    description: t('homeDescription', languageValues(await currentLocale())),
     absoluteTitle: true,
   })
 }
@@ -31,12 +32,13 @@ export default async function HomePage() {
   const t = await getTranslations('Home')
   const seo = await getTranslations('Seo')
   const appName = (await getTranslations('Common'))('appName')
+  const description = seo('homeDescription', languageValues(locale))
 
   return (
     <>
-      <JsonLd data={websiteSchema(locale, appName, seo('homeDescription'), seo('keywords'))} />
+      <JsonLd data={websiteSchema(locale, appName, description, seo('keywords'))} />
       <JsonLd data={organizationSchema(locale, appName)} />
-      <JsonLd data={gameSchema(locale, appName, seo('homeDescription'), ROUTES.home)} />
+      <JsonLd data={gameSchema(locale, appName, description, ROUTES.home)} />
       <Hero namespace='Home.hero' languageTiles>
         <MakeModes current='ai' className='mb-5' />
         <GeneratorForm />

@@ -31,6 +31,15 @@ describe('normalizeWord', () => {
     for (const word of ['կարմիր խնձոր', 'Erevan', 'Մոսկվա-Երևան']) expect(normalizeWord(word, 'hy')).toBeNull()
   })
 
+  it('keeps the Nordic letters and folds other accents only in Danish and Norwegian', () => {
+    expect(normalizeWord('Ærø', 'da')).toBe('ærø')
+    expect(normalizeWord('idé', 'da')).toBe('ide')
+    expect(normalizeWord('fôr', 'nb')).toBe('for')
+    expect(normalizeWord('Hämeenlinna', 'fi')).toBe('hämeenlinna')
+    expect(normalizeWord('šakki', 'fi')).toBeNull()
+    expect(normalizeWord('idé', 'fi')).toBeNull()
+  })
+
   it('folds ё into е but never touches й', () => {
     expect(normalizeWord('Ёлка', 'ru')).toBe('елка')
     expect(normalizeWord('чайник', 'ru')).toBe('чайник')
@@ -92,7 +101,7 @@ describe('typing', () => {
 })
 
 describe('any language tag (custom puzzles)', () => {
-  it('accepts BCP-47 tags and maps the 33 locales to their rules', () => {
+  it('accepts BCP-47 tags and maps the site locales to their rules', () => {
     for (const tag of ['tr', 'pt-BR', 'ka', 'sr-Latn', 'yo']) expect(isLanguageTag(tag)).toBe(true)
     for (const tag of ['', 'not a tag!', 'en_US_x']) expect(isLanguageTag(tag)).toBe(false)
     expect(tagLocale('pt-BR')).toBe('pt')

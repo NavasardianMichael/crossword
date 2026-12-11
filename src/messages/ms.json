@@ -61,7 +61,7 @@
   },
   "Seo": {
     "homeTitle": "Silang Kata & Teka Petak Baharu, Percuma | Silang Kata AI",
-    "homeDescription": "Main teka silang kata dan teka petak dalam talian dalam 33 bahasa. Pilih topik dan tahap, AI menulis petunjuk baharu setiap kali. Kredit percuma setiap bulan.",
+    "homeDescription": "Main teka silang kata dan teka petak dalam talian dalam {languageCount} bahasa. Pilih topik dan tahap, AI menulis petunjuk baharu setiap kali. Kredit percuma setiap bulan.",
     "keywords": "teka silang kata, buat teka silang kata, teka silang kata melayu, silang kata bahasa melayu, teka silang kata percuma, silang kata dalam talian, haiwan, makanan, geografi, sejarah, sains, sukan, silang kata haiwan, silang kata makanan, silang kata geografi, silang kata sejarah, silang kata sains, silang kata sukan",
     "crosswordTitle": "Teka Silang Kata dalam Talian, Percuma Dicuba",
     "crosswordDescription": "Main teka silang kata dalam talian yang ditulis AI: petunjuk bernombor melintang dan menegak, 12 topik, tiga tahap. Teka pertama setiap bulan percuma.",
@@ -250,7 +250,7 @@
     "faq2Question": "Adakah saya akan nampak perkataan yang sama lagi?",
     "faq2Answer": "Tidak. Peranti anda menyimpan senarai perkataan yang sudah ditunjukkan dan meninggalkannya daripada setiap teka baharu. Jika anda padam data laman pada pelayar, senarai itu bermula semula. Jika anda log masuk, akaun anda turut menyimpan senarai itu, pada setiap peranti.",
     "faq3Question": "Bahasa apa yang boleh saya main?",
-    "faq3Answer": "Tiga puluh tiga bahasa, masing-masing dengan himpunan perkataan sendiri untuk penuturnya, tidak pernah diterjemah dari bahasa lain: Inggeris, Sepanyol, Portugis, Perancis, Jerman, Itali, Belanda, Poland, Czech, Sweden, Romania, Hungary, Indonesia, Melayu, Filipino, Vietnam, Swahili, Rusia, Ukraine, Yunani, Arab, Parsi, Urdu, Ibrani, Hindi, Marathi, Bengali, Tamil, Thai, Jepun, Korea, Cina dan Armenia. Bahasa Melayu di sini ialah Bahasa Melayu Malaysia, bukan Indonesia.",
+    "faq3Answer": "{languageCount} bahasa, masing-masing dengan himpunan perkataan sendiri untuk penuturnya, tidak pernah diterjemah dari bahasa lain: {languageList}. Bahasa Melayu di sini ialah Bahasa Melayu Malaysia, bukan Indonesia.",
     "faq4Question": "Apa bezanya teka silang kata dengan teka petak?",
     "faq4Answer": "Teka silang kata menyenaraikan petunjuk bernombor di sebelah kekisi, Melintang dan Menegak. Teka petak meletakkan setiap petunjuk di dalam petak, dengan anak panah ke tempat jawapan.",
     "faq5Question": "Bolehkah saya main di luar talian?",
@@ -334,7 +334,7 @@
     "aboutTitle": "Tentang teka silang kata harian",
     "about1": "Setiap hari pada 00:00 UTC (08:00 waktu Malaysia), teka silang kata klasik baharu muncul di laman ini: grid bersaiz sederhana dengan petunjuk Melintang dan Menegak yang bernombor, ditulis terus dalam bahasa Melayu, bukan terjemahan. Semua orang yang membukanya pada hari itu mendapat teka-teki yang sama.",
     "about2": "Ia percuma dan tidak memerlukan akaun. Kemajuan anda disimpan pada peranti ini, jadi anda boleh berhenti dan sambung semula kemudian, dan menyelesaikannya setiap hari akan membina rentetan hari berturut-turut. Sebaik sahaja hari baharu bermula, jawapan semalam muncul di bahagian bawah laman ini.",
-    "about3": "Teka silang kata harian tersedia dalam 33 bahasa, setiap satu dengan perkataan dan petunjuknya sendiri. Perkataannya diambil daripada koleksi yang diasingkan khas untuk teka silang kata harian, jadi jarang muncul dalam teka-teki lain.",
+    "about3": "Teka silang kata harian tersedia dalam {languageCount} bahasa, setiap satu dengan perkataan dan petunjuknya sendiri. Perkataannya diambil daripada koleksi yang diasingkan khas untuk teka silang kata harian, jadi jarang muncul dalam teka-teki lain.",
     "makeOwnTitle": "Mahu teka-teki lagi?",
     "makeOwnText": "Cipta teka silang kata anda sendiri tentang topik kegemaran, dari haiwan hingga sejarah, dengan saiz dan tahap kesukaran pilihan anda.",
     "makeOwnCta": "Cipta teka silang kata",
@@ -623,7 +623,7 @@
         "items": [
           {
             "question": "Apakah Silang Kata AI?",
-            "answer": "Silang Kata AI ialah laman web yang menjana silang kata dan teka-teki imbas dalam tiga puluh tiga bahasa. Model AI menulis perkataan dan petunjuk secara asli dalam setiap bahasa, kod membina kisi, dan setiap peranti hanya menerima perkataan yang belum pernah dilihat sebelum ini."
+            "answer": "Silang Kata AI ialah laman web yang menjana silang kata dan teka-teki imbas dalam {languageCount} bahasa. Model AI menulis perkataan dan petunjuk secara asli dalam setiap bahasa, kod membina kisi, dan setiap peranti hanya menerima perkataan yang belum pernah dilihat sebelum ini."
           },
           {
             "question": "Adakah Silang Kata AI percuma?",
@@ -1310,7 +1310,7 @@
       "faq1Question": "Bolehkah petunjuk dalam bahasa yang berbeza daripada jawapan?",
       "faq1Answer": "Boleh. Jawapan mesti dalam bahasa teka; petunjuk boleh dalam apa-apa bahasa. Menterjemah daripada bahasa anda ke bahasa baharu ialah latihan klasik.",
       "faq2Question": "Dalam bahasa apa saya boleh mencipta teka silang kata?",
-      "faq2Answer": "Apa-apa bahasa. 33 bahasa laman ini mengekalkan peraturan ejaan masing-masing, dan bahasa lain dipecahkan kepada huruf sebagaimana ia ditulis. Pilih di bawah “Bahasa teka”.",
+      "faq2Answer": "Apa-apa bahasa. {languageCount} bahasa laman ini mengekalkan peraturan ejaan masing-masing, dan bahasa lain dipecahkan kepada huruf sebagaimana ia ditulis. Pilih di bawah “Bahasa teka”.",
       "faq3Question": "Bagaimana menaip huruf yang tiada pada papan kekunci saya?",
       "faq3Answer": "Tambah papan kekunci untuk bahasa itu pada telefon atau komputer anda. Apabila anda menyelesaikan teka yang dikongsi dalam bahasa yang tiada papan kekunci di laman ini, satu ruangan membuka papan kekunci peranti anda sendiri.",
       "faq4Question": "Apa yang patut dimasukkan dalam teka silang kata kosa kata?",

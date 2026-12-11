@@ -50,6 +50,9 @@ export const SHARE_ORDER: Record<Locale, readonly ShareTarget[]> = {
   zh: rank(['telegram', 'email', 'whatsapp', 'facebook']),
   ja: rank(['x', 'email', 'facebook', 'telegram']),
   ko: rank(['facebook', 'x', 'telegram', 'email']),
+  fi: rank(['whatsapp', 'facebook', 'telegram', 'email']),
+  da: rank(['facebook', 'whatsapp', 'email', 'telegram']),
+  nb: rank(['facebook', 'whatsapp', 'email', 'telegram']),
 }
 
 /** Brand names stay as the brands write them; email is a word, so it is translated (`Play.shareDialog.email`). */

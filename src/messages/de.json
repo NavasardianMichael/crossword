@@ -61,7 +61,7 @@
   },
   "Seo": {
     "homeTitle": "Kreuzwort- und Schwedenrätsel gratis | Kreuzworträtsel KI",
-    "homeDescription": "Löse immer neue Kreuzworträtsel und Schwedenrätsel online, in 33 Sprachen. Thema und Stufe wählen, die KI schreibt frische Fragen. Gratis-Punkte jeden Monat.",
+    "homeDescription": "Löse immer neue Kreuzworträtsel und Schwedenrätsel online, in {languageCount} Sprachen. Thema und Stufe wählen, die KI schreibt frische Fragen. Gratis-Punkte jeden Monat.",
     "keywords": "Kreuzworträtsel, Kreuzworträtsel erstellen, Kreuzworträtsel machen, Kreuzworträtsel online, Kreuzworträtsel kostenlos, Kreuzworträtsel Generator, Schwedenrätsel, Kreuzworträtsel Tiere, Kreuzworträtsel Essen, Kreuzworträtsel Geografie, Kreuzworträtsel Geschichte, Kreuzworträtsel Wissenschaft, Kreuzworträtsel Sport",
     "crosswordTitle": "Kreuzworträtsel online kostenlos testen",
     "crosswordDescription": "Löse KI-Kreuzworträtsel online: nummerierte Fragen waagerecht und senkrecht, 12 Themen, drei Schwierigkeitsstufen. Das erste Rätsel im Monat ist kostenlos.",
@@ -250,7 +250,7 @@
     "faq2Question": "Sehe ich dieselben Wörter wieder?",
     "faq2Answer": "Nein. Dein Gerät führt eine Liste der Wörter, die es schon gezeigt hat, und lässt sie aus jedem neuen Rätsel weg. Wenn du die Website-Daten im Browser löschst, fängt die Liste von vorn an. Bist du angemeldet, führt auch dein Konto diese Liste, und zwar auf jedem Gerät.",
     "faq3Question": "In welchen Sprachen kann ich spielen?",
-    "faq3Answer": "In dreiunddreißig Sprachen, jede mit eigenem Wortschatz für ihre Sprecher, nie aus einer anderen übersetzt: Englisch, Spanisch, Portugiesisch, Französisch, Deutsch, Italienisch, Niederländisch, Polnisch, Tschechisch, Schwedisch, Rumänisch, Ungarisch, Indonesisch, Malaiisch, Filipino, Vietnamesisch, Swahili, Russisch, Ukrainisch, Griechisch, Arabisch, Persisch, Urdu, Hebräisch, Hindi, Marathi, Bengalisch, Tamil, Thailändisch, Japanisch, Koreanisch, Chinesisch und Armenisch.",
+    "faq3Answer": "In {languageCount} Sprachen, jede mit eigenem Wortschatz für ihre Sprecher, nie aus einer anderen übersetzt: {languageList}.",
     "faq4Question": "Was ist der Unterschied zwischen Kreuzworträtsel und Schwedenrätsel?",
     "faq4Answer": "Beim Kreuzworträtsel stehen die nummerierten Fragen neben dem Gitter, waagerecht und senkrecht. Beim Schwedenrätsel steht jede Frage in einem Feld, mit einem Pfeil zur Antwort.",
     "faq5Question": "Kann ich offline spielen?",
@@ -334,7 +334,7 @@
     "aboutTitle": "Über das tägliche Kreuzworträtsel",
     "about1": "Jeden Tag um 00:00 UTC erscheint hier ein neues Kreuzworträtsel: ein Gitter mittlerer Größe mit nummerierten Hinweisen für waagerecht und senkrecht, direkt auf Deutsch geschrieben und nicht übersetzt. Wer es an diesem Tag öffnet, bekommt dasselbe Rätsel.",
     "about2": "Es ist kostenlos und braucht kein Konto. Dein Fortschritt wird auf diesem Gerät gespeichert, du kannst also jederzeit aufhören und später weitermachen. Wer jeden Tag löst, baut eine Serie auf. Sobald ein neuer Tag beginnt, stehen die Lösungen von gestern weiter unten auf dieser Seite.",
-    "about3": "Das tägliche Kreuzworträtsel gibt es in 33 Sprachen, jeweils mit eigenen Wörtern und Hinweisen. Die Wörter stammen aus einem eigens zurückgelegten Vorrat und tauchen deshalb kaum in anderen Rätseln auf.",
+    "about3": "Das tägliche Kreuzworträtsel gibt es in {languageCount} Sprachen, jeweils mit eigenen Wörtern und Hinweisen. Die Wörter stammen aus einem eigens zurückgelegten Vorrat und tauchen deshalb kaum in anderen Rätseln auf.",
     "makeOwnTitle": "Lust auf mehr?",
     "makeOwnText": "Erstelle dein eigenes Kreuzworträtsel zu einem Thema, das dir gefällt, von Tieren bis Geschichte, in der Größe und Schwierigkeit deiner Wahl.",
     "makeOwnCta": "Kreuzworträtsel erstellen",
@@ -624,7 +624,7 @@
         "items": [
           {
             "question": "Was ist Kreuzworträtsel KI?",
-            "answer": "Kreuzworträtsel KI ist eine Website, die Kreuzworträtsel und Schwedenrätsel in dreiunddreißig Sprachen generiert. Ein KI-Modell schreibt die Wörter und Hinweise muttersprachlich für jede Sprache, ein Programm erstellt das Gitter, und jedes Gerät erhält nur Wörter, die es noch nicht gesehen hat."
+            "answer": "Kreuzworträtsel KI ist eine Website, die Kreuzworträtsel und Schwedenrätsel in {languageCount} Sprachen generiert. Ein KI-Modell schreibt die Wörter und Hinweise muttersprachlich für jede Sprache, ein Programm erstellt das Gitter, und jedes Gerät erhält nur Wörter, die es noch nicht gesehen hat."
           },
           {
             "question": "Ist Kreuzworträtsel KI kostenlos?",
@@ -1311,7 +1311,7 @@
       "faq1Question": "Dürfen die Fragen in einer anderen Sprache sein als die Antworten?",
       "faq1Answer": "Ja. Die Antworten müssen in der Sprache des Rätsels sein, die Fragen in jeder beliebigen. Aus der eigenen Sprache in die neue zu übersetzen, ist eine klassische Übung.",
       "faq2Question": "In welchen Sprachen kann ich ein Kreuzworträtsel erstellen?",
-      "faq2Answer": "In jeder. Die 33 Sprachen der Website behalten ihre Rechtschreibregeln, und jede andere Sprache wird so in Buchstaben zerlegt, wie sie geschrieben wird. Wähl sie unter „Sprache des Rätsels“.",
+      "faq2Answer": "In jeder. Die {languageCount} Sprachen der Website behalten ihre Rechtschreibregeln, und jede andere Sprache wird so in Buchstaben zerlegt, wie sie geschrieben wird. Wähl sie unter „Sprache des Rätsels“.",
       "faq3Question": "Wie tippe ich Buchstaben, die meine Tastatur nicht hat?",
       "faq3Answer": "Füg auf deinem Handy oder Computer eine Tastatur für diese Sprache hinzu. Löst du ein geteiltes Rätsel in einer Sprache, für die die Website keine Tastatur hat, öffnet ein Eingabefeld die Tastatur deines Geräts.",
       "faq4Question": "Was gehört in ein Vokabelrätsel?",

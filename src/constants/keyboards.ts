@@ -88,6 +88,9 @@ export const KEYBOARD_ROWS: Record<Locale, string[][]> = {
   th: grapheme('th'),
   ta: grapheme('ta'),
   sw: qwerty(),
+  fi: [chars('qwertyuiopå'), chars('asdfghjklöä'), chars('zxcvbnm')],
+  da: [chars('qwertyuiopå'), chars('asdfghjklæø'), chars('zxcvbnm')],
+  nb: [chars('qwertyuiopå'), chars('asdfghjkløæ'), chars('zxcvbnm')],
 }
 
 const CODE_ROWS = [

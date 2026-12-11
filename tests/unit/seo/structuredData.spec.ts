@@ -7,6 +7,7 @@ import { CONTENT_UPDATED_AT } from '@constants/legal'
 import { TOPICS } from '@constants/puzzle'
 import { CUSTOM_USE_CASES, customUseCasePath, INDEXABLE_ROUTES, ROUTES, topicPath } from '@constants/routes'
 import { buildLlmsFullTxt, buildLlmsTxt } from '@helpers/llms'
+import { withLanguageValues } from '@helpers/siteLanguages'
 import { absoluteUrl } from '@helpers/url'
 import { collectionPageSchema, customGallerySchema, customPuzzleSchema, faqSchema, howToSchema, makerSchema } from '@linkedDataSchema/index'
 
@@ -104,11 +105,11 @@ describe('llms.txt', () => {
   })
 
   it('carries every FAQ answer, in English and in Armenian', () => {
-    for (const messages of [en, hy]) {
+    for (const [locale, messages] of [['en', en], ['hy', hy]] as const) {
       for (const { items } of messages.Faq.groups) {
         for (const { question, answer } of items) {
           expect(full).toContain(question)
-          expect(full).toContain(answer)
+          expect(full).toContain(withLanguageValues(answer, locale))
         }
       }
     }

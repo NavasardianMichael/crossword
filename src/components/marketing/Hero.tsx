@@ -46,6 +46,9 @@ const LANGUAGE_LETTERS: Record<Locale, string> = {
   th: 'ก',
   ta: 'ழ',
   sw: 'J',
+  fi: 'Ö',
+  da: 'Æ',
+  nb: 'Ø',
 }
 
 const TILE_COLOURS = [
