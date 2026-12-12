@@ -21,8 +21,11 @@ import { IconButton } from '@components/ui/IconButton'
  * A guest's live on this device; signed in, the account's come from every device (the maker above
  * syncs, and the list reads the device again after every sync). Read after mount (IndexedDB does not
  * exist on the server), so the server render shows nothing here.
+ *
+ * `standalone` ("My puzzles"): no maker beside it, so the list starts the account's sync itself and
+ * shows every project.
  */
-export const CustomProjects = ({ className }: { className?: string }) => {
+export const CustomProjects = ({ className, standalone }: { className?: string; standalone?: boolean }) => {
   const t = useTranslations('Custom.projects')
   const formats = useTranslations('Formats')
   const format = useFormatter()
@@ -33,6 +36,7 @@ export const CustomProjects = ({ className }: { className?: string }) => {
   const resolved = useAuthStore.use.isResolved()
   const syncedAt = useCustomSyncStore.use.syncedAt()
   const schedule = useCustomSyncStore.use.schedule()
+  const sync = useCustomSyncStore.use.sync()
   const [projects, setProjects] = useState<CustomProject[] | null>(null)
   const [deleting, setDeleting] = useState<CustomProject | null>(null)
 
@@ -47,7 +51,11 @@ export const CustomProjects = ({ className }: { className?: string }) => {
     }
   }, [saved, resolved, userId, syncedAt])
 
-  const shown = projects?.filter((project) => project.id !== openId) ?? []
+  useEffect(() => {
+    if (standalone && resolved && userId) void sync()
+  }, [standalone, resolved, userId, sync])
+
+  const shown = projects?.filter((project) => standalone || project.id !== openId) ?? []
   if (!shown.length) return null
 
   const titleOf = (project: CustomProject) => project.title.trim() || t('untitled')

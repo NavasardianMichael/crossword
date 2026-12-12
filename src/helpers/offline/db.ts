@@ -1,6 +1,6 @@
 import { type DBSchema, type IDBPDatabase, openDB } from 'idb'
 import { IDB_NAME, IDB_VERSION, SAVED_PUZZLES_LIMIT } from '@constants/app'
-import type { Direction, PuzzleView } from '@constants/puzzle'
+import type { Direction, PuzzleFormat, PuzzleView } from '@constants/puzzle'
 import { type CustomProject, isVisibleTo, normalizeProject } from '@helpers/custom/project'
 import { reportError } from '@helpers/reportError'
 
@@ -17,6 +17,9 @@ import { reportError } from '@helpers/reportError'
  */
 export type PuzzleStatus = 'playing' | 'solved'
 
+/** What "My puzzles" shows of a published custom puzzle being solved: its page is not kept on the device. */
+export type CustomGameSummary = { title: string; lang: string; format: PuzzleFormat; letters: number }
+
 export type Progress = {
   puzzleId: string
   entries: string[]
@@ -29,6 +32,8 @@ export type Progress = {
   revealedWordIds: number[]
   /** A custom puzzle's version: progress on an older one starts over. */
   version?: number
+  /** A custom puzzle's (`puzzleId` `c:<id>`): enough to list it under "My puzzles". */
+  custom?: CustomGameSummary
   updatedAt: number
 }
 
@@ -113,6 +118,17 @@ export const listGamesSince = (since: number) =>
         .map(({ puzzle, progress: saved }): SavedGame => ({ puzzle, progress: saved }))
     },
     [] as SavedGame[]
+  )
+
+/** Published custom puzzles started on this device and not solved, most recently played first. */
+export const listCustomGames = () =>
+  soft(
+    'listCustom',
+    async (db) =>
+      (await db.getAll('progress'))
+        .filter((progress) => progress.puzzleId.startsWith('c:') && progress.custom && progress.status === 'playing')
+        .sort((a, b) => b.updatedAt - a.updatedAt),
+    [] as Progress[]
   )
 
 /** Most recently played first, and prunes the rest beyond `SAVED_PUZZLES_LIMIT`. */

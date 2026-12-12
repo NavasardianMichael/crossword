@@ -105,7 +105,17 @@ export const usePlayStoreBase = create<PlayState & PlayActions>()(
           checks: state.checks,
           reveals: state.reveals,
           revealedWordIds: [...state.revealedWordIds],
-          ...(custom ? { version: custom.version } : {}),
+          ...(custom
+            ? {
+                version: custom.version,
+                custom: {
+                  title: custom.title,
+                  lang: custom.lang,
+                  format: custom.format,
+                  letters: state.puzzle.solution.filter(Boolean).length,
+                },
+              }
+            : {}),
           updatedAt: Date.now(),
         })
         // Custom puzzles are not pool puzzles: they never join the account's seen-list.
