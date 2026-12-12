@@ -120,7 +120,7 @@ const lengthLine = (shortCells: boolean, band: Seeding['lengthBand']): string =>
 
 const buildPrompt = ({ locale, topic, difficulty, seeding }: GenerateParams): string => {
   const { topicNames, difficultyGuide } = LOCALE_CONTENT[locale]
-  const shortCells = locale === 'zh' || locale === 'ja' || locale === 'ko' || locale === 'hi' || locale === 'mr' || locale === 'bn' || locale === 'ta' || locale === 'th'
+  const shortCells = locale === 'zh' || locale === 'ja' || locale === 'ko' || locale === 'hi' || locale === 'mr' || locale === 'bn' || locale === 'ta' || locale === 'th' || locale === 'te'
   const lines = [
     `Write ${BATCH_SIZE} new entries.`,
     `Topic: ${topicNames[topic]}. Focus on: ${seeding.subtopic}.`,

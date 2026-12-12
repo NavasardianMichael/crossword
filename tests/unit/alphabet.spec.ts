@@ -60,6 +60,20 @@ describe('normalizeWord', () => {
     expect(normalizeWord('ёлка', 'bg')).toBeNull()
   })
 
+  it('prints Georgian without capitals and reads Mtavruli as the plain letters', () => {
+    expect(normalizeWord('ᲡᲐᲥᲐᲠᲗᲕᲔᲚᲝ', 'ka')).toBe('საქართველო')
+    expect(displayWord('საქართველო', 'ka')).toBe('საქართველო')
+    expect(cellCount('საქართველო', 'ka')).toBe(10)
+    expect(normalizeWord('ჱჲ', 'ka')).toBeNull()
+  })
+
+  it('counts Telugu in aksharas, a vowel sign sharing its consonant’s cell', () => {
+    expect(toCells('తెలుగు', 'te')).toEqual(['తె', 'లు', 'గు'])
+    expect(normalizeWord('తెలుగు', 'te')).toBe('తెలుగు')
+    expect(normalizeWord('telugu', 'te')).toBeNull()
+    expect(mergeTyped('త', 'ె', 'te')).toBe('తె')
+  })
+
   it('folds ё into е but never touches й', () => {
     expect(normalizeWord('Ёлка', 'ru')).toBe('елка')
     expect(normalizeWord('чайник', 'ru')).toBe('чайник')

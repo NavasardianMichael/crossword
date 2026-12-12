@@ -52,6 +52,8 @@ const LANGUAGE_LETTERS: Record<Locale, string> = {
   sk: 'Ľ',
   bg: 'Ъ',
   hr: 'Đ',
+  ka: 'ქ',
+  te: 'త',
 }
 
 const TILE_COLOURS = [

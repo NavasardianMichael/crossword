@@ -19,7 +19,7 @@ export const PDF_SCRIPTS = [
   'sc',
   'jp',
   'kr',
-  // The custom maker's languages beyond the site's languages.
+  // Scripts the custom maker needs beyond those (Georgian and Telugu are site languages too).
   'extended',
   'georgian',
   'ethiopic',

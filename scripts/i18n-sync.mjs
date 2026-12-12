@@ -24,7 +24,7 @@ const DIR = path.join(ROOT, 'src/messages')
 const LOCALES = [
   'en', 'ru', 'hy', 'es', 'pt', 'fr', 'de', 'id', 'mr', 'it', 'pl', 'vi', 'uk',
   'ar', 'hi', 'ko', 'bn', 'ja', 'zh', 'fa', 'nl', 'ro', 'el', 'cs', 'sv', 'hu',
-  'he', 'fil', 'ms', 'ur', 'th', 'ta', 'sw', 'fi', 'da', 'nb', 'sk', 'bg', 'hr',
+  'he', 'fil', 'ms', 'ur', 'th', 'ta', 'sw', 'fi', 'da', 'nb', 'sk', 'bg', 'hr', 'ka', 'te',
 ]
 
 const isBranch = (value) => Boolean(value) && typeof value === 'object' && !Array.isArray(value)

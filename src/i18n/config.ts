@@ -86,6 +86,8 @@ export const LOCALE_LABELS: Record<Locale, string> = {
   sk: 'Slovenčina',
   bg: 'Български',
   hr: 'Hrvatski',
+  ka: 'ქართული',
+  te: 'తెలుగు',
 }
 
 /** OpenGraph wants `ll_CC`. Filipino and Swahili have no antd bundle; the tag is still real. */
@@ -129,4 +131,6 @@ export const OG_LOCALES: Record<Locale, string> = {
   sk: 'sk_SK',
   bg: 'bg_BG',
   hr: 'hr_HR',
+  ka: 'ka_GE',
+  te: 'te_IN',
 }

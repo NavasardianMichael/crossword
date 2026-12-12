@@ -55,8 +55,8 @@ count once the three phases are done (`grep -rn` the number words in `src/conten
 |---|---|---|
 | 1 | `fi`, `da`, `nb` | done 2026-12-12: everything in Scope; 163/153/150 hand-written + 500 Claude-written words each |
 | 2 | `sk`, `bg`, `hr` | done 2026-12-12: everything in Scope; 152/193/183 hand-written + 500 Claude-written words each |
-| 3 | `ka`, `te` | **next** |
-| Later | guides in the eight languages | not planned yet |
+| 3 | `ka`, `te` | done 2026-12-12: everything in Scope; 192/196 hand-written + 500 Claude-written words each |
+| Later | guides in the eight languages, and the "thirty-three" in the old guides | **next**, not planned yet |
 
 ## Notes from phase 1
 
@@ -72,3 +72,13 @@ count once the three phases are done (`grep -rn` the number words in `src/conten
   kids: ten animals; gifts: a birthday scanword; learners: ten English food words), so the catalogue's
   `sampleText` and the samples agree without a second pass.
 - The Croatian split-prefix rule also drops a few real `dž` words (`odžak`, `hodža` is kept): the safe side.
+
+## Notes from phase 3
+
+- Georgian has no capitals: `displayCell` prints its letters as they are (Mkhedruli has a capital
+  block, Mtavruli, which is not used in running text or in crosswords).
+- Telugu words are short in cells (most are 2 to 5 aksharas), so the hand-written and Claude-written
+  sets lean on 4- and 5-cell words to give the layout crossings. Words that need a zero-width joiner
+  are left out.
+- The seed checker reads Georgian poorly: case endings, prefixes and circumfixes hide a shared stem
+  from it, so the writers checked clues for the answer's root by hand (`docs/SUGGESTIONS.md`).

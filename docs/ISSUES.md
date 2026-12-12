@@ -9,6 +9,16 @@ not listed: its commit tells the story.
 
 ## Open
 
+### A grapheme language accepts any letter of its script block (2026-12-12)
+
+- **Where:** `isCell` in the alphabet twins, for `hi`, `mr`, `bn`, `ta`, `th` and `te`.
+- **What happened:** the Telugu seed writer noticed that an archaic letter (`ఱ`) passes: for these
+  locales a cell is valid when every character is in the script's Unicode block, not in `ALPHABETS`.
+- **Known:** the same holds for the older grapheme languages; a word spelled with an archaic letter would
+  pass validation and could reach a grid.
+- **Next step:** decide per script which block letters are archaic, and check a cluster's base letter
+  against `ALPHABETS[locale]` as well.
+
 ### The maker's PDF dialog still talks about printing (2026-12-10)
 
 - **Where:** the custom maker's PDF dialog (`components/custom/PrintDialog.tsx`), after its button and

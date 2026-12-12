@@ -255,6 +255,11 @@
   color: var(--color-teal-700);
 }
 
+/* Spacing letters apart breaks up the clusters of Indic scripts and Thai. */
+:is(:lang(hi), :lang(mr), :lang(bn), :lang(ta), :lang(th), :lang(te)) .eyebrow {
+  letter-spacing: 0;
+}
+
 @utility tabular {
   font-variant-numeric: tabular-nums;
 }

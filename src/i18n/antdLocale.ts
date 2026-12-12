@@ -6,7 +6,7 @@ type Loader = () => Promise<{ default: AntdLocale }>
 /**
  * antd's own copy (empty states, pagination) per locale. Loaded on the server in the root
  * layout and passed down, so only the active language's bundle ships. Filipino and Swahili
- * have no antd locale; the components fall back to English while our own copy stays native.
+ * have no antd locale (nor has Telugu); the components fall back to English while our own copy stays native.
  */
 const ANTD_LOCALE_LOADERS: Record<Locale, Loader> = {
   en: () => import('antd/locale/en_US'),
@@ -48,6 +48,8 @@ const ANTD_LOCALE_LOADERS: Record<Locale, Loader> = {
   sk: () => import('antd/locale/sk_SK'),
   bg: () => import('antd/locale/bg_BG'),
   hr: () => import('antd/locale/hr_HR'),
+  ka: () => import('antd/locale/ka_GE'),
+  te: () => import('antd/locale/en_US'),
 }
 
 export const getAntdLocale = async (locale: Locale): Promise<AntdLocale> => (await ANTD_LOCALE_LOADERS[locale]()).default

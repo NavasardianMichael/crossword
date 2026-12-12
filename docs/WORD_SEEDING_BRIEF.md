@@ -77,7 +77,7 @@ Write the number of entries you are given (usually 500) into that one file.
 | Proper nouns | ≤ a third of geography + localCulture | — |
 
 Count length in **cells**, not characters: Armenian `ու` is one cell, so is `և`; one kana, Han
-character, Hangul syllable or akshara is one cell. In zh, ja, ko, hi, mr, bn, ta and th two-cell
+character, Hangul syllable or akshara is one cell. In zh, ja, ko, hi, mr, bn, ta, te and th two-cell
 words are allowed and count as short (the "3–5" band is then 2–5); everywhere else the minimum is
 3. At most 14 cells. Words in these languages run short, so few reach 9+ cells — that band has no
 floor; aim for a natural spread rather than forcing long words.

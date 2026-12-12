@@ -49,6 +49,8 @@ const SCRIPT_FAMILIES: Partial<Record<Locale, string>> = {
   mr: 'Noto Sans Devanagari',
   bn: 'Noto Sans Bengali',
   ta: 'Noto Sans Tamil',
+  te: 'Noto Sans Telugu',
+  ka: 'Noto Sans Georgian',
   th: 'Noto Sans Thai',
   ko: 'Noto Sans KR',
   ja: 'Noto Sans JP',

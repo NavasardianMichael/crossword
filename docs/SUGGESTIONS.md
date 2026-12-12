@@ -54,8 +54,13 @@ turned down; a turned-down one can leave a line under "Decided against" so it is
   word (`kaari` for `sateenkaari`, `hasí` for `hasič`, `tok` for `potok`), and same-root pairs between
   the hand-written `entries.<code>.json` and the Claude-written files (`brankár`/`bránka`), which the
   pair report only checks among the Claude-written words. Each fixed them by hand with a script of its own.
+  Georgian adds two more: case endings replace a short noun's final `-ი` (`ხელი` → `ხელის`, syncope
+  `მგელი` → `მგლის`), and words derive with prefixes and circumfixes (`თევზი` → `მეთევზე`, `სახლი` →
+  `სასახლე`), which the checker and the layout's one-stem-per-grid rule never see, as both compare
+  word starts.
 - **Suggested:** report (not fail) clue words that contain the answer's first 4+ letters with marks
-  stripped, anywhere in the word; run the same-root pair report over all of a language's seed files.
+  stripped, anywhere in the word, and for Georgian the stem without its final vowel; run the same-root
+  pair report over all of a language's seed files.
 
 ### A dev script for a signed-in, verified test user (2026-12-08) — small
 

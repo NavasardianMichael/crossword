@@ -65,6 +65,8 @@ export const ALPHABETS: Record<Locale, readonly string[]> = {
   sk: LETTERS('aáäbcčdďeéfghiíjklĺľmnňoóôpqrŕsštťuúvwxyýzž'),
   bg: LETTERS('абвгдежзийклмнопрстуфхцчшщъьюя'),
   hr: [...LETTERS('abcčćdđefghijklmnoprsštuvzž'), 'dž', 'lj', 'nj'],
+  ka: LETTERS('აბგდევზთიკლმნოპჟრსტუფქღყშჩცძწჭხჯჰ'),
+  te: LETTERS('అఆఇఈఉఊఋఎఏఐఒఓఔకఖగఘఙచఛజఝఞటఠడఢణతథదధనపఫబభమయరలవశషసహళ'),
 }
 
 /**
@@ -77,10 +79,11 @@ export const COMBINERS: Partial<Record<Locale, readonly string[]>> = {
   bn: LETTERS('ািীুূেৈোৌংঁ্ঃ়'),
   ta: LETTERS('ாிீுூெேைொோௌ்'),
   th: LETTERS('่้๊๋ัิีึืุู็์ํ๎ำ'),
+  te: LETTERS('ాిీుూృెేైొోౌంఁః్'),
 }
 
 /** Cells are extended grapheme clusters, not code points. */
-export const GRAPHEME_LOCALES = new Set<Locale>(['hi', 'mr', 'bn', 'ta', 'th'])
+export const GRAPHEME_LOCALES = new Set<Locale>(['hi', 'mr', 'bn', 'ta', 'th', 'te'])
 
 /** Any character of the script is a cell. The on-screen keyboard is only a starter set. */
 export const OPEN_LOCALES = new Set<Locale>(['zh', 'ko'])
@@ -125,6 +128,8 @@ const TOKENS: Record<Locale, ReadonlySet<string>> = {
   sk: new Set(ALPHABETS.sk),
   bg: new Set(ALPHABETS.bg),
   hr: new Set(ALPHABETS.hr),
+  ka: new Set(ALPHABETS.ka),
+  te: new Set(ALPHABETS.te),
 }
 
 /**
@@ -141,6 +146,8 @@ const CLUE_PIECE = {
   devanagari: '\\u0900-\\u097F',
   bengali: '\\u0980-\\u09FF',
   tamil: '\\u0B80-\\u0BFF',
+  telugu: '\\u0C00-\\u0C7F',
+  georgian: '\\u10A0-\\u10FF\\u1C90-\\u1CBF',
   thai: '\\u0E00-\\u0E7F',
   kana: '\\u3040-\\u30FF',
   han: '\\u4E00-\\u9FFF',
@@ -189,6 +196,8 @@ const CLUE_PIECES: Record<Locale, readonly CluePiece[]> = {
   sk: ['latin'],
   bg: ['cyrillic'],
   hr: ['latin'],
+  ka: ['georgian'],
+  te: ['telugu'],
 }
 
 const characterClass = (pieces: readonly CluePiece[]): RegExp =>
@@ -235,6 +244,8 @@ export const SCRIPTS: Record<Locale, RegExp> = {
   sk: characterClass(CLUE_PIECES.sk),
   bg: characterClass(CLUE_PIECES.bg),
   hr: characterClass(CLUE_PIECES.hr),
+  ka: characterClass(CLUE_PIECES.ka),
+  te: characterClass(CLUE_PIECES.te),
 }
 
 const ALL_PIECES = Object.keys(CLUE_PIECE) as CluePiece[]
@@ -280,6 +291,8 @@ export const CLUE_FOREIGN: Record<Locale, RegExp> = {
   sk: characterClass(ALL_PIECES.filter((piece) => !CLUE_PIECES.sk.includes(piece))),
   bg: characterClass(ALL_PIECES.filter((piece) => !CLUE_PIECES.bg.includes(piece))),
   hr: characterClass(ALL_PIECES.filter((piece) => !CLUE_PIECES.hr.includes(piece))),
+  ka: characterClass(ALL_PIECES.filter((piece) => !CLUE_PIECES.ka.includes(piece))),
+  te: characterClass(ALL_PIECES.filter((piece) => !CLUE_PIECES.te.includes(piece))),
 }
 
 /**
@@ -289,12 +302,13 @@ export const CLUE_FOREIGN: Record<Locale, RegExp> = {
  */
 const STRIPPED = /[̀́­​-‍⁠﻿՛՜՞՟]/g
 
-const GRAPHEME_SCRIPT: Record<'hi' | 'mr' | 'bn' | 'ta' | 'th', RegExp> = {
+const GRAPHEME_SCRIPT: Record<'hi' | 'mr' | 'bn' | 'ta' | 'th' | 'te', RegExp> = {
   hi: /[\u0900-\u097F]/,
   mr: /[\u0900-\u097F]/,
   bn: /[\u0980-\u09FF]/,
   ta: /[\u0B80-\u0BFF]/,
   th: /[\u0E00-\u0E7F]/,
+  te: /[\u0C00-\u0C7F]/,
 }
 
 /** Crossword traditions that print accents as the plain letter. `ñ`, `äöü` and `œ` opt out below. */
@@ -451,7 +465,7 @@ const isCell = (cell: string, locale: Locale): boolean => {
   if (locale === 'zh') return /^\p{Script=Han}$/u.test(cell)
   if (locale === 'ko') return /^[\uAC00-\uD7A3]$/u.test(cell)
   if (GRAPHEME_LOCALES.has(locale)) {
-    const script = GRAPHEME_SCRIPT[locale as 'hi' | 'mr' | 'bn' | 'ta' | 'th']
+    const script = GRAPHEME_SCRIPT[locale as 'hi' | 'mr' | 'bn' | 'ta' | 'th' | 'te']
     const chars = [...cell]
     return chars.some((char) => /\p{L}/u.test(char)) && chars.every((char) => script.test(char))
   }
@@ -513,9 +527,12 @@ export const normalizeWord = (raw: string, locale: Locale): string | null => {
 /** Length in cells. */
 export const cellCount = (word: string, locale: Locale): number => toCells(word, locale).length
 
-/** How a token is printed in a cell. `և` has no single uppercase form, so it stays as typed. */
+/**
+ * How a token is printed in a cell. `և` has no single uppercase form, so it stays as typed;
+ * Georgian is written without capitals (Mtavruli is for titles), so it stays as written.
+ */
 export const displayCell = (token: string, locale: Locale): string =>
-  token === 'և' ? token : token.toLocaleUpperCase(locale)
+  token === 'և' || locale === 'ka' ? token : token.toLocaleUpperCase(locale)
 
 /** A word printed in grid capitals: `Երևան` → `ԵՐևԱՆ`, not the classical `ԵՐԵՒԱՆ`. */
 export const displayWord = (word: string, locale: Locale): string =>

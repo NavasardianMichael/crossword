@@ -19,6 +19,7 @@ import { HY_CONTENT } from './hy.js'
 import { ID_CONTENT } from './id.js'
 import { IT_CONTENT } from './it.js'
 import { JA_CONTENT } from './ja.js'
+import { KA_CONTENT } from './ka.js'
 import { KO_CONTENT } from './ko.js'
 import { MR_CONTENT } from './mr.js'
 import { MS_CONTENT } from './ms.js'
@@ -32,6 +33,7 @@ import { SK_CONTENT } from './sk.js'
 import { SV_CONTENT } from './sv.js'
 import { SW_CONTENT } from './sw.js'
 import { TA_CONTENT } from './ta.js'
+import { TE_CONTENT } from './te.js'
 import { TH_CONTENT } from './th.js'
 import type { LocaleContent } from './types.js'
 import { UK_CONTENT } from './uk.js'
@@ -81,4 +83,6 @@ export const LOCALE_CONTENT: Record<Locale, LocaleContent> = {
   sk: SK_CONTENT,
   bg: BG_CONTENT,
   hr: HR_CONTENT,
+  ka: KA_CONTENT,
+  te: TE_CONTENT,
 }

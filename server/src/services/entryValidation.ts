@@ -54,7 +54,7 @@ const MAX_INFLECTION = 3
 const FOREIGN_SCRIPTS = CLUE_FOREIGN
 
 /** Chinese, Japanese, Korean and the abugidas keep two-cell words; everyone else starts at 3. */
-const TWO_CELL = new Set<Locale>(['zh', 'ja', 'ko', 'hi', 'mr', 'bn', 'ta', 'th'])
+const TWO_CELL = new Set<Locale>(['zh', 'ja', 'ko', 'hi', 'mr', 'bn', 'ta', 'th', 'te'])
 
 /** The shortest answer a language allows, in cells — what validation accepts is what the draw may use. */
 export const minWordLength = (locale: Locale): number => (TWO_CELL.has(locale) ? 2 : MIN_WORD_LENGTH)

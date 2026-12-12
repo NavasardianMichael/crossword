@@ -12,6 +12,7 @@ import type { Locale } from './puzzle'
  * - Armenian: the phonetic layout, with `և` and `ու` each one key.
  * - Bulgarian: the phonetic layout, on the same keys as QWERTY.
  * - Croatian: QWERTZ without the letters Croatian lacks, with `dž`, `lj` and `nj` each one key.
+ * - Georgian: the standard layout; its Shift letters (ჭ ღ თ შ ჟ ძ ჩ) sit on the punctuation keys.
  */
 const chars = (text: string): string[] => [...text]
 
@@ -28,7 +29,7 @@ const qwerty = (extra: readonly string[] = []): string[][] => {
   return rows
 }
 
-const grapheme = (locale: 'hi' | 'mr' | 'bn' | 'ta' | 'th'): string[][] => [
+const grapheme = (locale: 'hi' | 'mr' | 'bn' | 'ta' | 'th' | 'te'): string[][] => [
   ...chunk(ALPHABETS[locale], 10),
   [...(COMBINERS[locale] ?? [])],
 ]
@@ -96,6 +97,8 @@ export const KEYBOARD_ROWS: Record<Locale, string[][]> = {
   sk: qwerty([...'áäčďéíĺľňóôŕšťúýž']),
   bg: [chars('явертъуиопшщ'), chars('асдфгхйключ'), chars('зьцжбнм')],
   hr: [chars('ertzuiopšđ'), chars('asdfghjklčćž'), [...chars('cvbnm'), 'dž', 'lj', 'nj']],
+  ka: [chars('ქწერტყუიოპჭღ'), chars('ასდფგჰჯკლთშ'), chars('ზხცვბნმჟძჩ')],
+  te: grapheme('te'),
 }
 
 const CODE_ROWS = [
@@ -211,4 +214,6 @@ export const KEY_CODE_LETTERS: Partial<Record<Locale, Record<string, string>>> =
   ta: positional(KEYBOARD_ROWS.ta),
   th: positional(KEYBOARD_ROWS.th),
   bg: positional(KEYBOARD_ROWS.bg),
+  ka: positional(KEYBOARD_ROWS.ka),
+  te: positional(KEYBOARD_ROWS.te),
 }
