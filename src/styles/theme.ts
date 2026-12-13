@@ -80,6 +80,7 @@ export const antdTheme: ThemeConfig = {
       itemSelectedBg: WHITE,
       itemSelectedColor: INK[900],
       trackPadding: 6,
+      controlHeight: 12,
     },
     Select: { optionSelectedBg: CORAL[100], optionSelectedColor: INK[900], optionActiveBg: CREAM[100] },
     Input: { activeBorderColor: CORAL[500], hoverBorderColor: INK[300] },

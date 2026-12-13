@@ -25,10 +25,18 @@ const runs = given
   .replace(/\s+/g, ' ')
 const full = given.replace(/\s+/g, ' ')
 
+// The entry file counts only when a runner at the head of a command runs it (`tsx watch
+// src/index.ts`, `node dist/src/index.js`, `pnpm exec tsx …`); reading it (`cat`, `sed`, `grep`)
+// sends nothing to Gemini.
+const runsEntry =
+  // Linear: each `VAR=value ` prefix ends in whitespace, so the repeated group splits only one way.
+  // eslint-disable-next-line security/detect-unsafe-regex
+  /(^|[;&|(]|\b(exec|dlx|npx|bunx|then|do)\b)\s*(\w+=\S*\s+)*(tsx|node|ts-node|bun|nodemon)(\.exe)?\b[^;&|\n]*\b(src|dist)[\\/](src[\\/])?index\.[cm]?[jt]s\b/
+
 const startsApi =
   (/\bpnpm (run )?(server:)?dev(?![\w:-])/.test(runs) ||
-    /crossword-server (run )?(dev|start)(?![\w:-])/.test(runs) ||
-    /\bsrc[\\/]index\.ts\b/.test(runs)) &&
+    /crossword-server (run )?(dev|start(:prod)?)(?![\w:-])/.test(runs) ||
+    runsEntry.test(runs)) &&
   !/POOL_REFILL_ENABLED\W*=\W*false/.test(full)
 
 if (startsApi) {
