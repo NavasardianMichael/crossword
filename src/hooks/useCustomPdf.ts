@@ -15,10 +15,7 @@ import { sheetOf } from '@helpers/custom/sheet'
 import { buildPuzzlePdf, loadPdfFonts, type PdfAppearance, type PdfInput, type PdfLabels, pdfScripts } from '@helpers/puzzle/pdf'
 import { reportError } from '@helpers/reportError'
 import { absoluteUrl } from '@helpers/url'
-import { pageSizeFor } from './usePuzzlePdf'
-
-/** The server keeps a receipt good this long; the device stops offering a free retry a little sooner. */
-const RECEIPT_MS = 9 * 60 * 1000
+import { pageSizeFor, RECEIPT_MS } from './usePuzzlePdf'
 
 /** What a receipt paid for, as the server hashes it: language, format, seed, answers and clues. */
 const printKey = (project: CustomProject): string =>

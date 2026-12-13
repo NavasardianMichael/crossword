@@ -163,6 +163,12 @@ export const CUSTOM_MAX_CLUE_LENGTH = 120
  */
 export const CUSTOM_ACTION_CREDITS = 5
 
+/**
+ * Saving a daily crossword as PDF, in credits, each time (`docs/BILLING.md`): playing the daily is
+ * free. Any other stored puzzle's PDF is free, since building it was paid for.
+ */
+export const DAILY_PRINT_CREDITS = 5
+
 export const REPORT_REASONS = ['wrongClue', 'notAWord', 'offensive', 'typo', 'other'] as const
 export type ReportReason = (typeof REPORT_REASONS)[number]
 
@@ -215,6 +221,8 @@ export type PuzzleView = {
   /** Per cell: the letter token (`ու` and `և` are one token), '' for blocks and clue cells. */
   solution: string[]
   createdAt: string
+  /** A daily crossword's (today's or an earlier day's): saving it as PDF costs `DAILY_PRINT_CREDITS`. */
+  daily?: true
 }
 
 /**

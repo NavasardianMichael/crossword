@@ -24,7 +24,7 @@ Credits, no subscription. Setup steps: [PADDLE_SETUP.md](PADDLE_SETUP.md).
   hour. A puzzle paid wholly with bought credits never passes through it.
 - Free play (inline generation for a puzzle paid wholly with free credits, and the refill job) may spend 70%
   of the daily Gemini budget (`config.gemini.freeShare`); the rest is kept for puzzles that spend bought credits.
-- Opening a stored puzzle (shared link, history, the daily) is always free. **Building** one, **help on the board** (check, reveal, clear wrong letters) and **printing or publishing a custom puzzle** are charged. Help on a published custom puzzle is free (or off, as its creator chose).
+- Opening a stored puzzle (shared link, history, the daily) is always free. **Building** one, **help on the board** (check, reveal, clear wrong letters), **printing or publishing a custom puzzle** and **saving a daily crossword as PDF** are charged. Any other stored puzzle's PDF is free: building it was paid for. Help on a published custom puzzle is free (or off, as its creator chose).
 
 ## Price of a puzzle (credits)
 
@@ -115,15 +115,29 @@ The real price is the Paddle price (`PADDLE_PRICE_ID_*`). Paddle localizes the c
 - `User.credits >= 0` is a DB check constraint.
 - No prefetching: every puzzle is built only when asked for.
 
+## Price of a daily crossword's PDF (credits)
+
+Playing the daily (`docs/DAILY_PLAN.md`) is free; saving it as PDF costs `DAILY_PRINT_CREDITS` (5) in the
+puzzle twins, **each time**, for today's daily and every earlier day's (decided 2026-12-12). A puzzle is a
+daily when it has a `DailyPuzzle` row; `GET /puzzles/:id` then carries `daily: true`, which the PDF dialog
+reads to show the price.
+
+- `POST /puzzles/:id/print` charges in the transaction that writes its receipt, a `CustomPrint` row with
+  `contentKey` `daily:<puzzleId>`: free credits first, then bought ones, the refusals of a custom print. Not a
+  daily: 404, charging nothing. `FreeSpend.puzzleId` / `CreditEntry.puzzleId` hold the receipt id.
+- The PDF is built on the device. The receipt pays again for the same daily for 10 minutes, until the device
+  reports the PDF made (`POST /puzzles/:id/print/:receipt/done`): a PDF that failed after the charge is retried
+  for free.
+
 ## Data (history for analysis)
 
 | Table | One row per | Notes |
 |---|---|---|
-| `CreditEntry` | balance change | append-only, in tenths: `delta`, `balanceAfter`, `reason` (`purchase`/`generation`/`check`/`reveal`/`clearWrong`/`customPrint`/`customPublish`/`refund`), `puzzleId` (a print's receipt for `customPrint`, `<id>:<version>` for `customPublish`), `paymentId`, `adjustmentId` |
+| `CreditEntry` | balance change | append-only, in tenths: `delta`, `balanceAfter`, `reason` (`purchase`/`generation`/`check`/`reveal`/`clearWrong`/`customPrint`/`customPublish`/`dailyPrint`/`refund`), `puzzleId` (a print's receipt for `customPrint` and `dailyPrint`, `<id>:<version>` for `customPublish`), `paymentId`, `adjustmentId` |
 | `Payment` | Paddle transaction (`txn_…`) | `pending` at checkout → `completed`/`failed`/`refunded`; customer `total`, `tax`, Paddle `fee`, our `earnings` (cents, `currency`), `payoutEarnings` (payout currency), `paymentMethod`, `refundedCredits` |
 | `PaymentEvent` | Paddle webhook | raw payload, `processedAt`; redeliveries are handled once |
-| `FreeSpend` | puzzle, help or custom print that took free credits | `month`, `holder` (`user:<id>`/`guest:<id>`), `ipKey`, `amount` in tenths (a holder's month adds up to at most 110), `reason` (`generation`/`check`/`reveal`/`clearWrong`/`customPrint`/`customPublish`) |
-| `CustomPrint` | paid print of a custom puzzle (its receipt) | `holder`, `contentKey` (SHA-256 of what was paid for), `lang`, `format`, `words`, `usedAt` (the PDF was made) |
+| `FreeSpend` | puzzle, help, custom print or daily PDF that took free credits | `month`, `holder` (`user:<id>`/`guest:<id>`), `ipKey`, `amount` in tenths (a holder's month adds up to at most 110), `reason` (`generation`/`check`/`reveal`/`clearWrong`/`customPrint`/`customPublish`/`dailyPrint`) |
+| `CustomPrint` | paid print of a custom puzzle or a daily's PDF (its receipt) | `holder`, `contentKey` (SHA-256 of what was paid for; `daily:<puzzleId>` for a daily), `lang`, `format`, `words`, `usedAt` (the PDF was made) |
 | `CustomPuzzle` | published custom puzzle (`/[lang]/c/<id>`) | `ownerHolder` (who may republish and read results), `version` (one charge each), `data` (the page, solution included), `playCount`, `solveCount` |
 
 ```sql

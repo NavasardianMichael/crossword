@@ -40,6 +40,20 @@ export type SendResultAPI = Endpoint<{ payload: ResultPayload; response: null; p
 /** Paid help on the board: the balance after the charge; null while billing is off. */
 export type HelpAPI = Endpoint<{ payload: { puzzleId: string; action: HelpAction; scope: HelpScope }; response: BillingStatus | null; processed: BillingStatus | null }>
 
+/** Saving a daily crossword as PDF, paid; `receipt` is one still held from a PDF that failed to render. */
+export type DailyPrintView = {
+  /** Good for this puzzle for 10 minutes, until the PDF is reported made. */
+  receipt: string
+  /** False when a held receipt paid for it. */
+  charged: boolean
+  /** The balance after the charge; null while billing is off. */
+  billing: BillingStatus | null
+}
+
+export type DailyPrintAPI = Endpoint<{ payload: { puzzleId: string; receipt?: string }; response: DailyPrintView; processed: DailyPrintView }>
+
+export type DailyPrintDoneAPI = Endpoint<{ payload: { puzzleId: string; receipt: string }; response: null; processed: null }>
+
 /** A puzzle this device was shown and its `WORD_STATES` codes, one per word. */
 export type PlayReport = { id: string; states: number[] }
 

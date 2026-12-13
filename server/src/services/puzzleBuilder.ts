@@ -302,9 +302,11 @@ const storePuzzle = async (
 }
 
 export const getPuzzle = async (id: string): Promise<PuzzleView | null> => {
-  const puzzle = await prisma.puzzle.findUnique({ where: { id }, select: { data: true, createdAt: true } })
+  const puzzle = await prisma.puzzle.findUnique({ where: { id }, select: { data: true, createdAt: true, daily: { select: { date: true } } } })
   if (!puzzle) return null
-  return { id, ...(puzzle.data as Omit<PuzzleView, 'id' | 'createdAt'>), createdAt: puzzle.createdAt.toISOString() }
+  const view: PuzzleView = { id, ...(puzzle.data as Omit<PuzzleView, 'id' | 'createdAt'>), createdAt: puzzle.createdAt.toISOString() }
+  // Set once, when the daily job builds it, so the puzzle's cached answer stays true.
+  return puzzle.daily ? { ...view, daily: true } : view
 }
 
 /** The entry and clue behind word `wordId` of a stored puzzle, for reports and results. */

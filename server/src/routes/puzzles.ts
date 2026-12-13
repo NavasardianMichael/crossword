@@ -21,6 +21,8 @@ import { requireAuth, sessionOf } from '../middleware/auth.js'
 import { asyncHandler, HttpError } from '../middleware/error.js'
 import { accountRateLimit, rateLimit } from '../middleware/rateLimit.js'
 import { assertCanPay, chargeForHelp,chargeForPuzzle } from '../services/billing.js'
+import { isPrintReceipt, spendPrintReceipt } from '../services/custom.js'
+import { printDaily } from '../services/daily.js'
 import { recordResult, reportEntry } from '../services/entryPool.js'
 import { isStateList, MAX_PUZZLE_WORDS, type PlayReport, savePlays } from '../services/plays.js'
 import { buildPuzzle, getPuzzle, puzzleWordRefs } from '../services/puzzleBuilder.js'
@@ -164,6 +166,36 @@ puzzlesRouter.post(
     if (!(await puzzleWordRefs(id))) return fail(res, 'Puzzle not found', 404, 404)
     if (!config.billing.enabled) return ok(res, null)
     return ok(res, await chargeForHelp(payerOf(req, res), id, action, scope))
+  })
+)
+
+/**
+ * POST /puzzles/:id/print — `{ receipt? }`: pays `DAILY_PRINT_CREDITS` for saving a daily crossword
+ * as PDF (free credits first) and answers with a receipt; the device builds the PDF. Sent again with
+ * a receipt still good for this puzzle (10 minutes, until spent), it answers without charging. Not
+ * a daily: 404 (its PDF is free). Refusals are the 402s of a new puzzle, and charge nothing.
+ */
+puzzlesRouter.post(
+  '/:id/print',
+  rateLimit('dailyPrint', { limit: 30, windowMs: 60 * 60 * 1000 }),
+  asyncHandler(async (req, res) => {
+    const { id } = req.params
+    if (!isPuzzleId(id)) return fail(res, 'Invalid puzzle id', 400, 400)
+    const receipt: unknown = req.body?.receipt
+    if (receipt !== undefined && !isPrintReceipt(receipt)) return fail(res, 'Invalid receipt', 400)
+    return ok(res, await printDaily(payerOf(req, res), id, receipt))
+  })
+)
+
+/** POST /puzzles/:id/print/:receipt/done — the daily's PDF was made: the receipt is spent. */
+puzzlesRouter.post(
+  '/:id/print/:receipt/done',
+  rateLimit('dailyPrintDone', { limit: 60, windowMs: 60 * 60 * 1000 }),
+  asyncHandler(async (req, res) => {
+    const { receipt } = req.params
+    if (!isPrintReceipt(receipt)) return fail(res, 'Invalid receipt', 400)
+    await spendPrintReceipt(payerOf(req, res), receipt)
+    return ok(res, null)
   })
 )
 

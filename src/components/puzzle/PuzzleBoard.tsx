@@ -78,6 +78,9 @@ export const PuzzleBoard = ({ id, initial }: PuzzleBoardProps) => {
           found.words.map(({ entryId }) => entryId)
         )
         await savePuzzle(found)
+      } else if (initial?.daily && !stored.daily) {
+        // Kept from before dailies were marked: offline, its PDF must still be the paid one.
+        await savePuzzle(initial)
       }
       const progress = await loadProgress(id)
       if (cancelled) return

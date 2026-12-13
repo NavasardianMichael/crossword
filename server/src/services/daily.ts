@@ -1,10 +1,16 @@
 import { Prisma } from '@prisma/client'
+import { randomBytes } from 'node:crypto'
+import { type BillingStatus, billingStatus, chargeForDailyPrint, holderOf } from './billing.js'
+import { PRINT_RECEIPT_MS } from './custom.js'
 import { recordShortfall } from './entryPool.js'
 import { minWordLength } from './entryValidation.js'
 import { buildPuzzle } from './puzzleBuilder.js'
+import { config } from '../config.js'
+import type { Payer } from '../lib/payer.js'
 import { prisma } from '../lib/prisma.js'
 import type { CellView, Difficulty, Direction, Locale, PuzzleView } from '../lib/puzzle.js'
 import { requestRefill } from '../lib/refillSignal.js'
+import { HttpError } from '../middleware/error.js'
 
 /**
  * The daily crossword: one classic medium puzzle per language per UTC day, the same for everyone,
@@ -171,4 +177,45 @@ export const getDailyView = async (locale: Locale, now = new Date()): Promise<Da
     },
     previous: rows.filter((row) => row.date < today).map((row) => ({ id: row.puzzle.id, date: row.date })),
   }
+}
+
+// --- PDF --------------------------------------------------------------------------------------
+
+export type DailyPrintView = {
+  /** Sent back for the same puzzle to print again for free, while it holds. */
+  receipt: string
+  /** False when a held receipt paid for it. */
+  charged: boolean
+  /** The balance after the charge; null while billing is off. */
+  billing: BillingStatus | null
+}
+
+/**
+ * Saving a daily crossword (today's or an earlier day's) as PDF is paid, each time
+ * (`DAILY_PRINT_CREDITS`); the device builds the PDF from the puzzle it has. Its receipt is a
+ * `CustomPrint` row keyed `daily:<puzzleId>`: sent again within 10 minutes, until the device reports
+ * the PDF made, it answers without charging, so a failed PDF is retried for free. Any other puzzle
+ * is a 404: its PDF is free on the device.
+ */
+export const printDaily = async (payer: Payer, puzzleId: string, receipt?: string): Promise<DailyPrintView> => {
+  const daily = await prisma.dailyPuzzle.findUnique({ where: { puzzleId }, select: { locale: true, puzzle: { select: { data: true } } } })
+  if (!daily) throw new HttpError(404, 'Not a daily crossword', 404)
+  const holder = holderOf(payer)
+  const contentKey = `daily:${puzzleId}`
+  const billing = async () => (config.billing.enabled ? billingStatus(payer) : null)
+
+  if (receipt) {
+    const held = await prisma.customPrint.findUnique({ where: { id: receipt } })
+    const good =
+      held && held.holder === holder && held.contentKey === contentKey && !held.usedAt && Date.now() - held.createdAt.getTime() < PRINT_RECEIPT_MS
+    if (good) return { receipt, charged: false, billing: await billing() }
+  }
+
+  const words = (daily.puzzle.data as Pick<PuzzleView, 'words'>).words.length
+  const id = randomBytes(16).toString('base64url')
+  await prisma.$transaction(async (tx) => {
+    await tx.customPrint.create({ data: { id, holder, contentKey, lang: daily.locale, format: DAILY_FORMAT, words } })
+    if (config.billing.enabled) await chargeForDailyPrint(tx, payer, id)
+  })
+  return { receipt: id, charged: true, billing: await billing() }
 }

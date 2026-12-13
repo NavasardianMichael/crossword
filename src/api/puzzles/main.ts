@@ -3,10 +3,19 @@ import { axiosInstance } from '@api/axiosInstance'
 import type { APIResponse } from '@interfaces/api'
 import { API_PUZZLE_TIMEOUT_MS } from '@constants/app'
 import { ENDPOINTS } from './endpoints'
-import { processDailyResponse, processEmptyResponse, processHelpResponse, processPuzzleResponse, processSamplesResponse } from './processors'
+import {
+  processDailyPrintResponse,
+  processDailyResponse,
+  processEmptyResponse,
+  processHelpResponse,
+  processPuzzleResponse,
+  processSamplesResponse,
+} from './processors'
 import type {
   CreatePuzzleAPI,
   CreatePuzzlePayload,
+  DailyPrintAPI,
+  DailyPrintDoneAPI,
   GetDailyAPI,
   GetPuzzleAPI,
   GetSamplesAPI,
@@ -45,6 +54,18 @@ export const sendResultAPI: SendResultAPI['api'] = async ({ puzzleId, solved, re
 export const helpAPI: HelpAPI['api'] = async ({ puzzleId, action, scope }) => {
   const { data } = await axiosInstance.post<APIResponse<HelpAPI['response']>>(ENDPOINTS.help(puzzleId), { action, scope })
   return processHelpResponse(data)
+}
+
+/** Pays for saving a daily crossword as PDF (or not, with a receipt still good for it); the device builds the PDF. */
+export const dailyPrintAPI: DailyPrintAPI['api'] = async ({ puzzleId, receipt }) => {
+  const { data } = await axiosInstance.post<APIResponse<DailyPrintAPI['response']>>(ENDPOINTS.print(puzzleId), receipt ? { receipt } : {})
+  return processDailyPrintResponse(data)
+}
+
+/** The daily's PDF was made: its receipt is spent. */
+export const dailyPrintDoneAPI: DailyPrintDoneAPI['api'] = async ({ puzzleId, receipt }) => {
+  await axiosInstance.post(ENDPOINTS.printDone(puzzleId, receipt), {})
+  return processEmptyResponse({ value: null, error: null })
 }
 
 /** Signed in only: joins the puzzles to the account's seen-list. */

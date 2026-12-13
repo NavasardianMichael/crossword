@@ -43,6 +43,12 @@ not listed: its commit tells the story.
   `customSamples.spec.ts › stores the grids the layout makes` (33 tests) hit the 5 s test timeout, each
   running 12–75 s; the file took 1,116 s. Alone the same file takes 0.9 s and the whole unit project 8 s
   (1,039 tests), both passing, minutes later with nothing changed.
+- **Again (2026-12-14), a hang:** after twin changes (`DAILY_PRINT_CREDITS`), `pnpm test:unit` sat for over
+  10 minutes with vitest and its worker at near-zero CPU, printing nothing; stopped by hand. The next run
+  failed 8 `customSamples.spec.ts` grid tests (ka and te at 19–20 s each, "Worker exited unexpectedly"),
+  the run after passed with every grid test at ~10 ms, and the full project then passed (1,197). Two
+  Playwright test servers and another busy Claude session were running. Idle CPU rules out plain
+  starvation for the hang: suspect a stuck worker (the error names the forks pool, vitest 4's default, so `pool: 'forks'` below changes nothing).
 - **Known:** the first run's import phase took ~4.5 s against ~2 s later, so suspect Vite re-optimizing
   dependencies on a cold run, or a hook (`beforeAll` awaiting the sitemap) running out of time. The 2026-12-09
   run points the same way: a whole file slowed down a thousandfold (CPU-bound layout code), which looks like

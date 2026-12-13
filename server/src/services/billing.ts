@@ -16,6 +16,7 @@ import {
   CREDIT_PACKS,
   type CreditPackId,
   CUSTOM_ACTION_CREDITS,
+  DAILY_PRINT_CREDITS,
   FREE_MONTHLY_CREDITS,
   fromTenths,
   type HelpAction,
@@ -153,7 +154,7 @@ export const assertCanPay = async (payer: Payer, credits: number): Promise<Payme
 /** What a custom puzzle's charge paid for (`CUSTOM_ACTION_CREDITS`). */
 export type CustomAction = 'customPrint' | 'customPublish'
 
-type Reason = 'generation' | HelpAction | CustomAction
+type Reason = 'generation' | HelpAction | CustomAction | 'dailyPrint'
 
 /**
  * This month's free credits first, bought credits for the rest; throws a 402 when the two do not
@@ -192,6 +193,10 @@ export const chargeForPuzzle = (tx: Db, payer: Payer, credits: number, puzzleId:
  */
 export const chargeForCustom = (tx: Db, payer: Payer, action: CustomAction, id: string): Promise<void> =>
   charge(tx, payer, toTenths(CUSTOM_ACTION_CREDITS), id, action)
+
+/** Pays for saving a daily crossword as PDF (`DAILY_PRINT_CREDITS`); `id` is the print's receipt. */
+export const chargeForDailyPrint = (tx: Db, payer: Payer, id: string): Promise<void> =>
+  charge(tx, payer, toTenths(DAILY_PRINT_CREDITS), id, 'dailyPrint')
 
 /**
  * Pays for help on any stored puzzle — built here, shared, or the daily: a check, a reveal or

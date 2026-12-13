@@ -47,7 +47,8 @@ cap, Gemini only on need) is in `WORD_SEEDING_PLAN.md`, section 3.
    daily reserve, and records it in `DailyPuzzle (locale, date) → puzzleId`. A failed build retries
    hourly; building a day ahead leaves 24 h before anyone sees a gap.
 2. A page visit only reads the stored puzzle (an ordinary `Puzzle` row, so sharing, PDF, offline and
-   the seen-lists work unchanged). Signed-in players' dailies go through `POST /puzzles/plays`.
+   the seen-lists work unchanged). Signed-in players' dailies go through `POST /puzzles/plays`. Saving a
+   daily as PDF is paid, 5 credits each time (decided 2026-12-12; `docs/BILLING.md`, "daily crossword's PDF").
 3. New: the `DailyPuzzle` table, the job, `GET /daily/:locale` (today's puzzle without answers,
    yesterday's with them), the page, the streak (device-local first, on the account later).
 

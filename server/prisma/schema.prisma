@@ -55,6 +55,8 @@ enum CreditReason {
   customPrint
   /// A version of a custom puzzle published.
   customPublish
+  /// A daily crossword saved as PDF (its receipt is a `CustomPrint` row, `contentKey` `daily:<puzzleId>`).
+  dailyPrint
 }
 
 /// Append-only: every change to a balance, with the balance after it, in tenths of a credit.
@@ -148,6 +150,7 @@ enum SpendReason {
   clearWrong
   customPrint
   customPublish
+  dailyPrint
 }
 
 /// Free monthly credits spent — one row per puzzle built, help or custom print that took some. `holder` is
@@ -174,9 +177,10 @@ model FreeSpend {
   @@index([createdAt])
 }
 
-/// A paid print of a custom puzzle (`docs/CUSTOM_PLAN.md`): its receipt. The PDF is built on the
-/// device; for 10 minutes and until the device reports the download, the same words may fetch
-/// their grid again without paying, so a failed render is retried for free.
+/// A paid print of a custom puzzle (`docs/CUSTOM_PLAN.md`), or of a daily crossword (`contentKey`
+/// `daily:<puzzleId>`): its receipt. The PDF is built on the device; for 10 minutes and until the
+/// device reports the download, the same print is made again without paying, so a failed render
+/// is retried for free.
 model CustomPrint {
   /// The receipt the device holds (22 base64url characters).
   id         String       @id

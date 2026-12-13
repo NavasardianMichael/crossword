@@ -45,6 +45,13 @@ turned down; a turned-down one can leave a line under "Decided against" so it is
 - **Suggested:** a line on the completion screen, "Liked it? Make one from your own words", linking to
   `/custom`. New copy in all 33.
 
+### Show the daily PDF's price outside its dialog (2026-12-12) — small
+
+- **Why:** saving a daily crossword as PDF now costs 5 credits, but only its dialog says so. The
+  daily page's FAQ and the credits page's price list don't mention it, so a player learns the price
+  only after deciding to print.
+- **Suggested:** a row in the credits page's price list and a line in the daily FAQ. New copy in all 41.
+
 ## Codebase and tooling
 
 ### Seed checker: roots inside clue words, and pairs across the seed files (2026-12-12) — small
