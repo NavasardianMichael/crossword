@@ -11,12 +11,20 @@ const withNextIntl = createNextIntlPlugin('./src/i18n/request.ts')
  */
 const BUILD_ID = process.env.GITHUB_SHA?.slice(0, 12) ?? `local-${Date.now().toString(36)}`
 
+/**
+ * Static generation's worker processes in a local build. Next's default is one per CPU thread
+ * less one: 19 on a 20-thread desktop, 6–7 GB together, which with the rest of a workstation
+ * running (and every file write scanned by the antivirus) froze the machine. CI keeps the default.
+ */
+const LOCAL_BUILD_WORKERS = 6
+
 const nextConfig: NextConfig = {
   env: { BUILD_ID },
   // `.next/standalone`: server.js plus only the traced node_modules, so a release carries its
   // own runtime. `public/` and `.next/static` are copied in by the deploy (docs/DEPLOYMENT.md).
   output: 'standalone',
   poweredByHeader: false,
+  experimental: process.env.CI ? {} : { cpus: LOCAL_BUILD_WORKERS },
   async headers() {
     return [
       {

@@ -54,6 +54,19 @@ turned down; a turned-down one can leave a line under "Decided against" so it is
 
 ## Codebase and tooling
 
+### A lighter local build: fewer bytes per page, Defender out of the way (2026-12-14) — medium
+
+- **Why:** a build writes about 30,600 files, 2.5 GB: 1,686 pages at about 0.7 MB each (HTML about
+  300 KB, half of it the inlined RSC payload with 22 of the 33 message groups and about 72 KB of
+  antd's inline CSS; the full `.rsc`; about 4 prefetch segments), and `output: 'standalone'` copies
+  all of `.next/server` again. On the owner's Windows desktop, Defender scans every one of those files
+  and the compile's reads, which took the compile from 37 s to 4-5.5 min, and with 19 workers the
+  machine froze. The worker cap (`LOCAL_BUILD_WORKERS` in `next.config.ts`) handles the freeze; the
+  rest is still slow.
+- **Suggested:** on the machine, a Defender exclusion for the repo (or the repo on a Dev Drive). In the
+  code, pass the client only the message groups its components read, and see whether the release can
+  take the pages from `.next/server` rather than a second copy in `standalone`.
+
 ### Seed checker: roots inside clue words, and pairs across the seed files (2026-12-12) — small
 
 - **Why:** the writers of the Finnish, Danish, Norwegian, Slovak, Bulgarian and Croatian seed found
