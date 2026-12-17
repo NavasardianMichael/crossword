@@ -72,7 +72,7 @@ export const config = {
   /** The background job that generates words where players' next puzzles would run short (`jobs/poolRefill.ts`). */
   poolRefill: {
     enabled: process.env.POOL_REFILL_ENABLED !== 'false',
-    /** Gemini calls between short pauses — the free quota is per minute as well as per day. */
+    /** Gemini calls between short pauses — Google limits requests per minute as well as per day. */
     callsPerBurst: asNumber(process.env.POOL_REFILL_MAX_CALLS, 2),
   },
   /**

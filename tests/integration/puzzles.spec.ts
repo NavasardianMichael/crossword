@@ -4,6 +4,8 @@ import { createApp } from '../../server/src/app'
 import { prisma } from '../../server/src/lib/prisma'
 import { LOCALES, type PuzzleView } from '../../server/src/lib/puzzle'
 import { signSession } from '../../server/src/lib/session'
+import { clueOptions, insertEntries } from '../../server/src/services/entryPool'
+import { isGiveaway, validateEntry } from '../../server/src/services/entryValidation'
 
 /** Requests from the web app carry its Origin; the CSRF guard refuses any other. */
 const ORIGIN = 'http://localhost:7007'
@@ -46,7 +48,46 @@ describe('health', () => {
   })
 })
 
+describe('clues in the pool', () => {
+  const store = async (word: string, clue: string, shortClue: string, clues?: { style: 'full' | 'short'; text: string; difficulty: 1 | 3 }[]) => {
+    const result = validateEntry({ word, clue, shortClue, kind: 'common', difficulty: 2 }, 'en', 'general')
+    if ('rejection' in result) throw new Error(result.rejection)
+    const entry = clues ? { ...result.entry, clues } : result.entry
+    const { ids } = await insertEntries('en', 'general', [entry], { origin: 'ai', model: 'test', verified: true })
+    // Test words: kept out of the puzzles the other tests build.
+    await prisma.entry.update({ where: { id: ids[0]! }, data: { retiredAt: new Date() } })
+    return ids[0]!
+  }
+
+  it('keeps a short clue worded like the full one, so the word still serves scanwords', async () => {
+    const id = await store('zyzzyva', 'Tropical weevil', 'Tropical weevil')
+    expect((await clueOptions([id], 'full', 2)).get(id)).toHaveLength(1)
+    expect((await clueOptions([id], 'short', 2)).get(id)).toHaveLength(1)
+  })
+
+  it('offers the direct clue first to an easy puzzle and the indirect one to a hard puzzle', async () => {
+    const id = await store('quokka', 'Small wallaby', 'Small wallaby', [
+      { style: 'full', text: 'Small wallaby of Western Australia', difficulty: 1 },
+      { style: 'full', text: 'Star of many a smiling island selfie', difficulty: 3 },
+    ])
+    expect((await clueOptions([id], 'full', 1)).get(id)![0]!.text).toContain('wallaby')
+    expect((await clueOptions([id], 'full', 3)).get(id)![0]!.text).toContain('selfie')
+  })
+})
+
 describe('POST /puzzles', () => {
+  it.each(['classic', 'scanword'])('builds the large %s that was asked for, with no clue giving another word away', async (format) => {
+    const response = await create({ format, size: 'large', difficulty: 2 })
+    expect(response.status).toBe(201)
+    const puzzle = response.body.value as PuzzleView
+    const stored = await prisma.puzzle.findUniqueOrThrow({ where: { id: puzzle.id } })
+    expect(stored.size).toBe('large')
+    const entries = await prisma.entry.findMany({ where: { id: { in: stored.entryIds } }, select: { id: true, answer: true } })
+    for (const word of puzzle.words) {
+      for (const { id, answer } of entries) if (id !== word.entryId) expect(isGiveaway(answer, word.clue, 'en'), `${word.clue} / ${answer}`).toBe(false)
+    }
+  })
+
   it.each([
     ['en', 'classic'],
     ['ru', 'classic'],

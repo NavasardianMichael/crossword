@@ -3,8 +3,8 @@
  *
  * In-memory and per-process: counters reset on restart and are not shared across instances,
  * so this is a cheap abuse brake, not an accounting boundary. One API process holds all
- * traffic, so it is accurate today. It matters most in front of Gemini, whose free quota is
- * shared by every visitor.
+ * traffic, so it is accurate today. It matters most in front of Gemini, whose paid daily budget
+ * is shared by every visitor.
  */
 
 type Window = {

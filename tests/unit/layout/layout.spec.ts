@@ -22,7 +22,9 @@ const CASES: [PuzzleFormat, PuzzleSize][] = [
 
 describe.each(CASES)('%s %s layout', (format, size) => {
   const spec = GRID_SPECS[format][size]
-  const layouts = SEEDS.map((seed) => layoutPuzzle(format, words, spec, { seed, maxAttempts: 8 }))
+  const plain = SEEDS.map((seed) => layoutPuzzle(format, words, spec, { seed, maxAttempts: 8 }))
+  const refined = SEEDS.slice(0, 20).map((seed) => layoutPuzzle(format, words, spec, { seed, maxAttempts: 4, refineRounds: 30 }))
+  const layouts = [...plain, ...refined]
 
   it('lays out a puzzle for every seed', () => {
     expect(layouts.filter((layout) => !layout).length).toBe(0)
@@ -65,9 +67,22 @@ describe.each(CASES)('%s %s layout', (format, size) => {
   })
 
   it('is reproducible from its seed', () => {
-    expect(layoutPuzzle(format, words, spec, { seed: 42, maxAttempts: 8 })).toEqual(
-      layoutPuzzle(format, words, spec, { seed: 42, maxAttempts: 8 })
-    )
+    const options = { seed: 42, maxAttempts: 4, refineRounds: 10 }
+    expect(layoutPuzzle(format, words, spec, options)).toEqual(layoutPuzzle(format, words, spec, options))
+  })
+
+  it('places more words when it refines its best grid', () => {
+    const placed = (list: typeof layouts) => list.reduce((sum, layout) => sum + (layout?.words.length ?? 0), 0) / list.length
+    expect(placed(refined)).toBeGreaterThan(placed(plain))
+  })
+
+  it('keeps apart the words whose clues give each other away', () => {
+    // Every even word conflicts with every odd one, so a grid holds only one kind.
+    const conflicts = words.map((_, a) => words.flatMap((__, b) => (a % 2 === b % 2 ? [] : [b])))
+    for (const seed of SEEDS.slice(0, 10)) {
+      const layout = layoutPuzzle(format, words, { ...spec, minWords: 1 }, { seed, maxAttempts: 2, refineRounds: 10, conflicts })
+      expect(new Set(layout!.words.map(({ word }) => word % 2)).size).toBe(1)
+    }
   })
 
   if (format === 'classic') {

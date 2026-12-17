@@ -28,13 +28,13 @@ import {
  *
  * Within a run: paying players' gaps first (they may spend the whole budget, free play its share),
  * then the largest; a language at `POOL_MAX_WORDS` is never generated for; a bucket whose last
- * batches found almost nothing new pauses for a week.
+ * batches brought almost nothing new pauses for a week.
  */
 const DEBOUNCE_MS = 3_000
 const STARTUP_DELAY_MS = 5_000
 const SWEEP_MS = 6 * 60 * 60 * 1000
 const ERROR_RETRY_MS = 15 * 60 * 1000
-/** Between bursts of `config.poolRefill.callsPerBurst` calls: the free tier also has a per-minute quota. */
+/** Between bursts of `config.poolRefill.callsPerBurst` calls: Google also limits requests per minute. */
 const BURST_PAUSE_MS = 15_000
 const SATURATION_PAUSE_MS = 7 * 24 * 60 * 60 * 1000
 const DAY_MS = 24 * 60 * 60 * 1000

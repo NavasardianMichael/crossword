@@ -4,16 +4,16 @@ import {
   bandTargets,
   type Candidate,
   clueOptions,
-  type ClueStyle,
   drawCandidates,
   LENGTH_BANDS,
   type LengthBand,
   lengthBandOf,
+  type PickedClue,
   type Readmit,
   READMIT_STEPS,
   recordShortfall,
 } from './entryPool.js'
-import { isGiveaway } from './entryValidation.js'
+import { clueConflicts, type ClueStyle, isGiveaway } from './entryValidation.js'
 import { recordShown } from './plays.js'
 import { cellCount, toCells } from '../lib/alphabet.js'
 import { LAYOUT_VERSION, layoutPuzzle, type LayoutWord } from '../lib/layout/index.js'
@@ -34,8 +34,8 @@ import { requestRefill } from '../lib/refillSignal.js'
 import { HttpError } from '../middleware/error.js'
 
 /**
- * Building one puzzle: draw unseen candidates → lay them out → pick a clue per placed word →
- * store the snapshot. Only words actually placed count as served. A signed-in player's puzzle
+ * Building one puzzle: draw unseen candidates → rule out pairs whose clues give each other away →
+ * lay them out → pick a clue per placed word → store the snapshot. Only words actually placed count as served. A signed-in player's puzzle
  * joins the account's seen-list (`services/plays.ts`) in the same transaction.
  *
  * A request never waits on Gemini. When the pool cannot fill it, the builder degrades: any topic,
@@ -71,9 +71,11 @@ export type BuildRequest = {
 
 export type Charge = (tx: Prisma.TransactionClient, puzzleId: string, size: PuzzleSize) => Promise<void>
 
-/** Wall-clock budget per layout: it runs on the event loop. */
-const LAYOUT_BUDGET_MS = 250
+/** Wall-clock budget per layout: it runs on the event loop, and a small grid is good sooner. Twice the time places about 3 % more words. */
+const LAYOUT_BUDGET_MS: Record<PuzzleSize, number> = { small: 60, medium: 150, large: 250 }
 const LAYOUT_ATTEMPTS = 40
+/** More than the budget has time for: the deadline ends the refining. */
+const LAYOUT_REFINE_ROUNDS = 5000
 /** On-topic share of the candidates; the rest is everyday glue from `general`. */
 const THEME_SHARE = 0.6
 
@@ -154,15 +156,26 @@ export const buildPuzzle = async (request: BuildRequest, charge?: Charge): Promi
           cells: toCells(answer, request.locale),
           theme: topic !== 'any' && topic !== 'general' && entryTopics.includes(topic),
         }))
+        const clues = await clueOptions(
+          candidates.map(({ id }) => id),
+          styleOf(request.format),
+          request.difficulty
+        )
+        const conflicts = clueConflicts(
+          candidates.map(({ id, answer }) => ({ answer, clues: (clues.get(id) ?? []).map(({ text }) => text) })),
+          request.locale
+        )
         const seed = randomInt(2 ** 31)
         const layout = layoutPuzzle(request.format, words, spec, {
           seed,
           maxAttempts: LAYOUT_ATTEMPTS,
-          deadline: Date.now() + LAYOUT_BUDGET_MS,
+          refineRounds: LAYOUT_REFINE_ROUNDS,
+          conflicts,
+          deadline: Date.now() + LAYOUT_BUDGET_MS[size],
         })
         if (!layout) continue
 
-        const puzzle = await storePuzzle(request, size, seed, layout, candidates, charge)
+        const puzzle = await storePuzzle(request, size, seed, layout, candidates, clues, charge)
         if (!request.daily) await lookAhead(request, puzzle.words.map(({ entryId }) => entryId))
         return puzzle
       }
@@ -229,20 +242,16 @@ const storePuzzle = async (
   seed: number,
   layout: NonNullable<ReturnType<typeof layoutPuzzle>>,
   candidates: readonly Candidate[],
+  clues: ReadonlyMap<number, PickedClue[]>,
   charge: Charge | undefined
 ): Promise<PuzzleView> => {
   const placed = layout.words.map(({ word }) => candidates[word]!)
-  const style = styleOf(request.format)
-  const options = await clueOptions(
-    placed.map(({ id }) => id),
-    style,
-    request.difficulty
-  )
 
-  // A clue may not give away another word of the same grid — that word would solve itself.
+  // A clue may not give away another word of the same grid — that word would solve itself. The
+  // layout kept apart the words with no such clue.
   const chosen = placed.map((entry) => {
     const others = placed.filter((other) => other.id !== entry.id)
-    const list = options.get(entry.id) ?? []
+    const list = clues.get(entry.id) ?? []
     return list.find((clue) => !others.some((other) => isGiveaway(other.answer, clue.text, request.locale))) ?? list[0]!
   })
 

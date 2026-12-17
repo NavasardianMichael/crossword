@@ -69,8 +69,8 @@ refuses anything else, since compose would interpolate `$` in `.env`.
 
 ## Gemini
 
-- **Gemini:** a key from https://aistudio.google.com/apikey into `GEMINI_KEY`. The free tier
-  is enough: generated words are pooled and reused, a hardcoded 100 requests a day caps the calls
+- **Gemini:** a key from https://aistudio.google.com/apikey into `GEMINI_KEY`. **The key is
+  paid, in development and in production**: every request is billed. Generated words are pooled and reused, and a hardcoded 100 requests a day caps the spending
   (`DAILY_CALL_BUDGET` in `server/src/services/entryPool.ts`) (from midnight Pacific, when Google resets the quota), and `POOL_REFILL_MAX_CALLS` paces the background job, which calls Gemini only where a player's next puzzle would run short. An empty key disables
   generation — puzzles are then built from the seeded pool only.
 

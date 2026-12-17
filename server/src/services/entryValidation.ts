@@ -27,7 +27,14 @@ export type CandidateEntry = {
   difficulty: Difficulty
 }
 
+export type ClueStyle = 'full' | 'short'
+
+/** One clue to store: `difficulty` is the clue's own, 1 a direct definition … 3 oblique. */
+export type ClueOption = { style: ClueStyle; text: string; difficulty: Difficulty }
+
 export type ValidEntry = CandidateEntry & {
+  /** Every clue that passed; at least one of each style. */
+  clues: ClueOption[]
   /** Normalized cell string. */
   answer: string
   length: number
@@ -90,42 +97,89 @@ const containsAnswer = (token: string, answer: string, answerLength: number, loc
   return answerLength === 3 && token.endsWith(answer)
 }
 
+type PreparedClue = { tokens: { text: string; cells: string[] }[]; joined: string }
+type PreparedAnswer = { text: string; cells: string[]; stem: number }
+
+const prepareClue = (clue: string, locale: Locale): PreparedClue => {
+  const tokens = clueTokens(clue, locale)
+  return { tokens: tokens.map((text) => ({ text, cells: toCells(text, locale) })), joined: tokens.join('') }
+}
+
+const prepareAnswer = (answer: string, locale: Locale): PreparedAnswer => {
+  const cells = toCells(answer, locale)
+  return { text: answer, cells, stem: minStem(cells.length) }
+}
+
+const givesAway = (answer: PreparedAnswer, clue: PreparedClue, locale: Locale): boolean => {
+  const length = answer.cells.length
+  // Long answers only: a short one turns up across word boundaries by chance ("greatest earn" → "tear").
+  if (length >= 6 && clue.joined.includes(answer.text)) return true
+
+  return clue.tokens.some(({ text, cells }) => {
+    if (text === answer.text) return true
+    if (containsAnswer(text, answer.text, length, locale)) return true
+    // Both must carry the whole stem, so "for" is no giveaway for "forest", but "лесной" is for "лес";
+    // and an inflection adds a few letters at most, so "cardinal" is no giveaway for "car".
+    // Deliberately strict for short answers: "часть" is wrongly caught for "час", but "лесной" for "лес"
+    // must be — a dropped clue costs one retry, a giveaway spoils the grid.
+    if (cells.length >= answer.stem && cells.length <= length + MAX_INFLECTION && sharedPrefix(cells, answer.cells) >= answer.stem) {
+      return true
+    }
+    return cells.length >= 4 && cells.length * 2 >= length && answer.text.includes(text)
+  })
+}
+
 /**
  * Whether a clue gives its answer away: the answer itself, a word of the same root (`лес` →
  * `лесник`), a word containing it (`Kookpot` → `pot`), a long part of a compound (`пароход` →
  * `ход`), or the answer hidden across words.
  */
-export const isGiveaway = (answer: string, clue: string, locale: Locale): boolean => {
-  const answerCells = toCells(answer, locale)
-  const stem = minStem(answerCells.length)
-  const tokens = clueTokens(clue, locale)
-  // Long answers only: a short one turns up across word boundaries by chance ("greatest earn" → "tear").
-  if (answerCells.length >= 6 && tokens.join('').includes(answer)) return true
+export const isGiveaway = (answer: string, clue: string, locale: Locale): boolean =>
+  givesAway(prepareAnswer(answer, locale), prepareClue(clue, locale), locale)
 
-  return tokens.some((token) => {
-    // eslint-disable-next-line security/detect-possible-timing-attacks -- comparing words, not secrets
-    if (token === answer) return true
-    if (containsAnswer(token, answer, answerCells.length, locale)) return true
-    const tokenCells = toCells(token, locale)
-    // Both must carry the whole stem, so "for" is no giveaway for "forest", but "лесной" is for "лес";
-    // and an inflection adds a few letters at most, so "cardinal" is no giveaway for "car".
-    // Deliberately strict for short answers: "часть" is wrongly caught for "час", but "лесной" for "лес"
-    // must be — a dropped clue costs one retry, a giveaway spoils the grid.
-    if (
-      tokenCells.length >= stem &&
-      tokenCells.length <= answerCells.length + MAX_INFLECTION &&
-      sharedPrefix(tokenCells, answerCells) >= stem
-    ) {
-      return true
+/**
+ * Per word, the others that must not share its grid: every clue it has gives the other word away
+ * (or the other way round), or the two would print the same clue. The editor's rule that an answer
+ * never appears in another word's clue, settled before the layout picks the words.
+ */
+export const clueConflicts = (words: readonly { answer: string; clues: readonly string[] }[], locale: Locale): number[][] => {
+  const answers = words.map(({ answer }) => prepareAnswer(answer, locale))
+  const clues = words.map(({ clues: texts }) => texts.map((text) => prepareClue(text, locale)))
+  const only = words.map(({ clues: texts }) => (texts.length === 1 ? clueKey(texts[0]!) : null))
+  const spoils = (from: number, to: number) => clues[from]!.length > 0 && clues[from]!.every((clue) => givesAway(answers[to]!, clue, locale))
+
+  const conflicts: number[][] = words.map(() => [])
+  for (let i = 0; i < words.length; i++) {
+    for (let j = i + 1; j < words.length; j++) {
+      if ((only[i] !== null && only[i] === only[j]) || spoils(i, j) || spoils(j, i)) {
+        conflicts[i]!.push(j)
+        conflicts[j]!.push(i)
+      }
     }
-    return tokenCells.length >= 4 && tokenCells.length * 2 >= answerCells.length && answer.includes(token)
-  })
+  }
+  return conflicts
 }
 
+/** A clue's text without case, punctuation or spaces: two clues with one key read the same. */
+const clueKey = (text: string): string => text.toLocaleLowerCase().replace(/[\p{P}\p{S}\s]+/gu, '')
+
 export const clueHash = (text: string): string =>
-  createHash('sha1')
-    .update(text.toLocaleLowerCase().replace(/[\p{P}\p{S}\s]+/gu, ''))
-    .digest('hex')
+  createHash('sha1').update(clueKey(text)).digest('hex')
+
+/** One clue against the rules of its style: length, script, and not giving its own answer away. */
+export const checkClue = (
+  raw: unknown,
+  style: ClueStyle,
+  answer: string,
+  locale: Locale
+): { text: string } | { rejection: 'clueLength' | 'shortClueLength' | 'clueScript' | 'giveaway' } => {
+  const [min, max] = style === 'full' ? [MIN_CLUE_LENGTH, MAX_CLUE_LENGTH] : [MIN_SHORT_CLUE_LENGTH, MAX_SHORT_CLUE_LENGTH]
+  const text = clip(raw, max)
+  const tooManyWords = style === 'short' && text.split(' ').length > MAX_SHORT_CLUE_WORDS
+  if (text.length < min || text.length > max || tooManyWords) return { rejection: style === 'full' ? 'clueLength' : 'shortClueLength' }
+  if (!SCRIPTS[locale].test(text) || FOREIGN_SCRIPTS[locale].test(text)) return { rejection: 'clueScript' }
+  return isGiveaway(answer, text, locale) ? { rejection: 'giveaway' } : { text }
+}
 
 export type ValidationResult = { entry: ValidEntry } | { rejection: Rejection }
 
@@ -138,26 +192,20 @@ export const validateEntry = (candidate: CandidateEntry, locale: Locale, topic: 
   if (length < minimum || length > MAX_WORD_LENGTH) return { rejection: 'length' }
   if (candidate.kind === 'proper' && !PROPER_NOUN_TOPICS.includes(topic)) return { rejection: 'properNoun' }
 
-  const clue = clip(candidate.clue, MAX_CLUE_LENGTH)
-  const shortClue = clip(candidate.shortClue, MAX_SHORT_CLUE_LENGTH)
-  if (clue.length < MIN_CLUE_LENGTH || clue.length > MAX_CLUE_LENGTH) return { rejection: 'clueLength' }
-  if (
-    shortClue.length < MIN_SHORT_CLUE_LENGTH ||
-    shortClue.length > MAX_SHORT_CLUE_LENGTH ||
-    shortClue.split(' ').length > MAX_SHORT_CLUE_WORDS
-  ) {
-    return { rejection: 'shortClueLength' }
-  }
-  for (const text of [clue, shortClue]) {
-    if (!SCRIPTS[locale].test(text) || FOREIGN_SCRIPTS[locale].test(text)) return { rejection: 'clueScript' }
-    if (isGiveaway(answer, text, locale)) return { rejection: 'giveaway' }
-  }
+  const full = checkClue(candidate.clue, 'full', answer, locale)
+  if ('rejection' in full) return full
+  const short = checkClue(candidate.shortClue, 'short', answer, locale)
+  if ('rejection' in short) return short
 
   return {
     entry: {
       ...candidate,
-      clue,
-      shortClue,
+      clue: full.text,
+      shortClue: short.text,
+      clues: [
+        { style: 'full', text: full.text, difficulty: candidate.difficulty },
+        { style: 'short', text: short.text, difficulty: candidate.difficulty },
+      ],
       answer,
       length,
       firstCell: toCells(answer, locale)[0]!,

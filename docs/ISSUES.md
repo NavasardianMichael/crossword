@@ -9,6 +9,26 @@ not listed: its commit tells the story.
 
 ## Open
 
+### A leftover `server/.env` holds a dead Gemini key (2026-12-17)
+
+- **Where:** `server/.env` on the development machine; the docs say this file does not exist.
+- **What happened:** a one-off script that imported `services/entryPool.ts` first got "API key not valid"
+  from Gemini, while the same call through `config.ts` worked.
+- **Known:** `@prisma/client` loads that file when it is imported, and values already set win over
+  `.env.development.local`. The API imports `config.ts` first and gets the right key; a script that
+  imports Prisma first gets the old one. `DATABASE_URL` comes out the same in either order.
+- **Next step:** the owner deletes the file after checking that nothing in it is needed.
+
+### The Russian "hard" level asks for archaic words (2026-12-16)
+
+- **Where:** `difficultyGuide[3]` in `server/src/lib/content/ru.ts`.
+- **What happened:** it asks for «редкие, книжные и старинные слова», while the prompt's and the judge's
+  shared rule for that level (`VOCABULARY_FLOOR` in `entryGen.ts`) says "never archaic".
+- **Known:** Gemini gets both lines in one prompt, so old words may be written and then struck out by the
+  judge, wasting part of a batch. Not measured.
+- **Next step:** reword the Russian line (an old thing is fine, an obsolete word is not), and check that the
+  other languages' guides do not say the same.
+
 ### A grapheme language accepts any letter of its script block (2026-12-12)
 
 - **Where:** `isCell` in the alphabet twins, for `hi`, `mr`, `bn`, `ta`, `th` and `te`.
@@ -49,6 +69,10 @@ not listed: its commit tells the story.
   the run after passed with every grid test at ~10 ms, and the full project then passed (1,197). Two
   Playwright test servers and another busy Claude session were running. Idle CPU rules out plain
   starvation for the hang: suspect a stuck worker (the error names the forks pool, vitest 4's default, so `pool: 'forks'` below changes nothing).
+- **Again (2026-12-16), not the code:** `customSamples.spec.ts` failed in five runs out of five (5-15 grid
+  tests over the 5 s timeout, then "Worker exited unexpectedly"), on the changed tree and on a clean worktree of
+  `ada62d5` alike. The same layouts called from `tsx` take 20 ms at most, and the rest of the unit project
+  passed. Two Playwright test servers and another project's session were running.
 - **Known:** the first run's import phase took ~4.5 s against ~2 s later, so suspect Vite re-optimizing
   dependencies on a cold run, or a hook (`beforeAll` awaiting the sitemap) running out of time. The 2026-12-09
   run points the same way: a whole file slowed down a thousandfold (CPU-bound layout code), which looks like

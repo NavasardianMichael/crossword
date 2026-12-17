@@ -71,7 +71,8 @@ describe('the account seen-list', () => {
     // Another account has seen none of them.
     const other = await newPlayer()
     expect((await create(other.cookie, { locale: 'hy', exclude: [] })).status).toBe(201)
-  })
+    // Up to 46 puzzles, each laid out within its full time budget.
+  }, 20_000)
 
   it('leaves out the words of a puzzle the account opened from a link', async () => {
     const author = await newPlayer()

@@ -88,8 +88,10 @@ Per-layer rules: `src/CLAUDE.md` (web) and `server/CLAUDE.md` (API).
 - **All-language work goes group by group.** Copy, samples or guides for every language are written a group of
   languages at a time; each group is applied, checked, committed and pushed on its own, and the feature's plan
   records which groups are done and which is next, so another session or machine resumes from there.
-- **Never call Gemini without asking** (the owner's key): the API with its refill job on — start
-  it with `POOL_REFILL_ENABLED=false`. A hook asks first (`.claude/hooks/ask-before-gemini.mjs`).
+- **Never call Gemini without asking.** The owner's key is **paid, in development and in production**: every
+  request costs money (prices and measured costs: `docs/WORD_SEEDING_PLAN.md`, "Sizes and cost"). Say what a
+  run would cost when asking, and weigh tokens when changing the prompt, the models or the budget.
+  The API with its refill job on calls it too: start it with `POOL_REFILL_ENABLED=false`. A hook asks first (`.claude/hooks/ask-before-gemini.mjs`).
 - **Look at visual changes before calling them done:** `node scripts/shot.mjs <path>` (desktop
   and mobile), then open the PNGs. If nothing runs on :7007, start
   `POOL_REFILL_ENABLED=false pnpm dev` in the background.

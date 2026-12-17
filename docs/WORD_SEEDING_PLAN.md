@@ -106,12 +106,12 @@ pauses, so one run cannot spend the day's budget in a burst.
 - **The daily call budget:** `DAILY_CALL_BUDGET` = 100 Gemini requests a day, hardcoded in
   `entryPool.ts` (the `POOL_DAILY_CALL_BUDGET` env variable is gone). Paid players' shortfalls may use
   all of it, free players' 70 % (`freeShare`). Counted from `GenerationLog` since midnight Pacific, when
-  Google resets the free quota, and checked before every attempt. **Done 2026-11-26:** every request
+  Google resets its daily quotas, and checked before every attempt. **Done 2026-11-26:** every request
   `generateJson` sends is counted (`RequestMeter`), failed and fallen-through ones included, and a
   generation that throws still logs its requests (`model: 'none'`). Still open: two generations
   checking at once can overshoot by a few calls (reserve the calls before the attempt).
-- **Saturation:** when a bucket's last 3 generations inserted < 20 % of their valid words, Gemini is
-  only repeating what the pool has; the bucket pauses for 7 days.
+- **Saturation:** when a bucket's last 3 generations inserted < 20 % of the words the judge passed (Gemini
+  is only repeating what the pool has), or under one new word each, the bucket pauses for 7 days.
 - At most 2 calls a tick, one generation per bucket at a time (both already exist).
 
 ## 3. One pool for classic, scanword and the daily
@@ -219,9 +219,14 @@ naming languages or a count). Each round:
 | 7,000 words, one language | ~9 MB (~13 MB with clue growth and table bloat) |
 | All 33 at the cap | ~0.3–0.4 GB |
 | A stored medium puzzle | ~2.9 KB → ~1–1.5 GB a year at 1,000 puzzles a day; the daily ≈ 35 MB a year |
-| Gemini, one generation (write + judge) | ~3.9k input + 1.9k output tokens ≈ $0.01 at $0.75 / $3.75 per M |
-| Gemini, filling one language to 7,000 | ~10–15 new words per batch of 25 → 450–700 generations ≈ $5–7, once; about half that after the Claude seed |
-| Free tier | 300 calls ≈ 150 generations ≈ 1,500 new words a day across all languages |
+| Gemini, one generation (write + judge), prompt v4, measured 2026-12-17 on three batches | en 3.5k input + 2.7k output tokens ≈ $0.010 · ru 4.3k + 3.2k ≈ $0.011 · hy 6.4k + 4.0k ≈ $0.017; from 2027-01-01 ≈ $0.014 / $0.016 / $0.031. Prompt v2 took about half the tokens |
+| Words passed per batch of 25, same test | en 5, ru 6, hy 16 (v2: 22, 20, 17, with a far more lenient judge). v5 answers this by asking for fewer, fitting words; not measured yet |
+| The whole daily budget, 100 calls ≈ 50 generations | ≈ $0.50–0.85 a day, $0.70–1.55 from 2027-01-01, at the rates of those three languages |
+
+**The Gemini key is paid, in development and in production** (owner, 2026-12-17); there is no free tier to
+lean on. Prices per 1M tokens, input / output with thinking (https://aistudio.google.com/docs/pricing,
+read 2026-12-17): `gemini-3.5-flash-lite` $0.30 / $2.50; `gemini-3.6-flash` and `gemini-3.8-flash` $0.75 /
+$3.75 until 2026-12-31, then $1.50 / $7.50.
 
 **RAM barely matters:** words live in Postgres, not in Node. A draw reads one language's slice
 (≤ 9 MB at the cap), which stays in Postgres's and the OS's cache; if the busy set ever outgrew RAM,

@@ -54,6 +54,11 @@ Write the number of entries you are given (usually 500) into that one file.
      treacherous: "doorbell" may not be clued with "door").
    - The clue defines the word precisely enough for its length; it matches the answer's part of
      speech. Clues use only the language's own script.
+   - What makes a clue good is `CLUE_CRAFT` in the same file: it could stand in for the answer in a
+     sentence; with the length it leads to this word and not to a sibling ("Small river" fits too
+     many); it gives the word's main meaning, never one bent to fit the topic; the telling detail comes first; no filler; flawless spelling and grammar. The short clue
+     is a clue in its own right, not the full one cut off or repeated. At difficulty 1 define
+     directly; at 2 and 3 come at the word from a use, a setting, a saying.
    - Facts are stable and verifiable. No politics, wars, tragedies, religious disputes, brands, or
      anything rude or sexual.
 3. The words the language already has — **none of them may appear again**. Don't open the seed

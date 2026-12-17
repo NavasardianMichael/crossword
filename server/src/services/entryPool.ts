@@ -1,6 +1,6 @@
 import { Prisma } from '@prisma/client'
 import { generateEntries, type GenerationResult, PROMPT_VARIANT, type Seeding } from './entryGen.js'
-import { clueHash, minWordLength, type ValidEntry } from './entryValidation.js'
+import { clueHash, type ClueStyle, minWordLength, type ValidEntry } from './entryValidation.js'
 import { config, isGeminiConfigured } from '../config.js'
 import { ALPHABETS } from '../lib/alphabet.js'
 import { LOCALE_CONTENT } from '../lib/content/index.js'
@@ -10,14 +10,12 @@ import { prisma } from '../lib/prisma.js'
 import type { Difficulty, Locale, Topic, TopicChoice } from '../lib/puzzle.js'
 
 /**
- * The word pool: **every word Gemini writes is kept**, so the free quota is spent once per word
+ * The word pool: **every word Gemini writes is kept**, so Gemini is paid once per word
  * rather than once per puzzle, and a puzzle the pool can fill costs no API call at all.
  *
  * Repeats are ruled out by identity, not by luck: one `Entry` per (locale, answer), devices
  * exclude the entry ids they were shown, and entries are retired, never deleted.
  */
-
-export type ClueStyle = 'full' | 'short'
 
 /** Letters (almost) no word of the language starts with: never asked for as starting letters. */
 const NON_INITIAL: Partial<Record<Locale, readonly string[]>> = {
@@ -42,7 +40,7 @@ const EXAMPLES_PER_PROMPT = 3
 export type InsertResult = { inserted: number; mergedClues: number; ids: number[] }
 
 /**
- * Upserts entries with their two clues. A word the pool already has keeps its id and gains the
+ * Upserts entries with their clues. A word the pool already has keeps its id and gains the
  * new topic and clues; a **retired** word is never revived.
  */
 export const insertEntries = async (
@@ -68,15 +66,15 @@ export const insertEntries = async (
     result.ids.push(row.id)
     if (row.inserted) result.inserted++
 
-    const clues = [
-      { style: 'full', text: entry.clue },
-      { style: 'short', text: entry.shortClue },
-    ] as const
-    for (const clue of clues) {
+    const fullKeys = new Set(entry.clues.filter(({ style }) => style === 'full').map(({ text }) => clueHash(text)))
+    for (const clue of entry.clues) {
+      // A short clue worded like the full one is still the word's scanword clue, not a duplicate.
+      const key = clueHash(clue.text)
+      const hash = clue.style === 'short' && fullKeys.has(key) ? `${key}:short` : key
       const added = await prisma.$executeRaw`
         INSERT INTO "Clue" (id, "entryId", style, text, hash, difficulty, verified, model)
-        VALUES (gen_random_uuid(), ${row.id}, ${clue.style}::"ClueStyle", ${clue.text}, ${clueHash(clue.text)},
-                ${entry.difficulty}, ${meta.verified}, ${meta.model})
+        VALUES (gen_random_uuid(), ${row.id}, ${clue.style}::"ClueStyle", ${clue.text}, ${hash},
+                ${clue.difficulty}, ${meta.verified}, ${meta.model})
         ON CONFLICT ("entryId", hash) DO NOTHING
       `
       if (added && !row.inserted) result.mergedClues++
@@ -151,7 +149,7 @@ export const pickSeeding = async (locale: Locale, topic: Topic, random: Random):
 const QUOTA_TIME_ZONE = 'America/Los_Angeles'
 
 /**
- * When today's quota began: Google resets the free tier's daily quotas at midnight Pacific
+ * When today's quota began: Google resets its daily quotas at midnight Pacific
  * time, not UTC. Wall-clock based, so it is an hour off on the two DST change days.
  */
 export const quotaDayStart = (now = new Date()): Date => {
@@ -169,7 +167,7 @@ export const quotaDayStart = (now = new Date()): Date => {
 
 /**
  * Gemini requests per quota day (from midnight Pacific, as Google counts): generation, judge, and
- * every failed or fallen-through request. The free tier's daily quota is the binding limit.
+ * every failed or fallen-through request. The key is paid (development and production), so this is the spending limit.
  */
 export const DAILY_CALL_BUDGET = 100
 
@@ -186,7 +184,7 @@ export const liveWords = (locale: string): Promise<number> => prisma.entry.count
 /** The calls free play may spend in a quota day (`config.gemini.freeShare`); paid puzzles may spend the whole budget. */
 export const freeCallBudget = (): number => Math.floor(DAILY_CALL_BUDGET * config.gemini.freeShare)
 
-/** Gemini calls spent in today's quota day — the free tier's daily quota is the binding one. */
+/** Gemini calls spent in today's quota day — the budget, and so the bill, is checked against them. */
 export const callsToday = async (): Promise<number> => {
   const { _sum } = await prisma.generationLog.aggregate({ where: { createdAt: { gte: quotaDayStart() } }, _sum: { calls: true } })
   return _sum.calls ?? 0
@@ -400,8 +398,9 @@ export const drawCandidates = async ({
 export type PickedClue = { id: string; entryId: number; text: string }
 
 /**
- * Every live clue of the style for the placed words, best first: judged, least served, closest
- * in difficulty. The builder takes the first that gives no other placed word away.
+ * Every live clue of the style for these words, best first: judged, closest in difficulty (an easy
+ * puzzle defines a word directly, a hard one comes at it sideways), least served. The builder takes
+ * the first that gives no other placed word away.
  */
 export const clueOptions = async (
   entryIds: readonly number[],
@@ -411,7 +410,7 @@ export const clueOptions = async (
   const rows = await prisma.$queryRaw<PickedClue[]>`
     SELECT id, "entryId", text FROM "Clue"
     WHERE "entryId" = ANY(${[...entryIds]}::int[]) AND style = ${style}::"ClueStyle" AND "retiredAt" IS NULL
-    ORDER BY "entryId", verified DESC, "servedCount" ASC, abs(difficulty - ${difficulty}) ASC, random()
+    ORDER BY "entryId", verified DESC, abs(difficulty - ${difficulty}) ASC, "servedCount" ASC, random()
   `
   const byEntry = new Map<number, PickedClue[]>()
   for (const row of rows) {
@@ -447,25 +446,26 @@ export const recordShortfall = async (
   `
 }
 
-/** Batches in a row that must have found almost nothing new before a bucket pauses. */
+/** Batches in a row that must have brought almost nothing before a bucket pauses. */
 const SATURATION_WINDOW = 3
 const SATURATION_YIELD = 0.2
 
 /**
- * Gemini has stopped finding new words for this bucket: its last batches inserted under a fifth of
- * the valid words they returned, the rest being words the pool already had.
+ * More calls for this bucket would be money wasted: of the words the judge passed in its last
+ * batches under a fifth were new, the rest being words the pool already had, or the batches brought
+ * less than one new word each. Words the judge rejected do not count as repeats.
  */
 export const isSaturated = async (locale: Locale, topic: Topic, difficulty: Difficulty): Promise<boolean> => {
   const recent = await prisma.generationLog.findMany({
-    where: { locale, topic, difficulty, model: { not: FAILED_MODEL }, valid: { gt: 0 } },
+    where: { locale, topic, difficulty, model: { not: FAILED_MODEL } },
     orderBy: { createdAt: 'desc' },
     take: SATURATION_WINDOW,
-    select: { valid: true, inserted: true },
+    select: { verified: true, inserted: true },
   })
   if (recent.length < SATURATION_WINDOW) return false
-  const valid = recent.reduce((sum, row) => sum + row.valid, 0)
+  const passed = recent.reduce((sum, row) => sum + row.verified, 0)
   const inserted = recent.reduce((sum, row) => sum + row.inserted, 0)
-  return inserted < valid * SATURATION_YIELD
+  return inserted < recent.length || inserted < passed * SATURATION_YIELD
 }
 
 export type Sample = { word: string; clue: string; length: number }

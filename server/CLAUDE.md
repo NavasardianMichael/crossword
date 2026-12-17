@@ -31,8 +31,12 @@
   Diversity seeding (`entryPool.pickSeeding`): least-used subtopic, starting letters where the
   pool is thin, and the slice's existing words as the avoid list. Every item passes
   `entryValidation.ts` (alphabet, length in cells, proper nouns only in their topics, script,
-  giveaways) and then the judge pass; failures are dropped, never repaired.
-- **Quota:** every Gemini request is logged in `GenerationLog` (`calls` and the billed tokens) —
+  giveaways) and then the judge pass; failures are dropped, never repaired. A generated word has up
+  to four clues, a direct and an indirect one per format (`CLUE_CRAFT` says what a good one is); each
+  is validated and judged on its own, and a judge that does not answer stores nothing.
+- **Difficulty is in the clue too:** `Clue.difficulty` is 1 for a direct definition, up to 3 for an
+  oblique one, and `clueOptions` offers a puzzle the clues closest to its level first.
+- **Budget (the key is paid, in development and production):** every Gemini request is logged in `GenerationLog` (`calls` and the billed tokens) —
   failed and fallen-through requests too, counted by the caller's `RequestMeter`, and a generation
   that throws still writes its row (`model: 'none'`). `DAILY_CALL_BUDGET` (100, hardcoded in
   `entryPool.ts`, no env variable) is checked before every attempt, for each call it may spend.
@@ -41,7 +45,7 @@
   gap and short length band (`recordShortfall` → `PoolDemand`; the largest gap wins, not the sum).
   `jobs/poolRefill.ts` runs on events (`lib/refillSignal.ts`), at startup and every 6 h — never a
   polling timer — paid gaps first, and stops at `POOL_MAX_WORDS` per language, on saturation
-  (`isSaturated`: a week's pause) and at the budget, waking exactly when that can change.
+  (`isSaturated`: a week's pause when the judge's passes are mostly repeats, or a batch brings under one new word) and at the budget, waking exactly when that can change.
 - **Repeats:** when unseen words run out, the builder readmits the oldest-seen (`READMIT_STEPS`,
   never the newest ~500 device ids or the account's last 20 puzzles) before shrinking the grid.
 - **The daily** (`services/daily.ts`, `jobs/dailyBuild.ts`): built a day ahead at 00:05 UTC with
@@ -50,7 +54,8 @@
 - **Puzzles** are immutable snapshots (`Puzzle.data` = the `PuzzleView` minus id/createdAt);
   `servedCount` counts only words actually placed. Layout is pure and seeded (`lib/layout/`),
   bounded by a time budget because it runs on the event loop; bump `LAYOUT_VERSION` when the same
-  input would lay out differently.
+  input would lay out differently. A pool puzzle spends most of the budget refining its best grid
+  (`refineRounds`); `clueConflicts` keeps words whose clues give each other away out of one grid.
 - **Seed words** (`prisma/seed/`, read by `seedFiles.ts`): `entries.<locale>.json` is hand-written
   and hand-checked (`origin: 'seed'`, reports never retire it); `claude/<locale>/*.json` is written
   by Claude agents (`origin: 'claude'`, retired by reports like AI words). Validate with

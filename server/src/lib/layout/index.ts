@@ -7,7 +7,7 @@ import type { Arrow, CellView, Direction, GridSpec, PuzzleFormat } from '../puzz
 export type { LayoutWord } from './grid.js'
 
 /** Bump when a change would lay the same candidates out differently; stored on every puzzle. */
-export const LAYOUT_VERSION = 1
+export const LAYOUT_VERSION = 2
 
 /** Decorative tiles a scanword's empty cells cycle through (rendered by the web app). */
 export const STICKER_COUNT = 6

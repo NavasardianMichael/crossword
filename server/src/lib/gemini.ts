@@ -4,14 +4,15 @@ import { config } from '../config.js'
 /**
  * The only reader of `GEMINI_KEY`. Ported from Millionaire's `lib/gemini.ts`.
  *
- * Free-tier quotas are **per model**, so falling through a chain of models adds capacity
- * rather than just redundancy. A model that is out of quota, overloaded, unreachable or too
+ * The key is **paid**, in development and in production: every request costs money, so the chain
+ * runs cheapest first and the callers count every request. Rate limits are **per model**, so
+ * falling through the chain adds capacity rather than just redundancy. A model that is out of quota, overloaded, unreachable or too
  * slow is cooled down — for the `retryDelay` Google names on a quota error, 15 s otherwise —
  * and skipped until then. A model Google no longer serves (404: preview models get renamed)
  * is skipped for hours, and said so loudly: `GEMINI_MODELS` needs updating.
  *
- * Every call has a timeout: the SDK has none by default, and one stalled call would hold a
- * player's request open until nginx gave up on it.
+ * Every call has a timeout: the SDK has none by default, and one stalled call would hold up the
+ * refill job and every gap waiting behind it.
  */
 type Model = { name: string; thinkingLevel: ThinkingLevel }
 
@@ -47,8 +48,8 @@ const FALLBACK_STATUSES = [0, 404, 408, 429, 500, 502, 503, 504]
 const OVERLOAD_COOLDOWN_MS = 15_000
 const DEFAULT_QUOTA_COOLDOWN_MS = 60_000
 const GONE_COOLDOWN_MS = 6 * 60 * 60 * 1000
-/** One call's ceiling; a big batch on a slow model takes 10–20 s. */
-const CALL_TIMEOUT_MS = 40_000
+/** One call's ceiling. Only background jobs call Gemini, and a batch with four clues a word can take a minute. */
+const CALL_TIMEOUT_MS = 90_000
 
 const modelCooldowns = new Map<string, number>()
 

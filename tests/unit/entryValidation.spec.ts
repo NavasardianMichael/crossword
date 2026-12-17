@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { isGiveaway, validateBatch, validateEntry } from '../../server/src/services/entryValidation.js'
+import { clueConflicts, isGiveaway, validateBatch, validateEntry } from '../../server/src/services/entryValidation.js'
 
 const entry = (word: string, clue: string, shortClue: string, kind: 'common' | 'proper' = 'common') => ({
   word,
@@ -82,5 +82,32 @@ describe('validateBatch', () => {
     )
     expect(entries.map(({ answer }) => answer)).toEqual(['елка'])
     expect(rejections).toEqual({ duplicate: 1, notAWord: 1 })
+  })
+})
+
+describe('clueConflicts', () => {
+  it('pairs a word with the one its only clue gives away', () => {
+    const words = [
+      { answer: 'ahab', clues: ['Captain of the Pequod'] },
+      { answer: 'captain', clues: ['Officer in charge of a ship'] },
+      { answer: 'apple', clues: ['Orchard fruit'] },
+    ]
+    expect(clueConflicts(words, 'en')).toEqual([[1], [0], []])
+  })
+
+  it('lets a word through while another of its clues is clean', () => {
+    const words = [
+      { answer: 'ahab', clues: ['Captain of the Pequod', 'Moby-Dick pursuer'] },
+      { answer: 'captain', clues: ['Officer in charge of a ship'] },
+    ]
+    expect(clueConflicts(words, 'en')).toEqual([[], []])
+  })
+
+  it('pairs words that would print the same clue', () => {
+    const words = [
+      { answer: 'лось', clues: ['Лесной житель'] },
+      { answer: 'барсук', clues: ['Лесной житель.'] },
+    ]
+    expect(clueConflicts(words, 'ru')).toEqual([[1], [0]])
   })
 })
