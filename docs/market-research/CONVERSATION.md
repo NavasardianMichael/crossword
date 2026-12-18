@@ -1,8 +1,12 @@
 # Software ideas for the Armenian market: conversation log
 
 A conversation with Claude (17–18 Dec 2026), unrelated to the crossword project, saved here to read on another
-machine. The research it produced is in `armenia-car-import/`: `report.md` (the final report) and `notes/` (the
-four research notes behind it).
+machine. The research it produced is in `armenia-car-import/`:
+
+- `report.md`: imported-car cost and history reports (competitors, data providers, spec); notes in `notes/`.
+- `demand-check.md`: will people pay, and the competitors the first report missed; notes in `notes/demand-check/`.
+- `government-auction-alerts.md`: alerts for government auctions and notices; notes in
+  `notes/government-auction-alerts/`.
 
 ---
 
@@ -143,3 +147,81 @@ solves. myauto.ge (Georgia), Avtoteka (Russia) and Kolesa.kz (Kazakhstan) show b
 **Check before launch** (19 facts in the report, each with who to ask): how customs values salvage auction cars,
 the 2027 EV rules, written resale permission from the data providers, Copart's photo licence. Registration fees,
 Georgian transit costs and broker fees are unverified.
+
+---
+
+## 5. "Will people pay? Are there competitors?" (demand check)
+
+> examine whether people will pay for such product, in armenian russian english, specified for Armenian market,
+> will we provide a value that users will pay for it? whether there are no obvious competitors that there is no
+> market to fill in?
+
+Report: `armenia-car-import/demand-check.md` (notes in `armenia-car-import/notes/demand-check/`).
+
+**Verdict: as planned, not worth building; maybe a narrower version, after cheap tests.**
+
+- **Correction to the first report:** the market is served. checkvin.am (2,000 AMD since at least 2019, 25-report
+  packs), myvin.am (1,999 AMD, hy/ru/en, Telegram bot, linked from auto.am), vins.am (1,899 AMD; 2,999 with auction
+  photos), vin-info.am (900–1,500). carmar.am, a new trilingual marketplace, has an accurate customs/EV calculator and
+  free auction-photo scans. Customs calculators are free in at least seven places.
+- **People pay for history, not calculators**, and the market fixed the price at about 2,000 AMD. No Armenian news or
+  complaints about hidden salvage; the Russian-language loss stories are 2019–23 and that audience is shrinking. About
+  a quarter of imports are Chinese EVs that US databases don't cover. A legal product can't sell the "Carfax" name.
+- **Size (assumptions):** 10,000–40,000 reports a year in the whole category ($55k–210k), shared by 5+ sellers; a new
+  entrant's first year about 1,000–3,000 reports ($5k–20k).
+- **Still defensible:** buyers of cars already in Armenia (list.am/auto.am), a cached archive that keeps records
+  others scrub, dealers and brokers (packs, white-label calculator; Ameriabank holds ~50% of car loans), seller-paid
+  verified reports.
+- **Tests (under ~$500):** mystery-shop the incumbents; audit 200 listings; 15–20 buyer interviews; 8–10 broker calls;
+  written resale permission (refused = stop); a real-payment landing page in January 2027 (pass at 30+ paid reports).
+
+---
+
+## 6. Government auction alerts, or government notices generally
+
+> what about making one government car auction notification sender app? is there such for armenian market? and may
+> be not only cars, global governmental notification? … may be tenders or https://e-auctions.am/
+
+Report: `armenia-car-import/government-auction-alerts.md` (notes in `armenia-car-import/notes/government-auction-alerts/`).
+
+- **No alert service exists.** Two official sites hold about 1,260 open lots: ajurd.am (enforcement service; 843 open,
+  ~120 sold a month; price 80% of appraisal, then −10% per failed round) and e-auctions.am (State Property Management
+  Committee and towns; ~420 open, ~50 old ex-government cars). Neither has alerts, saved searches, working RSS or an
+  API; both Armenian only; plain HTML, crawling allowed.
+- **Niches:** car auctions alone too thin (feature, not product); **all government auctions: start here**; tenders:
+  Tender.am (5,000 AMD/month since 2012, free tier) and Tendra already there, new system in 2027 — wait; company
+  watch-list monitoring: no competitor, fits accounting, data reach unverified — best second product; citizen alerts:
+  already free — skip.
+- **Recommendation:** free Telegram channel with every new lot (hy, ru/en summaries) feeding a paid bot at 2,900 AMD a
+  month / 24,900 a year (filters, price-drop alerts, deposit reminders), Business 9,900 AMD, car lot check 1,990 AMD.
+  Realistic: 30–150 paying users, ~90k–435k AMD a month.
+- **Test first:** @DAHKbot, the enforcement service's own Telegram bot (linked from ajurd.am), by hand for 7 days. If
+  it already sends filtered alerts, the ajurd half loses its paid value. Stop the channel if under 150 subscribers
+  after 4 weeks.
+
+### What "a new procurement system in 2027 would break any scraper" means
+
+A scraper reads a site's pages; it depends on their addresses and layout. The government announced (Feb 2026) a new
+e-procurement system for 2027. When it replaces armeps.am / gnumner, a scraper built now stops receiving tenders, needs
+rebuilding, and may lose its history. If the new system publishes open data with an API (Open Government Partnership
+commitments point that way), anyone gets the data free and the value moves to analysis.
+
+It does not mean policy will ban scrapers. That is unknown: the new system could be more open (official API) or more
+closed (login, bot protection, terms forbidding automated access). Tender notices must be public, but access can still be
+restricted (not checked against the procurement law). After launch, check: public API or open-data download, pages
+viewable without login, terms on automated access. The auction sites are open today (robots.txt allows crawling, no
+terms) but could tighten too.
+
+---
+
+## 7. Other ideas (after the three studies)
+
+See the reply in the conversation; the shortlist is recorded here.
+
+1. **Due-diligence report for apartment buyers**, especially off-plan new builds: developer's company health and
+   notices, enforcement and auction listings, cadastre rights, permits. Data access unverified.
+2. **Practice manager for accounting firms** (from section 2): still the best fit, not yet competitor-checked.
+3. **Company watch-list monitoring** for accountants, lawyers, distributors (from section 6).
+4. **Sole-trader (ԱՁ) tax assistant** (from section 2): not yet competitor-checked.
+5. **Instant rental/sale alerts for Yerevan apartments** in ru/en with price history: depends on listing sites' terms.
+6. **Paperwork assistant for foreigners** (residence permit, tax residency, sole-trader registration) in ru/en.
