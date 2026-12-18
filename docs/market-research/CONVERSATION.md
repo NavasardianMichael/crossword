@@ -1,12 +1,20 @@
 # Software ideas for the Armenian market: conversation log
 
 A conversation with Claude (17–18 Dec 2026), unrelated to the crossword project, saved here to read on another
-machine. The research it produced is in `armenia-car-import/`:
+machine. The research it produced:
 
-- `report.md`: imported-car cost and history reports (competitors, data providers, spec); notes in `notes/`.
-- `demand-check.md`: will people pay, and the competitors the first report missed; notes in `notes/demand-check/`.
-- `government-auction-alerts.md`: alerts for government auctions and notices; notes in
-  `notes/government-auction-alerts/`.
+- `armenia-car-import/report.md`: imported-car cost and history reports (competitors, data providers, spec); notes in
+  `armenia-car-import/notes/`.
+- `armenia-car-import/demand-check.md`: will people pay, and the competitors the first report missed; notes in
+  `armenia-car-import/notes/demand-check/`.
+- `armenia-car-import/government-auction-alerts.md`: alerts for government auctions and notices; notes in
+  `armenia-car-import/notes/government-auction-alerts/`.
+- `accounting-company-monitoring/report.md`: a practice manager for accountants plus company watch-list monitoring;
+  notes in `accounting-company-monitoring/notes/`.
+- `social-shop-order-manager/report.md`: an order and cash book for shops selling through Instagram and Telegram;
+  notes in `social-shop-order-manager/notes/`.
+
+Sections 9–11 and 13 are idea lists, not researched.
 
 ---
 
@@ -225,3 +233,167 @@ See the reply in the conversation; the shortlist is recorded here.
 4. **Sole-trader (ԱՁ) tax assistant** (from section 2): not yet competitor-checked.
 5. **Instant rental/sale alerts for Yerevan apartments** in ru/en with price history: depends on listing sites' terms.
 6. **Paperwork assistant for foreigners** (residence permit, tax residency, sole-trader registration) in ru/en.
+
+---
+
+## 8. Accounting practice manager and company monitoring
+
+> yes, research accounting practice manager and company monitoring. while researching, tell with simple words,
+> precisely, what the app should provide
+
+Report: `accounting-company-monitoring/report.md` (notes in `accounting-company-monitoring/notes/`).
+
+- **Verdict:** worth testing, best as one subscription sold to accountants. Clients they enter are watched
+  automatically; they can add their clients' main business partners. Kazakhstan's uchet.kz sells this bundle.
+- **What the app provides, in plain words:**
+  - *Practice manager:* a list of the accountant's client companies, a deadline calendar per client (built from each
+    client's tax regime), reminders, monthly document requests to clients over Telegram, and tasks per staff member.
+    It reminds but does not file: only the person the company authorises can file on the tax portal.
+  - *Watch-list:* an alert when a watched company enters liquidation or bankruptcy (with the claim deadline read from
+    the notice itself), lands on the procurement ban list, or changes owners.
+- **Competitors:** EasyTaxes is closest (Telegram bot, reminders, a plan for 5+ companies, price undisclosed) but mainly
+  sells "we do your taxes" to businesses, so accountants may see it as a rival. ArmSoft is the free ledger everyone
+  uses, with no client list, calendar or tasks. karg.am has data on ~620,000 entities, refreshed daily, API from
+  12,000 AMD a month, but no alerts. ACRA reports need the company's consent.
+- **Free data:** azdarar.am notices (showed a court-ordered liquidation two days before the register did), the
+  e-register card (status, owners), the daily procurement ban list. Not usable yet: director changes (paid 3,000 AMD
+  extract per company); tax debt and enforcement (not checkable from this network).
+- **Design rules:** Telegram first (WhatsApp only if interviews demand it); tax rules in a table with effective dates,
+  not in code (the law changed five times in 2026).
+- **Prices to test:** free up to 5 clients; Solo 6,000 AMD (up to 30 clients); Office 15,000; Large office 25,000+;
+  watch-list alone 3,000 or 12,000 AMD.
+- **Market (estimate):** 2,500–5,500 accountants with several clients; realistic 30–60 paying accounts in three
+  months, ~300–600k AMD a month. A small niche business.
+- **Tests:** 12 accountant interviews (pass: 8 track deadlines by hand, 6 have 15+ clients, 5 accept 5,000+ AMD);
+  8 lawyer/creditor interviews; ask EasyTaxes its accountant price and karg.am about alerts; check the calendar
+  against 20 real clients' 2026 filings (95% match); pre-sell to ~100 accountants (pass at 10 paid, stop under 5);
+  send alerts by hand to 5–10 people for two weeks; check the tax and enforcement sites from an Armenian network.
+- **Unresolved:** the turnover-tax ceiling (115 or 120 million AMD), whether accounting and legal services lost
+  turnover tax in July 2025, whether the tax portal already sends deadline reminders.
+
+---
+
+## 9. "Other ideas" (not researched)
+
+Lessons applied: check Armenian-language competitors first; free tools don't sell; people pay for high-stakes moments
+and work tools; the accounting background is the edge.
+
+1. **Trainers for professional qualification exams** (strongest): certified accountant, auditor, customs declarant,
+   appraiser, insurance broker, bar exam. Question bank, weak-topic practice, explanations citing the law, a "ready to
+   pass" score; ~10,000–30,000 AMD per exam season. Start with the accountant certification. Check which exams
+   publish question banks, how many sit each, and existing trainers.
+2. **Management for tutoring centres and language schools:** attendance, fees, Idram/card payment, Telegram messages
+   to parents; ~5,000–15,000 AMD a month. Risk: AlfaCRM or Google Sheets already used.
+3. **HR documents and leave pay for small employers:** Labour Code orders in Armenian, average-salary leave and
+   severance calculation. Risk: ArmSoft's payroll module.
+4. **Help with the new receipt and invoice rules** (1 Sept 2026, 1 Jan 2027): checklist and reminders, or a feature of
+   the practice manager. Risk: EasyTaxes.
+5. **Armenian speech-to-text** for meetings and media. Risk: big AI models are improving at Armenian.
+
+Earlier ideas still unresearched: residents' associations in new buildings, dental clinic software with ArMed,
+construction cost estimates, a landlord toolkit, citizenship exam prep, apartment due diligence.
+
+---
+
+## 10. "Other ideas, absolutely fresh" (not researched)
+
+1. **Bookkeeping for Armenian sellers on Wildberries and Ozon:** import payout reports, profit per product, turnover
+   for tax, alerts before the regime limit; ~5,000–10,000 AMD a month. Check seller count and Russian tools (MPStats).
+2. **Solar installers and owners:** quotes from roof size and sun data, payback, ENA connection paperwork; owners check
+   ENA netting. Installers pay ~10,000–20,000 AMD a month.
+3. **Car rental firms: matching camera fines to renters,** billing or keeping the deposit, photo check-in/out,
+   contracts in three languages; ~10,000–25,000 AMD a month.
+4. **Translation bureaus:** templates for passports, certificates, diplomas with official name transliteration, ready
+   for the notary; ~8,000–15,000 AMD a month.
+5. **Apartment sales and instalment tracking for developers:** unit board, instalment schedules, reminders, arrears;
+   ~30,000–100,000 AMD a month per project. Check Profitbase.
+6. **Compliance for small wineries and brandy makers:** production log, excise stamps, labels, export documents.
+   Probably only ~150 producers.
+
+Recommendation then: #1 and #5 fit the accounting background best; #1 is faster to test.
+
+---
+
+## 11. "No, others" (not researched, except #1)
+
+1. **Order manager for shops selling through Instagram and Telegram:** chat message to order, auto-replies, courier
+   hand-off, cash-on-delivery tracking per courier; ~5,000–12,000 AMD a month. Researched in section 12.
+2. **Pawnshop software:** loan register, interest and penalties, gold valuation, reminders, auction of unredeemed items,
+   Central Bank reports; ~20,000–50,000 AMD a month. Regulated and accounting-heavy, hard for generic tools to copy.
+3. **Estate agents: post once, appear everywhere** (list.am, myrealty.am, bnakaran.com, Telegram); ~8,000–20,000 AMD
+   a month. Depends on the portals' terms.
+4. **Bookings for wedding and event halls:** dates, deposits, menus per guest, guest count, reminders;
+   ~15,000–30,000 AMD a month.
+5. **Vet clinic reminders:** pet card, vaccination schedule, Telegram reminders, bookings; ~8,000–15,000 AMD a month.
+6. **Compulsory car insurance (ԱՊՊԱ) renewal and comparison:** paid by insurer commission.
+
+---
+
+## 12. Order manager for social shops
+
+> research for the first idea
+
+Report: `social-shop-order-manager/report.md` (notes in `social-shop-order-manager/notes/`).
+
+- **Verdict:** worth building only in a narrower form, and a weaker bet than section 8. Realistic three-month result:
+  20–40 paying shops, ~150–300k AMD a month. The accounting background matters less here.
+- **Why the scope is cut:** nobody counts these shops (a guess gives ~320–1,500 that might pay); no published source
+  on sellers' pain beyond fake payment screenshots; auto-replies are free in Meta's own inbox; Instagram needs Meta's
+  App Review (no timeline) while Telegram works from day one and WhatsApp charges per message; an SRC clarification
+  (24.08.2026) says chat orders need a hardware cash register for now, with a government decision due late December
+  2026; payment links need each shop's own merchant agreement.
+- **Competitors:** no Armenian product does the whole job. Ucraft (shop builder and back office) is the most likely to
+  move in; Fly Delivery advertises cash-on-delivery tracking (site didn't load: rival or partner); Yandex couriers
+  can't carry cash.
+- **What to build: a Telegram-first order and cash book for cash-on-delivery shops.** Forward a chat or screenshot,
+  AI drafts the order, one tap confirms; stock decreases with a warning before overselling; couriers tap "delivered,
+  took X AMD" or "returned"; cash held per courier, marked settled; unpaid orders with proof; an evening summary; a
+  ready buyer message in Armenian or Russian. Later, each on a condition: Instagram inbox (after Meta approval),
+  payment links, receipts (if the rules allow).
+- **Prices to test:** free up to 20 orders a month, then 6,900 or 12,900 AMD; first 20 shops 4,900 AMD for a year if
+  they pay three months ahead. AI extraction costs ~$0.0002–0.001 per order.
+- **Tests (~3 weeks):** count active shops by hand (pass at 1,500+, stop under 500); 15–20 seller interviews (pass: 8
+  report the pain, 5 pre-pay; stop under 3); ask SRC in writing about receipts for chat and cash-on-delivery orders;
+  check what Fly Delivery offers; run the AI on 100 real Armenian chats (85% of orders right after one fix, 95% of
+  phones); apply for Meta review in week 1.
+
+---
+
+## 13. Ideas outside commerce: culture, education, heritage (not researched)
+
+> no, new ideas, you only dig for one area, why not in some cultural, intellectual, or any other fields
+
+The diaspora (several million people) pays in dollars or euros through app stores, avoiding the small-wallet and
+local-payment problems of the earlier ideas.
+
+**Education**
+1. **Unified exam trainer:** practice on the official published question banks, weak-topic tracking, timed mocks,
+   explanations. Parents pay ~5,000–10,000 AMD a season. Exams are in summer: build in January, sell February–June.
+2. **Tutor's desk:** schedule, lessons each parent owes for, reminders, homework; ~3,000–5,000 AMD a month.
+
+**Language and heritage (diaspora)**
+3. **Grandma's letters reader:** photos of old handwritten letters and documents in Western Armenian or the old
+   spelling → transcription, modern spelling, English; ~$5–15 a document, more with human review. Test handwriting
+   accuracy on 20 real letters first.
+4. **Village-of-origin finder:** family name and town → survivor lists, village memory books, archive references,
+   maps; a paid report ~$20–50. Houshamadyan covers part of the data for free.
+5. **Western Armenian for diaspora children:** daily lessons, stories, alphabet; ~$5–8 a month. Needs a native-speaking
+   teacher as partner.
+
+**Music and church**
+6. **Church choir rehearsal tracks:** each singer's part of the liturgy, slowed down, with transliterated words;
+   parishes pay ~$20–40 a month. Needs a musician partner.
+7. **Music school practice log:** students record practice, the teacher comments. Generic; foreign tools exist.
+
+**Media and intellectual work**
+8. **Armenian subtitles and transcripts** for YouTubers, podcasters, TV, journalists, with an editor and English
+   version; ~5,000–15,000 AMD a month. Global tools handle Armenian badly today.
+9. **Thesis checker for Armenian-language papers:** copied passages, citation format, language errors; per check.
+   Needs a large Armenian text collection.
+10. **Court decision search for lawyers:** plain search, AI summaries, similar cases; ~10,000–20,000 AMD a month.
+
+**Tourism and culture**
+11. **Monastery audio guides:** ~30 sites, several languages, offline, bought by QR code; ~$3–5 a site.
+12. **Therapist practice manager:** booking, private notes, payments, reminders; ~4,000–6,000 AMD a month.
+
+**Ranking:** (1) unified exam trainer, (2) grandma's letters reader, (3) Armenian subtitles, (4) church choir tracks.
